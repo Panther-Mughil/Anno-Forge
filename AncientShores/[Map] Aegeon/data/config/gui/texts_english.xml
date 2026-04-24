@@ -1,0 +1,12 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2001200000</GUID>
+      <Text>Aegeon</Text>
+    </Text>
+    <Text>
+      <GUID>2001200001</GUID>
+      <Text>Enter "Aegeon"</Text>
+    </Text>
+  </ModOp>
+</ModOps>

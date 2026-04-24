@@ -1,0 +1,36 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001202100</GUID>
+            <Text>Dirt Road</Text>
+        </Text>
+        <Text>
+            <GUID>2001202101</GUID>
+            <Text>Stone Road</Text>
+        </Text>
+        <Text>
+            <GUID>2001202102</GUID>
+            <Text>Sandhai (Marketplace)</Text>
+        </Text>
+        <Text>
+            <GUID>2001202103</GUID>
+            <Text>A place that provide all the necessities to the inhabitants.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202104</GUID>
+            <Text>Uzhavar Residence</Text>
+        </Text>
+        <Text>
+            <GUID>2001202105</GUID>
+            <Text>Uzhavar Residence Building.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202106</GUID>
+            <Text>Vanigar Residence</Text>
+        </Text>
+        <Text>
+            <GUID>2001202107</GUID>
+            <Text>Vanigar Residence Building.</Text>
+        </Text>
+    </ModOp>
+</ModOps>

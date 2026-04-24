@@ -1,0 +1,278 @@
+<ModOps>
+    <!-- Lock buildings by default - START -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200900</GUID>
+                    <Name>Default Lock Buildings</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Values>
+                            <Condition />
+                            <ConditionAlwaysTrue />
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionLockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionLockAsset>
+                                        <LockAssets>
+                                            <Item>
+                                                <Asset>1010035</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200500</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200302</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200303</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200100</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200101</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200111</Asset>
+                                            </Item>
+                                        </LockAssets>
+                                    </ActionLockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                </Trigger>
+                <TriggerSetup />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- Lock buildings by default - END -->
+
+
+    <!-- Unlocks the build menu in Aegeon - START -->
+    <ModOp GUID="130248" Type="AddNextSibling">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200901</GUID>
+                    <Name>Unlock in Aegeon</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionEvent</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionEvent>
+                                <ConditionEvent>SessionEnter</ConditionEvent>
+                            </ConditionEvent>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>1010035</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200500</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200302</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200303</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200100</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200101</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200111</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionActiveSession</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionActiveSession>
+                                                    <ActiveSession>2001200000</ActiveSession>
+                                                </ConditionActiveSession>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionPlayerCounter</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionPlayerCounter>
+                                                    <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                                    <Context>15000000</Context>
+                                                    <CounterAmount>100</CounterAmount>
+                                                </ConditionPlayerCounter>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>1000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- Unlocks the build menu in Aegeon - END -->
+
+    <!-- Locks the build menu in Old World - START -->
+    <ModOp GUID="130248" Type="AddNextSibling">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200902</GUID>
+                    <Name>Session Lock Controller(Old World)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionEvent</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionEvent>
+                                <ConditionEvent>SessionEnter</ConditionEvent>
+                            </ConditionEvent>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionLockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionLockAsset>
+                                        <LockAssets>
+                                            <Item>
+                                                <Asset>1010035</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200500</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200302</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200303</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200100</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200101</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001200111</Asset>
+                                            </Item>
+                                        </LockAssets>
+                                    </ActionLockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionActiveSession</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionActiveSession>
+                                                    <ActiveSession>180023</ActiveSession>
+                                                </ConditionActiveSession>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>1000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- Locks the build menu in Old World - START -->
+</ModOps>

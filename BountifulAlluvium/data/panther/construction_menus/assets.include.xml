@@ -1,0 +1,60 @@
+<ModOps>
+    <!-- START CONSTRUCTION CATEGORY UZHAVAR -->
+    <ModOp Type="addNextSibling" GUID='5466'>
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202150</GUID>
+                    <Name>Uzhavar</Name>
+                    <IconFilename>data/graphics/icons/icon_menu_uzhavar.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                        <Item>
+                            <Building>2001202102</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001202104</Building>
+                        </Item>
+                    </BuildingList>
+                </ConstructionCategory>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END CONSTRUCTION CATEGORY UZHAVAR -->
+
+    <!-- START CONSTRUCTION CATEGORY VANIGAR -->
+    <ModOp Type="addNextSibling" GUID='2001202150'>
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202151</GUID>
+                    <Name>Vanigar</Name>
+                    <IconFilename>data/graphics/icons/icon_menu_vanigar.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                        <Item>
+                            <Building>2001202102</Building>
+                        </Item>
+                    </BuildingList>
+                </ConstructionCategory>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END CONSTRUCTION CATEGORY VANIGAR -->
+
+    <!-- START ADD CONSTRUCTION MENU -->
+    <ModOp Type="add" GUID='25000035'
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/">
+        <Item>
+            <Category>2001202150</Category>
+        </Item>
+        <Item>
+            <Category>2001202151</Category>
+        </Item>
+    </ModOp>
+    <!-- END ADD CONSTRUCTION MENU -->
+</ModOps>

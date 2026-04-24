@@ -1,0 +1,44 @@
+﻿<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001200612</GUID>
+            <Text>Papyrus</Text>
+        </Text>
+        <Text>
+            <GUID>2001200613</GUID>
+            <Text>To be Written.</Text>
+        </Text>
+        <Text>
+            <GUID>2001200614</GUID>
+            <Text>Spiced Honey</Text>
+        </Text>
+        <Text>
+            <GUID>2001200615</GUID>
+            <Text>Sweet and Spicy.</Text>
+        </Text>
+        <Text>
+            <GUID>2001200616</GUID>
+            <Text>Linen Fabric</Text>
+        </Text>
+        <Text>
+            <GUID>2001200617</GUID>
+            <Text>Fabrics used to produce clothes.</Text>
+        </Text>
+        <Text>
+            <GUID>2001200618</GUID>
+            <Text>Linen Garments</Text>
+        </Text>
+        <Text>
+            <GUID>2001200619</GUID>
+            <Text>Garments made of linen.</Text>
+        </Text>
+        <Text>
+            <GUID>2001200620</GUID>
+            <Text>Statuettes</Text>
+        </Text>
+        <Text>
+            <GUID>2001200621</GUID>
+            <Text>Clay Sculptures.</Text>
+        </Text>
+    </ModOp>
+</ModOps>

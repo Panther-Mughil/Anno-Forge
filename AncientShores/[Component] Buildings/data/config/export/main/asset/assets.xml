@@ -1,0 +1,4 @@
+<ModOps>
+    <Include File="../../../../panther/Perioikoi-Residence/perioikoi-residence.include.xml" />
+    <Include File="../../../../panther/Homoioi-Residence/homoioi-residence.include.xml" />
+</ModOps>

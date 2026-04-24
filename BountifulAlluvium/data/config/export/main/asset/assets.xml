@@ -1,0 +1,6 @@
+<ModOps>
+    <!-- Construction Menus Includes -->
+    <Include File="../../../../panther/construction_menus/assets.include.xml" />
+    <!-- Fertility Includes -->
+    <!-- <Include File="../../../../panther/rice_fertility/rice-fertility.include.xml" /> -->
+</ModOps>

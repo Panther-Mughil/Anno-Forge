@@ -1,0 +1,22 @@
+<ModOps>
+    <!-- START - StandardMarketplaceMarudiaStorageList -->
+    <ModOp Type="AddNextSibling" GUID="120058">
+        <Asset>
+            <Template>ProductStorageList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202200</GUID>
+                    <Name>StandardMarketplaceMarudiaStorageList</Name>
+                </Standard>
+                <ProductStorageList>
+                    <ProductList>
+                        <Item>
+                            <Product>120033</Product>
+                        </Item>
+                    </ProductList>
+                </ProductStorageList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - StandardMarketplaceMarudiaStorageList -->
+</ModOps>

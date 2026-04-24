@@ -1,0 +1,64 @@
+<ModOps>
+    <!-- START CONSTRUCTION CATEGORY AEGEON  -->
+    <ModOp Type="addNextSibling" GUID='500447'>
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200500</GUID>
+                    <Name>Perioikoi</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/workforce/icon_workforce_2d_investor.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                        <Item>
+                            <Building>2001200302</Building>
+                        </Item>
+                    </BuildingList>
+                </ConstructionCategory>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END CONSTRUCTION CATEGORY AEGEON -->
+
+    <!-- ADD AEGEON CONSTRUCTION CATEGORY TO CONSTRUCTION MENU (MODERATE REGION) - START -->
+    <ModOp Type="add" GUID='25000035'
+        Path="/Values/ConstructionMenu/RegionMenu/Moderate/CategoryMode/Tier/Categories/">
+        <Item>
+            <Category>2001200500</Category>
+        </Item>
+    </ModOp>
+    <!-- ADD AEGEON CONSTRUCTION CATEGORY TO CONSTRUCTION MENU - END -->
+
+
+    <!-- START CONSTRUCTION CATEGORY SAKHMET
+    <ModOp Type="addNextSibling" GUID='500447'>
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203801</GUID>
+                    <Name>Sakhmet</Name>
+                    <IconFilename>data/graphics/icons/icon_menu_placeholder.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                        <Item>
+                            <Building></Building>
+                        </Item>
+                    </BuildingList>
+                </ConstructionCategory>
+            </Values>
+        </Asset>
+    </ModOp>
+ END CONSTRUCTION CATEGORY SAKHMET
+
+ ADD SAKHMET CONSTRUCTION CATEGORY TO CONSTRUCTION MENU (AFRICA REGION) - START
+    <ModOp Type="add" GUID='25000035'
+    Path="/Values/ConstructionMenu/RegionMenu/Africa/CategoryMode/Tier/Categories/">
+        <Item>
+            <Category>2001203801</Category>
+        </Item>
+    </ModOp>
+    ADD SAKHMET CONSTRUCTION CATEGORY TO CONSTRUCTION MENU - END -->
+</ModOps>

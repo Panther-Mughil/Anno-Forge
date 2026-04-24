@@ -1,0 +1,253 @@
+<ModOps>
+    <!-- START - ADD PRODUCT - PONGAL -->
+    <ModOp Type="addNextSibling" GUID="120033">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202200</GUID>
+                    <Name>Pongal</Name>
+                    <IconFilename>data/ui/icons/icon_pongal.png</IconFilename>
+                    <InfoDescription>2001202201</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Pongal</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>30</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - ADD PRODUCT - PONGAL -->
+
+    <!-- START - ADD PRODUCT - VESHTI -->
+    <ModOp Type="addNextSibling" GUID="120033">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202202</GUID>
+                    <Name>Veshti</Name>
+                    <IconFilename>data/ui/icons/icon_veshti.png</IconFilename>
+                    <InfoDescription>2001202203</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Veshti</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>45</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - ADD PRODUCT - VESHTI -->
+
+    <!-- START - ADD PRODUCT - PAAI -->
+    <ModOp Type="addNextSibling" GUID="120033">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202204</GUID>
+                    <Name>Paai</Name>
+                    <IconFilename>data/ui/icons/icon_paai.png</IconFilename>
+                    <InfoDescription>2001202205</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Paai</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>58</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - ADD PRODUCT - PAAI -->
+
+    <!-- START - ADD PRODUCT - URULAI ROAST -->
+    <ModOp Type="addNextSibling" GUID="120033">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202206</GUID>
+                    <Name>Urulai Roast</Name>
+                    <IconFilename>data/ui/icons/icon_urulai.png</IconFilename>
+                    <InfoDescription>2001202207</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Urulai Roast</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>75</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - ADD PRODUCT - URULAI ROAST -->
+
+    <!-- START - ADD PRODUCT - CHAPPAL -->
+    <ModOp Type="addNextSibling" GUID="120033">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202208</GUID>
+                    <Name>Chappal</Name>
+                    <IconFilename>data/ui/icons/icon_chappal.png</IconFilename>
+                    <InfoDescription>2001202209</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Chappal</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>80</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - ADD PRODUCT - CHAPPAL -->
+
+    <!-- START - ADD PRODUCT - KALLU -->
+    <ModOp Type="addNextSibling" GUID="120033">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202210</GUID>
+                    <Name>Kallu</Name>
+                    <IconFilename>data/ui/icons/icon_kallu.png</IconFilename>
+                    <InfoDescription>2001202211</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kallu</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11705</ProductCategory>
+                    <BasePrice>53</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - ADD PRODUCT - KALLU -->
+
+    <!-- START - ADD PRODUCT - INCENSE -->
+    <ModOp Type="addNextSibling" GUID="120033">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202212</GUID>
+                    <Name>Incense</Name>
+                    <IconFilename>data/ui/icons/icon_incense.png</IconFilename>
+                    <InfoDescription>2001202213</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Incense</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11706</ProductCategory>
+                    <BasePrice>90</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - ADD PRODUCT - INCENSE -->
+</ModOps>

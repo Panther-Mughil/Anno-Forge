@@ -1,0 +1,91 @@
+<ModOps>
+    <!-- START - Sakhmet PopulationGroup7 -->
+    <ModOp Type="addNextSibling" GUID="114328" >
+        <Asset>
+            <Template>PopulationGroup7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200141</GUID>
+                    <Name>Sakhmet Population</Name>
+                </Standard>
+                <PopulationGroup7>
+                    <PopulationLevels>
+                        <Item>
+                            <Level>2001200121</Level>
+                        </Item>
+                        <Item>
+                            <Level>2001200131</Level>
+                        </Item>
+                    </PopulationLevels>
+                    <Regional>Africa</Regional>
+                </PopulationGroup7>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - Sakhmet PopulationGroup7 -->
+
+    <!-- START ADD POPULATION TIERS TO GLOBAL POPULATION -->
+    <ModOp Type="addNextSibling" GUID="2001271"
+        Path="/Values/GUIConfig/PopulationLevelList/Item[PopulationLevel='114330']">
+        <Item>
+            <PopulationLevel>2001200121</PopulationLevel>
+        </Item>
+        <Item>
+            <PopulationLevel>2001200131</PopulationLevel>
+        </Item>
+    </ModOp>
+    <!-- END ADD POPULATION TIERS TO GLOBAL POPULATION -->
+
+    <!-- START ADD POPULATION TIERS TO KEYWORDFILTER -->
+    <ModOp Type="add" GUID="501962" Path="/Values/KeywordFilter/Keywords">
+        <Item>
+            <Keyword>2001200121</Keyword>
+            <ProductList>2001200128</ProductList>
+            <ProductList>2001200129</ProductList>
+            <ProductList>2001200130</ProductList>
+        </Item>
+        <Item>
+            <Keyword>2001200131</Keyword>
+            <ProductList>2001200138</ProductList>
+            <ProductList>2001200139</ProductList>
+            <ProductList>2001200140</ProductList>
+        </Item>
+    </ModOp>
+    <!-- END ADD POPULATION TIERS TO KEYWORDFILTER -->
+
+    <!-- START ADD POPULATION TIERS TO RESIDENCE SCENE -->
+    <ModOp Type="add" GUID="25000118" Path="/Values/ObjectmenuResidenceScene/HappinessConfigs">
+        <Item>
+            <PopulationLevel>2001200121</PopulationLevel>
+            <AssignedConfig>502287</AssignedConfig>
+        </Item>
+        <Item>
+            <PopulationLevel>2001200131</PopulationLevel>
+            <AssignedConfig>502287</AssignedConfig>
+        </Item>
+    </ModOp>
+    <!-- END ADD POPULATION TIERS TO RESIDENCE SCENE -->
+
+    <!-- START ADD WORKFORCE TIERS TO ISLANDBARSCENE -->
+    <ModOp Type="addNextSibling" GUID="25000121"
+        Path="/Values/IslandBarScene/WorkforceOrder/Item[WorkforceEntry='114341']">
+        <Item>
+            <WorkforceEntry>2001200121</WorkforceEntry>
+        </Item>
+        <Item>
+            <WorkforceEntry>2001200131</WorkforceEntry>
+        </Item>
+    </ModOp>
+    <!-- END ADD WORKFORCE TIERS TO ISLANDBARSCENE -->
+
+    <!-- START ADD WORKFORCE TIERS TO WORKFORCE LIST -->
+    <ModOp Type="add" GUID="25000087" Path="/Values/WorkforceMenu/WorkforceList">
+        <Item>
+            <Factory>2001200121</Factory>
+        </Item>
+        <Item>
+            <Factory>2001200131</Factory>
+        </Item>
+    </ModOp>
+    <!-- END ADD WORKFORCE TIERS TO WORKFORCE LIST -->
+</ModOps>

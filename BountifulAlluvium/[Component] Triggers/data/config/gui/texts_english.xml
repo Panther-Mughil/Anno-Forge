@@ -1,0 +1,12 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001202250</GUID>
+            <Text>100 Farmers unlocks</Text>
+        </Text>
+        <Text>
+            <GUID>2001202251</GUID>
+            <Text>Lock in New World</Text>
+        </Text>
+    </ModOp>
+</ModOps>

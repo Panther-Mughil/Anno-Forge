@@ -1,0 +1,16 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001200300</GUID>
+            <Text>Aegeon Buildings</Text>
+        </Text>
+        <Text>
+            <GUID>2001200302</GUID>
+            <Text>Perioikoi Residence Building</Text>
+        </Text>
+        <Text>
+            <GUID>2001200303</GUID>
+            <Text>Homoioi Residence Building</Text>
+        </Text>
+    </ModOp>
+</ModOps>

@@ -1,0 +1,298 @@
+<!-- GUID RANGE
+2.001.200.000 - 2.001.200.024
+
+2001200000 - Session ID
+2001200001 - Session Description
+2001200002 - Map Template ID
+2001200003 - Background for the session (Trading)
+2001200004 - Icon for the session (Trading)
+2001200005 - WorldMapCardBackground / Background for the session card (World map)
+-->
+
+<ModOps>
+    <!-- Add Session Aegeon - START -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='180023']">
+        <Asset>
+            <Template>SessionModerate</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200000</GUID>
+                    <Name>Aegeon</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_session_aegeon.png</IconFilename>
+                </Standard>
+                <Session>
+                    <Region>5000000</Region> <!-- Region: Moderate-->
+                    <MapTemplate>2001200002</MapTemplate>
+                    <CameraLoopSequence1>11</CameraLoopSequence1>
+                    <CameraLoopSequence2>10</CameraLoopSequence2>
+                    <AllowAdvancedCameraSettings>1</AllowAdvancedCameraSettings>
+                    <TransferData>
+                        <!-- ############################## -->
+                        <Item>
+                            <!--Europe_Session-->
+                            <Session>180023</Session>
+                            <Duration>240000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!--EuropeNorth_Expedition01-->
+                            <Session>800385</Session>
+                            <Duration>270000</Duration>
+                        </Item>
+                        <Item>
+                            <!--EuropeSouth_Expedition01-->
+                            <Session>800432</Session>
+                            <Duration>180000</Duration>
+                        </Item>
+                        <Item>
+                            <!--EuropeCentral_Expedition01-->
+                            <Session>800433</Session>
+                            <Duration>240000</Duration>
+                        </Item>
+                        <!-- ############################## -->
+                        <Item>
+                            <!--SunkenTreasures_Unlock-->
+                            <Session>803421</Session>
+                            <Duration>150000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!--SunkenTreasures_Session-->
+                            <Session>110934</Session>
+                            <Duration>150000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <!-- ############################## -->
+                        <Item>
+                            <!--SouthAmerica_Unlock-->
+                            <Session>800390</Session>
+                            <Duration>300000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!-- SouthAmerica_Session -->
+                            <Session>180025</Session>
+                            <Duration>300000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!-- SouthAmerica_Expedition01 -->
+                            <Session>800386</Session>
+                            <Duration>330000</Duration>
+                        </Item>
+                        <Item>
+                            <!-- SouthAmerica_Expedition02 -->
+                            <Session>800387</Session>
+                            <Duration>330000</Duration>
+                        </Item>
+                        <Item>
+                            <!-- Campaign_Chapter03 -->
+                            <Session>801999</Session>
+                            <Duration>300000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <!-- ############################## -->
+                        <Item>
+                            <!-- Arctic_Unlock -->
+                            <Session>803422</Session>
+                            <Duration>540000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!-- Arctic_Session -->
+                            <Session>180045</Session>
+                            <Duration>540000</Duration>
+                        </Item>
+                        <Item>
+                            <!--Arctic_Expedtion01-->
+                            <Session>800384</Session>
+                            <Duration>540000</Duration>
+                        </Item>
+                        <!-- ############################## -->
+                        <Item>
+                            <!-- Enbesa Unlock -->
+                            <Session>803423</Session>
+                            <Duration>300000</Duration>
+                            <Direction>SouthEast</Direction>
+                        </Item>
+                        <Item>
+                            <!-- Enbesa_Session -->
+                            <Session>112132</Session>
+                            <Duration>300000</Duration>
+                            <Direction>SouthEast</Direction>
+                        </Item>
+                        <!-- ############################## -->
+                        <Item>
+                            <!-- Paloma Expedition Unlock -->
+                            <Session>103943</Session>
+                            <Duration>360000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!-- Four Crowns -->
+                            <Session>2111001</Session>
+                            <Duration>350000</Duration>
+                            <Direction>SouthEast</Direction>
+                        </Item>
+                        <Item>
+                            <!-- Kingsgrove -->
+                            <Session>2121001</Session>
+                            <Duration>300000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!-- Arctic Map - White and Cold -->
+                            <Session>1742001000</Session>
+                            <Duration>360000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!-- New Horizons -->
+                            <Session>133700000</Session>
+                            <Duration>400000</Duration>
+                            <Direction>SouthEast</Direction>
+                        </Item>
+                        <!-- ############################## -->
+                    </TransferData>
+                    <SpawnStartShipAndKontor>0</SpawnStartShipAndKontor>
+                    <SecondPartiesMaySettleHere>0</SecondPartiesMaySettleHere>
+                    <WorldMapCardBackground>2001200005</WorldMapCardBackground>
+                    <WorldMapAsset>data/graphics/ui/3d_objects/world_map/clickable_moderate_01.cfg</WorldMapAsset>
+                    <MapTemplateForMultiplayer>2001200002</MapTemplateForMultiplayer>
+                </Session>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Aegeon</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked>
+                    <DefaultLockedState>0</DefaultLockedState>
+                </Locked>
+                <WorldMapSound />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- Add Session Aegeon - END -->
+
+    <!-- Icon for session -->
+    <ModOp Type="add" GUID='500927' Path="/Values/SideNotificationsArchive/CoopSessionIcons">
+        <Item>
+            <Session>2001200000</Session>
+            <Icon>data/ui/2kimages/main/icons/icon_session_aegeon.png</Icon>
+        </Item>
+    </ModOp>
+
+    <!-- Add new background for session (Trading) -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='501683']">
+        <Asset>
+            <Template>Icon</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200003</GUID>
+                    <Name>Aegeon Background</Name>
+                    <IconFilename>data/ui/2kimages/main/assets/session_btn/session_btn_aegeon.png</IconFilename>
+                </Standard>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Add new icon for session (Trading) -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='501342']">
+        <Asset>
+            <Template>Icon</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200004</GUID>
+                    <Name>Aegeon Icon</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_session_aegeon.png</IconFilename>
+                </Standard>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Add new background for session (World Map) -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='500875']">
+        <Asset>
+            <Template>Icon</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200005</GUID>
+                    <Name>Aegeon Background</Name>
+                    <IconFilename>data/ui/2kimages/main/assets/worldcard_bg/bg_worldcard_aegeon.png</IconFilename>
+                </Standard>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Add MapIcon/Background to session -->
+    <ModOp Type="add" GUID='501680' Path="/Values/SessionScene/SessionList">
+        <Item>
+            <Session>2001200000</Session>
+            <Icon>2001200004</Icon>
+            <Text>2001200000</Text>
+            <Background>2001200003</Background>
+        </Item>
+    </ModOp>
+
+    <!-- Add session to world map -->
+    <ModOp Type="add" GUID='180036' Path="/Values/WorldMap/ReleaseSessions">
+        <Item>
+            <Session>2001200000</Session>
+        </Item>
+    </ModOp>
+
+    <!-- Add custom map -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='110933']">
+        <Asset>
+            <Template>MapTemplate</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200002</GUID>
+                    <Name>Aegeon</Name>
+                </Standard>
+                <MapTemplate>
+                    <IslandSize>Large</IslandSize>
+                    <TemplateFilename>data/sessions/maps/aegeon/aegeon.a7t</TemplateFilename>
+                    <TemplateSize>Large</TemplateSize>
+                    <TemplateRegion>Moderate</TemplateRegion>
+                </MapTemplate>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Add Keybinding -->
+    <ModOp Type="add" GUID="2001271" Path="/Values/GUIConfig/KeyBindings">
+        <Item>
+            <KeyTypes>Keypad 0</KeyTypes>
+            <Command>TextSources.TextSourceRoots.Interface.JumpToSession(2001200000)</Command>
+            <Text>2001200001</Text>
+            <Active>Session;WorldMap</Active>
+            <Identifier>2001200000</Identifier>
+            <AvailableOnPlatforms>PC;Xbox;PS;Stadia</AvailableOnPlatforms>
+        </Item>
+    </ModOp>
+
+    <!-- Text references -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200001</GUID>
+                    <Name>Session Switch - Aegeon</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Enter "Aegeon"</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>

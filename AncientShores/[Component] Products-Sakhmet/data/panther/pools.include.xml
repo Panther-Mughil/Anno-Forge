@@ -1,0 +1,50 @@
+<ModOps>
+    <!-- START ADD GOOD TO StandartProductStorageList (StandardProductStorageList,
+    StandardMarketPlaceAfricaStorageList) -->
+    <ModOp Type="add" GUID="120055,122362" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001200612</Product>
+        </Item>
+        <Item>
+            <Product>2001200614</Product>
+        </Item>
+        <Item>
+            <Product>2001200616</Product>
+        </Item>
+        <Item>
+            <Product>2001200618</Product>
+        </Item>
+        <Item>
+            <Product>2001200620</Product>
+        </Item>
+    </ModOp>
+    <!-- END ADD GOOD TO StandartProductStorageList -->
+
+    <!-- START ADD GOOD TO ProductLists (PerioikoiUnlockGoods) -->
+    <ModOp Type="add" GUID="" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001100005</Product>
+        </Item>
+    </ModOp>
+    <!-- END ADD GOOD TO ProductLists -->
+
+    <!-- START ADD GOOD TO ProductLists (PerioikoiUnlockGoods) -->
+    <ModOp Type="add" GUID="" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001100005</Product>
+        </Item>
+    </ModOp>
+    <!-- END ADD GOOD TO ProductLists -->
+
+    <!-- START ADD GOOD TO Workforce (JornalerosWorkforceGoods) - After Bananas (120041) -->
+    <ModOp Type="addNextSibling" GUID="502008"
+        Path="/Values/ProductList/List/Item[Product='120041']">
+        <Item>
+            <Product>2001100003</Product>
+        </Item>
+        <Item>
+            <Product>2001100005</Product>
+        </Item>
+    </ModOp>
+    <!-- END ADD GOOD TO Workforce -->
+</ModOps>

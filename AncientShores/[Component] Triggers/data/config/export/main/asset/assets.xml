@@ -1,0 +1,4 @@
+<ModOps>
+    <Include File="../../../../panther/triggers.include.xml" />
+    <Include File="../../../../panther/trigger-hide-ow-menu.include.xml" />
+</ModOps>

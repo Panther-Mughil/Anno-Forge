@@ -1,0 +1,223 @@
+<ModOps>
+    <!-- START ADD GOOD - BARLEY -->
+    <ModOp Type="addNextSibling" GUID="1010200">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200600</GUID>
+                    <Name>Barley</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                    <InfoDescription>2001200601</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Barley</Text>
+                            <Status>Exported</Status>
+                            <ExportCount>1</ExportCount>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11702</ProductCategory>
+                    <BasePrice>5</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Moderate</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Moderate</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END ADD GOOD - BARLEY -->
+
+    <!-- START ADD GOOD - MAZA BREAD -->
+    <ModOp Type="addNextSibling" GUID="1010200">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200602</GUID>
+                    <Name>Maza Bread</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                    <InfoDescription>2001200603</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Maza Bread</Text>
+                            <Status>Exported</Status>
+                            <ExportCount>1</ExportCount>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>25</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Moderate</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Moderate</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END ADD GOOD - MAZA BREAD -->
+
+    <!-- START ADD GOOD - BARLEY PORRIDGE -->
+    <ModOp Type="addNextSibling" GUID="1010200">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200604</GUID>
+                    <Name>Barley Porridge</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                    <InfoDescription>2001200605</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Barley Porridge</Text>
+                            <Status>Exported</Status>
+                            <ExportCount>1</ExportCount>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>80</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Moderate</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Moderate</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END ADD GOOD - BARLEY PORRIDGE -->
+
+    <!-- START ADD GOOD - AROMATIC RESIN -->
+    <ModOp Type="addNextSibling" GUID="1010200">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200606</GUID>
+                    <Name>Aromatic Resin</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                    <InfoDescription>2001200607</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Aromatic Resin</Text>
+                            <Status>Exported</Status>
+                            <ExportCount>1</ExportCount>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11703</ProductCategory>
+                    <BasePrice>150</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Moderate</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Moderate</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END ADD GOOD - AROMATIC RESIN -->
+
+    <!-- START ADD GOOD - SPICE ADDITIVE -->
+    <ModOp Type="addNextSibling" GUID="1010200">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200608</GUID>
+                    <Name>Spice Additive</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                    <InfoDescription>2001200609</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Spice Additive</Text>
+                            <Status>Exported</Status>
+                            <ExportCount>1</ExportCount>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11703</ProductCategory>
+                    <BasePrice>150</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Moderate;Africa</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Moderate;Africa</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END ADD GOOD - SPICE ADDITIVE -->
+
+    <!-- START ADD GOOD - INCENSE -->
+    <ModOp Type="addNextSibling" GUID="1010200">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200610</GUID>
+                    <Name>Incense</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                    <InfoDescription>2001200611</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Incense</Text>
+                            <Status>Exported</Status>
+                            <ExportCount>1</ExportCount>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>150</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Moderate;Africa</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Moderate;Africa</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END ADD GOOD - INCENSE -->
+</ModOps>

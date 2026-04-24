@@ -1,0 +1,8 @@
+﻿<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001200500</GUID>
+            <Text>Perioikoi</Text>
+        </Text>
+    </ModOp>
+</ModOps>

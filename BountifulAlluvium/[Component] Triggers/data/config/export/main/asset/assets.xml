@@ -1,0 +1,6 @@
+<ModOps>
+    <Include File="../../../../panther/marudia-unlock.include.xml" />
+    <Include File="../../../../panther/nw-lock.include.xml" />
+    <Include File="../../../../panther/nw-unlock.include.xml" />
+    <Include File="../../../../panther/marudia-lock.include.xml" />
+</ModOps>

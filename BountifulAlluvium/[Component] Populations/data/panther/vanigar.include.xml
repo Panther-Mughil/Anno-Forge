@@ -1,0 +1,167 @@
+<ModOps>
+    <!-- START - POPULATION - VANIGAR -->
+    <!-- START VANIGAR - PopulationLevel7 -->
+    <ModOp Type="addNextSibling" GUID="15000006">
+        <Asset>
+            <Template>PopulationLevel7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202031</GUID>
+                    <Name>Vanigar</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_worker.png</IconFilename>
+                </Standard>
+                <Text />
+                <PopulationLevel7>
+                    <PopulationInputs>
+                        <!-- Basic Needs -->
+                        <Item>
+                            <Product>1010200</Product>
+                            <Amount>0.00015</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Happiness Needs -->
+                        <Item>
+                            <Product>1010216</Product>
+                            <Amount>0.00015</Amount>
+                            <HappinessValue>2</HappinessValue>
+                            <MoneyValue>50</MoneyValue>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Lifestyle Needs -->
+                        <Item>
+                            <Product>1010238</Product>
+                            <Amount>0.00004</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                    </PopulationInputs>
+                    <DefaultResidence>2001202108</DefaultResidence>
+                    <PopulationOutputs>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>40</Amount>
+                        </Item>
+                    </PopulationOutputs>
+                    <CategoryIcon>data/ui/2kimages/main/icons/icon_arrow.png</CategoryIcon>
+                    <PopulationParticipant>SA_Resident_tier02</PopulationParticipant>
+                    <PopulationAtWorkParticipant>SA_Resident_tier02_atWork</PopulationAtWorkParticipant>
+                    <MoodText>
+                        <Angry>
+                            <Text>2001202032</Text>
+                        </Angry>
+                        <Unhappy>
+                            <Text>2001202033</Text>
+                        </Unhappy>
+                        <Neutral>
+                            <Text>2001202034</Text>
+                        </Neutral>
+                        <Happy>
+                            <Text>2001202035</Text>
+                        </Happy>
+                        <Euphoric>
+                            <Text>2001202036</Text>
+                        </Euphoric>
+                    </MoodText>
+                </PopulationLevel7>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END VANIGAR - PopulationLevel7 -->
+
+    <!-- START - VANIGAR WORKFORCE - Product -->
+    <ModOp Type="addNextSibling" GUID='1010367'>
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202037</GUID>
+                    <Name>Vanigar Workforce</Name>
+                    <IconFilename>data/graphics/icons/icon_menu_placeholder.png</IconFilename>
+                </Standard>
+                <Text />
+                <Locked />
+                <Product>
+                    <StorageLevel>Area</StorageLevel>
+                    <DeltaOnly>1</DeltaOnly>
+                    <IsWorkforce>1</IsWorkforce>
+                </Product>
+                <ExpeditionAttribute />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - VANIGAR WORKFORCE - Product -->
+
+    <!-- START - VANIGAR CONSUMERGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID='502001'>
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202038</GUID>
+                    <Name>VanigarConsumerGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010200</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - VANIGAR CONSUMERGOODS - ProductLists -->
+
+    <!-- START - VANIGAR UNLOCKGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID="502023">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202039</GUID>
+                    <Name>VanigarUnlockGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010200</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - VANIGAR UNLOCKGOODS - ProductLists -->
+
+    <!-- START - VANIGAR WORKFORCEGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID="502009">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202040</GUID>
+                    <Name>VanigarWorkforceGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010200</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - VANIGAR WORKFORCEGOODS - ProductLists -->
+    <!-- END - POPULATION - VANIGAR -->
+
+</ModOps>

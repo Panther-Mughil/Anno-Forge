@@ -1,0 +1,52 @@
+﻿<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001200600</GUID>
+            <Text>Barley</Text>
+        </Text>
+        <Text>
+            <GUID>2001200601</GUID>
+            <Text>A Human Staple.</Text>
+        </Text>
+        <Text>
+            <GUID>2001200602</GUID>
+            <Text>Maza Bread</Text>
+        </Text>
+        <Text>
+            <GUID>2001200603</GUID>
+            <Text>Bread made of Barley.</Text>
+        </Text>
+        <Text>
+            <GUID>2001200604</GUID>
+            <Text>Barley Porridge</Text>
+        </Text>
+        <Text>
+            <GUID>2001200605</GUID>
+            <Text>Nutritious Food.</Text>
+        </Text>
+        <Text>
+            <GUID>2001200606</GUID>
+            <Text>Aromatic Resin</Text>
+        </Text>
+        <Text>
+            <GUID>2001200607</GUID>
+            <Text>Extracted Grape Aroma.</Text>
+        </Text>
+        <Text>
+            <GUID>2001200608</GUID>
+            <Text>Spice Additive</Text>
+        </Text>
+        <Text>
+            <GUID>2001200609</GUID>
+            <Text>Extracted Spice Aroma.</Text>
+        </Text>
+        <Text>
+            <GUID>2001200610</GUID>
+            <Text>Incense</Text>
+        </Text>
+        <Text>
+            <GUID>2001200611</GUID>
+            <Text>Releases Aromatic Fragrant.</Text>
+        </Text>
+    </ModOp>
+</ModOps>

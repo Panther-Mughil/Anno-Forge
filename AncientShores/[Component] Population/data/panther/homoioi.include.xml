@@ -1,0 +1,167 @@
+<ModOps>
+    <!-- START - POPULATION - HOMOIOI -->
+    <!-- START HOMOIOI - PopulationLevel7 -->
+    <ModOp Type="addNextSibling" GUID="2001200101">
+        <Asset>
+            <Template>PopulationLevel7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200111</GUID>
+                    <Name>Homoioi</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_worker.png</IconFilename>
+                </Standard>
+                <Text />
+                <PopulationLevel7>
+                    <PopulationInputs>
+                        <!-- Basic Needs -->
+                        <Item>
+                            <Product>1010200</Product>
+                            <Amount>0.00015</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Happiness Needs -->
+                        <Item>
+                            <Product>1010216</Product>
+                            <Amount>0.00015</Amount>
+                            <HappinessValue>2</HappinessValue>
+                            <MoneyValue>50</MoneyValue>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Lifestyle Needs -->
+                        <Item>
+                            <Product>1010238</Product>
+                            <Amount>0.00004</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                    </PopulationInputs>
+                    <DefaultResidence>2001200303</DefaultResidence>
+                    <PopulationOutputs>
+                        <Item>
+                            <Product>2001200117</Product>
+                            <Amount>40</Amount>
+                        </Item>
+                    </PopulationOutputs>
+                    <CategoryIcon>data/ui/2kimages/main/icons/icon_arrow.png</CategoryIcon>
+                    <PopulationParticipant>Advisor_02_Aahrant</PopulationParticipant>
+                    <PopulationAtWorkParticipant>Advisor_02_Aahrant</PopulationAtWorkParticipant>
+                    <MoodText>
+                        <Angry>
+                            <Text>2001200112</Text>
+                        </Angry>
+                        <Unhappy>
+                            <Text>2001200113</Text>
+                        </Unhappy>
+                        <Neutral>
+                            <Text>2001200114</Text>
+                        </Neutral>
+                        <Happy>
+                            <Text>2001200115</Text>
+                        </Happy>
+                        <Euphoric>
+                            <Text>2001200116</Text>
+                        </Euphoric>
+                    </MoodText>
+                </PopulationLevel7>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END HOMOIOI - PopulationLevel7 -->
+
+    <!-- START - HOMOIOI WORKFORCE - Product -->
+    <ModOp Type="addNextSibling" GUID='2001200107'>
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200117</GUID>
+                    <Name>Homoioi Workforce</Name>
+                    <IconFilename>data/graphics/icons/icon_menu_placeholder.png</IconFilename>
+                </Standard>
+                <Text />
+                <Locked />
+                <Product>
+                    <StorageLevel>Area</StorageLevel>
+                    <DeltaOnly>1</DeltaOnly>
+                    <IsWorkforce>1</IsWorkforce>
+                </Product>
+                <ExpeditionAttribute />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - HOMOIOI WORKFORCE - Product -->
+
+    <!-- START - HOMOIOI CONSUMERGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID='2001200108'>
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200118</GUID>
+                    <Name>HomoioiConsumerGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010200</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - HOMOIOI CONSUMERGOODS - ProductLists -->
+
+    <!-- START - HOMOIOI UNLOCKGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID="2001200109">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200119</GUID>
+                    <Name>HomoioiUnlockGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010200</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - HOMOIOI UNLOCKGOODS - ProductLists -->
+
+    <!-- START - HOMOIOI WORKFORCEGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID="2001200110">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200120</GUID>
+                    <Name>HomoioiWorkforceGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010200</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - HOMOIOI WORKFORCEGOODS - ProductLists -->
+    <!-- END - POPULATION - HOMOIOI -->
+
+</ModOps>

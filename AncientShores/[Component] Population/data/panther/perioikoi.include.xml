@@ -1,0 +1,166 @@
+<ModOps>
+    <!-- START - POPULATION - PERIOIKOI -->
+    <!-- START PERIOIKOI - PopulationLevel7 -->
+    <ModOp Type="addNextSibling" GUID="15000004">
+        <Asset>
+            <Template>PopulationLevel7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200101</GUID>
+                    <Name>Perioikoi</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_farmer.png</IconFilename>
+                </Standard>
+                <Text />
+                <PopulationLevel7>
+                    <PopulationInputs>
+                        <!-- Basic Needs -->
+                        <Item>
+                            <Product>1010200</Product>
+                            <Amount>0.00015</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Happiness Needs -->
+                        <Item>
+                            <Product>1010216</Product>
+                            <Amount>0.00015</Amount>
+                            <HappinessValue>2</HappinessValue>
+                            <MoneyValue>50</MoneyValue>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Lifestyle Needs -->
+                        <Item>
+                            <Product>1010238</Product>
+                            <Amount>0.00004</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                    </PopulationInputs>
+                    <DefaultResidence>2001200302</DefaultResidence>
+                    <PopulationOutputs>
+                        <Item>
+                            <Product>2001200107</Product>
+                            <Amount>20</Amount>
+                        </Item>
+                    </PopulationOutputs>
+                    <CategoryIcon>data/ui/2kimages/main/icons/icon_arrow.png</CategoryIcon>
+                    <PopulationParticipant>Advisor_02_Aahrant</PopulationParticipant>
+                    <PopulationAtWorkParticipant>Advisor_02_Aahrant</PopulationAtWorkParticipant>
+                    <MoodText>
+                        <Angry>
+                            <Text>2001200102</Text>
+                        </Angry>
+                        <Unhappy>
+                            <Text>2001200103</Text>
+                        </Unhappy>
+                        <Neutral>
+                            <Text>2001200104</Text>
+                        </Neutral>
+                        <Happy>
+                            <Text>2001200105</Text>
+                        </Happy>
+                        <Euphoric>
+                            <Text>2001200106</Text>
+                        </Euphoric>
+                    </MoodText>
+                </PopulationLevel7>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END PERIOIKOI - PopulationLevel7 -->
+
+    <!-- START - PERIOIKOI WORKFORCE - Product -->
+    <ModOp Type="addNextSibling" GUID='1010128'>
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200107</GUID>
+                    <Name>Perioikoi Workforce</Name>
+                    <IconFilename>data/graphics/icons/icon_menu_placeholder.png</IconFilename>
+                </Standard>
+                <Text />
+                <Locked />
+                <Product>
+                    <StorageLevel>Area</StorageLevel>
+                    <DeltaOnly>1</DeltaOnly>
+                    <IsWorkforce>1</IsWorkforce>
+                </Product>
+                <ExpeditionAttribute />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - PERIOIKOI WORKFORCE - Product -->
+
+    <!-- START - PERIOIKOI CONSUMERGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID='501995'>
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200108</GUID>
+                    <Name>PerioikoiConsumerGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010200</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - PERIOIKOI CONSUMERGOODS - ProductLists -->
+
+    <!-- START - PERIOIKOI UNLOCKGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID="502017">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200109</GUID>
+                    <Name>PerioikoiUnlockGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010200</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - PERIOIKOI UNLOCKGOODS - ProductLists -->
+
+    <!-- START - PERIOIKOI WORKFORCEGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID="502004">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200110</GUID>
+                    <Name>PerioikoiWorkforceGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010200</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - PERIOIKOI WORKFORCEGOODS - ProductLists -->
+    <!-- END - POPULATION - PERIOIKOI -->
+</ModOps>

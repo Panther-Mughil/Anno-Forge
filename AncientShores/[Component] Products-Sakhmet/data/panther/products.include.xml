@@ -1,0 +1,186 @@
+<ModOps>
+    <!-- START ADD GOOD - PAPYRUS -->
+    <ModOp Type="addNextSibling" GUID="1010200">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200612</GUID>
+                    <Name>Papyrus</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                    <InfoDescription>2001200613</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Papyrus</Text>
+                            <Status>Exported</Status>
+                            <ExportCount>1</ExportCount>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>25</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Africa</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Africa</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END ADD GOOD - PAPYRUS -->
+
+    <!-- START ADD GOOD - SPICED HONEY -->
+    <ModOp Type="addNextSibling" GUID="1010200">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200614</GUID>
+                    <Name>Spiced Honey</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                    <InfoDescription>2001200615</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Spiced Honey</Text>
+                            <Status>Exported</Status>
+                            <ExportCount>1</ExportCount>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>25</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Africa</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Africa</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END ADD GOOD - SPICED HONEY -->
+
+    <!-- START ADD GOOD - LINEN FABRIC -->
+    <ModOp Type="addNextSibling" GUID="1010200">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200616</GUID>
+                    <Name>Linen Fabric</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                    <InfoDescription>2001200617</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Linen Fabric</Text>
+                            <Status>Exported</Status>
+                            <ExportCount>1</ExportCount>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11703</ProductCategory>
+                    <BasePrice>80</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Africa</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Africa</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END ADD GOOD - LINEN FABRIC -->
+
+    <!-- START ADD GOOD - LINEN GARMENTS -->
+    <ModOp Type="addNextSibling" GUID="1010200">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200618</GUID>
+                    <Name>Linen Garments</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                    <InfoDescription>2001200619</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Linen Garments</Text>
+                            <Status>Exported</Status>
+                            <ExportCount>1</ExportCount>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>150</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Africa</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Africa</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END ADD GOOD - LINEN GARMENTS -->
+
+    <!-- START ADD GOOD - STATUETTES -->
+    <ModOp Type="addNextSibling" GUID="1010200">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001200620</GUID>
+                    <Name>Statuettes</Name>
+                    <IconFilename>data/graphics/icons/icon_placeholder.png</IconFilename>
+                    <InfoDescription>2001200621</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Statuettes</Text>
+                            <Status>Exported</Status>
+                            <ExportCount>1</ExportCount>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>150</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Africa</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Africa</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END ADD GOOD - STATUETTES -->
+</ModOps>

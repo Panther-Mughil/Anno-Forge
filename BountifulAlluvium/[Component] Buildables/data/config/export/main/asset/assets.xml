@@ -1,0 +1,4 @@
+<ModOps>
+    <Include File="../../../../panther/marketplace_building.include.xml" />
+    <Include File="../../../../panther/residences.include.xml" />
+</ModOps>

@@ -1,0 +1,12 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2001200025</GUID>
+      <Text>Sakhmet</Text>
+    </Text>
+    <Text>
+      <GUID>2001200026</GUID>
+      <Text>Enter "Sakhmet"</Text>
+    </Text>
+  </ModOp>
+</ModOps>

@@ -1,0 +1,172 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001200100</GUID>
+            <Text>Aegeon Population</Text>
+        </Text>
+        <Text>
+            <GUID>2001200101</GUID>
+            <Text>Perioikoi</Text>
+        </Text>
+        <Text>
+            <GUID>2001200102</GUID>
+            <Text>Perioikoi Angry</Text>
+        </Text>
+        <Text>
+            <GUID>2001200103</GUID>
+            <Text>Perioikoi Unhappy</Text>
+        </Text>
+        <Text>
+            <GUID>2001200104</GUID>
+            <Text>Perioikoi Neutral</Text>
+        </Text>
+        <Text>
+            <GUID>2001200105</GUID>
+            <Text>Perioikoi Happy</Text>
+        </Text>
+        <Text>
+            <GUID>2001200106</GUID>
+            <Text>Perioikoi Euphoric</Text>
+        </Text>
+        <Text>
+            <GUID>2001200107</GUID>
+            <Text>Perioikoi Workforce </Text>
+        </Text>
+        <Text>
+            <GUID>2001200108</GUID>
+            <Text>Perioikoi Consumer Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001200109</GUID>
+            <Text>Perioikoi Unlock Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001200110</GUID>
+            <Text>Perioikoi Workforce Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001200111</GUID>
+            <Text>Homoioi</Text>
+        </Text>
+        <Text>
+            <GUID>2001200112</GUID>
+            <Text>Homoioi Angry</Text>
+        </Text>
+        <Text>
+            <GUID>2001200113</GUID>
+            <Text>Homoioi Unhappy</Text>
+        </Text>
+        <Text>
+            <GUID>2001200114</GUID>
+            <Text>Homoioi Neutral</Text>
+        </Text>
+        <Text>
+            <GUID>2001200115</GUID>
+            <Text>Homoioi Happy</Text>
+        </Text>
+        <Text>
+            <GUID>2001200116</GUID>
+            <Text>Homoioi Euphoric</Text>
+        </Text>
+        <Text>
+            <GUID>2001200117</GUID>
+            <Text>Homoioi Workforce </Text>
+        </Text>
+        <Text>
+            <GUID>2001200118</GUID>
+            <Text>Homoioi Consumer Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001200119</GUID>
+            <Text>Homoioi Unlock Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001200120</GUID>
+            <Text>Homoioi Workforce Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001200121</GUID>
+            <Text>Fellahin</Text>
+        </Text>
+        <Text>
+            <GUID>2001200122</GUID>
+            <Text>Fellahin Angry</Text>
+        </Text>
+        <Text>
+            <GUID>2001200123</GUID>
+            <Text>Fellahin Unhappy</Text>
+        </Text>
+        <Text>
+            <GUID>2001200124</GUID>
+            <Text>Fellahin Neutral</Text>
+        </Text>
+        <Text>
+            <GUID>2001200125</GUID>
+            <Text>Fellahin Happy</Text>
+        </Text>
+        <Text>
+            <GUID>2001200126</GUID>
+            <Text>Fellahin Euphoric</Text>
+        </Text>
+        <Text>
+            <GUID>2001200127</GUID>
+            <Text>Fellahin Workforce </Text>
+        </Text>
+        <Text>
+            <GUID>2001200128</GUID>
+            <Text>Fellahin Consumer Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001200129</GUID>
+            <Text>Fellahin Unlock Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001200130</GUID>
+            <Text>Fellahin Workforce Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001200131</GUID>
+            <Text>Kheneru</Text>
+        </Text>
+        <Text>
+            <GUID>2001200132</GUID>
+            <Text>Kheneru Angry</Text>
+        </Text>
+        <Text>
+            <GUID>2001200133</GUID>
+            <Text>Kheneru Unhappy</Text>
+        </Text>
+        <Text>
+            <GUID>2001200134</GUID>
+            <Text>Kheneru Neutral</Text>
+        </Text>
+        <Text>
+            <GUID>2001200135</GUID>
+            <Text>Kheneru Happy</Text>
+        </Text>
+        <Text>
+            <GUID>2001200136</GUID>
+            <Text>Kheneru Euphoric</Text>
+        </Text>
+        <Text>
+            <GUID>2001200137</GUID>
+            <Text>Kheneru Workforce </Text>
+        </Text>
+        <Text>
+            <GUID>2001200138</GUID>
+            <Text>Kheneru Consumer Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001200139</GUID>
+            <Text>Kheneru Unlock Goods</Text>
+        </Text>
+        <Text>
+            <GUID>200120040</GUID>
+            <Text>Kheneru Workforce Goods</Text>
+        </Text>
+        <Text>
+            <GUID>200120041</GUID>
+            <Text>Sakhmet Population</Text>
+        </Text>
+    </ModOp>
+</ModOps>

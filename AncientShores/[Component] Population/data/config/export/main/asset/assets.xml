@@ -1,0 +1,8 @@
+<ModOps>
+    <Include File="../../../../panther/perioikoi.include.xml" />
+    <Include File="../../../../panther/homoioi.include.xml" />
+    <Include File="../../../../panther/fellahin.include.xml"/>
+    <Include File="../../../../panther/kheneru.include.xml" />
+    <Include File="../../../../panther/aegeon.scenes.include.xml" />
+    <Include File="../../../../panther/sakhmet.scenes.include.xml" />
+</ModOps>
