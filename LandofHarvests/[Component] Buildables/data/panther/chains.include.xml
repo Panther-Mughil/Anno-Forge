@@ -1,0 +1,376 @@
+<ModOps>
+    <!-- Production chains shown in the build menu. One asset per chain, named after the
+         finished product (vanilla precedent: 500091 "timber chain", displayed as "Timber").
+         GUIDs 2001202160-2001202170, inside the construction-menu band.
+         The menu category lists these chain GUIDs, not the root building. -->
+
+    <!-- Koozh -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202160</GUID>
+                    <Name>Koozh chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cereals_2.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202109</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202108</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Koozh</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Veshti -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202161</GUID>
+                    <Name>Veshti chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cloth.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202110</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202134</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Veshti</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Korai Paai -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202162</GUID>
+                    <Name>Korai Paai chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_plantation.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202111</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202139</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Korai Paai</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Kallu -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202163</GUID>
+                    <Name>Kallu chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_rum.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202113</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202112</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kallu</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Soru -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202164</GUID>
+                    <Name>Soru chain</Name>
+                    <IconFilename>data/graphics/ui/icons/goods/icon_rice.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202116</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202115</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001202114</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Soru</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Godhumai Rotti -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202165</GUID>
+                    <Name>Godhumai Rotti chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_bread.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202119</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202118</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001202117</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Godhumai Rotti</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Angavastram -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202166</GUID>
+                    <Name>Angavastram chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_working_cloth.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202122</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202121</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001202120</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Angavastram</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Olai Suvadi -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202167</GUID>
+                    <Name>Olai Suvadi chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_plantation.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202124</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202123</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Olai Suvadi</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Chappals -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202168</GUID>
+                    <Name>Chappals chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_wool.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202127</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202126</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001202125</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Chappals</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Vetrilai Pakku -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202169</GUID>
+                    <Name>Vetrilai Pakku chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_plantation.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202130</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202128</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001202129</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Vetrilai Pakku</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Attar -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202170</GUID>
+                    <Name>Attar chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_schnapps_3.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202132</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202131</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001202133</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Attar</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>

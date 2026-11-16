@@ -1,19 +1,19 @@
 <ModOps>
     <ModOp Type="add" Path="/TextExport/Texts">
         <Text>
-            <GUID>2001202300</GUID>
+            <GUID>2001229950</GUID>
             <Text>Streets</Text>
         </Text>
         <Text>
-            <GUID>2001202301</GUID>
+            <GUID>2001229951</GUID>
             <Text>Streets</Text>
         </Text>
         <Text>
-            <GUID>2001202302</GUID>
+            <GUID>2001229952</GUID>
             <Text>Streets</Text>
         </Text>
         <Text>
-            <GUID>2001202303</GUID>
+            <GUID>2001229953</GUID>
             <Text>Streets</Text>
         </Text>
     </ModOp>

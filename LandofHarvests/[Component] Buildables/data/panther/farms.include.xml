@@ -1,0 +1,3256 @@
+<ModOps>
+    <!-- Kambu Farm field module (copy of vanilla 101282) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>Farmfield</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202460</GUID>
+                              <Name>Kambu Farm Field</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <GroundDecalAsset>101200</GroundDecalAsset>
+                              <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                            </Blocking>
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>5</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_01.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_02.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_03.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_04.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_05.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_06.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_07.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_08.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_09.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_10.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_11.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                            </Selection>
+                                                        <Text>
+                                <LocaText>
+                                    <English>
+                                        <Text>Kambu Field</Text>
+                                        <Status>Exported</Status>
+                                    </English>
+                                </LocaText>
+                            </Text>
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter />
+                            <FeedbackController />
+                            <Infolayer />
+                            <BuildingModule />
+                            <AmbientMoodProvider />
+                            <ModuleIrrigation />
+                          </Values>
+                        </Asset>
+    </ModOp>
+
+    <!-- Paddy Farm field module (copy of vanilla 101282) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>Farmfield</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202462</GUID>
+                              <Name>Paddy Farm Field</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <GroundDecalAsset>101200</GroundDecalAsset>
+                              <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                            </Blocking>
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>5</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_01.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_02.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_03.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_04.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_05.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_06.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_07.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_08.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_09.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_10.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_11.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                            </Selection>
+                                                        <Text>
+                                <LocaText>
+                                    <English>
+                                        <Text>Paddy Field</Text>
+                                        <Status>Exported</Status>
+                                    </English>
+                                </LocaText>
+                            </Text>
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter />
+                            <FeedbackController />
+                            <Infolayer />
+                            <BuildingModule />
+                            <AmbientMoodProvider />
+                            <ModuleIrrigation />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Wheat Farm field module (copy of vanilla 1010270) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>Farmfield</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202463</GUID>
+                              <Name>Wheat Farm Field</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <GroundDecalAsset>101200</GroundDecalAsset>
+                              <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                            </Blocking>
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>5</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_01.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_02.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_03.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_04.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_05.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_06.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_07.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_08.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_09.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_10.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                            </Selection>
+                                                        <Text>
+                                <LocaText>
+                                    <English>
+                                        <Text>Wheat Field</Text>
+                                        <Status>Exported</Status>
+                                    </English>
+                                </LocaText>
+                            </Text>
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter />
+                            <FeedbackController />
+                            <Infolayer />
+                            <BuildingModule />
+                            <AmbientMoodProvider />
+                            <ModuleIrrigation />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Flax Farm field module (copy of vanilla 1010335) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>Farmfield</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202464</GUID>
+                              <Name>Flax Farm Field</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <GroundDecalAsset>101058</GroundDecalAsset>
+                              <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                            </Blocking>
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>5</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_01.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_02.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_03.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_04.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_05.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_06.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                            </Selection>
+                                                        <Text>
+                                <LocaText>
+                                    <English>
+                                        <Text>Flax Field</Text>
+                                        <Status>Exported</Status>
+                                    </English>
+                                </LocaText>
+                            </Text>
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter />
+                            <FeedbackController />
+                            <Infolayer />
+                            <BuildingModule />
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <ModuleIrrigation />
+                          </Values>
+                        </Asset>
+    </ModOp>
+
+    <!-- Cattle Farm field module (copy of vanilla 101281) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <BaseAssetGUID>1010271</BaseAssetGUID>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202466</GUID>
+                              <Name>Cattle Farm Field</Name>
+                            </Standard>
+                            <Building>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking />
+                            <Cost />
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_09_module/agriculture_colony01_09_module_01.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_09_module/agriculture_colony01_09_module_02.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>1</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>Farmfield</TemplateName>
+                                        <Index>1</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>2</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>Farmfield</TemplateName>
+                                        <Index>2</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                </Item>
+                              </Variations>
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                            </Selection>
+                            <Text>
+                                <LocaText>
+                                    <English>
+                                        <Text>Cattle Pasture</Text>
+                                        <Status>Exported</Status>
+                                    </English>
+                                </LocaText>
+                            </Text>
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter />
+                            <FeedbackController />
+                            <Infolayer />
+                            <BuildingModule />
+                            <AmbientMoodProvider />
+                            <ModuleIrrigation />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Betel Farm field module (copy of vanilla 101253) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>Farmfield</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202467</GUID>
+                              <Name>Betel Farm Field</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_general_module_01.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <GroundDecalAsset>101058</GroundDecalAsset>
+                              <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                            </Blocking>
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>50</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_07/agriculture_colony01_07_field.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_07/agriculture_colony01_07_field02.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_07/agriculture_colony01_07_field03.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_07/agriculture_colony01_07_field04.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_07/agriculture_colony01_07_field05.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_07/agriculture_colony01_07_field06.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                            </Selection>
+                                                        <Text>
+                                <LocaText>
+                                    <English>
+                                        <Text>Betel Field</Text>
+                                        <Status>Exported</Status>
+                                    </English>
+                                </LocaText>
+                            </Text>
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter />
+                            <FeedbackController />
+                            <Infolayer />
+                            <BuildingModule />
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <ModuleIrrigation />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Areca Grove field module (copy of vanilla 1010335) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>Farmfield</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202468</GUID>
+                              <Name>Areca Grove Field</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <GroundDecalAsset>101058</GroundDecalAsset>
+                              <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                            </Blocking>
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>5</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_01.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_02.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_03.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_04.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_05.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02_field_06.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                            </Selection>
+                                                        <Text>
+                                <LocaText>
+                                    <English>
+                                        <Text>Areca Grove Field</Text>
+                                        <Status>Exported</Status>
+                                    </English>
+                                </LocaText>
+                            </Text>
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter />
+                            <FeedbackController />
+                            <Infolayer />
+                            <BuildingModule />
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <ModuleIrrigation />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Jasmine Farm field module (copy of vanilla 1010337) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>Farmfield</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202469</GUID>
+                              <Name>Jasmine Farm Field</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_general_module_01.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <GroundDecalAsset>101058</GroundDecalAsset>
+                              <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                            </Blocking>
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>25</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_04/agriculture_colony01_04_field_01.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_04/agriculture_colony01_04_field_02.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_04/agriculture_colony01_04_field_03.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_04/agriculture_colony01_04_field_04.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_04/agriculture_colony01_04_field_05.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_04/agriculture_colony01_04_field_06.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_04/agriculture_colony01_04_field_07.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_04/agriculture_colony01_04_field_08.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_04/agriculture_colony01_04_field_09.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_04/agriculture_colony01_04_field_10.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                            </Selection>
+                                                        <Text>
+                                <LocaText>
+                                    <English>
+                                        <Text>Jasmine Field</Text>
+                                        <Status>Exported</Status>
+                                    </English>
+                                </LocaText>
+                            </Text>
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter />
+                            <FeedbackController />
+                            <Infolayer />
+                            <BuildingModule />
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <ModuleIrrigation />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Cotton Farm field module (copy of vanilla 1010336) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>Farmfield</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202470</GUID>
+                              <Name>Cotton Farm Field</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <GroundDecalAsset>101058</GroundDecalAsset>
+                              <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                            </Blocking>
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>5</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_01.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_02.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_03.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_04.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_07.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_06.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_05.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                            </Selection>
+                                                        <Text>
+                                <LocaText>
+                                    <English>
+                                        <Text>Cotton Field</Text>
+                                        <Status>Exported</Status>
+                                    </English>
+                                </LocaText>
+                            </Text>
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter />
+                            <FeedbackController />
+                            <Infolayer />
+                            <BuildingModule />
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <ModuleIrrigation />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Korai Farm field module (copy of vanilla 1010334) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>Farmfield</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202471</GUID>
+                              <Name>Korai Farm Field</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <GroundDecalAsset>101058</GroundDecalAsset>
+                              <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                            </Blocking>
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>5</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_01.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_02.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_03.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_04.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_05.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_06.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_07.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_08.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_09.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_10.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_01.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_02.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_03.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_06.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_07.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_08.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_09.cfg</Filename>
+                                </Item>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01_field_10.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                            </Selection>
+                                                        <Text>
+                                <LocaText>
+                                    <English>
+                                        <Text>Korai Field</Text>
+                                        <Status>Exported</Status>
+                                    </English>
+                                </LocaText>
+                            </Text>
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter />
+                            <FeedbackController />
+                            <Infolayer />
+                            <BuildingModule />
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <ModuleIrrigation />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Kambu Farm (copy of vanilla 101270) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FarmBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202108</GUID>
+                              <Name>Kambu Farm</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_corn.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking />
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>0</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>0</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                  <Amount>2500</Amount>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>1</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>1</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                  <Amount>3</Amount>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>2</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>2</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>3</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>3</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>4</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>4</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>5</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>5</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>200795</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>200571</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <Factory7>
+                              <NeededFertility>2001202230</NeededFertility>
+                            </Factory7>
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>2001202071</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>2</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <CycleTime>60</CycleTime>
+                              <IsMainFactory>1</IsMainFactory>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <ModuleOwner>
+                              <ModuleLimits>
+                                <Main>
+                                  <Limit>168</Limit>
+                                </Main>
+                              </ModuleLimits>
+                              <ConstructionOptions>
+                                <Item>
+                                  <ModuleGUID>2001202460</ModuleGUID>
+                                </Item>
+                              </ConstructionOptions>
+                              <FertilizerModuleData>
+                                <Module>2001202472</Module>
+                              </FertilizerModuleData>
+                              <ModuleBuildRadius>0</ModuleBuildRadius>
+                              <FarmType>PlantFarm</FarmType>
+                            </ModuleOwner>
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>25</Amount>
+                                  <InactiveAmount>13</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>2001202027</Product>
+                                  <Amount>10</Amount>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>1500</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                              </IncidentInfectionChanceFactors>
+                            </IncidentInfectable>
+                            <Pausable />
+                            <Culture>
+                              <CultureType>Landscaping</CultureType>
+                            </Culture>
+                            <QuestObject />
+                            <EcoSystemProvider />
+                            <MonoCulture />
+                          </Values>
+                        </Asset>
+    </ModOp>
+
+    <!-- Paddy Farm (copy of vanilla 101270) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FarmBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202114</GUID>
+                              <Name>Paddy Farm</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_corn.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking />
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>0</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>0</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                  <Amount>2500</Amount>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>1</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>1</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                  <Amount>3</Amount>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>2</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>2</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>3</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>3</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>4</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>4</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                </Item>
+                                <Item>
+                                  <VectorElement>
+                                    <InheritedIndex>5</InheritedIndex>
+                                    <InheritanceMapV2>
+                                      <Entry>
+                                        <TemplateName>FarmBuilding</TemplateName>
+                                        <Index>5</Index>
+                                      </Entry>
+                                    </InheritanceMapV2>
+                                  </VectorElement>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>200795</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>200571</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <Factory7>
+                              <NeededFertility>1414007001</NeededFertility>
+                            </Factory7>
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>2001202079</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>2</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <CycleTime>60</CycleTime>
+                              <IsMainFactory>1</IsMainFactory>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <ModuleOwner>
+                              <ModuleLimits>
+                                <Main>
+                                  <Limit>168</Limit>
+                                </Main>
+                              </ModuleLimits>
+                              <ConstructionOptions>
+                                <Item>
+                                  <ModuleGUID>2001202462</ModuleGUID>
+                                </Item>
+                              </ConstructionOptions>
+                              <ModuleBuildRadius>0</ModuleBuildRadius>
+                              <FarmType>PlantFarm</FarmType>
+                            </ModuleOwner>
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>25</Amount>
+                                  <InactiveAmount>13</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>2001202037</Product>
+                                  <Amount>10</Amount>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>1500</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                              </IncidentInfectionChanceFactors>
+                            </IncidentInfectable>
+                            <Pausable />
+                            <Culture>
+                              <CultureType>Landscaping</CultureType>
+                            </Culture>
+                            <QuestObject />
+                            <EcoSystemProvider />
+                            <MonoCulture />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Wheat Farm (copy of vanilla 1010262) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FarmBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202117</GUID>
+                              <Name>Wheat Farm</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_cereals_2.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking />
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>500</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                  <Amount>4</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>214800</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>206376</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <ConstructionSounds>
+                                <BuildMoveSuccess>
+                                  <Item>
+                                    <VectorElement>
+                                      <InheritedIndex>0</InheritedIndex>
+                                      <InheritanceMapV2>
+                                        <Entry>
+                                          <TemplateName>FarmBuilding</TemplateName>
+                                          <Index>0</Index>
+                                        </Entry>
+                                      </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Sound>214783</Sound>
+                                  </Item>
+                                </BuildMoveSuccess>
+                              </ConstructionSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                              <MaterialType>Wood</MaterialType>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <Factory7>
+                              <NeededFertility>2001202238</NeededFertility>
+                            </Factory7>
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>1010192</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>2</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <CycleTime>60</CycleTime>
+                              <IsMainFactory>1</IsMainFactory>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <ModuleOwner>
+                              <ModuleLimits>
+                                <Main>
+                                  <Limit>144</Limit>
+                                </Main>
+                              </ModuleLimits>
+                              <ConstructionOptions>
+                                <Item>
+                                  <ModuleGUID>2001202463</ModuleGUID>
+                                </Item>
+                              </ConstructionOptions>
+                              <ModuleBuildRadius>0</ModuleBuildRadius>
+                              <HardFarmsConfig>1</HardFarmsConfig>
+                              <FarmType>PlantFarm</FarmType>
+                            </ModuleOwner>
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsEurope</AmbientMood>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>20</Amount>
+                                  <InactiveAmount>10</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>2001202037</Product>
+                                  <Amount>20</Amount>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>1500</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                                <Explosion>
+                                  <Base>0</Base>
+                                  <Escalated>0</Escalated>
+                                </Explosion>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityFactor>0.025</DensityFactor>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                                <Riot>
+                                  <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                                  <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                                  <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                                  <HappinessThreshold>20</HappinessThreshold>
+                                </Riot>
+                              </IncidentInfectionChanceFactors>
+                            </IncidentInfectable>
+                            <Pausable />
+                            <Culture>
+                              <CultureType>Landscaping</CultureType>
+                            </Culture>
+                            <QuestObject />
+                            <EcoSystemProvider />
+                            <MonoCulture />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Flax Farm (copy of vanilla 1010330) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FarmBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202120</GUID>
+                              <Name>Flax Farm</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_tobacco.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking />
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>7000</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                  <Amount>10</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>200795</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>200539</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <Factory7>
+                              <NeededFertility>2001202239</NeededFertility>
+                            </Factory7>
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>114365</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>1</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <CycleTime>120</CycleTime>
+                              <IsMainFactory>1</IsMainFactory>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <ModuleOwner>
+                              <ModuleLimits>
+                                <Main>
+                                  <Limit>192</Limit>
+                                </Main>
+                              </ModuleLimits>
+                              <ConstructionOptions>
+                                <Item>
+                                  <ModuleGUID>2001202464</ModuleGUID>
+                                </Item>
+                              </ConstructionOptions>
+                              <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
+                              <ModuleBuildRadius>0</ModuleBuildRadius>
+                              <HardFarmsConfig>1</HardFarmsConfig>
+                              <FarmType>PlantFarm</FarmType>
+                            </ModuleOwner>
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>25</Amount>
+                                  <InactiveAmount>13</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>2001202037</Product>
+                                  <Amount>10</Amount>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>2750</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                              </IncidentInfectionChanceFactors>
+                            </IncidentInfectable>
+                            <Pausable />
+                            <Culture>
+                              <CultureType>Landscaping</CultureType>
+                            </Culture>
+                            <QuestObject />
+                            <EcoSystemProvider />
+                            <MonoCulture />
+                          </Values>
+                        </Asset>
+    </ModOp>
+
+    <!-- Cattle Farm (copy of vanilla 101269) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FarmBuilding_Electrifiable</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202125</GUID>
+                              <Name>Cattle Farm</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_meat_raw.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking />
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>2500</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                  <Amount>6</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_09/agriculture_colony01_09.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                                <Template>Actions</Template>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>200795</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>200567</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <DestroySounds>
+                                <Item>
+                                  <Sound>9818756</Sound>
+                                </Item>
+                              </DestroySounds>
+                              <SelectionSounds>
+                                <Item>
+                                  <Sound>9818389</Sound>
+                                </Item>
+                              </SelectionSounds>
+                              <ConstructionSounds>
+                                <BuildSuccessful>
+                                  <Item>
+                                    <Sound>214783</Sound>
+                                  </Item>
+                                </BuildSuccessful>
+                                <BuildFailed>
+                                  <Item>
+                                    <Sound>9818387</Sound>
+                                  </Item>
+                                </BuildFailed>
+                                <BuildMoveStart>
+                                  <Item>
+                                    <Sound>9818755</Sound>
+                                  </Item>
+                                </BuildMoveStart>
+                                <BuildMoveSuccess>
+                                  <Item>
+                                    <Sound>214783</Sound>
+                                  </Item>
+                                </BuildMoveSuccess>
+                                <BuildMoveEnd>
+                                  <Item>
+                                    <Sound>200141</Sound>
+                                  </Item>
+                                </BuildMoveEnd>
+                                <BuildUpgrade>
+                                  <Item>
+                                    <Sound>9818760</Sound>
+                                  </Item>
+                                </BuildUpgrade>
+                              </ConstructionSounds>
+                              <ProductionSounds>
+                                <UI>
+                                  <Item>
+                                    <Sound>9818752</Sound>
+                                  </Item>
+                                </UI>
+                              </ProductionSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                                <ExplosionOneShots>
+                                  <Item>
+                                    <Sound>203849</Sound>
+                                  </Item>
+                                </ExplosionOneShots>
+                              </IncidentSounds>
+                              <BuildingRepaired>
+                                <Item>
+                                  <Sound>203866</Sound>
+                                </Item>
+                              </BuildingRepaired>
+                              <MaterialType>Wood</MaterialType>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>2001202075</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>2</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <CycleTime>60</CycleTime>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <ModuleOwner>
+                              <ModuleLimits>
+                                <Main>
+                                  <Limit>6</Limit>
+                                </Main>
+                              </ModuleLimits>
+                              <ConstructionOptions>
+                                <Item>
+                                  <ModuleGUID>2001202466</ModuleGUID>
+                                </Item>
+                              </ConstructionOptions>
+                              <AddModuleLimit>0</AddModuleLimit>
+                              <FarmType>AnimalFarm</FarmType>
+                            </ModuleOwner>
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>25</Amount>
+                                  <InactiveAmount>13</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>2001202037</Product>
+                                  <Amount>20</Amount>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>1500</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                                <Explosion>
+                                  <Base>0</Base>
+                                  <Escalated>0</Escalated>
+                                </Explosion>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityFactor>0.025</DensityFactor>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                                <Riot>
+                                  <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                                  <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                                  <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                                  <HappinessThreshold>20</HappinessThreshold>
+                                </Riot>
+                              </IncidentInfectionChanceFactors>
+                              <PerIncidentProximityEffect>
+                                <Fire>
+                                  <ProximityEffect>
+                                    <Item>
+                                      <Distance>2</Distance>
+                                      <InfectionChanceDebuff>2.5</InfectionChanceDebuff>
+                                    </Item>
+                                    <Item>
+                                      <IntensityThreshold>30</IntensityThreshold>
+                                      <Distance>2</Distance>
+                                      <InfectionChanceDebuff>5</InfectionChanceDebuff>
+                                    </Item>
+                                    <Item>
+                                      <IntensityThreshold>60</IntensityThreshold>
+                                      <Distance>2</Distance>
+                                      <InfectionChanceDebuff>7.5</InfectionChanceDebuff>
+                                    </Item>
+                                    <Item>
+                                      <IntensityThreshold>90</IntensityThreshold>
+                                      <Distance>2</Distance>
+                                    </Item>
+                                  </ProximityEffect>
+                                </Fire>
+                                <Riot>
+                                  <ProximityEffect>
+                                    <Item>
+                                      <Distance>2</Distance>
+                                      <InfectionChanceDebuff>2.5</InfectionChanceDebuff>
+                                    </Item>
+                                    <Item>
+                                      <IntensityThreshold>30</IntensityThreshold>
+                                      <Distance>2</Distance>
+                                      <InfectionChanceDebuff>5</InfectionChanceDebuff>
+                                    </Item>
+                                    <Item>
+                                      <IntensityThreshold>60</IntensityThreshold>
+                                      <Distance>2</Distance>
+                                      <InfectionChanceDebuff>7.5</InfectionChanceDebuff>
+                                    </Item>
+                                    <Item>
+                                      <IntensityThreshold>90</IntensityThreshold>
+                                      <Distance>2</Distance>
+                                    </Item>
+                                  </ProximityEffect>
+                                </Riot>
+                                <Illness>
+                                  <ProximityEffect>
+                                    <Item>
+                                      <Distance>2</Distance>
+                                      <InfectionChanceDebuff>2.5</InfectionChanceDebuff>
+                                    </Item>
+                                    <Item>
+                                      <IntensityThreshold>30</IntensityThreshold>
+                                      <Distance>2</Distance>
+                                      <InfectionChanceDebuff>5</InfectionChanceDebuff>
+                                    </Item>
+                                    <Item>
+                                      <IntensityThreshold>60</IntensityThreshold>
+                                      <Distance>2</Distance>
+                                      <InfectionChanceDebuff>7.5</InfectionChanceDebuff>
+                                    </Item>
+                                    <Item>
+                                      <IntensityThreshold>90</IntensityThreshold>
+                                      <Distance>2</Distance>
+                                    </Item>
+                                  </ProximityEffect>
+                                </Illness>
+                              </PerIncidentProximityEffect>
+                            </IncidentInfectable>
+                            <Pausable />
+                            <Culture>
+                              <CultureType>Military</CultureType>
+                            </Culture>
+                            <QuestObject />
+                            <Industrializable>
+                              <TransporterIndustrializationFactory>1010104</TransporterIndustrializationFactory>
+                              <TransporterIndustrializationWarehouse>1010104</TransporterIndustrializationWarehouse>
+                            </Industrializable>
+                            <Motorizable>
+                              <MotorizableType>Silo</MotorizableType>
+                            </Motorizable>
+                            <EcoSystemProvider />
+                            <MonoCulture />
+                            <Electrifiable>
+                              <ElectricityBoost>0</ElectricityBoost>
+                              <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                            </Electrifiable>
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Betel Farm (copy of vanilla 101251) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FarmBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202128</GUID>
+                              <Name>Betel Farm</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_coffee_beans.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking />
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>2500</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                  <Amount>5</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_07/agriculture_colony01_07.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>200795</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>200559</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <Factory7>
+                              <NeededFertility>2001202235</NeededFertility>
+                            </Factory7>
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>2001202076</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>2</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <CycleTime>60</CycleTime>
+                              <IsMainFactory>1</IsMainFactory>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <ModuleOwner>
+                              <ModuleLimits>
+                                <Main>
+                                  <Limit>168</Limit>
+                                </Main>
+                              </ModuleLimits>
+                              <ConstructionOptions>
+                                <Item>
+                                  <ModuleGUID>2001202467</ModuleGUID>
+                                </Item>
+                              </ConstructionOptions>
+                              <ModuleBuildRadius>0</ModuleBuildRadius>
+                              <HardFarmsConfig>2</HardFarmsConfig>
+                              <FarmType>PlantFarm</FarmType>
+                            </ModuleOwner>
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>25</Amount>
+                                  <InactiveAmount>13</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>2001202037</Product>
+                                  <Amount>10</Amount>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>3000</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                              </IncidentInfectionChanceFactors>
+                            </IncidentInfectable>
+                            <Pausable />
+                            <Culture>
+                              <CultureType>Landscaping</CultureType>
+                            </Culture>
+                            <QuestObject />
+                            <EcoSystemProvider />
+                            <MonoCulture />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Areca Grove (copy of vanilla 1010330) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FarmBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202129</GUID>
+                              <Name>Areca Grove</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_tobacco.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking />
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>7000</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                  <Amount>10</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_02/agriculture_colony01_02.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>200795</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>200539</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <Factory7>
+                              <NeededFertility>2001202236</NeededFertility>
+                            </Factory7>
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>2001202077</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>1</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <CycleTime>120</CycleTime>
+                              <IsMainFactory>1</IsMainFactory>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <ModuleOwner>
+                              <ModuleLimits>
+                                <Main>
+                                  <Limit>192</Limit>
+                                </Main>
+                              </ModuleLimits>
+                              <ConstructionOptions>
+                                <Item>
+                                  <ModuleGUID>2001202468</ModuleGUID>
+                                </Item>
+                              </ConstructionOptions>
+                              <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
+                              <ModuleBuildRadius>0</ModuleBuildRadius>
+                              <HardFarmsConfig>1</HardFarmsConfig>
+                              <FarmType>PlantFarm</FarmType>
+                            </ModuleOwner>
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>25</Amount>
+                                  <InactiveAmount>13</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>2001202037</Product>
+                                  <Amount>10</Amount>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>2750</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                              </IncidentInfectionChanceFactors>
+                            </IncidentInfectable>
+                            <Pausable />
+                            <Culture>
+                              <CultureType>Landscaping</CultureType>
+                            </Culture>
+                            <QuestObject />
+                            <EcoSystemProvider />
+                            <MonoCulture />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Jasmine Farm (copy of vanilla 1010332) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FarmBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202131</GUID>
+                              <Name>Jasmine Farm</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_cocoa.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking />
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>7600</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                  <Amount>6</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_04/agriculture_colony01_04.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>200795</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>200547</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <Factory7>
+                              <NeededFertility>2001202237</NeededFertility>
+                            </Factory7>
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>2001202078</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>2</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <CycleTime>60</CycleTime>
+                              <IsMainFactory>1</IsMainFactory>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <ModuleOwner>
+                              <ModuleLimits>
+                                <Main>
+                                  <Limit>128</Limit>
+                                </Main>
+                              </ModuleLimits>
+                              <ConstructionOptions>
+                                <Item>
+                                  <ModuleGUID>2001202469</ModuleGUID>
+                                </Item>
+                              </ConstructionOptions>
+                              <ModuleBuildRadius>0</ModuleBuildRadius>
+                              <HardFarmsConfig>2</HardFarmsConfig>
+                              <FarmType>PlantFarm</FarmType>
+                            </ModuleOwner>
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>5</Amount>
+                                  <InactiveAmount>3</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>2001202037</Product>
+                                  <Amount>10</Amount>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>3000</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                              </IncidentInfectionChanceFactors>
+                            </IncidentInfectable>
+                            <Pausable />
+                            <Culture>
+                              <CultureType>Landscaping</CultureType>
+                            </Culture>
+                            <QuestObject />
+                            <EcoSystemProvider />
+                            <MonoCulture />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Cotton Farm (copy of vanilla 1010331) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FarmBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202134</GUID>
+                              <Name>Cotton Farm</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_cotton.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking />
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>500</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                  <Amount>6</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>200795</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>200543</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <Factory7>
+                              <NeededFertility>2001202240</NeededFertility>
+                            </Factory7>
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>1010253</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>2</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <CycleTime>60</CycleTime>
+                              <IsMainFactory>1</IsMainFactory>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <ModuleOwner>
+                              <ModuleLimits>
+                                <Main>
+                                  <Limit>144</Limit>
+                                </Main>
+                              </ModuleLimits>
+                              <ConstructionOptions>
+                                <Item>
+                                  <ModuleGUID>2001202470</ModuleGUID>
+                                </Item>
+                              </ConstructionOptions>
+                              <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
+                              <ModuleBuildRadius>0</ModuleBuildRadius>
+                              <HardFarmsConfig>1</HardFarmsConfig>
+                              <FarmType>PlantFarm</FarmType>
+                            </ModuleOwner>
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>5</Amount>
+                                  <InactiveAmount>3</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>2001202027</Product>
+                                  <Amount>10</Amount>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>2750</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                              </IncidentInfectionChanceFactors>
+                            </IncidentInfectable>
+                            <Pausable />
+                            <Culture>
+                              <CultureType>Landscaping</CultureType>
+                            </Culture>
+                            <QuestObject />
+                            <EcoSystemProvider />
+                            <MonoCulture />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Korai Farm (copy of vanilla 1010329) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FarmBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202139</GUID>
+                              <Name>Korai Farm</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_cane_sugar_1.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking />
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>500</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                  <Amount>6</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_01/agriculture_colony01_01.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>200795</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>200535</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <Factory7>
+                              <NeededFertility>2001202231</NeededFertility>
+                            </Factory7>
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>2001202072</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>4</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <IsMainFactory>1</IsMainFactory>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <ModuleOwner>
+                              <ModuleLimits>
+                                <Main>
+                                  <Limit>128</Limit>
+                                </Main>
+                              </ModuleLimits>
+                              <ConstructionOptions>
+                                <Item>
+                                  <ModuleGUID>2001202471</ModuleGUID>
+                                </Item>
+                              </ConstructionOptions>
+                              <FertilizerModuleData>
+                                <Module>2001202472</Module>
+                              </FertilizerModuleData>
+                              <ModuleBuildRadius>0</ModuleBuildRadius>
+                              <FarmType>PlantFarm</FarmType>
+                            </ModuleOwner>
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>5</Amount>
+                                  <InactiveAmount>3</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>2001202027</Product>
+                                  <Amount>10</Amount>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>1500</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                              </IncidentInfectionChanceFactors>
+                            </IncidentInfectable>
+                            <Pausable />
+                            <Culture>
+                              <CultureType>Landscaping</CultureType>
+                            </Culture>
+                            <QuestObject />
+                            <EcoSystemProvider />
+                            <MonoCulture />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Coconut Grove (FreeAreaBuilding copy of vanilla Timber Yard) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FreeAreaBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202112</GUID>
+                              <Name>Coconut Grove</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_wood_log.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <SkipUnlockMessage>1</SkipUnlockMessage>
+                              <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <DeletePropsRadius>1</DeletePropsRadius>
+                            </Blocking>
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>100</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_06/agriculture_colony01_06.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>214800</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>206315</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <ConstructionSounds>
+                                <BuildSuccessful>
+                                  <Item>
+                                    <Sound>202404</Sound>
+                                  </Item>
+                                </BuildSuccessful>
+                                <BuildMoveSuccess>
+                                  <Item>
+                                    <Sound>202404</Sound>
+                                  </Item>
+                                </BuildMoveSuccess>
+                              </ConstructionSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                              <BuildingRepaired>
+                                <Item>
+                                  <Sound>203866</Sound>
+                                </Item>
+                              </BuildingRepaired>
+                              <MaterialType>Wood</MaterialType>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <Factory7 />
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>2001202073</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>8</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <CycleTime>15</CycleTime>
+                              <IsMainFactory>1</IsMainFactory>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                              <Murmur>Farm</Murmur>
+                              <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>10</Amount>
+                                  <InactiveAmount>5</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>1010052</Product>
+                                  <Amount>5</Amount>
+                                  <ShutdownThreshold>0.2</ShutdownThreshold>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>1500</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <FreeAreaProductivity>
+                              <InfluenceRadius>9</InfluenceRadius>
+                              <NeededAreaPercent>80</NeededAreaPercent>
+                              <MaxWorkerAmount>3</MaxWorkerAmount>
+                              <AdditionalWorkerForForestation>9</AdditionalWorkerForForestation>
+                              <WorkerPause>10000</WorkerPause>
+                            </FreeAreaProductivity>
+                            <Pausable />
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                                <Explosion>
+                                  <Base>0</Base>
+                                  <Escalated>0</Escalated>
+                                </Explosion>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityFactor>0.025</DensityFactor>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                                <Riot>
+                                  <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                                  <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                                  <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                                  <HappinessThreshold>20</HappinessThreshold>
+                                </Riot>
+                              </IncidentInfectionChanceFactors>
+                            </IncidentInfectable>
+                            <Culture>
+                              <CultureType>Landscaping</CultureType>
+                            </Culture>
+                            <EcoSystemProvider />
+                          </Values>
+                        </Asset>
+    </ModOp>
+    <!-- Palm Farm (FreeAreaBuilding copy of vanilla Timber Yard) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+<Asset>
+                          <Template>FreeAreaBuilding</Template>
+                          <Values>
+                            <Standard>
+                              <GUID>2001202123</GUID>
+                              <Name>Palm Farm</Name>
+                              <IconFilename>data/ui/2kimages/main/3dicons/icon_wood_log.png</IconFilename>
+                            </Standard>
+                            <Building>
+                              <SkipUnlockMessage>1</SkipUnlockMessage>
+                              <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                              <AssociatedRegions>Colony01</AssociatedRegions>
+                            </Building>
+                            <Blocking>
+                              <DeletePropsRadius>1</DeletePropsRadius>
+                            </Blocking>
+                            <Cost>
+                              <Costs>
+                                <Item>
+                                  <Ingredient>1010017</Ingredient>
+                                  <Amount>100</Amount>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010196</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010205</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010218</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010207</Ingredient>
+                                </Item>
+                                <Item>
+                                  <Ingredient>1010202</Ingredient>
+                                </Item>
+                              </Costs>
+                            </Cost>
+                            <Object>
+                              <Variations>
+                                <Item>
+                                  <Filename>data/graphics/buildings/production/agriculture_colony01_06/agriculture_colony01_06.cfg</Filename>
+                                </Item>
+                              </Variations>
+                              
+                            </Object>
+                            <Mesh />
+                            <Selection>
+                              <OnSelection>
+                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                <Values>
+                                  <ActionList />
+                                </Values>
+                              </OnSelection>
+                              <ParticipantMessageArcheType>Resident_tier01_atWork</ParticipantMessageArcheType>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
+                            </Selection>
+                            <Text />
+                            <Constructable />
+                            <Locked />
+                            <SoundEmitter>
+                              <ActiveSounds>
+                                <Item>
+                                  <Sound>214800</Sound>
+                                </Item>
+                                <Item>
+                                  <Sound>206315</Sound>
+                                </Item>
+                              </ActiveSounds>
+                              <ConstructionSounds>
+                                <BuildSuccessful>
+                                  <Item>
+                                    <Sound>202404</Sound>
+                                  </Item>
+                                </BuildSuccessful>
+                                <BuildMoveSuccess>
+                                  <Item>
+                                    <Sound>202404</Sound>
+                                  </Item>
+                                </BuildMoveSuccess>
+                              </ConstructionSounds>
+                              <IncidentSounds>
+                                <InfectedFire>
+                                  <Item>
+                                    <Sound>214659</Sound>
+                                  </Item>
+                                </InfectedFire>
+                              </IncidentSounds>
+                              <BuildingRepaired>
+                                <Item>
+                                  <Sound>203866</Sound>
+                                </Item>
+                              </BuildingRepaired>
+                              <MaterialType>Wood</MaterialType>
+                            </SoundEmitter>
+                            <FeedbackController />
+                            <Infolayer />
+                            <UpgradeList />
+                            <Factory7 />
+                            <FactoryBase>
+                              <FactoryOutputs>
+                                <Item>
+                                  <Product>2001202074</Product>
+                                  <Amount>1</Amount>
+                                  <StorageAmount>8</StorageAmount>
+                                </Item>
+                              </FactoryOutputs>
+                              <CycleTime>15</CycleTime>
+                              <IsMainFactory>1</IsMainFactory>
+                            </FactoryBase>
+                            <LogisticNode />
+                            <AmbientMoodProvider>
+                              <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                              <Murmur>Farm</Murmur>
+                              <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                            </AmbientMoodProvider>
+                            <Maintenance>
+                              <Maintenances>
+                                <Item>
+                                  <Product>1010017</Product>
+                                  <Amount>10</Amount>
+                                  <InactiveAmount>5</InactiveAmount>
+                                </Item>
+                                <Item>
+                                  <Product>1010052</Product>
+                                  <Amount>5</Amount>
+                                  <ShutdownThreshold>0.2</ShutdownThreshold>
+                                </Item>
+                              </Maintenances>
+                            </Maintenance>
+                            <Attackable>
+                              <AttackableType>IslandBuilding</AttackableType>
+                              <MaximumHitPoints>1500</MaximumHitPoints>
+                              <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                            </Attackable>
+                            <FreeAreaProductivity>
+                              <InfluenceRadius>9</InfluenceRadius>
+                              <NeededAreaPercent>80</NeededAreaPercent>
+                              <MaxWorkerAmount>3</MaxWorkerAmount>
+                              <AdditionalWorkerForForestation>9</AdditionalWorkerForForestation>
+                              <WorkerPause>10000</WorkerPause>
+                            </FreeAreaProductivity>
+                            <Pausable />
+                            <IncidentInfectable>
+                              <Infectable>
+                                <Illness>
+                                  <Escalated>0</Escalated>
+                                </Illness>
+                                <Explosion>
+                                  <Base>0</Base>
+                                  <Escalated>0</Escalated>
+                                </Explosion>
+                              </Infectable>
+                              <Explosion>
+                                <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                              </Explosion>
+                              <IncidentInfectionChanceFactors>
+                                <Fire>
+                                  <DensityFactor>0.025</DensityFactor>
+                                  <DensityDistance>20</DensityDistance>
+                                  <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                                  <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                                </Fire>
+                                <Riot>
+                                  <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                                  <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                                  <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                                  <HappinessThreshold>20</HappinessThreshold>
+                                </Riot>
+                              </IncidentInfectionChanceFactors>
+                            </IncidentInfectable>
+                            <Culture>
+                              <CultureType>Landscaping</CultureType>
+                            </Culture>
+                            <EcoSystemProvider />
+                          </Values>
+                        </Asset>
+    </ModOp>
+</ModOps>

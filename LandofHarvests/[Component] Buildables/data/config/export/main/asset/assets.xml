@@ -1,0 +1,11 @@
+<ModOps>
+    <Include File="../../../../panther/marketplace_building.include.xml" />
+    <Include File="../../../../panther/residences.include.xml" />
+    <Include File="../../../../panther/chains.include.xml" />
+    <Include File="../../../../panther/chains_uzhavar.include.xml" />
+    <Include File="../../../../panther/chains_vanigar.include.xml" />
+    <Include File="../../../../panther/godowns.include.xml" />
+    <Include File="../../../../panther/farms.include.xml" />
+    <Include File="../../../../panther/modules.include.xml" />
+    <Include File="../../../../panther/therukoothu.include.xml" />
+</ModOps>

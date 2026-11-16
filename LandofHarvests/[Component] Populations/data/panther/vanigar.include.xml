@@ -1,0 +1,294 @@
+<ModOps>
+    <!-- START - POPULATION - VANIGAR -->
+    <!-- START VANIGAR - PopulationLevel7 -->
+    <ModOp Type="addNextSibling" GUID="15000006">
+        <Asset>
+            <Template>PopulationLevel7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202031</GUID>
+                    <Name>Vanigar</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_worker.png</IconFilename>
+                </Standard>
+                <Text />
+                <PopulationLevel7>
+                    <PopulationInputs>
+                        <Item>
+                            <Product>120020</Product>
+                            <SupplyWeight>5</SupplyWeight>
+                            <FullWeightPopulationCount>0</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <RequiredBuildings>
+                                <Item>
+                                    <RequiredBuilding>2001202102</RequiredBuilding>
+                                </Item>
+                            </RequiredBuildings>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202060</Product>
+                            <Amount>0.00047619</Amount>
+                            <SupplyWeight>5</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>49</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202061</Product>
+                            <Amount>0.000416667</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>200</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>99</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202062</Product>
+                            <Amount>0.0002</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>200</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>99</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202063</Product>
+                            <Amount>0.000238095</Amount>
+                            <HappinessValue>6</HappinessValue>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>200</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>99</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202064</Product>
+                            <Amount>0.00047619</Amount>
+                            <SupplyWeight>5</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>149</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202065</Product>
+                            <Amount>0.00047619</Amount>
+                            <SupplyWeight>5</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>149</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202066</Product>
+                            <Amount>0.000416667</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>149</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202067</Product>
+                            <Amount>0.0002</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>199</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202068</Product>
+                            <Amount>0.0002</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>199</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202069</Product>
+                            <Amount>0.0002</Amount>
+                            <HappinessValue>6</HappinessValue>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>199</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202070</Product>
+                            <Amount>0.0002</Amount>
+                            <HappinessValue>8</HappinessValue>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>199</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                    </PopulationInputs>
+                    <DefaultResidence>2001202106</DefaultResidence>
+                    <PopulationOutputs>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>40</Amount>
+                        </Item>
+                    </PopulationOutputs>
+                    <CategoryIcon>data/ui/2kimages/main/icons/icon_arrow.png</CategoryIcon>
+                    <PopulationParticipant>SA_Resident_tier02</PopulationParticipant>
+                    <PopulationAtWorkParticipant>SA_Resident_tier02_atWork</PopulationAtWorkParticipant>
+                    <MoodText>
+                        <Angry>
+                            <Text>2001202032</Text>
+                        </Angry>
+                        <Unhappy>
+                            <Text>2001202033</Text>
+                        </Unhappy>
+                        <Neutral>
+                            <Text>2001202034</Text>
+                        </Neutral>
+                        <Happy>
+                            <Text>2001202035</Text>
+                        </Happy>
+                        <Euphoric>
+                            <Text>2001202036</Text>
+                        </Euphoric>
+                    </MoodText>
+                </PopulationLevel7>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END VANIGAR - PopulationLevel7 -->
+
+    <!-- START - VANIGAR WORKFORCE - Product -->
+    <ModOp Type="addNextSibling" GUID='1010367'>
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202037</GUID>
+                    <Name>Vanigar Workforce</Name>
+                    <IconFilename>data/graphics/icons/icon_workforce_2.5d_vanigar.png</IconFilename>
+                </Standard>
+                <Text />
+                <Locked />
+                <Product>
+                    <StorageLevel>Area</StorageLevel>
+                    <DeltaOnly>1</DeltaOnly>
+                    <IsWorkforce>1</IsWorkforce>
+                </Product>
+                <ExpeditionAttribute />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - VANIGAR WORKFORCE - Product -->
+
+    <!-- START - VANIGAR CONSUMERGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID='502001'>
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202038</GUID>
+                    <Name>VanigarConsumerGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_menu_vanigar.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>2001202060</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202061</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202062</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202063</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202064</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202065</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202066</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202067</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202068</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202069</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202070</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - VANIGAR CONSUMERGOODS - ProductLists -->
+
+    <!-- START - VANIGAR UNLOCKGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID="502023">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202039</GUID>
+                    <Name>VanigarUnlockGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_menu_vanigar.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010196</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010205</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010218</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - VANIGAR UNLOCKGOODS - ProductLists -->
+
+    <!-- START - VANIGAR WORKFORCEGOODS - ProductLists -->
+    <ModOp Type="addNextSibling" GUID="502009">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202040</GUID>
+                    <Name>VanigarWorkforceGoods</Name>
+                    <IconFilename>data/graphics/icons/icon_menu_vanigar.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010196</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010205</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010218</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - VANIGAR WORKFORCEGOODS - ProductLists -->
+    <!-- END - POPULATION - VANIGAR -->
+
+</ModOps>

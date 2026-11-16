@@ -1,0 +1,15 @@
+{
+  "Version": "1.0.0",
+  "ModID": "LoH_menugate",
+  "Category": {
+    "English": "Component"
+  },
+  "ModName": {
+    "English": "LoH_menugate"
+  },
+  "Description": {
+    "English": "Session-scoped build-menu gate for Marudia. Core module: base game only."
+  },
+  "KnownIssues": [],
+  "CreatorName": "Panther"
+}

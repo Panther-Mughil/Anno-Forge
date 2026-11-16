@@ -1,0 +1,15 @@
+{
+  "Version": "1.0.0",
+  "ModID": "LoH_triggers",
+  "Category": {
+    "English": "Component"
+  },
+  "ModName": {
+    "English": "LoH_triggers"
+  },
+  "Description": {
+    "English": "Session triggers for Land of Harvests' own content."
+  },
+  "KnownIssues": [],
+  "CreatorName": "Panther"
+}

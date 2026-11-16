@@ -1,0 +1,56 @@
+{
+  "mod_id": "LoH_menugate",
+  "mod_name": "LoH_menugate",
+  "version": "1.0.0",
+  "category": "Component",
+  "creator": "Panther",
+  "description": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
+  "output": "../../Anno-Forge/LandofHarvests/[Component] MenuGate",
+  "script_prefix": "loh_menugate",
+  "trigger_guid_base": 2001202260,
+  "marker_dir": "logs",
+  "hide_session": {
+    "guid": 2001202000,
+    "name": "Marudia"
+  },
+  "show_sessions": [
+    {
+      "guid": 180025,
+      "name": "New World"
+    },
+    {
+      "guid": 180023,
+      "name": "Old World"
+    },
+    {
+      "guid": 112132,
+      "name": "Enbesa"
+    },
+    {
+      "guid": 180045,
+      "name": "Arctic"
+    },
+    {
+      "guid": 110934,
+      "name": "Sunken Treasures"
+    }
+  ],
+  "modules": [
+    {
+      "key": "core",
+      "name": "Base game",
+      "enabled": true,
+      "items_file": "loh-core-items.json",
+      "include": [
+        "leaves",
+        "containers",
+        "tabs"
+      ],
+      "keep_unlocked": [
+        "101308",
+        "101309"
+      ]
+    }
+  ],
+  "trigger_guid_end": 2001202270
+}

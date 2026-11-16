@@ -5,7 +5,7 @@
             <Template>ConstructionCategory</Template>
             <Values>
                 <Standard>
-                    <GUID>2001202300</GUID>
+                    <GUID>2001229950</GUID>
                     <Name>Streets</Name>
                     <IconFilename>data/graphics/icon_street_menu.png</IconFilename>
                 </Standard>
@@ -29,7 +29,7 @@
             <Template>ConstructionCategory</Template>
             <Values>
                 <Standard>
-                    <GUID>2001202301</GUID>
+                    <GUID>2001229951</GUID>
                     <Name>Streets</Name>
                     <IconFilename>data/graphics/icon_street_menu.png</IconFilename>
                 </Standard>
@@ -53,7 +53,7 @@
             <Template>ConstructionCategory</Template>
             <Values>
                 <Standard>
-                    <GUID>2001202302</GUID>
+                    <GUID>2001229952</GUID>
                     <Name>Streets</Name>
                     <IconFilename>data/graphics/icon_street_menu.png</IconFilename>
                 </Standard>
@@ -77,7 +77,7 @@
             <Template>ConstructionCategory</Template>
             <Values>
                 <Standard>
-                    <GUID>2001202303</GUID>
+                    <GUID>2001229953</GUID>
                     <Name>Streets</Name>
                     <IconFilename>data/graphics/icon_street_menu.png</IconFilename>
                 </Standard>
@@ -96,28 +96,28 @@
     <ModOp Type="addPrevSibling" GUID='25000035'
         Path="/Values/ConstructionMenu/RegionMenu/Moderate/CategoryMode/Tier/Categories/Item[Category='25000189']">
         <Item>
-            <Category>2001202300</Category>
+            <Category>2001229950</Category>
         </Item>
     </ModOp>
 
     <ModOp Type="addPrevSibling" GUID='25000035'
         Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/Item[Category='25000193']">
         <Item>
-            <Category>2001202301</Category>
+            <Category>2001229951</Category>
         </Item>
     </ModOp>
 
     <ModOp Type="addPrevSibling" GUID='25000035'
         Path="/Values/ConstructionMenu/RegionMenu/Africa/CategoryMode/Tier/Categories/Item[Category='114553']">
         <Item>
-            <Category>2001202302</Category>
+            <Category>2001229952</Category>
         </Item>
     </ModOp>
 
     <ModOp Type="addPrevSibling" GUID='25000035'
         Path="/Values/ConstructionMenu/RegionMenu/Arctic/CategoryMode/Tier/Categories/Item[Category='112790']">
         <Item>
-            <Category>2001202303</Category>
+            <Category>2001229953</Category>
         </Item>
     </ModOp>
 
@@ -127,7 +127,7 @@
             <Template>Trigger</Template>
             <Values>
                 <Standard>
-                    <GUID>2001202304</GUID>
+                    <GUID>2001229954</GUID>
                     <Name>Street Trigger</Name>
                 </Standard>
                 <Trigger>
