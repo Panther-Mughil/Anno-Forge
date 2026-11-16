@@ -53,6 +53,9 @@
                         </Item>
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
+                    <!-- Rice is a shared product: the [Shared] Rice sub-mod owns its
+                         main factory (1440251). Never claim it here. -->
+                    <IsMainFactory>0</IsMainFactory>
                 </FactoryBase>
                 <Maintenance>
                     <Maintenances>
@@ -198,6 +201,9 @@
                         </Item>
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
+                    <!-- Flour is a vanilla product with its own main factory; we only
+                         consume it. -->
+                    <IsMainFactory>0</IsMainFactory>
                 </FactoryBase>
                 <Maintenance>
                     <Maintenances>
