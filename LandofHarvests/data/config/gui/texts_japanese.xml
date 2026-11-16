@@ -8,5 +8,27 @@
             <GUID>2001202151</GUID>
             <Text>Vanigar</Text>
         </Text>
+        <!-- Fertilities (defined in data/panther/fertilities/fertilities.include.xml).
+             2238-2240 are defined in [Component] Buildables' texts file. -->
+        <Text>
+            <GUID>2001202230</GUID>
+            <Text>Kambu (Pearl Millet)</Text>
+        </Text>
+        <Text>
+            <GUID>2001202231</GUID>
+            <Text>Korai (Mat Grass)</Text>
+        </Text>
+        <Text>
+            <GUID>2001202235</GUID>
+            <Text>Betel Leaf</Text>
+        </Text>
+        <Text>
+            <GUID>2001202236</GUID>
+            <Text>Areca Nut</Text>
+        </Text>
+        <Text>
+            <GUID>2001202237</GUID>
+            <Text>Jasmine</Text>
+        </Text>
     </ModOp>
 </ModOps>

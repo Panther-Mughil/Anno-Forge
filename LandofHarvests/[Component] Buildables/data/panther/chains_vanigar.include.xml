@@ -33,6 +33,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -101,6 +105,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -170,6 +178,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -238,6 +250,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -307,6 +323,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -375,6 +395,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -444,6 +468,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -513,6 +541,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -581,6 +613,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -651,6 +687,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -725,6 +765,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -798,6 +842,10 @@
                         </Item>
                     </Variations>
                 </Object>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>

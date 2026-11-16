@@ -348,5 +348,48 @@
             <GUID>2001202240</GUID>
             <Text>Cotton</Text>
         </Text>
+        <!-- Field (cultivation area) modules. The title in the module tooltip is
+             this string; the grey sub-line "Cultivation Area" comes from
+             Building/BuildingCategoryName and is vanilla text 11082. -->
+        <Text>
+            <GUID>2001202460</GUID>
+            <Text>Kambu Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202462</GUID>
+            <Text>Paddy Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202463</GUID>
+            <Text>Wheat Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202464</GUID>
+            <Text>Flax Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202466</GUID>
+            <Text>Cattle Pasture</Text>
+        </Text>
+        <Text>
+            <GUID>2001202467</GUID>
+            <Text>Betel Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202468</GUID>
+            <Text>Areca Grove Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202469</GUID>
+            <Text>Jasmine Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202470</GUID>
+            <Text>Cotton Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202471</GUID>
+            <Text>Korai Field</Text>
+        </Text>
     </ModOp>
 </ModOps>
