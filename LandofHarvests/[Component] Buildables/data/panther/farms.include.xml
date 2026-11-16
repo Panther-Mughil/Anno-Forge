@@ -1915,7 +1915,10 @@
                             <FeedbackController />
                             <Infolayer />
                             <UpgradeList />
-                            
+
+                            <Factory7>
+                              <IsAgriculture>0</IsAgriculture>
+                            </Factory7>
                             <FactoryBase>
                               <FactoryOutputs>
                                 <Item>

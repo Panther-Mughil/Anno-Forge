@@ -14,6 +14,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -33,10 +34,47 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier02_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>216883</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>203624</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                </SoundEmitter>
+                <FeedbackController>
+                    <DefaultFeedbackSequence>Work</DefaultFeedbackSequence>
+                    <PauseMeshSequence>1</PauseMeshSequence>
+                    <UpdateMeshSequence>0</UpdateMeshSequence>
+                </FeedbackController>
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -57,6 +95,11 @@
                          main factory (1440251). Never claim it here. -->
                     <IsMainFactory>0</IsMainFactory>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -70,8 +113,46 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1750</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider />
             </Values>
         </Asset>
     </ModOp>
@@ -89,6 +170,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -108,10 +190,43 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier02_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>216877</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>203616</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -129,6 +244,11 @@
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -142,9 +262,50 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
-</Values>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1750</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider>
+                    <AffectedQuality>Air</AffectedQuality>
+                    <DeltaValue>-1</DeltaValue>
+                </EcoSystemProvider>
+            </Values>
         </Asset>
     </ModOp>
 
@@ -162,6 +323,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -181,10 +343,47 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier02_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>216883</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>203624</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                </SoundEmitter>
+                <FeedbackController>
+                    <DefaultFeedbackSequence>Work</DefaultFeedbackSequence>
+                    <PauseMeshSequence>1</PauseMeshSequence>
+                    <UpdateMeshSequence>0</UpdateMeshSequence>
+                </FeedbackController>
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -205,6 +404,11 @@
                          consume it. -->
                     <IsMainFactory>0</IsMainFactory>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -218,8 +422,46 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1750</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider />
             </Values>
         </Asset>
     </ModOp>
@@ -237,6 +479,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -256,10 +499,43 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier02_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>216877</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>203616</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -277,6 +553,11 @@
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -290,9 +571,50 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
-</Values>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1750</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider>
+                    <AffectedQuality>Air</AffectedQuality>
+                    <DeltaValue>-1</DeltaValue>
+                </EcoSystemProvider>
+            </Values>
         </Asset>
     </ModOp>
 
@@ -310,6 +632,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -329,10 +652,43 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200802</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>200605</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -350,6 +706,10 @@
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -363,8 +723,34 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>2500</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider />
             </Values>
         </Asset>
     </ModOp>
@@ -382,6 +768,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -401,10 +788,43 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200815</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>200617</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -422,6 +842,10 @@
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -435,8 +859,34 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>3250</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider />
 </Values>
         </Asset>
     </ModOp>
@@ -455,6 +905,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -474,10 +925,33 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier02_atWork</ParticipantMessageArcheType>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200815</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>200621</Sound>
+                        </Item>
+                    </ActiveSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -495,6 +969,8 @@
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider />
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -508,8 +984,17 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
+                <Attackable />
+                <Pausable />
+                <IncidentInfectable />
+                <Industrializable />
+                <Culture />
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider />
 </Values>
         </Asset>
     </ModOp>
@@ -528,6 +1013,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -547,10 +1033,43 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier02_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>216883</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>206345</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -568,6 +1087,11 @@
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -581,8 +1105,47 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1000</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <Attractiveness>-5</Attractiveness>
+                    <CultureType>Military</CultureType>
+                </Culture>
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider />
             </Values>
         </Asset>
     </ModOp>
@@ -600,6 +1163,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -619,10 +1183,40 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200682</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -640,6 +1234,8 @@
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider />
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -653,8 +1249,34 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>5250</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider />
 </Values>
         </Asset>
     </ModOp>
@@ -674,6 +1296,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -693,10 +1316,40 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200682</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -719,6 +1372,8 @@
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider />
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -732,8 +1387,34 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>5250</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider />
 </Values>
         </Asset>
     </ModOp>
@@ -752,6 +1433,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -771,10 +1453,40 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200682</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -797,6 +1509,8 @@
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider />
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -810,8 +1524,34 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>5250</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider />
 </Values>
         </Asset>
     </ModOp>
@@ -829,6 +1569,7 @@
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
+                <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
@@ -848,10 +1589,43 @@
                         </Item>
                     </Variations>
                 </Object>
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier02_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>216883</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>206345</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
@@ -869,6 +1643,11 @@
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
                 </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
                 <Maintenance>
                     <Maintenances>
                         <Item>
@@ -882,8 +1661,47 @@
                         </Item>
                     </Maintenances>
                 </Maintenance>
-                <Constructable />
-                <Locked />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1000</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <Attractiveness>-5</Attractiveness>
+                    <CultureType>Military</CultureType>
+                </Culture>
+                <QuestObject />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider />
             </Values>
         </Asset>
     </ModOp>

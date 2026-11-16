@@ -8,6 +8,14 @@
                     <GUID>2001202020</GUID>
                     <Name>Marudia Population</Name>
                 </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Population: Marudia</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
                 <PopulationGroup7>
                     <PopulationLevels>
                         <Item>

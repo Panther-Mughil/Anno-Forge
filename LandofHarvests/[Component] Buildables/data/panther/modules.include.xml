@@ -65,6 +65,7 @@
                 <AmbientMoodProvider />
                 <LogisticNode />
                 <Constructable />
+                <Locked />
                 <IncidentInfectable />
                 <Object>
                     <Variations>

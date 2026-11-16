@@ -37,6 +37,15 @@
                             </Item>
                         </BuildingList>
                 </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Uzhavar</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
             </Values>
         </Asset>
     </ModOp>
@@ -77,6 +86,15 @@
                             </Item>
                         </BuildingList>
                 </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Vanigar</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
             </Values>
         </Asset>
     </ModOp>
