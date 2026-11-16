@@ -1,0 +1,12 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001202253</GUID>
+            <Text>Unlock Land of Harvests in Marudia</Text>
+        </Text>
+        <Text>
+            <GUID>2001202254</GUID>
+            <Text>Lock Land of Harvests in New World</Text>
+        </Text>
+    </ModOp>
+</ModOps>

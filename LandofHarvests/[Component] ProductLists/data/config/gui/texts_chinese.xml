@@ -1,0 +1,8 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001202200</GUID>
+            <Text>Marudia Goods</Text>
+        </Text>
+    </ModOp>
+</ModOps>

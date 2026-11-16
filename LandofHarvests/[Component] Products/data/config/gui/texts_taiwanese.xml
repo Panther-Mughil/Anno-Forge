@@ -1,0 +1,188 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001202060</GUID>
+            <Text>Koozh</Text>
+        </Text>
+        <Text>
+            <GUID>2001202400</GUID>
+            <Text>Koozh is a fermented millet porridge, the everyday meal of the Uzhavar. Served cool in water or buttermilk, it carries a farmer through a day in the fields.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202061</GUID>
+            <Text>Veshti</Text>
+        </Text>
+        <Text>
+            <GUID>2001202401</GUID>
+            <Text>A plain cotton veshti, wrapped at the waist. In the heat of Marudia it is the whole of a farmer's dress.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202062</GUID>
+            <Text>Paai</Text>
+        </Text>
+        <Text>
+            <GUID>2001202402</GUID>
+            <Text>A mat woven from korai grass, spread on the floor to sleep and to sit.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202063</GUID>
+            <Text>Kallu</Text>
+        </Text>
+        <Text>
+            <GUID>2001202403</GUID>
+            <Text>Palm toddy, tapped fresh from the coconut palms at dawn. A drink for evenings and festivals.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202064</GUID>
+            <Text>Soru</Text>
+        </Text>
+        <Text>
+            <GUID>2001202404</GUID>
+            <Text>Cooked rice. In Marudia it is a luxury, set before the household of a Vanigar.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202065</GUID>
+            <Text>Godhumai Rotti</Text>
+        </Text>
+        <Text>
+            <GUID>2001202405</GUID>
+            <Text>Wheat flatbread, cooked on a clay griddle and eaten with greens and butter.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202066</GUID>
+            <Text>Angavastram</Text>
+        </Text>
+        <Text>
+            <GUID>2001202406</GUID>
+            <Text>A linen upper cloth worn over the shoulder, a mark of a household of standing.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202067</GUID>
+            <Text>Olai Suvadi</Text>
+        </Text>
+        <Text>
+            <GUID>2001202407</GUID>
+            <Text>A palm-leaf manuscript. Records, letters and songs, scratched into the leaf and inked with soot.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202068</GUID>
+            <Text>Chappals</Text>
+        </Text>
+        <Text>
+            <GUID>2001202408</GUID>
+            <Text>Simple leather sandals, cut and stitched by hand.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202069</GUID>
+            <Text>Vetrilai Pakku</Text>
+        </Text>
+        <Text>
+            <GUID>2001202409</GUID>
+            <Text>Betel leaf folded around areca nut and slaked lime, offered after meals and to guests.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202070</GUID>
+            <Text>Attar</Text>
+        </Text>
+        <Text>
+            <GUID>2001202410</GUID>
+            <Text>A perfume of jasmine steeped in coconut oil, distilled into a heavy, sweet scent.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202071</GUID>
+            <Text>Kambu</Text>
+        </Text>
+        <Text>
+            <GUID>2001202411</GUID>
+            <Text>Pearl millet, the true staple grain of the Marudia fields.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202072</GUID>
+            <Text>Korai</Text>
+        </Text>
+        <Text>
+            <GUID>2001202412</GUID>
+            <Text>Korai grass, harvested from the wet ground for weaving.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202073</GUID>
+            <Text>Coconut</Text>
+        </Text>
+        <Text>
+            <GUID>2001202413</GUID>
+            <Text>Coconuts gathered from the groves.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202074</GUID>
+            <Text>Palm Leaf</Text>
+        </Text>
+        <Text>
+            <GUID>2001202414</GUID>
+            <Text>Palmyra leaves, cut and cured for writing and thatching.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202075</GUID>
+            <Text>Cattle</Text>
+        </Text>
+        <Text>
+            <GUID>2001202415</GUID>
+            <Text>Cattle raised on the common grazing land.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202076</GUID>
+            <Text>Betel Leaf</Text>
+        </Text>
+        <Text>
+            <GUID>2001202416</GUID>
+            <Text>Fresh betel leaves, grown on vines under shade.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202077</GUID>
+            <Text>Areca Nut</Text>
+        </Text>
+        <Text>
+            <GUID>2001202417</GUID>
+            <Text>Areca nuts dried in the sun.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202078</GUID>
+            <Text>Jasmine</Text>
+        </Text>
+        <Text>
+            <GUID>2001202418</GUID>
+            <Text>Jasmine flowers, picked at dawn while the scent is strongest.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202079</GUID>
+            <Text>Paddy</Text>
+        </Text>
+        <Text>
+            <GUID>2001202419</GUID>
+            <Text>Paddy in the husk, brought in from the flooded fields.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202080</GUID>
+            <Text>Coconut Oil</Text>
+        </Text>
+        <Text>
+            <GUID>2001202420</GUID>
+            <Text>Oil pressed from copra, used for cooking, lamps and perfume.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202081</GUID>
+            <Text>Linen Fibres</Text>
+        </Text>
+        <Text>
+            <GUID>2001202421</GUID>
+            <Text>Flax fibres, retted, broken and combed, ready for the loom.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202082</GUID>
+            <Text>Leather</Text>
+        </Text>
+        <Text>
+            <GUID>2001202422</GUID>
+            <Text>Leather tanned from cattle hides.</Text>
+        </Text>
+    </ModOp>
+</ModOps>

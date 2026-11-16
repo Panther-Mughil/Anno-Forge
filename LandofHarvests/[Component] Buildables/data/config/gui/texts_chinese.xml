@@ -1,0 +1,352 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001202100</GUID>
+            <Text>Dirt Road</Text>
+        </Text>
+        <Text>
+            <GUID>2001202101</GUID>
+            <Text>Stone Road</Text>
+        </Text>
+        <Text>
+            <GUID>2001202102</GUID>
+            <Text>Sandhai (Marketplace)</Text>
+        </Text>
+        <Text>
+            <GUID>2001202103</GUID>
+            <Text>A place that provide all the necessities to the inhabitants.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202104</GUID>
+            <Text>Uzhavar Residence</Text>
+        </Text>
+        <Text>
+            <GUID>2001202105</GUID>
+            <Text>Uzhavar Residence Building.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202106</GUID>
+            <Text>Vanigar Residence</Text>
+        </Text>
+        <Text>
+            <GUID>2001202107</GUID>
+            <Text>Vanigar Residence Building.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202108</GUID>
+            <Text>Kambu Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202109</GUID>
+            <Text>Koozh Kitchen</Text>
+        </Text>
+        <Text>
+            <GUID>2001202110</GUID>
+            <Text>Weaving House</Text>
+        </Text>
+        <Text>
+            <GUID>2001202111</GUID>
+            <Text>Mat Weaving House</Text>
+        </Text>
+        <Text>
+            <GUID>2001202112</GUID>
+            <Text>Coconut Grove</Text>
+        </Text>
+        <Text>
+            <GUID>2001202113</GUID>
+            <Text>Toddy Hut</Text>
+        </Text>
+        <Text>
+            <GUID>2001202423</GUID>
+            <Text>Fields of pearl millet, the grain that feeds Marudia.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202424</GUID>
+            <Text>Hulls, grinds and ferments kambu into koozh.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202425</GUID>
+            <Text>Weaves cotton into veshti.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202426</GUID>
+            <Text>Weaves korai grass into paai mats.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202427</GUID>
+            <Text>Grows coconuts for toddy and oil.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202428</GUID>
+            <Text>Taps and ferments coconut toddy into kallu.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202114</GUID>
+            <Text>Paddy Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202115</GUID>
+            <Text>Rice Mill</Text>
+        </Text>
+        <Text>
+            <GUID>2001202116</GUID>
+            <Text>Cooking House</Text>
+        </Text>
+        <Text>
+            <GUID>2001202117</GUID>
+            <Text>Wheat Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202118</GUID>
+            <Text>Flour Mill</Text>
+        </Text>
+        <Text>
+            <GUID>2001202119</GUID>
+            <Text>Rotti Kitchen</Text>
+        </Text>
+        <Text>
+            <GUID>2001202120</GUID>
+            <Text>Flax Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202121</GUID>
+            <Text>Flax Workshop</Text>
+        </Text>
+        <Text>
+            <GUID>2001202122</GUID>
+            <Text>Weaving House II</Text>
+        </Text>
+        <Text>
+            <GUID>2001202123</GUID>
+            <Text>Palm Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202124</GUID>
+            <Text>Palm Processing</Text>
+        </Text>
+        <Text>
+            <GUID>2001202125</GUID>
+            <Text>Cattle Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202126</GUID>
+            <Text>Tannery</Text>
+        </Text>
+        <Text>
+            <GUID>2001202127</GUID>
+            <Text>Chappal Workshop</Text>
+        </Text>
+        <Text>
+            <GUID>2001202128</GUID>
+            <Text>Betel Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202129</GUID>
+            <Text>Areca Grove</Text>
+        </Text>
+        <Text>
+            <GUID>2001202130</GUID>
+            <Text>Betel Preparation House</Text>
+        </Text>
+        <Text>
+            <GUID>2001202131</GUID>
+            <Text>Jasmine Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202132</GUID>
+            <Text>Perfume Shop</Text>
+        </Text>
+        <Text>
+            <GUID>2001202133</GUID>
+            <Text>Coconut Oil Press</Text>
+        </Text>
+        <Text>
+            <GUID>2001202429</GUID>
+            <Text>Flooded fields of paddy, the wealth of Marudia.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202430</GUID>
+            <Text>Husks and polishes paddy into rice.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202431</GUID>
+            <Text>Boils rice into soru, the meal of the Vanigar.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202432</GUID>
+            <Text>Fields of wheat for flour and rotti.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202433</GUID>
+            <Text>Grinds wheat into flour.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202434</GUID>
+            <Text>Bakes godhumai rotti on a clay griddle.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202435</GUID>
+            <Text>Fields of flax for linen fibre.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202436</GUID>
+            <Text>Rets and combs flax into linen fibres.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202437</GUID>
+            <Text>Weaves linen into angavastram.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202438</GUID>
+            <Text>Palmyra palms, grown for their leaves.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202439</GUID>
+            <Text>Cures and inks palm leaves into olai suvadi.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202440</GUID>
+            <Text>Cattle raised for hides.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202441</GUID>
+            <Text>Tans cattle hides into leather.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202442</GUID>
+            <Text>Cuts and stitches leather into chappals.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202443</GUID>
+            <Text>Betel vines grown under shade.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202444</GUID>
+            <Text>Areca palms, grown for their nuts.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202445</GUID>
+            <Text>Folds betel leaf and areca nut into vetrilai pakku.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202446</GUID>
+            <Text>Jasmine bushes, picked at dawn.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202447</GUID>
+            <Text>Steeps jasmine in coconut oil to make attar.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202448</GUID>
+            <Text>Presses copra into coconut oil.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202134</GUID>
+            <Text>Cotton Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202449</GUID>
+            <Text>Fields of cotton, grown for veshti cloth.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202135</GUID>
+            <Text>Therukoothu Theatre</Text>
+        </Text>
+        <Text>
+            <GUID>2001202450</GUID>
+            <Text>A travelling street theatre, playing folk stories to a crowd.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202136</GUID>
+            <Text>Small Godown</Text>
+        </Text>
+        <Text>
+            <GUID>2001202451</GUID>
+            <Text>A storehouse for goods.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202137</GUID>
+            <Text>Medium Godown</Text>
+        </Text>
+        <Text>
+            <GUID>2001202452</GUID>
+            <Text>A larger storehouse for goods.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202138</GUID>
+            <Text>Large Godown</Text>
+        </Text>
+        <Text>
+            <GUID>2001202453</GUID>
+            <Text>The largest storehouse for goods.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202139</GUID>
+            <Text>Korai Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202454</GUID>
+            <Text>Fields of korai grass, cut for weaving paai mats.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202160</GUID>
+            <Text>Koozh</Text>
+        </Text>
+        <Text>
+            <GUID>2001202161</GUID>
+            <Text>Veshti</Text>
+        </Text>
+        <Text>
+            <GUID>2001202162</GUID>
+            <Text>Korai Paai</Text>
+        </Text>
+        <Text>
+            <GUID>2001202163</GUID>
+            <Text>Kallu</Text>
+        </Text>
+        <Text>
+            <GUID>2001202164</GUID>
+            <Text>Soru</Text>
+        </Text>
+        <Text>
+            <GUID>2001202165</GUID>
+            <Text>Godhumai Rotti</Text>
+        </Text>
+        <Text>
+            <GUID>2001202166</GUID>
+            <Text>Angavastram</Text>
+        </Text>
+        <Text>
+            <GUID>2001202167</GUID>
+            <Text>Olai Suvadi</Text>
+        </Text>
+        <Text>
+            <GUID>2001202168</GUID>
+            <Text>Chappals</Text>
+        </Text>
+        <Text>
+            <GUID>2001202169</GUID>
+            <Text>Vetrilai Pakku</Text>
+        </Text>
+        <Text>
+            <GUID>2001202170</GUID>
+            <Text>Attar</Text>
+        </Text>
+        <Text>
+            <GUID>2001202472</GUID>
+            <Text>Fertiliser Silo</Text>
+        </Text>
+        <Text>
+            <GUID>2001202238</GUID>
+            <Text>Wheat</Text>
+        </Text>
+        <Text>
+            <GUID>2001202239</GUID>
+            <Text>Flax</Text>
+        </Text>
+        <Text>
+            <GUID>2001202240</GUID>
+            <Text>Cotton</Text>
+        </Text>
+    </ModOp>
+</ModOps>

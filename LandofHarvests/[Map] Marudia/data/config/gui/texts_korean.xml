@@ -1,0 +1,12 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2001202000</GUID>
+      <Text>Marudia</Text>
+    </Text>
+    <Text>
+      <GUID>2001202001</GUID>
+      <Text>Enter "Marudia"</Text>
+    </Text>
+  </ModOp>
+</ModOps>
