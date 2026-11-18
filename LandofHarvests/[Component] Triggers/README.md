@@ -10,30 +10,30 @@ Both are `Trigger` assets added as siblings of vanilla trigger `130248`.
 
 | GUID | Name | Session | Action |
 |---|---|---|---|
-| `2001202250` | Unlock Land of Harvests in Marudia | Marudia `2001202000` | Unlock the Uzhavar/Vanigar categories, residences, marketplace and population levels |
-| `2001202251` | Lock Land of Harvests in New World | New World `180025` | Lock the Uzhavar/Vanigar categories (`2001202150`, `2001202151`), their residences (`2001202102`, `2001202104`, `2001202106`) |
+| `2001202253` | Unlock Land of Harvests in Marudia | Marudia `2001202000` | `ActionExecuteScript` → `data/script/loh_content_unlock.lua` |
+| `2001202254` | Lock Land of Harvests in New World | New World `180025` | `ActionExecuteScript` → `data/script/loh_content_lock.lua` |
 
 Both use the same structure:
 
-- `ConditionEvent` → `SessionEnter` as the main condition, so they react to
-  every session change;
-- a `ConditionActiveSession` subtrigger, so the action only runs in the
-  matching session;
-- a base auto-create `ConditionAlwaysTrue` subtrigger, so they also run when a
-  save loads directly into that session;
-- a 1 s `ResetTrigger`, so they re-arm;
+- `ConditionActiveSession` as the main condition;
+- a 1 s `ConditionTimer` `ResetTrigger`, so the action re-fires;
 - `AutoRegisterTrigger = 1`.
 
-Result: the Uzhavar/Vanigar tabs are available in Marudia and hidden in the
-New World, in normal and creative saves alike.
+The action runs a Lua script because an already-registered trigger does not
+re-apply a changed XML action in an existing save (the trigger record is
+already "done"). Lua runs on every reset, so it works on old and new saves.
+
+**The 83-GUID list is authoritative and lives in the two Lua files.** Add new
+Land of Harvests content to both lists, keeping them identical.
 
 ## Files
 
-- `data/config/export/main/asset/assets.xml` — includes the two trigger files.
-- `data/panther/marudia_unlock.include.xml` — `2001202250`.
-- `data/panther/nw_lock.include.xml` — `2001202251`.
+- `data/config/export/main/asset/assets.xml` — includes the trigger files.
+- `data/panther/marudia_unlock.include.xml` — `2001202253`.
+- `data/panther/nw_lock.include.xml` — `2001202254`.
+- `data/script/loh_content_unlock.lua` — the unlock list.
+- `data/script/loh_content_lock.lua` — the lock list.
+- `data/panther/lo_h_trigger_debug.include.xml` — DEBUG observers
+  `2001202290` / `2001202291`; remove with their scripts when the
+  investigation ends.
 - `data/config/gui/texts_english.xml` — trigger display names.
-
-Superseded files (the old vanilla `marudia-lock` and `nw-unlock` triggers, and
-the unused `creative-unlock`) were archived to
-`Archives/LoH-triggers-legacy-2026-11-15/` on 2026-11-15.
