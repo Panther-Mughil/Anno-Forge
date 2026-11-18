@@ -1,5 +1,5 @@
 <ModOps>
-    <!-- Godown I (copy of vanilla warehouse 101323) -->
+    <!-- Godown I (copy of vanilla logistic_02 (Warehouse I), 1010371) -->
     <ModOp Type="addNextSibling" GUID="1010217">
 <Asset>
                           <BaseAssetGUID>1010371</BaseAssetGUID>
@@ -76,7 +76,7 @@
                           </Values>
                         </Asset>
     </ModOp>
-    <!-- Godown II (copy of vanilla warehouse 101324) -->
+    <!-- Godown II (copy of vanilla logistic_03 (Warehouse II), 100516) -->
     <ModOp Type="addNextSibling" GUID="1010217">
 <Asset>
                           <BaseAssetGUID>100516</BaseAssetGUID>
@@ -224,7 +224,7 @@
                           </Values>
                         </Asset>
     </ModOp>
-    <!-- Godown III (copy of vanilla warehouse 101325) -->
+    <!-- Godown III (copy of vanilla logistic_04 (Warehouse III), 100517) -->
     <ModOp Type="addNextSibling" GUID="1010217">
 <Asset>
                           <BaseAssetGUID>100517</BaseAssetGUID>
