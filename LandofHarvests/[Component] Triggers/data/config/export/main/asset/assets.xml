@@ -2,17 +2,17 @@
     <!-- Land of Harvests' own content only. The vanilla tier tabs are handled
          by [Component] MenuGate (LoH_menugate).
 
-           marudia-unlock (2001202253)
+           marudia_unlock (2001202253)
                While Marudia is the active session -> unlock the Uzhavar/Vanigar
                categories, their chains and buildings, the residences, the
                marketplace and the Marudia population levels.
 
-           nw-lock (2001202254)
+           nw_lock (2001202254)
                While the New World is the active session -> lock the same list
                so it does not appear outside Marudia.
 
          Both use ConditionActiveSession (not the one-shot SessionEnter event)
          so they re-apply every time the session becomes active. -->
-    <Include File="../../../../panther/marudia-unlock.include.xml" />
-    <Include File="../../../../panther/nw-lock.include.xml" />
+    <Include File="../../../../panther/marudia_unlock.include.xml" />
+    <Include File="../../../../panther/nw_lock.include.xml" />
 </ModOps>

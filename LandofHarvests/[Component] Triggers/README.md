@@ -30,8 +30,8 @@ New World, in normal and creative saves alike.
 ## Files
 
 - `data/config/export/main/asset/assets.xml` — includes the two trigger files.
-- `data/panther/marudia-unlock.include.xml` — `2001202250`.
-- `data/panther/nw-lock.include.xml` — `2001202251`.
+- `data/panther/marudia_unlock.include.xml` — `2001202250`.
+- `data/panther/nw_lock.include.xml` — `2001202251`.
 - `data/config/gui/texts_english.xml` — trigger display names.
 
 Superseded files (the old vanilla `marudia-lock` and `nw-unlock` triggers, and

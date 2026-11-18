@@ -61,5 +61,5 @@ trigger pair and script files. Nothing in core needs to change.
 ## Land of Harvests content
 
 The mod's own Uzhavar/Vanigar categories (`2001202150`, `2001202151`) are not
-in this list. They are managed by `[Component] Triggers` (`marudia-unlock` and
-`nw-lock`), which unlock them in Marudia and lock them in the New World.
+in this list. They are managed by `[Component] Triggers` (`marudia_unlock` and
+`nw_lock`), which unlock them in Marudia and lock them in the New World.
