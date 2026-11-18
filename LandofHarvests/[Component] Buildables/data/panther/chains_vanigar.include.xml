@@ -9,6 +9,7 @@
                     <GUID>2001202115</GUID>
                     <Name>Rice Mill</Name>
                     <IconFilename>data/graphics/ui/icons/goods/icon_rice.png</IconFilename>
+                    <InfoDescription>2001202430</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -165,6 +166,7 @@
                     <GUID>2001202116</GUID>
                     <Name>Cooking House</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_bread.png</IconFilename>
+                    <InfoDescription>2001202431</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -318,6 +320,7 @@
                     <GUID>2001202118</GUID>
                     <Name>Flour Mill</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_flour.png</IconFilename>
+                    <InfoDescription>2001202433</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -474,6 +477,7 @@
                     <GUID>2001202119</GUID>
                     <Name>Rotti Kitchen</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_bread.png</IconFilename>
+                    <InfoDescription>2001202434</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -627,6 +631,7 @@
                     <GUID>2001202121</GUID>
                     <Name>Flax Workshop</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_wool.png</IconFilename>
+                    <InfoDescription>2001202436</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -763,6 +768,7 @@
                     <GUID>2001202122</GUID>
                     <Name>Weaving House II</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_working_cloth.png</IconFilename>
+                    <InfoDescription>2001202437</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -900,6 +906,7 @@
                     <GUID>2001202124</GUID>
                     <Name>Palm Processing</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_plantation.png</IconFilename>
+                    <InfoDescription>2001202439</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -1008,6 +1015,7 @@
                     <GUID>2001202126</GUID>
                     <Name>Tannery</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_wool.png</IconFilename>
+                    <InfoDescription>2001202441</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -1158,6 +1166,7 @@
                     <GUID>2001202127</GUID>
                     <Name>Chappal Workshop</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_working_cloth.png</IconFilename>
+                    <InfoDescription>2001202442</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -1291,6 +1300,7 @@
                     <GUID>2001202130</GUID>
                     <Name>Betel Preparation House</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_plantation.png</IconFilename>
+                    <InfoDescription>2001202445</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -1428,6 +1438,7 @@
                     <GUID>2001202132</GUID>
                     <Name>Perfume Shop</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_schnapps_3.png</IconFilename>
+                    <InfoDescription>2001202447</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -1564,6 +1575,7 @@
                     <GUID>2001202133</GUID>
                     <Name>Coconut Oil Press</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_oil.png</IconFilename>
+                    <InfoDescription>2001202448</InfoDescription>
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>

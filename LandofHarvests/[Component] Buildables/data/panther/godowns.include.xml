@@ -7,6 +7,7 @@
                             <Standard>
                               <GUID>2001202136</GUID>
                               <Name>Small Godown</Name>
+                              <InfoDescription>2001202451</InfoDescription>
                             </Standard>
                             <Text>
                               <LineID>11034</LineID>
@@ -83,6 +84,7 @@
                             <Standard>
                               <GUID>2001202137</GUID>
                               <Name>Medium Godown</Name>
+                              <InfoDescription>2001202452</InfoDescription>
                             </Standard>
                             <Text>
                               <LineID>11035</LineID>
@@ -230,6 +232,7 @@
                             <Standard>
                               <GUID>2001202138</GUID>
                               <Name>Large Godown</Name>
+                              <InfoDescription>2001202453</InfoDescription>
                             </Standard>
                             <Text>
                               <LineID>11036</LineID>

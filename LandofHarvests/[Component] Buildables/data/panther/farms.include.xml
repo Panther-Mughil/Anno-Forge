@@ -1009,6 +1009,7 @@
                               <GUID>2001202108</GUID>
                               <Name>Kambu Farm</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_corn.png</IconFilename>
+                              <InfoDescription>2001202423</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
@@ -1221,6 +1222,7 @@
                               <GUID>2001202114</GUID>
                               <Name>Paddy Farm</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_corn.png</IconFilename>
+                              <InfoDescription>2001202429</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
@@ -1429,6 +1431,7 @@
                               <GUID>2001202117</GUID>
                               <Name>Wheat Farm</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_cereals_2.png</IconFilename>
+                              <InfoDescription>2001202432</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -1618,6 +1621,7 @@
                               <GUID>2001202120</GUID>
                               <Name>Flax Farm</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_tobacco.png</IconFilename>
+                              <InfoDescription>2001202435</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -1781,6 +1785,7 @@
                               <GUID>2001202125</GUID>
                               <Name>Cattle Farm</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_meat_raw.png</IconFilename>
+                              <InfoDescription>2001202440</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -2091,6 +2096,7 @@
                               <GUID>2001202128</GUID>
                               <Name>Betel Farm</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_coffee_beans.png</IconFilename>
+                              <InfoDescription>2001202443</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -2252,6 +2258,7 @@
                               <GUID>2001202129</GUID>
                               <Name>Areca Grove</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_tobacco.png</IconFilename>
+                              <InfoDescription>2001202444</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -2414,6 +2421,7 @@
                               <GUID>2001202131</GUID>
                               <Name>Jasmine Farm</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_cocoa.png</IconFilename>
+                              <InfoDescription>2001202446</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -2575,6 +2583,7 @@
                               <GUID>2001202134</GUID>
                               <Name>Cotton Farm</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_cotton.png</IconFilename>
+                              <InfoDescription>2001202449</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
@@ -2737,6 +2746,7 @@
                               <GUID>2001202139</GUID>
                               <Name>Korai Farm</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_cane_sugar_1.png</IconFilename>
+                              <InfoDescription>2001202454</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
@@ -2899,6 +2909,7 @@
                               <GUID>2001202112</GUID>
                               <Name>Coconut Grove</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_wood_log.png</IconFilename>
+                              <InfoDescription>2001202427</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
@@ -3081,6 +3092,7 @@
                               <GUID>2001202123</GUID>
                               <Name>Palm Farm</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_wood_log.png</IconFilename>
+                              <InfoDescription>2001202438</InfoDescription>
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
