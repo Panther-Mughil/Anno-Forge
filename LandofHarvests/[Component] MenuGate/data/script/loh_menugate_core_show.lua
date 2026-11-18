@@ -21,12 +21,9 @@ local ALWAYS_UNLOCKED = {
     101308, 101309
 }
 
---[[ TEST 2026-11-18: disabled to find out whether this per-entry unlock fires the
-     "New buildings have been unlocked" toast on every session switch.
 for i = 1, #ALWAYS_UNLOCKED do
     pcall(ts.Unlock.SetUnlockNet, ALWAYS_UNLOCKED[i])
 end
-]]
 
 local MARKER = "logs/loh_menugate_core.restore"
 
