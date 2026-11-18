@@ -1,6 +1,9 @@
 {
   "Version": "1.0.0",
   "ModID": "LoH_buildables",
+  "LoadAfterIds": [
+    "land_of_harvests"
+  ],
   "Category": {
     "English": "Component"
   },
