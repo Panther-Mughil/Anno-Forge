@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.0",
+  "Version": "0.1.0",
   "ModID": "land_of_harvests",
   "IncompatibleIds": [],
   "ModDependencies": [
@@ -11,30 +11,30 @@
     "rice-newhorizons"
   ],
   "Category": {
-    "Chinese": null,
+    "Chinese": "Gameplay",
     "English": "Gameplay",
-    "French": null,
-    "German": null,
-    "Italian": null,
-    "Japanese": null,
-    "Korean": null,
-    "Polish": null,
-    "Russian": null,
-    "Spanish": null,
-    "Taiwanese": null
+    "French": "Gameplay",
+    "German": "Gameplay",
+    "Italian": "Gameplay",
+    "Japanese": "Gameplay",
+    "Korean": "Gameplay",
+    "Polish": "Gameplay",
+    "Russian": "Gameplay",
+    "Spanish": "Gameplay",
+    "Taiwanese": "Gameplay"
   },
   "ModName": {
-    "Chinese": null,
+    "Chinese": "Land of Harvests",
     "English": "Land of Harvests",
-    "French": null,
-    "German": null,
-    "Italian": null,
-    "Japanese": null,
-    "Korean": null,
-    "Polish": null,
-    "Russian": null,
-    "Spanish": null,
-    "Taiwanese": null
+    "French": "Land of Harvests",
+    "German": "Land of Harvests",
+    "Italian": "Land of Harvests",
+    "Japanese": "Land of Harvests",
+    "Korean": "Land of Harvests",
+    "Polish": "Land of Harvests",
+    "Russian": "Land of Harvests",
+    "Spanish": "Land of Harvests",
+    "Taiwanese": "Land of Harvests"
   },
   "Description": {
     "Chinese": null,
