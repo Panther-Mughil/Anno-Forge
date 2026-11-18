@@ -31,17 +31,17 @@
     "Taiwanese": "LoH_menugate"
   },
   "Description": {
-    "Chinese": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
-    "English": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
-    "French": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
-    "German": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
-    "Italian": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
-    "Japanese": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
-    "Korean": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
-    "Polish": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
-    "Russian": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
-    "Spanish": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
-    "Taiwanese": "Session-scoped build-menu gate for Marudia. Core module: base game only."
+    "Chinese": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+    "English": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+    "French": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+    "German": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+    "Italian": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+    "Japanese": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+    "Korean": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+    "Polish": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+    "Russian": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+    "Spanish": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+    "Taiwanese": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods."
   },
   "KnownIssues": [],
   "CreatorName": "Panther"

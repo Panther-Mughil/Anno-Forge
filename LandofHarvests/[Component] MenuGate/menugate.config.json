@@ -1,11 +1,14 @@
 {
   "mod_id": "LoH_menugate",
   "mod_name": "LoH_menugate",
-  "version": "1.0.0",
+  "version": "0.1.0",
+  "load_after": [
+    "land_of_harvests"
+  ],
   "category": "Component",
   "creator": "Panther",
-  "description": "Session-scoped build-menu gate for Marudia. Core module: base game only.",
-  "output": ".",
+  "description": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+  "output": "../../Anno-Forge/LandofHarvests/[Component] MenuGate",
   "script_prefix": "loh_menugate",
   "trigger_guid_base": 2001202260,
   "marker_dir": "logs",
@@ -50,7 +53,16 @@
         "101308",
         "101309"
       ]
+    },
+    {
+      "key": "mods",
+      "name": "Installed mods",
+      "enabled": true,
+      "items_file": "loh-mods-items.json",
+      "include": [
+        "leaves"
+      ]
     }
   ],
-  "trigger_guid_end": 2001202270
+  "trigger_guid_end": 2001202281
 }
