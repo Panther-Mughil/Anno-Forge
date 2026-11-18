@@ -154,7 +154,7 @@
     <!-- Add Session Marudia - END -->
 
     <!-- Icon for session -->
-    <ModOp Type="add" GUID='500927' Path="/Values/SideNotificationsArchive/CoopSessionIcons">
+    <ModOp Type="add" GUID='500927' Condition="!~/Values/SideNotificationsArchive/CoopSessionIcons/Item[Session='2001202000']" Path="/Values/SideNotificationsArchive/CoopSessionIcons">
         <Item>
             <Session>2001202000</Session>
             <Icon>data/ui/2kimages/main/icons/icon_session_marudia.png</Icon>
@@ -204,7 +204,7 @@
     </ModOp>
 
     <!-- Add MapIcon/Background to session -->
-    <ModOp Type="add" GUID='501680' Path="/Values/SessionScene/SessionList">
+    <ModOp Type="add" GUID='501680' Condition="!~/Values/SessionScene/SessionList/Item[Session='2001202000']" Path="/Values/SessionScene/SessionList">
         <Item>
             <Session>2001202000</Session>
             <Icon>2001202004</Icon>
@@ -214,7 +214,7 @@
     </ModOp>
 
     <!-- Add session to world map -->
-    <ModOp Type="add" GUID='180036' Path="/Values/WorldMap/ReleaseSessions">
+    <ModOp Type="add" GUID='180036' Condition="!~/Values/WorldMap/ReleaseSessions/Item[Session='2001202000']" Path="/Values/WorldMap/ReleaseSessions">
         <Item>
             <Session>2001202000</Session>
         </Item>
@@ -240,7 +240,7 @@
     </ModOp>
 
     <!-- Add Keybinding -->
-    <ModOp Type="add" GUID="2001271" Path="/Values/GUIConfig/KeyBindings">
+    <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[Identifier='2001202000']" Path="/Values/GUIConfig/KeyBindings">
         <Item>
             <KeyTypes>Keypad 0</KeyTypes>
             <Command>TextSources.TextSourceRoots.Interface.JumpToSession(2001202000)</Command>

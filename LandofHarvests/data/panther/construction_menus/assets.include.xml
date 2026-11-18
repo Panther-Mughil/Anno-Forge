@@ -105,6 +105,7 @@
          Uzhavar (2001202150) and Vanigar (2001202151) each render only while
          at least one of their entries is unlocked in the current session. -->
     <ModOp Type="add" GUID='25000035'
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/Item[Category='2001202150']"
         Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/">
         <Item>
             <Category>2001202150</Category>
