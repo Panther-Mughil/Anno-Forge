@@ -1,14 +1,6 @@
 <ModOps>
     <ModOp Type="add" Path="/TextExport/Texts">
         <Text>
-            <GUID>2001202100</GUID>
-            <Text>Dirt Road</Text>
-        </Text>
-        <Text>
-            <GUID>2001202101</GUID>
-            <Text>Stone Road</Text>
-        </Text>
-        <Text>
             <GUID>2001202102</GUID>
             <Text>Sandhai (Marketplace)</Text>
         </Text>
