@@ -1,0 +1,10 @@
+<ModOps>
+    <!-- Session-entry toasts: vanilla skips notifications for 3000 ms after a
+         session starts; the restored unlock triggers fire later than that and
+         pop "New buildings have been unlocked." Raise the window so session
+         entry stays quiet. One number, tune here only. -->
+    <ModOp Type="replace" GUID="25000040"
+           Path="/Values/NotificationConfiguration/GameSessionStartupIgnoreNotificationTime">
+        <GameSessionStartupIgnoreNotificationTime>15000</GameSessionStartupIgnoreNotificationTime>
+    </ModOp>
+</ModOps>
