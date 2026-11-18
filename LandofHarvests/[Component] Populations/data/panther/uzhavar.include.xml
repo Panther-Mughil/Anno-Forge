@@ -20,7 +20,7 @@
                             <NoWeightPopulationCount>0</NoWeightPopulationCount>
                             <RequiredBuildings>
                                 <Item>
-                                    <RequiredBuilding>2001202102</RequiredBuilding>
+                                    <RequiredBuilding>2001202104</RequiredBuilding>
                                 </Item>
                             </RequiredBuildings>
                             <IsConsideredByAI>1</IsConsideredByAI>
@@ -67,11 +67,6 @@
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>100</FullWeightPopulationCount>
                             <NoWeightPopulationCount>49</NoWeightPopulationCount>
-                            <RequiredBuildings>
-                                <Item>
-                                    <RequiredBuilding>2001202135</RequiredBuilding>
-                                </Item>
-                            </RequiredBuildings>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                     </PopulationInputs>
