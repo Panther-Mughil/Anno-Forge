@@ -27,7 +27,9 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/content_unlock_in_marudia.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/content_unlock_in_marudia.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>

@@ -4,13 +4,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202260</GUID><Name>Hide Base game in Marudia</Name></Standard>
+                <Standard>
+                    <GUID>2001202260</GUID>
+                    <Name>Hide Base game in Marudia</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>2001202000</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -19,7 +24,9 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_hide.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_base_hide.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -30,13 +37,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -44,13 +58,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202261</GUID><Name>Restore Base game in New World</Name></Standard>
+                <Standard>
+                    <GUID>2001202261</GUID>
+                    <Name>Restore Base game in New World</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>180025</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>180025</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -59,11 +78,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -72,7 +94,9 @@
                                         <TriggerCondition>
                                             <Template>ConditionIsCreativeMode</Template>
                                             <Values>
-                                                <ConditionPropsNegatable><NegateCondition>1</NegateCondition></ConditionPropsNegatable>
+                                                <ConditionPropsNegatable>
+                                                    <NegateCondition>1</NegateCondition>
+                                                </ConditionPropsNegatable>
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
                                             </Values>
@@ -88,13 +112,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -102,13 +133,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202262</GUID><Name>Restore Base game in Old World</Name></Standard>
+                <Standard>
+                    <GUID>2001202262</GUID>
+                    <Name>Restore Base game in Old World</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>180023</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>180023</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -117,11 +153,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -130,7 +169,9 @@
                                         <TriggerCondition>
                                             <Template>ConditionIsCreativeMode</Template>
                                             <Values>
-                                                <ConditionPropsNegatable><NegateCondition>1</NegateCondition></ConditionPropsNegatable>
+                                                <ConditionPropsNegatable>
+                                                    <NegateCondition>1</NegateCondition>
+                                                </ConditionPropsNegatable>
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
                                             </Values>
@@ -146,13 +187,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -160,13 +208,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202263</GUID><Name>Restore Base game in Enbesa</Name></Standard>
+                <Standard>
+                    <GUID>2001202263</GUID>
+                    <Name>Restore Base game in Enbesa</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>112132</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>112132</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -175,11 +228,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -188,7 +244,9 @@
                                         <TriggerCondition>
                                             <Template>ConditionIsCreativeMode</Template>
                                             <Values>
-                                                <ConditionPropsNegatable><NegateCondition>1</NegateCondition></ConditionPropsNegatable>
+                                                <ConditionPropsNegatable>
+                                                    <NegateCondition>1</NegateCondition>
+                                                </ConditionPropsNegatable>
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
                                             </Values>
@@ -204,13 +262,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -218,13 +283,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202264</GUID><Name>Restore Base game in Arctic</Name></Standard>
+                <Standard>
+                    <GUID>2001202264</GUID>
+                    <Name>Restore Base game in Arctic</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>180045</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>180045</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -233,11 +303,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -246,7 +319,9 @@
                                         <TriggerCondition>
                                             <Template>ConditionIsCreativeMode</Template>
                                             <Values>
-                                                <ConditionPropsNegatable><NegateCondition>1</NegateCondition></ConditionPropsNegatable>
+                                                <ConditionPropsNegatable>
+                                                    <NegateCondition>1</NegateCondition>
+                                                </ConditionPropsNegatable>
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
                                             </Values>
@@ -262,13 +337,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -276,13 +358,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202265</GUID><Name>Restore Base game in Sunken Treasures</Name></Standard>
+                <Standard>
+                    <GUID>2001202265</GUID>
+                    <Name>Restore Base game in Sunken Treasures</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>110934</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>110934</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -291,11 +378,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -304,7 +394,9 @@
                                         <TriggerCondition>
                                             <Template>ConditionIsCreativeMode</Template>
                                             <Values>
-                                                <ConditionPropsNegatable><NegateCondition>1</NegateCondition></ConditionPropsNegatable>
+                                                <ConditionPropsNegatable>
+                                                    <NegateCondition>1</NegateCondition>
+                                                </ConditionPropsNegatable>
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
                                             </Values>
@@ -320,13 +412,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -334,13 +433,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202266</GUID><Name>Restore Base game in creative (New World)</Name></Standard>
+                <Standard>
+                    <GUID>2001202266</GUID>
+                    <Name>Restore Base game in creative (New World)</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>180025</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>180025</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -349,127 +453,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
-                        <Item>
-                            <SubTrigger>
-                                <Template>AutoCreateTrigger</Template>
-                                <Values>
-                                    <Trigger>
-                                        <TriggerCondition>
-                                            <Template>ConditionIsCreativeMode</Template>
-                                            <Values>
-                                                <ConditionPropsNegatable />
-                                                <Condition />
-                                                <ConditionIsCreativeMode />
-                                            </Values>
-                                        </TriggerCondition>
-                                    </Trigger>
-                                </Values>
-                            </SubTrigger>
-                        </Item>
-                    </SubTriggers>
-                    <ResetTrigger>
-                        <Template>AutoCreateTrigger</Template>
-                        <Values>
-                            <Trigger>
-                                <TriggerCondition>
-                                    <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
-                                </TriggerCondition>
-                            </Trigger>
-                        </Values>
-                    </ResetTrigger>
-                </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
-            </Values>
-        </Asset>
-    </ModOp>
-    <ModOp Type="addNextSibling" GUID="130248">
-        <Asset>
-            <Template>Trigger</Template>
-            <Values>
-                <Standard><GUID>2001202267</GUID><Name>Restore Base game in creative (Old World)</Name></Standard>
-                <Trigger>
-                    <TriggerCondition>
-                        <Template>ConditionActiveSession</Template>
-                        <Values>
-                            <Condition />
-                            <ConditionActiveSession><ActiveSession>180023</ActiveSession></ConditionActiveSession>
-                        </Values>
-                    </TriggerCondition>
-                    <TriggerActions>
-                        <Item>
-                            <TriggerAction>
-                                <Template>ActionExecuteScript</Template>
-                                <Values>
-                                    <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName></ActionExecuteScript>
-                                </Values>
-                            </TriggerAction>
-                        </Item>
-                    </TriggerActions><SubTriggers>
-                        <Item>
-                            <SubTrigger>
-                                <Template>AutoCreateTrigger</Template>
-                                <Values>
-                                    <Trigger>
-                                        <TriggerCondition>
-                                            <Template>ConditionIsCreativeMode</Template>
-                                            <Values>
-                                                <ConditionPropsNegatable />
-                                                <Condition />
-                                                <ConditionIsCreativeMode />
-                                            </Values>
-                                        </TriggerCondition>
-                                    </Trigger>
-                                </Values>
-                            </SubTrigger>
-                        </Item>
-                    </SubTriggers>
-                    <ResetTrigger>
-                        <Template>AutoCreateTrigger</Template>
-                        <Values>
-                            <Trigger>
-                                <TriggerCondition>
-                                    <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
-                                </TriggerCondition>
-                            </Trigger>
-                        </Values>
-                    </ResetTrigger>
-                </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
-            </Values>
-        </Asset>
-    </ModOp>
-    <ModOp Type="addNextSibling" GUID="130248">
-        <Asset>
-            <Template>Trigger</Template>
-            <Values>
-                <Standard><GUID>2001202268</GUID><Name>Restore Base game in creative (Enbesa)</Name></Standard>
-                <Trigger>
-                    <TriggerCondition>
-                        <Template>ConditionActiveSession</Template>
-                        <Values>
-                            <Condition />
-                            <ConditionActiveSession><ActiveSession>112132</ActiveSession></ConditionActiveSession>
-                        </Values>
-                    </TriggerCondition>
-                    <TriggerActions>
-                        <Item>
-                            <TriggerAction>
-                                <Template>ActionExecuteScript</Template>
-                                <Values>
-                                    <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName></ActionExecuteScript>
-                                </Values>
-                            </TriggerAction>
-                        </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -494,13 +485,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -508,13 +506,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202269</GUID><Name>Restore Base game in creative (Arctic)</Name></Standard>
+                <Standard>
+                    <GUID>2001202267</GUID>
+                    <Name>Restore Base game in creative (Old World)</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>180045</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>180023</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -523,11 +526,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -552,13 +558,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -566,13 +579,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202270</GUID><Name>Restore Base game in creative (Sunken Treasures)</Name></Standard>
+                <Standard>
+                    <GUID>2001202268</GUID>
+                    <Name>Restore Base game in creative (Enbesa)</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>110934</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>112132</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -581,11 +599,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -610,13 +631,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -624,13 +652,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202271</GUID><Name>Hide Installed mods in Marudia</Name></Standard>
+                <Standard>
+                    <GUID>2001202269</GUID>
+                    <Name>Restore Base game in creative (Arctic)</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>2001202000</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>180045</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -639,7 +672,155 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_hide.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName>
+                                    </ActionExecuteScript>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsCreativeMode</Template>
+                                            <Values>
+                                                <ConditionPropsNegatable />
+                                                <Condition />
+                                                <ConditionIsCreativeMode />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202270</GUID>
+                    <Name>Restore Base game in creative (Sunken Treasures)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>110934</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionExecuteScript</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName>
+                                    </ActionExecuteScript>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsCreativeMode</Template>
+                                            <Values>
+                                                <ConditionPropsNegatable />
+                                                <Condition />
+                                                <ConditionIsCreativeMode />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202271</GUID>
+                    <Name>Hide Installed mods in Marudia</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionExecuteScript</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_mods_hide.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -650,13 +831,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -664,13 +852,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202272</GUID><Name>Restore Installed mods in New World</Name></Standard>
+                <Standard>
+                    <GUID>2001202272</GUID>
+                    <Name>Restore Installed mods in New World</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>180025</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>180025</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -679,11 +872,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -692,7 +888,9 @@
                                         <TriggerCondition>
                                             <Template>ConditionIsCreativeMode</Template>
                                             <Values>
-                                                <ConditionPropsNegatable><NegateCondition>1</NegateCondition></ConditionPropsNegatable>
+                                                <ConditionPropsNegatable>
+                                                    <NegateCondition>1</NegateCondition>
+                                                </ConditionPropsNegatable>
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
                                             </Values>
@@ -708,13 +906,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -722,13 +927,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202273</GUID><Name>Restore Installed mods in Old World</Name></Standard>
+                <Standard>
+                    <GUID>2001202273</GUID>
+                    <Name>Restore Installed mods in Old World</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>180023</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>180023</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -737,11 +947,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -750,7 +963,9 @@
                                         <TriggerCondition>
                                             <Template>ConditionIsCreativeMode</Template>
                                             <Values>
-                                                <ConditionPropsNegatable><NegateCondition>1</NegateCondition></ConditionPropsNegatable>
+                                                <ConditionPropsNegatable>
+                                                    <NegateCondition>1</NegateCondition>
+                                                </ConditionPropsNegatable>
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
                                             </Values>
@@ -766,13 +981,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -780,13 +1002,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202274</GUID><Name>Restore Installed mods in Enbesa</Name></Standard>
+                <Standard>
+                    <GUID>2001202274</GUID>
+                    <Name>Restore Installed mods in Enbesa</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>112132</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>112132</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -795,11 +1022,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -808,7 +1038,9 @@
                                         <TriggerCondition>
                                             <Template>ConditionIsCreativeMode</Template>
                                             <Values>
-                                                <ConditionPropsNegatable><NegateCondition>1</NegateCondition></ConditionPropsNegatable>
+                                                <ConditionPropsNegatable>
+                                                    <NegateCondition>1</NegateCondition>
+                                                </ConditionPropsNegatable>
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
                                             </Values>
@@ -824,13 +1056,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -838,13 +1077,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202275</GUID><Name>Restore Installed mods in Arctic</Name></Standard>
+                <Standard>
+                    <GUID>2001202275</GUID>
+                    <Name>Restore Installed mods in Arctic</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>180045</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>180045</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -853,11 +1097,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -866,7 +1113,9 @@
                                         <TriggerCondition>
                                             <Template>ConditionIsCreativeMode</Template>
                                             <Values>
-                                                <ConditionPropsNegatable><NegateCondition>1</NegateCondition></ConditionPropsNegatable>
+                                                <ConditionPropsNegatable>
+                                                    <NegateCondition>1</NegateCondition>
+                                                </ConditionPropsNegatable>
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
                                             </Values>
@@ -882,13 +1131,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -896,13 +1152,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202276</GUID><Name>Restore Installed mods in Sunken Treasures</Name></Standard>
+                <Standard>
+                    <GUID>2001202276</GUID>
+                    <Name>Restore Installed mods in Sunken Treasures</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>110934</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>110934</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -911,11 +1172,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -924,7 +1188,9 @@
                                         <TriggerCondition>
                                             <Template>ConditionIsCreativeMode</Template>
                                             <Values>
-                                                <ConditionPropsNegatable><NegateCondition>1</NegateCondition></ConditionPropsNegatable>
+                                                <ConditionPropsNegatable>
+                                                    <NegateCondition>1</NegateCondition>
+                                                </ConditionPropsNegatable>
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
                                             </Values>
@@ -940,13 +1206,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -954,13 +1227,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202277</GUID><Name>Restore Installed mods in creative (New World)</Name></Standard>
+                <Standard>
+                    <GUID>2001202277</GUID>
+                    <Name>Restore Installed mods in creative (New World)</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>180025</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>180025</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -969,127 +1247,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
-                        <Item>
-                            <SubTrigger>
-                                <Template>AutoCreateTrigger</Template>
-                                <Values>
-                                    <Trigger>
-                                        <TriggerCondition>
-                                            <Template>ConditionIsCreativeMode</Template>
-                                            <Values>
-                                                <ConditionPropsNegatable />
-                                                <Condition />
-                                                <ConditionIsCreativeMode />
-                                            </Values>
-                                        </TriggerCondition>
-                                    </Trigger>
-                                </Values>
-                            </SubTrigger>
-                        </Item>
-                    </SubTriggers>
-                    <ResetTrigger>
-                        <Template>AutoCreateTrigger</Template>
-                        <Values>
-                            <Trigger>
-                                <TriggerCondition>
-                                    <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
-                                </TriggerCondition>
-                            </Trigger>
-                        </Values>
-                    </ResetTrigger>
-                </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
-            </Values>
-        </Asset>
-    </ModOp>
-    <ModOp Type="addNextSibling" GUID="130248">
-        <Asset>
-            <Template>Trigger</Template>
-            <Values>
-                <Standard><GUID>2001202278</GUID><Name>Restore Installed mods in creative (Old World)</Name></Standard>
-                <Trigger>
-                    <TriggerCondition>
-                        <Template>ConditionActiveSession</Template>
-                        <Values>
-                            <Condition />
-                            <ConditionActiveSession><ActiveSession>180023</ActiveSession></ConditionActiveSession>
-                        </Values>
-                    </TriggerCondition>
-                    <TriggerActions>
-                        <Item>
-                            <TriggerAction>
-                                <Template>ActionExecuteScript</Template>
-                                <Values>
-                                    <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName></ActionExecuteScript>
-                                </Values>
-                            </TriggerAction>
-                        </Item>
-                    </TriggerActions><SubTriggers>
-                        <Item>
-                            <SubTrigger>
-                                <Template>AutoCreateTrigger</Template>
-                                <Values>
-                                    <Trigger>
-                                        <TriggerCondition>
-                                            <Template>ConditionIsCreativeMode</Template>
-                                            <Values>
-                                                <ConditionPropsNegatable />
-                                                <Condition />
-                                                <ConditionIsCreativeMode />
-                                            </Values>
-                                        </TriggerCondition>
-                                    </Trigger>
-                                </Values>
-                            </SubTrigger>
-                        </Item>
-                    </SubTriggers>
-                    <ResetTrigger>
-                        <Template>AutoCreateTrigger</Template>
-                        <Values>
-                            <Trigger>
-                                <TriggerCondition>
-                                    <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
-                                </TriggerCondition>
-                            </Trigger>
-                        </Values>
-                    </ResetTrigger>
-                </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
-            </Values>
-        </Asset>
-    </ModOp>
-    <ModOp Type="addNextSibling" GUID="130248">
-        <Asset>
-            <Template>Trigger</Template>
-            <Values>
-                <Standard><GUID>2001202279</GUID><Name>Restore Installed mods in creative (Enbesa)</Name></Standard>
-                <Trigger>
-                    <TriggerCondition>
-                        <Template>ConditionActiveSession</Template>
-                        <Values>
-                            <Condition />
-                            <ConditionActiveSession><ActiveSession>112132</ActiveSession></ConditionActiveSession>
-                        </Values>
-                    </TriggerCondition>
-                    <TriggerActions>
-                        <Item>
-                            <TriggerAction>
-                                <Template>ActionExecuteScript</Template>
-                                <Values>
-                                    <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName></ActionExecuteScript>
-                                </Values>
-                            </TriggerAction>
-                        </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -1114,13 +1279,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -1128,13 +1300,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202280</GUID><Name>Restore Installed mods in creative (Arctic)</Name></Standard>
+                <Standard>
+                    <GUID>2001202278</GUID>
+                    <Name>Restore Installed mods in creative (Old World)</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>180045</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>180023</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -1143,11 +1320,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -1172,13 +1352,20 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
@@ -1186,13 +1373,18 @@
         <Asset>
             <Template>Trigger</Template>
             <Values>
-                <Standard><GUID>2001202281</GUID><Name>Restore Installed mods in creative (Sunken Treasures)</Name></Standard>
+                <Standard>
+                    <GUID>2001202279</GUID>
+                    <Name>Restore Installed mods in creative (Enbesa)</Name>
+                </Standard>
                 <Trigger>
                     <TriggerCondition>
                         <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession><ActiveSession>110934</ActiveSession></ConditionActiveSession>
+                            <ConditionActiveSession>
+                                <ActiveSession>112132</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -1201,11 +1393,14 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName>
+                                    </ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
-                    </TriggerActions><SubTriggers>
+                    </TriggerActions>
+                    <SubTriggers>
                         <Item>
                             <SubTrigger>
                                 <Template>AutoCreateTrigger</Template>
@@ -1230,13 +1425,166 @@
                             <Trigger>
                                 <TriggerCondition>
                                     <Template>ConditionTimer</Template>
-                                    <Values><Condition /><ConditionTimer><TimeLimit>2000</TimeLimit></ConditionTimer></Values>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
                                 </TriggerCondition>
                             </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
-                <TriggerSetup><AutoRegisterTrigger>1</AutoRegisterTrigger></TriggerSetup>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202280</GUID>
+                    <Name>Restore Installed mods in creative (Arctic)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>180045</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionExecuteScript</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName>
+                                    </ActionExecuteScript>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsCreativeMode</Template>
+                                            <Values>
+                                                <ConditionPropsNegatable />
+                                                <Condition />
+                                                <ConditionIsCreativeMode />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202281</GUID>
+                    <Name>Restore Installed mods in creative (Sunken Treasures)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>110934</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionExecuteScript</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName>
+                                    </ActionExecuteScript>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsCreativeMode</Template>
+                                            <Values>
+                                                <ConditionPropsNegatable />
+                                                <Condition />
+                                                <ConditionIsCreativeMode />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
