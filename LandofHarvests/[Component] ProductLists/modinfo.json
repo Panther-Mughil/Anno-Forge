@@ -5,10 +5,30 @@
     "land_of_harvests"
   ],
   "Category": {
-    "English": "Component"
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
   },
   "ModName": {
-    "English": "LoH_productlists"
+    "Chinese": "LoH_productlists",
+    "English": "LoH_productlists",
+    "French": "LoH_productlists",
+    "German": "LoH_productlists",
+    "Italian": "LoH_productlists",
+    "Japanese": "LoH_productlists",
+    "Korean": "LoH_productlists",
+    "Polish": "LoH_productlists",
+    "Russian": "LoH_productlists",
+    "Spanish": "LoH_productlists",
+    "Taiwanese": "LoH_productlists"
   },
   "CreatorName": "Panther"
 }

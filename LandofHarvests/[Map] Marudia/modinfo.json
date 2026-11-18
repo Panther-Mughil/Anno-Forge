@@ -5,10 +5,30 @@
     "land_of_harvests"
   ],
   "Category": {
-    "English": "Map"
+    "Chinese": "Map",
+    "English": "Map",
+    "French": "Map",
+    "German": "Map",
+    "Italian": "Map",
+    "Japanese": "Map",
+    "Korean": "Map",
+    "Polish": "Map",
+    "Russian": "Map",
+    "Spanish": "Map",
+    "Taiwanese": "Map"
   },
   "ModName": {
-    "English": "LoH_marudia"
+    "Chinese": "LoH_marudia",
+    "English": "LoH_marudia",
+    "French": "LoH_marudia",
+    "German": "LoH_marudia",
+    "Italian": "LoH_marudia",
+    "Japanese": "LoH_marudia",
+    "Korean": "LoH_marudia",
+    "Polish": "LoH_marudia",
+    "Russian": "LoH_marudia",
+    "Spanish": "LoH_marudia",
+    "Taiwanese": "LoH_marudia"
   },
   "CreatorName": "Panther"
 }

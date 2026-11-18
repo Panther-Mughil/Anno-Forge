@@ -5,10 +5,30 @@
     "land_of_harvests"
   ],
   "Category": {
-    "English": "Component"
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
   },
   "ModName": {
-    "English": "LoH_buildables"
+    "Chinese": "LoH_buildables",
+    "English": "LoH_buildables",
+    "French": "LoH_buildables",
+    "German": "LoH_buildables",
+    "Italian": "LoH_buildables",
+    "Japanese": "LoH_buildables",
+    "Korean": "LoH_buildables",
+    "Polish": "LoH_buildables",
+    "Russian": "LoH_buildables",
+    "Spanish": "LoH_buildables",
+    "Taiwanese": "LoH_buildables"
   },
   "CreatorName": "Panther"
 }

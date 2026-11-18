@@ -5,10 +5,30 @@
     "land_of_harvests"
   ],
   "Category": {
-    "English": "Component"
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
   },
   "ModName": {
-    "English": "LoH_populations"
+    "Chinese": "LoH_populations",
+    "English": "LoH_populations",
+    "French": "LoH_populations",
+    "German": "LoH_populations",
+    "Italian": "LoH_populations",
+    "Japanese": "LoH_populations",
+    "Korean": "LoH_populations",
+    "Polish": "LoH_populations",
+    "Russian": "LoH_populations",
+    "Spanish": "LoH_populations",
+    "Taiwanese": "LoH_populations"
   },
   "CreatorName": "Panther"
 }
