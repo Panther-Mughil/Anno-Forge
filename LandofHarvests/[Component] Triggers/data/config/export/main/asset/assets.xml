@@ -15,4 +15,7 @@
          so they re-apply every time the session becomes active. -->
     <Include File="../../../../panther/marudia_unlock.include.xml" />
     <Include File="../../../../panther/nw_lock.include.xml" />
+
+    <!-- DEBUG 2026-11-18 - DIAGNOSTIC ONLY. Observers 2001202290 / 2001202291. -->
+    <Include File="../../../../panther/lo_h_trigger_debug.include.xml" />
 </ModOps>
