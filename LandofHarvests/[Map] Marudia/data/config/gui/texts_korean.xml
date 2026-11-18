@@ -1,4 +1,4 @@
-﻿<ModOps>
+<ModOps>
   <ModOp Type="add" Path="/TextExport/Texts">
     <Text>
       <GUID>2001202000</GUID>
