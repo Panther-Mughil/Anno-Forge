@@ -3,7 +3,7 @@
     <Name>BoundingBox</Name>
     <Position>
       <xf>0</xf>
-      <yf>0.881836</yf>
+      <yf>0.234863</yf>
       <zf>0</zf>
     </Position>
     <Rotation>
@@ -13,16 +13,16 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>2.450000</xf>
-      <yf>0.881836</yf>
-      <zf>1.77955425</zf>
+      <xf>1.763672</xf>
+      <yf>0.634766</yf>
+      <zf>1.281250</zf>
     </Extents>
   </BoundingBox>
   <MeshBoundingBox>
     <Name>MeshBoundingBox</Name>
     <Position>
       <xf>0</xf>
-      <yf>0.881836</yf>
+      <yf>0.234863</yf>
       <zf>0</zf>
     </Position>
     <Rotation>
@@ -32,59 +32,59 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>2.450000</xf>
-      <yf>0.881836</yf>
-      <zf>1.77955425</zf>
+      <xf>1.763672</xf>
+      <yf>0.634766</yf>
+      <zf>1.281250</zf>
     </Extents>
   </MeshBoundingBox>
   <DisableFeedbackArea>0</DisableFeedbackArea>
   <IntersectBox>
     <Name>Hitbox1829</Name>
-    <Position><xf>0</xf><yf>0.881836</yf><zf>-0.66</zf></Position>
+    <Position><xf>0</xf><yf>0.23492192</yf><zf>-0.4752</zf></Position>
     <Rotation><xf>0</xf><yf>0</yf><zf>0</zf><wf>1</wf></Rotation>
-    <Extents><xf>1.82</xf><yf>0.881836</yf><zf>1.12</zf></Extents>
+    <Extents><xf>1.3104</xf><yf>0.63492192</yf><zf>0.8064</zf></Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox3829</Name>
-    <Position><xf>0</xf><yf>0.82</yf><zf>0.60</zf></Position>
+    <Position><xf>0</xf><yf>0.1904</yf><zf>0.432</zf></Position>
     <Rotation><xf>0</xf><yf>0</yf><zf>0</zf><wf>1</wf></Rotation>
-    <Extents><xf>0.66</xf><yf>0.82</yf><zf>0.20</zf></Extents>
+    <Extents><xf>0.4752</xf><yf>0.5904</yf><zf>0.144</zf></Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox101451</Name>
-    <Position><xf>2.03</xf><yf>0.475</yf><zf>0.83</zf></Position>
+    <Position><xf>1.4616</xf><yf>-0.058</yf><zf>0.5976</zf></Position>
     <Rotation><xf>0</xf><yf>0</yf><zf>0</zf><wf>1</wf></Rotation>
-    <Extents><xf>0.38</xf><yf>0.475</yf><zf>0.21</zf></Extents>
+    <Extents><xf>0.2736</xf><yf>0.342</yf><zf>0.1512</zf></Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox103408</Name>
-    <Position><xf>-2.02</xf><yf>0.24</yf><zf>0.75</zf></Position>
+    <Position><xf>-1.4544</xf><yf>-0.2272</yf><zf>0.54</zf></Position>
     <Rotation><xf>0</xf><yf>0</yf><zf>0</zf><wf>1</wf></Rotation>
-    <Extents><xf>0.38</xf><yf>0.24</yf><zf>0.21</zf></Extents>
+    <Extents><xf>0.2736</xf><yf>0.1728</yf><zf>0.1512</zf></Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox4</Name>
-    <Position><xf>1.05</xf><yf>0.44</yf><zf>1.30</zf></Position>
+    <Position><xf>0.756</xf><yf>-0.0832</yf><zf>0.936</zf></Position>
     <Rotation><xf>0</xf><yf>0</yf><zf>0</zf><wf>1</wf></Rotation>
-    <Extents><xf>0.38</xf><yf>0.44</yf><zf>0.21</zf></Extents>
+    <Extents><xf>0.2736</xf><yf>0.3168</yf><zf>0.1512</zf></Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox5</Name>
-    <Position><xf>-1.08</xf><yf>0.25</yf><zf>1.26</zf></Position>
+    <Position><xf>-0.7776</xf><yf>-0.22</yf><zf>0.9072</zf></Position>
     <Rotation><xf>0</xf><yf>0</yf><zf>0</zf><wf>1</wf></Rotation>
-    <Extents><xf>0.38</xf><yf>0.25</yf><zf>0.21</zf></Extents>
+    <Extents><xf>0.2736</xf><yf>0.18</yf><zf>0.1512</zf></Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox6</Name>
-    <Position><xf>-2.12</xf><yf>0.25</yf><zf>-0.10</zf></Position>
+    <Position><xf>-1.5264</xf><yf>-0.22</yf><zf>-0.072</zf></Position>
     <Rotation><xf>0</xf><yf>0</yf><zf>0</zf><wf>1</wf></Rotation>
-    <Extents><xf>0.33</xf><yf>0.25</yf><zf>0.22</zf></Extents>
+    <Extents><xf>0.2376</xf><yf>0.18</yf><zf>0.1584</zf></Extents>
   </IntersectBox>
   <Dummy>
     <Name>infolayer</Name>
     <Position>
       <xf>0</xf>
-      <yf>2.15</yf>
+      <yf>1.148</yf>
       <zf>0</zf>
     </Position>
     <Rotation>
@@ -94,9 +94,9 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>0.1</xf>
-      <yf>0.1</yf>
-      <zf>0.1</zf>
+      <xf>0.072</xf>
+      <yf>0.072</yf>
+      <zf>0.072</zf>
     </Extents>
   </Dummy>
   <Dummy>
@@ -104,7 +104,7 @@
     <Position>
       <xf>0</xf>
       <yf>0</yf>
-      <zf>2.25</zf>
+      <zf>1.62</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -113,17 +113,17 @@
       <wf>0.3844265</wf>
     </Rotation>
     <Extents>
-      <xf>0.1</xf>
+      <xf>0.072</xf>
       <yf>0.1</yf>
-      <zf>0.1</zf>
+      <zf>0.072</zf>
     </Extents>
   </Dummy>
   <Dummy>
     <Name>DamageImpact517261</Name>
     <Position>
       <xf>0</xf>
-      <yf>1.45</yf>
-      <zf>-1.20</zf>
+      <yf>0.644</yf>
+      <zf>-0.864</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -132,17 +132,17 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>0.4504651</xf>
-      <yf>0.3858947</yf>
-      <zf>0.4563303</zf>
+      <xf>0.324334872</xf>
+      <yf>0.277844184</yf>
+      <zf>0.328557816</zf>
     </Extents>
   </Dummy>
   <Dummy>
     <Name>DamageImpact523915</Name>
     <Position>
-      <xf>0.68</xf>
-      <yf>1.545</yf>
-      <zf>-0.35</zf>
+      <xf>0.4896</xf>
+      <yf>0.7124</yf>
+      <zf>-0.252</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -151,17 +151,17 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>0.3531748</xf>
-      <yf>0.3259929</yf>
-      <zf>0.3566366</zf>
+      <xf>0.254285856</xf>
+      <yf>0.234714888</yf>
+      <zf>0.256778352</zf>
     </Extents>
   </Dummy>
   <Dummy>
     <Name>speaker_0</Name>
     <Position>
-      <xf>2.126232</xf>
+      <xf>1.53088704</xf>
       <yf>0</yf>
-      <zf>-2.645172</zf>
+      <zf>-1.90452384</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -170,17 +170,17 @@
       <wf>0.951332</wf>
     </Rotation>
     <Extents>
-      <xf>0.1</xf>
+      <xf>0.072</xf>
       <yf>0.1</yf>
-      <zf>0.1</zf>
+      <zf>0.072</zf>
     </Extents>
   </Dummy>
   <Dummy>
     <Name>speaker_1</Name>
     <Position>
-      <xf>2.111303</xf>
+      <xf>1.52013816</xf>
       <yf>0</yf>
-      <zf>0.9951408</zf>
+      <zf>0.716501376</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -189,17 +189,17 @@
       <wf>0.999373</wf>
     </Rotation>
     <Extents>
-      <xf>0.1</xf>
+      <xf>0.072</xf>
       <yf>0.1</yf>
-      <zf>0.1</zf>
+      <zf>0.072</zf>
     </Extents>
   </Dummy>
   <Dummy>
     <Name>speaker_2</Name>
     <Position>
-      <xf>-2.248313</xf>
+      <xf>-1.61878536</xf>
       <yf>0</yf>
-      <zf>0.7137015</zf>
+      <zf>0.51386508</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -208,17 +208,17 @@
       <wf>0.008639693</wf>
     </Rotation>
     <Extents>
-      <xf>0.1</xf>
+      <xf>0.072</xf>
       <yf>0.1</yf>
-      <zf>0.1</zf>
+      <zf>0.072</zf>
     </Extents>
   </Dummy>
   <Dummy>
     <Name>speaker_3</Name>
     <Position>
-      <xf>-1.131956</xf>
+      <xf>-0.81500832</xf>
       <yf>0</yf>
-      <zf>-2.752222</zf>
+      <zf>-1.98159984</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -227,17 +227,17 @@
       <wf>0.7183711</wf>
     </Rotation>
     <Extents>
-      <xf>0.1</xf>
+      <xf>0.072</xf>
       <yf>0.1</yf>
-      <zf>0.1</zf>
+      <zf>0.072</zf>
     </Extents>
   </Dummy>
   <Dummy>
     <Name>quest_gunman_0</Name>
     <Position>
-      <xf>0.7649081</xf>
-      <yf>0.087557</yf>
-      <zf>-0.5824919</zf>
+      <xf>0.55</xf>
+      <yf>0</yf>
+      <zf>1.65</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -246,17 +246,17 @@
       <wf>0.9968662</wf>
     </Rotation>
     <Extents>
-      <xf>0.1</xf>
+      <xf>0.072</xf>
       <yf>0.1</yf>
-      <zf>0.1</zf>
+      <zf>0.072</zf>
     </Extents>
   </Dummy>
   <Dummy>
     <Name>DamageImpact3409</Name>
     <Position>
-      <xf>-0.65</xf>
-      <yf>1.319</yf>
-      <zf>0.10</zf>
+      <xf>-0.468</xf>
+      <yf>0.54968</yf>
+      <zf>0.072</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -265,9 +265,9 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>0.3424515</xf>
-      <yf>0.3424515</yf>
-      <zf>0.3424515</zf>
+      <xf>0.24656508</xf>
+      <yf>0.24656508</yf>
+      <zf>0.24656508</zf>
     </Extents>
   </Dummy>
   <BuildBlocker>
@@ -295,57 +295,57 @@
     <Position><xf>-2.5</xf><zf>3</zf></Position>
   </FeedbackBlocker>
   <UnevenBlocker>
-    <Position><xf>-1.72</xf><zf>-1.64</zf></Position>
-    <Position><xf>1.72</xf><zf>-1.64</zf></Position>
-    <Position><xf>1.72</xf><zf>0.42</zf></Position>
-    <Position><xf>-1.72</xf><zf>0.42</zf></Position>
+    <Position><xf>-1.2384</xf><zf>-1.1808</zf></Position>
+    <Position><xf>1.2384</xf><zf>-1.1808</zf></Position>
+    <Position><xf>1.2384</xf><zf>0.3024</zf></Position>
+    <Position><xf>-1.2384</xf><zf>0.3024</zf></Position>
   </UnevenBlocker>
   <PriorityFeedbackBlocker>
-    <Position><xf>-1.72</xf><zf>-1.64</zf></Position>
-    <Position><xf>1.72</xf><zf>-1.64</zf></Position>
-    <Position><xf>1.72</xf><zf>0.46</zf></Position>
-    <Position><xf>-1.72</xf><zf>0.46</zf></Position>
+    <Position><xf>-1.2384</xf><zf>-1.1808</zf></Position>
+    <Position><xf>1.2384</xf><zf>-1.1808</zf></Position>
+    <Position><xf>1.2384</xf><zf>0.3312</zf></Position>
+    <Position><xf>-1.2384</xf><zf>0.3312</zf></Position>
   </PriorityFeedbackBlocker>
   <PriorityFeedbackBlocker>
-    <Position><xf>1.68</xf><zf>0.67</zf></Position>
-    <Position><xf>2.38</xf><zf>0.67</zf></Position>
-    <Position><xf>2.38</xf><zf>0.99</zf></Position>
-    <Position><xf>1.68</xf><zf>0.99</zf></Position>
+    <Position><xf>1.2096</xf><zf>0.4824</zf></Position>
+    <Position><xf>1.7136</xf><zf>0.4824</zf></Position>
+    <Position><xf>1.7136</xf><zf>0.7128</zf></Position>
+    <Position><xf>1.2096</xf><zf>0.7128</zf></Position>
   </PriorityFeedbackBlocker>
   <PriorityFeedbackBlocker>
-    <Position><xf>-2.37</xf><zf>0.59</zf></Position>
-    <Position><xf>-1.67</xf><zf>0.59</zf></Position>
-    <Position><xf>-1.67</xf><zf>0.91</zf></Position>
-    <Position><xf>-2.37</xf><zf>0.91</zf></Position>
+    <Position><xf>-1.7064</xf><zf>0.4248</zf></Position>
+    <Position><xf>-1.2024</xf><zf>0.4248</zf></Position>
+    <Position><xf>-1.2024</xf><zf>0.6552</zf></Position>
+    <Position><xf>-1.7064</xf><zf>0.6552</zf></Position>
   </PriorityFeedbackBlocker>
   <PriorityFeedbackBlocker>
-    <Position><xf>0.70</xf><zf>1.14</zf></Position>
-    <Position><xf>1.40</xf><zf>1.14</zf></Position>
-    <Position><xf>1.40</xf><zf>1.46</zf></Position>
-    <Position><xf>0.70</xf><zf>1.46</zf></Position>
+    <Position><xf>0.504</xf><zf>0.8208</zf></Position>
+    <Position><xf>1.008</xf><zf>0.8208</zf></Position>
+    <Position><xf>1.008</xf><zf>1.0512</zf></Position>
+    <Position><xf>0.504</xf><zf>1.0512</zf></Position>
   </PriorityFeedbackBlocker>
   <PriorityFeedbackBlocker>
-    <Position><xf>-1.43</xf><zf>1.10</zf></Position>
-    <Position><xf>-0.73</xf><zf>1.10</zf></Position>
-    <Position><xf>-0.73</xf><zf>1.42</zf></Position>
-    <Position><xf>-1.43</xf><zf>1.42</zf></Position>
+    <Position><xf>-1.0296</xf><zf>0.792</zf></Position>
+    <Position><xf>-0.5256</xf><zf>0.792</zf></Position>
+    <Position><xf>-0.5256</xf><zf>1.0224</zf></Position>
+    <Position><xf>-1.0296</xf><zf>1.0224</zf></Position>
   </PriorityFeedbackBlocker>
   <PriorityFeedbackBlocker>
-    <Position><xf>-2.45</xf><zf>-0.31</zf></Position>
-    <Position><xf>-1.79</xf><zf>-0.31</zf></Position>
-    <Position><xf>-1.79</xf><zf>0.11</zf></Position>
-    <Position><xf>-2.45</xf><zf>0.11</zf></Position>
+    <Position><xf>-1.764</xf><zf>-0.2232</zf></Position>
+    <Position><xf>-1.2888</xf><zf>-0.2232</zf></Position>
+    <Position><xf>-1.2888</xf><zf>0.0792</zf></Position>
+    <Position><xf>-1.764</xf><zf>0.0792</zf></Position>
   </PriorityFeedbackBlocker>
   <PriorityFeedbackBlocker>
-    <Position><xf>0.365</xf><zf>0.485</zf></Position>
-    <Position><xf>0.615</xf><zf>0.485</zf></Position>
-    <Position><xf>0.615</xf><zf>0.735</zf></Position>
-    <Position><xf>0.365</xf><zf>0.735</zf></Position>
+    <Position><xf>0.2628</xf><zf>0.3492</zf></Position>
+    <Position><xf>0.4428</xf><zf>0.3492</zf></Position>
+    <Position><xf>0.4428</xf><zf>0.5292</zf></Position>
+    <Position><xf>0.2628</xf><zf>0.5292</zf></Position>
   </PriorityFeedbackBlocker>
   <PriorityFeedbackBlocker>
-    <Position><xf>-0.615</xf><zf>0.485</zf></Position>
-    <Position><xf>-0.365</xf><zf>0.485</zf></Position>
-    <Position><xf>-0.365</xf><zf>0.735</zf></Position>
-    <Position><xf>-0.615</xf><zf>0.735</zf></Position>
+    <Position><xf>-0.4428</xf><zf>0.3492</zf></Position>
+    <Position><xf>-0.2628</xf><zf>0.3492</zf></Position>
+    <Position><xf>-0.2628</xf><zf>0.5292</zf></Position>
+    <Position><xf>-0.4428</xf><zf>0.5292</zf></Position>
   </PriorityFeedbackBlocker>
 </Info>
