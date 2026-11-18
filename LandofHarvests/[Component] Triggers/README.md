@@ -33,7 +33,4 @@ Land of Harvests content to both lists, keeping them identical.
 - `data/panther/nw_lock.include.xml` — `2001202254`.
 - `data/script/loh_content_unlock.lua` — the unlock list.
 - `data/script/loh_content_lock.lua` — the lock list.
-- `data/panther/lo_h_trigger_debug.include.xml` — DEBUG observers
-  `2001202290` / `2001202291`; remove with their scripts when the
-  investigation ends.
 - `data/config/gui/texts_english.xml` — trigger display names.
