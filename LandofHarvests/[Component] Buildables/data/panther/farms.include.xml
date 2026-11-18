@@ -2901,6 +2901,7 @@
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_wood_log.png</IconFilename>
                             </Standard>
                             <Building>
+                              <SkipUnlockMessage>1</SkipUnlockMessage>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
                               <AssociatedRegions>Colony01</AssociatedRegions>
                             </Building>
@@ -3083,6 +3084,7 @@
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_wood_log.png</IconFilename>
                             </Standard>
                             <Building>
+                              <SkipUnlockMessage>1</SkipUnlockMessage>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
                               <AssociatedRegions>Colony01</AssociatedRegions>
                             </Building>

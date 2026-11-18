@@ -13,6 +13,7 @@
                 <Blocking />
                 <Building>
                     <BuildingType>Residence</BuildingType>
+                    <SkipUnlockMessage>1</SkipUnlockMessage>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
                     <AllowChangeVariation>1</AllowChangeVariation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
@@ -174,6 +175,7 @@
                 <Blocking />
                 <Building>
                     <BuildingType>Residence</BuildingType>
+                    <SkipUnlockMessage>1</SkipUnlockMessage>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
                     <AllowChangeVariation>1</AllowChangeVariation>
                     <AssociatedRegions>Colony01</AssociatedRegions>

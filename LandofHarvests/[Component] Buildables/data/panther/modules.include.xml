@@ -22,6 +22,7 @@
                 <Building>
                     <BuildingType>BuildingModule</BuildingType>
                     <BuildingCategoryName>269960</BuildingCategoryName>
+                    <SkipUnlockMessage>1</SkipUnlockMessage>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                     <SecondPartyRelevant>0</SecondPartyRelevant>
                 </Building>
