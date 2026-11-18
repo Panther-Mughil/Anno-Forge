@@ -10,8 +10,8 @@ Both are `Trigger` assets added as siblings of vanilla trigger `130248`.
 
 | GUID | Name | Session | Action |
 |---|---|---|---|
-| `2001202253` | Unlock Land of Harvests in Marudia | Marudia `2001202000` | `ActionExecuteScript` → `data/script/loh_content_unlock.lua` |
-| `2001202254` | Lock Land of Harvests in New World | New World `180025` | `ActionExecuteScript` → `data/script/loh_content_lock.lua` |
+| `2001202253` | Unlock Land of Harvests in Marudia | Marudia `2001202000` | `ActionExecuteScript` → `data/script/content_unlock_in_marudia.lua` |
+| `2001202254` | Lock Land of Harvests in New World | New World `180025` | `ActionExecuteScript` → `data/script/content_lock_in_new_world.lua` |
 
 Both use the same structure:
 
@@ -29,8 +29,8 @@ Land of Harvests content to both lists, keeping them identical.
 ## Files
 
 - `data/config/export/main/asset/assets.xml` — includes the trigger files.
-- `data/panther/marudia_unlock.include.xml` — `2001202253`.
-- `data/panther/nw_lock.include.xml` — `2001202254`.
-- `data/script/loh_content_unlock.lua` — the unlock list.
-- `data/script/loh_content_lock.lua` — the lock list.
+- `data/panther/content_unlock_in_marudia.include.xml` — `2001202253`.
+- `data/panther/content_lock_in_new_world.include.xml` — `2001202254`.
+- `data/script/content_unlock_in_marudia.lua` — the unlock list.
+- `data/script/content_lock_in_new_world.lua` — the lock list.
 - `data/config/gui/texts_english.xml` — trigger display names.

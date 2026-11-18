@@ -17,7 +17,7 @@ python3 extract_tier_menu.py \
 python3 generate.py configs/loh-core.json
 ```
 
-## What core does
+## What base does
 
 110 GUIDs = the complete contents of the three New World tier tabs, in lock
 order:
@@ -54,12 +54,12 @@ Trigger GUIDs:
 
 ## Modules
 
-Core covers the base game only. Compatibility with other mods is added as
+Base covers the base game only. Compatibility with other mods is added as
 additional modules in `configs/loh-core.json` — each module gets its own
 trigger pair and script files. Nothing in core needs to change.
 
 ## Land of Harvests content
 
 The mod's own Uzhavar/Vanigar categories (`2001202150`, `2001202151`) are not
-in this list. They are managed by `[Component] Triggers` (`marudia_unlock` and
-`nw_lock`), which unlock them in Marudia and lock them in the New World.
+in this list. They are managed by `[Component] Triggers` (`content_unlock_in_marudia` and
+`content_lock_in_new_world`), which unlock them in Marudia and lock them in the New World.

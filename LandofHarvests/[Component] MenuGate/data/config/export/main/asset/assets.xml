@@ -19,7 +19,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_core_hide.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_hide.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -59,7 +59,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_core_show.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -117,7 +117,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_core_show.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -175,7 +175,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_core_show.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -233,7 +233,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_core_show.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -291,7 +291,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_core_show.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -349,7 +349,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_core_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -407,7 +407,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_core_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -465,7 +465,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_core_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -523,7 +523,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_core_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -581,7 +581,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_core_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_base_restore_creative.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -639,7 +639,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_mods_hide.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_hide.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -679,7 +679,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_mods_show.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -737,7 +737,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_mods_show.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -795,7 +795,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_mods_show.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -853,7 +853,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_mods_show.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -911,7 +911,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_mods_show.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -969,7 +969,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_mods_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -1027,7 +1027,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_mods_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -1085,7 +1085,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_mods_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -1143,7 +1143,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_mods_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -1201,7 +1201,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_menugate_mods_creative.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/menugate_mods_restore_creative.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>

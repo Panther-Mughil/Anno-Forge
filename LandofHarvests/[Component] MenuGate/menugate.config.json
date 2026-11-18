@@ -7,9 +7,9 @@
   ],
   "category": "Component",
   "creator": "Panther",
-  "description": "Session-scoped build-menu gate for Marudia. Core module: base game. Mods module: installed mods.",
+  "description": "Session-scoped build-menu gate for Marudia. Base module: base game. Mods module: installed mods.",
   "output": "../../Anno-Forge/LandofHarvests/[Component] MenuGate",
-  "script_prefix": "loh_menugate",
+  "script_prefix": "menugate",
   "trigger_guid_base": 2001202260,
   "marker_dir": "logs",
   "hide_session": {
@@ -40,7 +40,7 @@
   ],
   "modules": [
     {
-      "key": "core",
+      "key": "base",
       "name": "Base game",
       "enabled": true,
       "items_file": "loh-core-items.json",

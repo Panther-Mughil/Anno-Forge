@@ -2,21 +2,21 @@
     <!-- Land of Harvests' own content only. The vanilla tier tabs are handled
          by [Component] MenuGate (LoH_menugate).
 
-           marudia_unlock (2001202253)
+           content_unlock_in_marudia (2001202253)
                While Marudia is the active session -> unlock the Uzhavar/Vanigar
                categories, their chains and buildings, the residences, the
                marketplace and the Marudia population levels.
 
-           nw_lock (2001202254)
+           content_lock_in_new_world (2001202254)
                While the New World is the active session -> lock the same list
                so it does not appear outside Marudia.
 
          Both use ConditionActiveSession (not the one-shot SessionEnter event)
          so they re-apply every time the session becomes active. The action is
-         ActionExecuteScript into data/script/loh_content_unlock.lua or
-         loh_content_lock.lua: an already-registered trigger never re-applies
+         ActionExecuteScript into data/script/content_unlock_in_marudia.lua or
+         content_lock_in_new_world.lua: an already-registered trigger never re-applies
          an XML action in an old save, but a Lua script runs on every reset.
          The Lua list is authoritative - add future content there. -->
-    <Include File="../../../../panther/marudia_unlock.include.xml" />
-    <Include File="../../../../panther/nw_lock.include.xml" />
+    <Include File="../../../../panther/content_unlock_in_marudia.include.xml" />
+    <Include File="../../../../panther/content_lock_in_new_world.include.xml" />
 </ModOps>

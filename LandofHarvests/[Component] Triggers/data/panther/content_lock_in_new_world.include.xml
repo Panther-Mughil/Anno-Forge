@@ -1,6 +1,5 @@
 <ModOps>
-    <!-- START - Unlock Land of Harvests in Marudia
-         The unlock list lives in data/script/loh_content_unlock.lua. The
+    <!-- The lock list lives in data/script/content_lock_in_new_world.lua. The
          ActionExecuteScript action re-runs on every 1 s reset, so it applies
          even in saves where this trigger's record already says "done". -->
     <ModOp Type="addNextSibling" GUID="130248">
@@ -8,8 +7,8 @@
             <Template>Trigger</Template>
             <Values>
                 <Standard>
-                    <GUID>2001202253</GUID>
-                    <Name>Unlock Land of Harvests in Marudia</Name>
+                    <GUID>2001202254</GUID>
+                    <Name>Lock Land of Harvests in New World</Name>
                 </Standard>
                 <Trigger>
                     <TriggerCondition>
@@ -17,7 +16,7 @@
                         <Values>
                             <Condition />
                             <ConditionActiveSession>
-                                <ActiveSession>2001202000</ActiveSession>
+                                <ActiveSession>180025</ActiveSession>
                             </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
@@ -27,7 +26,7 @@
                                 <Template>ActionExecuteScript</Template>
                                 <Values>
                                     <Action />
-                                    <ActionExecuteScript><ScriptFileName>data/script/loh_content_unlock.lua</ScriptFileName></ActionExecuteScript>
+                                    <ActionExecuteScript><ScriptFileName>data/script/content_lock_in_new_world.lua</ScriptFileName></ActionExecuteScript>
                                 </Values>
                             </TriggerAction>
                         </Item>
@@ -55,5 +54,4 @@
             </Values>
         </Asset>
     </ModOp>
-    <!-- END - Unlock Land of Harvests in Marudia -->
 </ModOps>

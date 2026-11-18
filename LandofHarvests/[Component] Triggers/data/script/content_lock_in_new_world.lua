@@ -2,7 +2,7 @@
 -- Run by trigger 2001202254 (Lock Land of Harvests in New World). The trigger
 -- resets every 1000 ms, so this re-applies the whole list on every fire, which
 -- is what makes it work on saves whose trigger record already says "done".
--- Keep this list identical to loh_content_unlock.lua: every asset unlocked in
+-- Keep this list identical to content_unlock_in_marudia.lua: every asset unlocked in
 -- Marudia is locked outside it. Idempotent - SetRelockNet may be called any
 -- number of times.
 

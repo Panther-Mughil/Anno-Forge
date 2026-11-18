@@ -24,7 +24,7 @@ for i = 1, #ALWAYS_UNLOCKED do
     pcall(ts.Unlock.SetUnlockNet, ALWAYS_UNLOCKED[i])
 end
 
-local MARKER = "logs/loh_menugate_core.restore"
+local MARKER = "logs/menugate_base.restore"
 
 for i = 1, #ITEMS do
     pcall(ts.Unlock.SetRelockNet, ITEMS[i])
