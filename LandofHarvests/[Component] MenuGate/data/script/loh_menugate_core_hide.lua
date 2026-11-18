@@ -3,6 +3,28 @@
 -- Locks 110 assets while the active session is Marudia (2001202000).
 -- Restore is handled by the matching show script in every other session.
 
+-- DEBUG 2026-11-18 diagnostic trace: strip this block when the relock investigation ends.
+local function __lohdbg_probe(peer)
+    local ok, v = pcall(ts.MetaGameManager.GetActiveSessionGUIDOfPeerInt, peer)
+    if ok then return tostring(v) end
+    return "ERR:" .. tostring(v)
+end
+local __lohdbg_present = "no"
+do
+    local m = io.open("logs/loh_menugate_core.restore", "r")
+    if m then __lohdbg_present = "yes"; m:close() end
+end
+local __lohdbg_ok, __lohdbg_v = pcall(ts.Unlock.GetIsUnlocked, 101254)
+local __lohdbg_f = io.open("logs/loh_menugate_debug.txt", "a")
+if __lohdbg_f then
+    __lohdbg_f:write(string.format(
+        "%s core_hide marker=%s peer0=%s peer1=%s unlock(101254)=%s\n",
+        os.date("%Y-%m-%d %H:%M:%S"), __lohdbg_present,
+        __lohdbg_probe(0), __lohdbg_probe(1),
+        __lohdbg_ok and tostring(__lohdbg_v) or ("ERR:" .. tostring(__lohdbg_v))))
+    __lohdbg_f:close()
+end
+
 local ITEMS = {
     632, 692, 742, 906, 907, 908, 915, 916, 963, 967, 1351, 1361,
     2274, 2276, 3661, 3761, 4797, 5465, 5806, 5808, 5811, 5813, 5823, 5939,
