@@ -39,6 +39,16 @@ local LOGCURSOR = "logs/menugate.cursor"
 local LOGLIMIT = 262144
 local LOGWINDOW = 60
 local NAMED_SESSIONS = { 180025, 180023, 112132, 180045, 110934 }
+local KNOWN_SESSIONS = {
+    [2001202000] = { name = "Marudia" },
+    [180025] = { name = "New World" },
+    [180023] = { name = "Old World" },
+    [112132] = { name = "Enbesa" },
+    [180045] = { name = "Arctic" },
+    [110934] = { name = "Sunken Treasures" },
+    [133700000] = { name = "Asia (New Horizons)", region = 133700001, region_name = "Region Asia" },
+    [1404000000] = { name = "Orient (Return to the Orient)", region = 1404000006, region_name = "Region Orient" },
+}
 
 local fails = {}
 
@@ -134,6 +144,28 @@ local function log_clean(value)
     return s
 end
 
+-- Display label for a session GUID. Named sessions come from the config's
+-- known_sessions list; this affects LOG TEXT ONLY. It never changes branch,
+-- via, marker, item actions, dedupe or rotation, and an unlisted GUID still
+-- restores exactly as before.
+local function session_label(sid)
+    local n = tonumber(sid)
+    if not n then return tostring(sid) end
+    local known = KNOWN_SESSIONS[n]
+    if known then return tostring(sid) .. "(" .. known.name .. ")" end
+    return tostring(sid) .. "(unknown)"
+end
+
+local function region_label(sid)
+    local n = tonumber(sid)
+    if not n then return nil end
+    local known = KNOWN_SESSIONS[n]
+    if known and known.region then
+        return tostring(known.region) .. "(" .. known.region_name .. ")"
+    end
+    return nil
+end
+
 local function gate_log(sid, branch, via, marker, items, okc)
     if log_disabled() then return end
     local key = IDENT .. "|" .. tostring(sid) .. "|" .. tostring(branch) .. "|" .. tostring(marker)
@@ -143,7 +175,7 @@ local function gate_log(sid, branch, via, marker, items, okc)
     local parts = {
         log_stamp(),
         IDENT,
-        "session=" .. tostring(sid),
+        "session=" .. session_label(sid),
         "branch=" .. tostring(branch),
         "via=" .. tostring(via),
         "marker=" .. tostring(marker),
@@ -151,6 +183,10 @@ local function gate_log(sid, branch, via, marker, items, okc)
         "ok=" .. tostring(okc),
         "failed=" .. tostring(#fails),
     }
+    local region = region_label(sid)
+    if region then
+        table.insert(parts, 4, "region=" .. region)
+    end
     for i = 1, #fails do
         if i > 5 then
             parts[#parts + 1] = "..."

@@ -74,11 +74,17 @@ All six scripts append one line per state change to `logs/menugate.log`
 The logging block is emitted by `generate.py`, so regenerating never loses it.
 
 ```
-2026-11-20 02:10:33 | menugate_base_restore | session=2001202000 | branch=hide | via=hide | marker=absent | items=110 | ok=110 | failed=0
+2026-11-20 02:10:33 | menugate_base_restore | session=2001202000(Marudia) | branch=hide | via=hide | marker=absent | items=110 | ok=110 | failed=0
 ```
 
 - `ident` — the script file that ran.
-- `session` — active session GUID, or `unknown` if the API call failed.
+- `session` — active session GUID with its display name from the config's
+  `known_sessions` map: `2001202000(Marudia)`, `133700000(Asia (New Horizons))`,
+  or `<guid>(unknown)` for an unlisted GUID; plain `unknown` if the API call
+  failed. Display names are log text only; they never change a branch, `via`,
+  marker, item action, dedupe or rotation.
+- `region` — present only for a session with a known region:
+  `region=133700001(Region Asia)`, `region=1404000006(Region Orient)`.
 - `branch` — `hide`, `restore`, `creative` or `settle`.
 - `via` — inferred caller: `named` (configured show session), `generic` (any
   other session), `settle` (repeat after the restore marker exists), `hide`.
@@ -99,6 +105,39 @@ logging cannot break the gate.
 
 After a bad run, send `logs/menugate.log`, `logs/menugate.prev.log` and
 `mod-loader.log`.
+
+## Test matrix
+
+Enter each session once with a clean `logs/menugate_<module>.restore` and
+`logs/menugate.cursor`, then read the first line written for it. Both modules
+write the same fields; only `ident` differs.
+
+| Session | GUID | Region | Expected log evidence |
+|---|---|---|---|
+| Marudia | `2001202000` | New World region `5000001` | `session=2001202000(Marudia)`, `branch=hide`, `via=hide` |
+| New World | `180025` | — | `session=180025(New World)`, `branch=restore`, `via=named` |
+| Old World | `180023` | — | `session=180023(Old World)`, `branch=restore`, `via=named` |
+| Enbesa | `112132` | — | `session=112132(Enbesa)`, `branch=restore`, `via=named` |
+| Arctic | `180045` | — | `session=180045(Arctic)`, `branch=restore`, `via=named` |
+| Sunken Treasures | `110934` | — | `session=110934(Sunken Treasures)`, `branch=restore`, `via=named` |
+| Asia (New Horizons) | `133700000` | `133700001` Region Asia | `session=133700000(Asia (New Horizons))`, `region=133700001(Region Asia)`, `branch=restore`, `via=generic` — never `via=named` |
+| Orient (Return to the Orient) | `1404000000` | `1404000006` Region Orient | `session=1404000000(Orient (Return to the Orient))`, `region=1404000006(Region Orient)`, `branch=restore`, `via=generic` — never `via=named` |
+| Any other GUID | e.g. `1999999999` | — | `session=1999999999(unknown)`, `branch=restore`, `via=generic` |
+
+Creative saves log `branch=creative` instead of `branch=restore`; `via` is
+unchanged. A `branch=settle` line may follow a restore ~500 ms later — that is
+the arrival cue, not a second restore.
+
+**New Horizons and Return to the Orient are recognised for logging and
+verification only.** New Horizons adds session `Asia_session` / `133700000`
+(`SessionModerateRandom`) in region `Region Asia` / `133700001` and hangs its
+tabs on construction-menu node `Mod2` (menu `25000035`); Return to the Orient
+adds session `Orient_Session` / `1404000000` (`SessionSouthAmerica`) in region
+`Region Orient` / `1404000006` and uses node `Mod3` of the same menu. Their tabs
+live in their own region menus, so they cannot surface in Marudia and Marudia's
+tabs cannot surface there. Their `assets.xml` menu nodes are untouched, and
+this component generates no trigger for either region: the generic
+`ConditionActiveSession + SessionBlacklist` restore already covers both.
 
 ## Modes
 

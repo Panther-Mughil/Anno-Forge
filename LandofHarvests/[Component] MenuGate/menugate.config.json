@@ -42,6 +42,44 @@
       "name": "Sunken Treasures"
     }
   ],
+  "known_sessions": [
+    {
+      "guid": 2001202000,
+      "name": "Marudia"
+    },
+    {
+      "guid": 180025,
+      "name": "New World"
+    },
+    {
+      "guid": 180023,
+      "name": "Old World"
+    },
+    {
+      "guid": 112132,
+      "name": "Enbesa"
+    },
+    {
+      "guid": 180045,
+      "name": "Arctic"
+    },
+    {
+      "guid": 110934,
+      "name": "Sunken Treasures"
+    },
+    {
+      "guid": 133700000,
+      "name": "Asia (New Horizons)",
+      "region": 133700001,
+      "region_name": "Region Asia"
+    },
+    {
+      "guid": 1404000000,
+      "name": "Orient (Return to the Orient)",
+      "region": 1404000006,
+      "region_name": "Region Orient"
+    }
+  ],
   "modules": [
     {
       "key": "base",
