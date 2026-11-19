@@ -39,10 +39,33 @@ are re-registered, so only progression-earned items come back.
 Trigger GUIDs:
 
 - `2001202260` — hide in Marudia (normal and creative)
-- `2001202261`–`2001202265` — normal restore (New World, Old World, Enbesa,
-  Arctic, Sunken Treasures), gated off in creative
-- `2001202266`–`2001202270` — creative restore, gated on `ConditionIsCreativeMode`;
-  unlocks all items directly because creative has no progression
+- `2001202261`–`2001202265` — normal restore for the five named sessions (New
+  World, Old World, Enbesa, Arctic, Sunken Treasures), gated off in creative.
+  These are state conditions, so they also restore a save that loads directly
+  into one of those sessions.
+- `2001202266`–`2001202270` — creative restore for the same five sessions
+- `2001202480` / `2001202481` — generic normal / creative restore: the vanilla
+  `ConditionActiveSession` with `SessionBlacklist=1`, i.e. true in every session
+  except Marudia. Covers modded sessions and direct loads, no session list.
+- `2001202484` — locked `FeatureUnlock` flag for the base module's arrival cue
+- `2001202485` / `2001202486` — settle triggers (normal / creative) for the
+  arrival cue
+- `2001202271` + `2001202272`–`2001202281`, `2001202482`/`2001202483`,
+  `2001202487`–`2001202489` — the same five groups for the installed-mods module
+
+Both restore paths run the same `<module>_restore.lua` and are idempotent
+through `logs/menugate_<module>.restore`, so they cannot fight.
+
+### Arrival cue
+
+The generic restore trigger also schedules `ActionDelayedActions` with
+`ExecutionDelay` 500. After the delay it unlocks the module's settle flag. The
+matching settle trigger (`ConditionUnlocked`) runs the same restore script in
+whatever session is active at that moment and locks the flag again. That makes
+the arriving session win when the player switches within the delay, and the
+self-lock makes the cue one-shot: it cannot loop. A delayed action cannot run
+an `ActionExecuteScript` (the XSD rejects it), which is why the flag pair is
+used.
 
 ## Modes
 

@@ -11,6 +11,7 @@
   "output": "../../Anno-Forge/LandofHarvests/[Component] MenuGate",
   "script_prefix": "menugate",
   "trigger_guid_base": 2001202260,
+  "session_enter_delay_ms": 500,
   "marker_dir": "logs",
   "hide_session": {
     "guid": 2001202000,
@@ -52,7 +53,14 @@
       "keep_unlocked": [
         "101308",
         "101309"
-      ]
+      ],
+      "guids": {
+        "generic_restore": 2001202480,
+        "generic_restore_creative": 2001202481,
+        "settle_flag": 2001202484,
+        "settle_restore": 2001202485,
+        "settle_restore_creative": 2001202486
+      }
     },
     {
       "key": "mods",
@@ -61,8 +69,15 @@
       "items_file": "loh-mods-items.json",
       "include": [
         "leaves"
-      ]
+      ],
+      "guids": {
+        "generic_restore": 2001202482,
+        "generic_restore_creative": 2001202483,
+        "settle_flag": 2001202487,
+        "settle_restore": 2001202488,
+        "settle_restore_creative": 2001202489
+      }
     }
   ],
-  "trigger_guid_end": 2001202281
+  "trigger_guid_end": 2001202489
 }
