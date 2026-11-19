@@ -67,6 +67,39 @@ self-lock makes the cue one-shot: it cannot loop. A delayed action cannot run
 an `ActionExecuteScript` (the XSD rejects it), which is why the flag pair is
 used.
 
+## Runtime log
+
+All six scripts append one line per state change to `logs/menugate.log`
+(relative to the game's working directory, i.e. `/mnt/G/Games/Anno 1800/logs/`).
+The logging block is emitted by `generate.py`, so regenerating never loses it.
+
+```
+2026-11-20 02:10:33 | menugate_base_restore | session=2001202000 | branch=hide | via=hide | marker=absent | items=110 | ok=110 | failed=0
+```
+
+- `ident` — the script file that ran.
+- `session` — active session GUID, or `unknown` if the API call failed.
+- `branch` — `hide`, `restore`, `creative` or `settle`.
+- `via` — inferred caller: `named` (configured show session), `generic` (any
+  other session), `settle` (repeat after the restore marker exists), `hide`.
+  `ActionExecuteScript` takes only `ScriptFileName`, so the trigger cannot pass
+  a parameter; this is inference from session and marker state.
+- `marker` — `absent` / `present` / `none` (creative).
+- `items` — gate list size; `ok` — successful per-item calls; `failed` — failed
+  calls, with up to five `fail=GUID:error` pairs then `...`.
+
+`branch=settle` is the repeat path: no item action is taken (`ok=0`), because
+the marker says the restore already ran.
+
+Bounded: at 256 KB `logs/menugate.log` rotates to `logs/menugate.prev.log`,
+one backup kept. An identical ident+session+branch+marker line is suppressed
+for 60 s (dedup state in `logs/menugate.cursor`). Create
+`logs/menugate_debug.off` to silence it. Every file call is `pcall`-wrapped, so
+logging cannot break the gate.
+
+After a bad run, send `logs/menugate.log`, `logs/menugate.prev.log` and
+`mod-loader.log`.
+
 ## Modes
 
 - **Normal saves:** hide in Marudia; outside it, re-register the game's own

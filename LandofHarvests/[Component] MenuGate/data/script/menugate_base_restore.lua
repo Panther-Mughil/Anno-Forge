@@ -5,6 +5,7 @@
 --   any other session                      -> restore progression.
 -- Restoring re-registers the game's own unlock triggers so progression decides
 -- what is available. Assets without a trigger are unlocked directly.
+-- Writes one runtime log line per state change (log block below).
 
 local HIDE_SESSION = 2001202000
 
@@ -25,35 +26,199 @@ local ALWAYS_UNLOCKED = {
     101308, 101309
 }
 
-for i = 1, #ALWAYS_UNLOCKED do
-    pcall(ts.Unlock.SetUnlockNet, ALWAYS_UNLOCKED[i])
+local MARKER = "logs/menugate_base.restore"
+
+-- ---------------------------------------------------------------------------
+-- Runtime log. Writes logs/menugate.log next to the game's other logs.
+-- One line per state change; an identical script+session+branch+marker repeat
+-- inside 60 s is skipped, so the 2 s hide re-fire does not spam. Rotates to
+-- logs/menugate.prev.log at 256 KB and keeps one backup. Every file call is
+-- pcall-guarded: logging can never break the gate. Create
+-- logs/menugate_debug.off to silence it.
+-- ---------------------------------------------------------------------------
+local IDENT = "menugate_base_restore"
+local LOGFILE = "logs/menugate.log"
+local LOGBACKUP = "logs/menugate.prev.log"
+local LOGCURSOR = "logs/menugate.cursor"
+local LOGLIMIT = 262144
+local LOGWINDOW = 60
+local NAMED_SESSIONS = { 180025, 180023, 112132, 180045, 110934 }
+
+local fails = {}
+
+local function note_fail(guid, err)
+    fails[#fails + 1] = { guid, err }
 end
 
-local MARKER = "logs/menugate_base.restore"
+local function log_stamp()
+    local ok, s = pcall(function() return os.date("!%Y-%m-%d %H:%M:%S") end)
+    if ok and type(s) == "string" and s ~= "" then return s end
+    return "0000-00-00 00:00:00"
+end
+
+local function log_now()
+    local ok, t = pcall(function() return os.time() end)
+    if ok and type(t) == "number" then return t end
+    return nil
+end
+
+local function log_disabled()
+    local ok, f = pcall(io.open, "logs/menugate_debug.off", "r")
+    if ok and f then
+        pcall(function() f:close() end)
+        return true
+    end
+    return false
+end
+
+local function marker_exists(path)
+    local ok, f = pcall(io.open, path, "r")
+    if ok and f then
+        pcall(function() f:close() end)
+        return true
+    end
+    return false
+end
+
+local function log_rotate()
+    local ok, f = pcall(io.open, LOGFILE, "r")
+    if not (ok and f) then return end
+    local sok, size = pcall(function() return f:seek("end") end)
+    pcall(function() f:close() end)
+    if sok and type(size) == "number" and size >= LOGLIMIT then
+        pcall(os.remove, LOGBACKUP)
+        pcall(os.rename, LOGFILE, LOGBACKUP)
+    end
+end
+
+-- Cursor: one "epoch|ident|session|branch|marker" line per distinct key, so
+-- two modules alternating every 2 s do not overwrite each other's dedup state.
+local function log_state_read(key)
+    local ok, f = pcall(io.open, LOGCURSOR, "r")
+    if not (ok and f) then return nil end
+    local rok, data = pcall(function() return f:read("*a") end)
+    pcall(function() f:close() end)
+    if not (rok and type(data) == "string") then return nil end
+    for line in data:gmatch("[^\r\n]+") do
+        local at, k = line:match("^(%-?%d+)|(.*)$")
+        if k == key then return tonumber(at) end
+    end
+    return nil
+end
+
+local function log_state_write(at, key)
+    pcall(function()
+        local kept = {}
+        local f = io.open(LOGCURSOR, "r")
+        if f then
+            local data = f:read("*a")
+            f:close()
+            if type(data) == "string" then
+                for line in data:gmatch("[^\r\n]+") do
+                    local k = line:match("^%-?%d+|(.*)$")
+                    if k ~= key then kept[#kept + 1] = line end
+                end
+            end
+        end
+        kept[#kept + 1] = tostring(at or 0) .. "|" .. key
+        while #kept > 48 do table.remove(kept, 1) end
+        local out = io.open(LOGCURSOR, "w")
+        if out then
+            out:write(table.concat(kept, "\n") .. "\n")
+            out:close()
+        end
+    end)
+end
+
+local function log_clean(value)
+    local s = tostring(value or "")
+    s = s:gsub("[%c]", " ")
+    s = s:gsub("|", "/")
+    if #s > 120 then s = s:sub(1, 120) end
+    return s
+end
+
+local function gate_log(sid, branch, via, marker, items, okc)
+    if log_disabled() then return end
+    local key = IDENT .. "|" .. tostring(sid) .. "|" .. tostring(branch) .. "|" .. tostring(marker)
+    local now = log_now()
+    local at = log_state_read(key)
+    if at and (not now or (now - at) < LOGWINDOW) then return end
+    local parts = {
+        log_stamp(),
+        IDENT,
+        "session=" .. tostring(sid),
+        "branch=" .. tostring(branch),
+        "via=" .. tostring(via),
+        "marker=" .. tostring(marker),
+        "items=" .. tostring(items),
+        "ok=" .. tostring(okc),
+        "failed=" .. tostring(#fails),
+    }
+    for i = 1, #fails do
+        if i > 5 then
+            parts[#parts + 1] = "..."
+            break
+        end
+        parts[#parts + 1] = "fail=" .. tostring(fails[i][1]) .. ":" .. log_clean(fails[i][2])
+    end
+    local line = table.concat(parts, " | ")
+    log_rotate()
+    pcall(function()
+        local f = io.open(LOGFILE, "a")
+        if f then
+            f:write(line .. "\n")
+            f:close()
+        end
+    end)
+    log_state_write(now, key)
+end
+
+local function session_guid()
+    local active = nil
+    pcall(function() active = session.getSessionGUID() end)
+    local n = tonumber(active)
+    if n then return tostring(n), n end
+    return "unknown", nil
+end
+
+local function via_for(sid_num)
+    for i = 1, #NAMED_SESSIONS do
+        if sid_num == NAMED_SESSIONS[i] then return "named" end
+    end
+    return "generic"
+end
+
+
+for i = 1, #ALWAYS_UNLOCKED do
+    local ok, err = pcall(ts.Unlock.SetUnlockNet, ALWAYS_UNLOCKED[i])
+    if not ok then note_fail(ALWAYS_UNLOCKED[i], "keep_unlocked:" .. tostring(err)) end
+end
 
 -- The client that runs ActionExecuteScript answers for its own session. If the
 -- API is unavailable this stays nil and the script takes the restore path; the
 -- hide trigger still re-locks Marudia every 2 s.
-local active = nil
-pcall(function()
-    active = session.getSessionGUID()
-end)
+local sid, sid_num = session_guid()
+local marker_before = marker_exists(MARKER)
 
-if tonumber(active) == HIDE_SESSION then
+if sid_num == HIDE_SESSION then
+    local okc = 0
     for i = 1, #ITEMS do
-        pcall(ts.Unlock.SetRelockNet, ITEMS[i])
+        local ok, err = pcall(ts.Unlock.SetRelockNet, ITEMS[i])
+        if ok then okc = okc + 1 else note_fail(ITEMS[i], err) end
     end
-    local marker = io.open(MARKER, "r")
-    if marker then
-        marker:close()
-        os.remove(MARKER)
+    if marker_before then
+        pcall(os.remove, MARKER)
     end
+    gate_log(sid, "hide", "hide", marker_before and "present" or "absent", #ITEMS, okc)
     return
 end
 
-local marker_at_restore = io.open(MARKER, "r")
-if marker_at_restore then
-    marker_at_restore:close()
+if marker_before then
+    -- A repeat after the marker exists: the settle/arrival re-run or a trigger
+    -- re-arm. Neither is distinguishable without a script parameter, so both
+    -- log as branch=settle. No item action is taken on this path.
+    gate_log(sid, "settle", "settle", "present", #ITEMS, 0)
     return
 end
 
@@ -65,19 +230,35 @@ for i = 1, #ITEMS do
     end
 end
 
+local reg_ok, reg_err = {}, {}
 for t in pairs(triggers) do
-    pcall(ts.Conditions.RegisterTriggerForCurrentParticipant, t)
+    local ok, err = pcall(ts.Conditions.RegisterTriggerForCurrentParticipant, t)
+    reg_ok[t] = ok
+    if not ok then reg_err[t] = err end
 end
 
+local okc = 0
 for i = 1, #ITEMS do
-    local ok, t = pcall(ts.ToolOneDataHelper.GetUnlockTriggerForAsset, ITEMS[i])
-    if not (ok and t and tonumber(t) and tonumber(t) ~= 0) then
-        pcall(ts.Unlock.SetUnlockNet, ITEMS[i])
+    local qok, t = pcall(ts.ToolOneDataHelper.GetUnlockTriggerForAsset, ITEMS[i])
+    if not (qok and t and tonumber(t) and tonumber(t) ~= 0) then
+        local ok, err = pcall(ts.Unlock.SetUnlockNet, ITEMS[i])
+        if ok then okc = okc + 1 else note_fail(ITEMS[i], err) end
+    else
+        local tt = tonumber(t)
+        if reg_ok[tt] == false then
+            note_fail(ITEMS[i], reg_err[tt])
+        else
+            okc = okc + 1
+        end
     end
 end
 
-local out = io.open(MARKER, "w")
-if out then
-    out:write("1\n")
-    out:close()
-end
+pcall(function()
+    local out = io.open(MARKER, "w")
+    if out then
+        out:write("1\n")
+        out:close()
+    end
+end)
+
+gate_log(sid, "restore", via_for(sid_num), "absent", #ITEMS, okc)

@@ -3,7 +3,7 @@
 -- Runs on every session entry in creative mode. Reads the active session GUID
 -- and decides: inside Marudia (2001202000) -> relock 81 assets;
 -- any other session -> unlock every item directly, because creative has no
--- progression triggers.
+-- progression triggers. Writes one runtime log line per state change.
 
 local HIDE_SESSION = 2001202000
 
@@ -21,22 +21,189 @@ local ALWAYS_UNLOCKED = {
 
 }
 
-for i = 1, #ALWAYS_UNLOCKED do
-    pcall(ts.Unlock.SetUnlockNet, ALWAYS_UNLOCKED[i])
+-- ---------------------------------------------------------------------------
+-- Runtime log. Writes logs/menugate.log next to the game's other logs.
+-- One line per state change; an identical script+session+branch+marker repeat
+-- inside 60 s is skipped, so the 2 s hide re-fire does not spam. Rotates to
+-- logs/menugate.prev.log at 256 KB and keeps one backup. Every file call is
+-- pcall-guarded: logging can never break the gate. Create
+-- logs/menugate_debug.off to silence it.
+-- ---------------------------------------------------------------------------
+local IDENT = "menugate_mods_restore_creative"
+local LOGFILE = "logs/menugate.log"
+local LOGBACKUP = "logs/menugate.prev.log"
+local LOGCURSOR = "logs/menugate.cursor"
+local LOGLIMIT = 262144
+local LOGWINDOW = 60
+local NAMED_SESSIONS = { 180025, 180023, 112132, 180045, 110934 }
+
+local fails = {}
+
+local function note_fail(guid, err)
+    fails[#fails + 1] = { guid, err }
 end
 
-local active = nil
-pcall(function()
-    active = session.getSessionGUID()
-end)
+local function log_stamp()
+    local ok, s = pcall(function() return os.date("!%Y-%m-%d %H:%M:%S") end)
+    if ok and type(s) == "string" and s ~= "" then return s end
+    return "0000-00-00 00:00:00"
+end
 
-if tonumber(active) == HIDE_SESSION then
-    for i = 1, #ITEMS do
-        pcall(ts.Unlock.SetRelockNet, ITEMS[i])
+local function log_now()
+    local ok, t = pcall(function() return os.time() end)
+    if ok and type(t) == "number" then return t end
+    return nil
+end
+
+local function log_disabled()
+    local ok, f = pcall(io.open, "logs/menugate_debug.off", "r")
+    if ok and f then
+        pcall(function() f:close() end)
+        return true
     end
+    return false
+end
+
+local function marker_exists(path)
+    local ok, f = pcall(io.open, path, "r")
+    if ok and f then
+        pcall(function() f:close() end)
+        return true
+    end
+    return false
+end
+
+local function log_rotate()
+    local ok, f = pcall(io.open, LOGFILE, "r")
+    if not (ok and f) then return end
+    local sok, size = pcall(function() return f:seek("end") end)
+    pcall(function() f:close() end)
+    if sok and type(size) == "number" and size >= LOGLIMIT then
+        pcall(os.remove, LOGBACKUP)
+        pcall(os.rename, LOGFILE, LOGBACKUP)
+    end
+end
+
+-- Cursor: one "epoch|ident|session|branch|marker" line per distinct key, so
+-- two modules alternating every 2 s do not overwrite each other's dedup state.
+local function log_state_read(key)
+    local ok, f = pcall(io.open, LOGCURSOR, "r")
+    if not (ok and f) then return nil end
+    local rok, data = pcall(function() return f:read("*a") end)
+    pcall(function() f:close() end)
+    if not (rok and type(data) == "string") then return nil end
+    for line in data:gmatch("[^\r\n]+") do
+        local at, k = line:match("^(%-?%d+)|(.*)$")
+        if k == key then return tonumber(at) end
+    end
+    return nil
+end
+
+local function log_state_write(at, key)
+    pcall(function()
+        local kept = {}
+        local f = io.open(LOGCURSOR, "r")
+        if f then
+            local data = f:read("*a")
+            f:close()
+            if type(data) == "string" then
+                for line in data:gmatch("[^\r\n]+") do
+                    local k = line:match("^%-?%d+|(.*)$")
+                    if k ~= key then kept[#kept + 1] = line end
+                end
+            end
+        end
+        kept[#kept + 1] = tostring(at or 0) .. "|" .. key
+        while #kept > 48 do table.remove(kept, 1) end
+        local out = io.open(LOGCURSOR, "w")
+        if out then
+            out:write(table.concat(kept, "\n") .. "\n")
+            out:close()
+        end
+    end)
+end
+
+local function log_clean(value)
+    local s = tostring(value or "")
+    s = s:gsub("[%c]", " ")
+    s = s:gsub("|", "/")
+    if #s > 120 then s = s:sub(1, 120) end
+    return s
+end
+
+local function gate_log(sid, branch, via, marker, items, okc)
+    if log_disabled() then return end
+    local key = IDENT .. "|" .. tostring(sid) .. "|" .. tostring(branch) .. "|" .. tostring(marker)
+    local now = log_now()
+    local at = log_state_read(key)
+    if at and (not now or (now - at) < LOGWINDOW) then return end
+    local parts = {
+        log_stamp(),
+        IDENT,
+        "session=" .. tostring(sid),
+        "branch=" .. tostring(branch),
+        "via=" .. tostring(via),
+        "marker=" .. tostring(marker),
+        "items=" .. tostring(items),
+        "ok=" .. tostring(okc),
+        "failed=" .. tostring(#fails),
+    }
+    for i = 1, #fails do
+        if i > 5 then
+            parts[#parts + 1] = "..."
+            break
+        end
+        parts[#parts + 1] = "fail=" .. tostring(fails[i][1]) .. ":" .. log_clean(fails[i][2])
+    end
+    local line = table.concat(parts, " | ")
+    log_rotate()
+    pcall(function()
+        local f = io.open(LOGFILE, "a")
+        if f then
+            f:write(line .. "\n")
+            f:close()
+        end
+    end)
+    log_state_write(now, key)
+end
+
+local function session_guid()
+    local active = nil
+    pcall(function() active = session.getSessionGUID() end)
+    local n = tonumber(active)
+    if n then return tostring(n), n end
+    return "unknown", nil
+end
+
+local function via_for(sid_num)
+    for i = 1, #NAMED_SESSIONS do
+        if sid_num == NAMED_SESSIONS[i] then return "named" end
+    end
+    return "generic"
+end
+
+
+for i = 1, #ALWAYS_UNLOCKED do
+    local ok, err = pcall(ts.Unlock.SetUnlockNet, ALWAYS_UNLOCKED[i])
+    if not ok then note_fail(ALWAYS_UNLOCKED[i], "keep_unlocked:" .. tostring(err)) end
+end
+
+local sid, sid_num = session_guid()
+
+if sid_num == HIDE_SESSION then
+    local okc = 0
+    for i = 1, #ITEMS do
+        local ok, err = pcall(ts.Unlock.SetRelockNet, ITEMS[i])
+        if ok then okc = okc + 1 else note_fail(ITEMS[i], err) end
+    end
+    gate_log(sid, "hide", "hide", "none", #ITEMS, okc)
     return
 end
 
+local okc = 0
 for i = 1, #ITEMS do
-    pcall(ts.Unlock.SetUnlockNet, ITEMS[i])
+    local ok, err = pcall(ts.Unlock.SetUnlockNet, ITEMS[i])
+    if ok then okc = okc + 1 else note_fail(ITEMS[i], err) end
 end
+
+gate_log(sid, "creative", via_for(sid_num), "none", #ITEMS, okc)
