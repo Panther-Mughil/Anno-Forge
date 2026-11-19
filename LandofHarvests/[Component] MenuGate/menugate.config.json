@@ -13,6 +13,7 @@
   "trigger_guid_base": 2001202260,
   "session_enter_delay_ms": 500,
   "marker_dir": "logs",
+  "marker_max_age_seconds": 21600,
   "log_file": "logs/menugate.log",
   "log_rotate_bytes": 262144,
   "log_dedupe_seconds": 60,
@@ -85,6 +86,7 @@
       "key": "base",
       "name": "Base game",
       "enabled": true,
+      "guid_base": 2001202260,
       "items_file": "loh-core-items.json",
       "include": [
         "leaves",
@@ -107,6 +109,7 @@
       "key": "mods",
       "name": "Installed mods",
       "enabled": true,
+      "guid_base": 2001202271,
       "items_file": "loh-mods-items.json",
       "include": [
         "leaves"

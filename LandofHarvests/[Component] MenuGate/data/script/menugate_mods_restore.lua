@@ -24,14 +24,21 @@ local ALWAYS_UNLOCKED = {
 }
 
 local MARKER = "logs/menugate_mods.restore"
+local MARKER_CREATIVE = "logs/menugate_mods.restore_creative"
 
 -- ---------------------------------------------------------------------------
--- Runtime log. Writes logs/menugate.log next to the game's other logs.
--- One line per state change; an identical script+session+branch+marker repeat
--- inside 60 s is skipped, so the 2 s hide re-fire does not spam. Rotates to
--- logs/menugate.prev.log at 256 KB and keeps one backup. Every file call is
--- pcall-guarded: logging can never break the gate. Create
--- logs/menugate_debug.off to silence it.
+-- Runtime log and file helpers. Writes logs/menugate.log next to the game's
+-- other logs. One line per state change; an identical script+session+branch+
+-- marker+failed repeat inside 60 s is skipped, so the 2 s re-fire does not
+-- spam. Rotates to logs/menugate.prev.log at 256 KB and keeps one backup.
+-- Every file call runs inside pcall(function() ... end), so a missing io or os
+-- table cannot break the gate. Create logs/menugate_debug.off to silence it.
+--
+-- Restore markers are stamped "v2|<signature>|<os.time>". A marker only counts
+-- when the signature (script ident + item count) matches and it is younger
+-- than MARKER_AGE seconds. Empty, garbled, foreign and stale markers are
+-- treated as absent, so a marker that survives a failed removal expires
+-- instead of latching a restore off forever.
 -- ---------------------------------------------------------------------------
 local IDENT = "menugate_mods_restore"
 local LOGFILE = "logs/menugate.log"
@@ -39,6 +46,7 @@ local LOGBACKUP = "logs/menugate.prev.log"
 local LOGCURSOR = "logs/menugate.cursor"
 local LOGLIMIT = 262144
 local LOGWINDOW = 60
+local MARKER_AGE = 21600
 local NAMED_SESSIONS = { 180025, 180023, 112132, 180045, 110934 }
 local KNOWN_SESSIONS = {
     [2001202000] = { name = "Marudia" },
@@ -70,7 +78,7 @@ local function log_now()
 end
 
 local function log_disabled()
-    local ok, f = pcall(io.open, "logs/menugate_debug.off", "r")
+    local ok, f = pcall(function() return io.open("logs/menugate_debug.off", "r") end)
     if ok and f then
         pcall(function() f:close() end)
         return true
@@ -78,8 +86,9 @@ local function log_disabled()
     return false
 end
 
+-- ---------------------------------------------------------------- markers --
 local function marker_exists(path)
-    local ok, f = pcall(io.open, path, "r")
+    local ok, f = pcall(function() return io.open(path, "r") end)
     if ok and f then
         pcall(function() f:close() end)
         return true
@@ -87,21 +96,90 @@ local function marker_exists(path)
     return false
 end
 
+local function marker_sig_of(count)
+    return IDENT .. "|" .. tostring(count)
+end
+
+local function marker_now()
+    local ok, t = pcall(function() return os.time() end)
+    if ok and type(t) == "number" then return t end
+    return nil
+end
+
+local function marker_valid(path, sig, limit)
+    local ok, f = pcall(function() return io.open(path, "r") end)
+    if not (ok and f) then return false end
+    local rok, data = pcall(function() return f:read("*a") end)
+    pcall(function() f:close() end)
+    if not (rok and type(data) == "string") then return false end
+    local msig, at = data:match("^v2|(.*)|(%-?%d+)%s*$")
+    if not msig or msig ~= sig then return false end
+    local n = tonumber(at)
+    if not n or n <= 0 then return false end
+    local now = marker_now()
+    if not now then return false end
+    local age = now - n
+    if age < 0 or age > limit then return false end
+    return true
+end
+
+local function marker_write(path, sig, at)
+    local ok, err = pcall(function()
+        local out = io.open(path, "w")
+        if not out then error("cannot open for write") end
+        out:write("v2|" .. tostring(sig) .. "|" .. tostring(at) .. "\n")
+        out:close()
+    end)
+    if not ok then note_fail(path, "marker_write:" .. tostring(err)) end
+end
+
+-- Removing a marker must never latch a restore off. If the file cannot be
+-- deleted, overwrite it with an invalid stamp so the next restore still runs.
+-- A failed write here is logged and the age limit bounds the damage.
+local function marker_remove(path)
+    if not marker_exists(path) then return end
+    local ok, err = pcall(function()
+        local rok, rerr = os.remove(path)
+        if not rok then error(tostring(rerr or "remove failed")) end
+    end)
+    if ok then return end
+    note_fail(path, "marker_remove:" .. tostring(err))
+    marker_write(path, "invalidated", 0)
+end
+
+-- -------------------------------------------------------------------- log --
 local function log_rotate()
-    local ok, f = pcall(io.open, LOGFILE, "r")
+    local ok, f = pcall(function() return io.open(LOGFILE, "r") end)
     if not (ok and f) then return end
     local sok, size = pcall(function() return f:seek("end") end)
     pcall(function() f:close() end)
-    if sok and type(size) == "number" and size >= LOGLIMIT then
-        pcall(os.remove, LOGBACKUP)
-        pcall(os.rename, LOGFILE, LOGBACKUP)
+    if not (sok and type(size) == "number" and size >= LOGLIMIT) then return end
+    -- Rename first. A successful rename is what replaces the old backup, so a
+    -- failed rename can never leave the log path missing.
+    local rok = pcall(function()
+        local r, e = os.rename(LOGFILE, LOGBACKUP)
+        if not r then error(tostring(e or "rename failed")) end
+    end)
+    if rok then return end
+    -- A filesystem that refuses to overwrite the backup: drop it and retry.
+    local dropped = pcall(function()
+        local r, e = os.remove(LOGBACKUP)
+        if not r then error(tostring(e or "remove failed")) end
+    end)
+    if dropped then
+        pcall(function()
+            local r, e = os.rename(LOGFILE, LOGBACKUP)
+            if not r then error(tostring(e or "rename failed")) end
+        end)
     end
 end
 
--- Cursor: one "epoch|ident|session|branch|marker" line per distinct key, so
--- two modules alternating every 2 s do not overwrite each other's dedup state.
+-- Cursor: one "epoch|ident|session|branch|marker|failed=N" line per distinct
+-- key, so two modules alternating every 2 s do not overwrite each other's
+-- dedup state. It is rewritten through a temp file and renamed into place, so
+-- an interrupted write cannot truncate the history.
 local function log_state_read(key)
-    local ok, f = pcall(io.open, LOGCURSOR, "r")
+    local ok, f = pcall(function() return io.open(LOGCURSOR, "r") end)
     if not (ok and f) then return nil end
     local rok, data = pcall(function() return f:read("*a") end)
     pcall(function() f:close() end)
@@ -129,10 +207,17 @@ local function log_state_write(at, key)
         end
         kept[#kept + 1] = tostring(at or 0) .. "|" .. key
         while #kept > 48 do table.remove(kept, 1) end
-        local out = io.open(LOGCURSOR, "w")
+        local tmp = LOGCURSOR .. ".tmp"
+        local out = io.open(tmp, "w")
         if out then
             out:write(table.concat(kept, "\n") .. "\n")
             out:close()
+            local rok = os.rename(tmp, LOGCURSOR)
+            if not rok then
+                os.remove(LOGCURSOR)
+                local r2 = os.rename(tmp, LOGCURSOR)
+                if not r2 then os.remove(tmp) end
+            end
         end
     end)
 end
@@ -169,10 +254,15 @@ end
 
 local function gate_log(sid, branch, via, marker, items, okc)
     if log_disabled() then return end
-    local key = IDENT .. "|" .. tostring(sid) .. "|" .. tostring(branch) .. "|" .. tostring(marker)
+    -- The failed count is part of the key: a successful hide must never mask a
+    -- failed one with the same key. With no clock, dedupe is skipped entirely.
+    local key = IDENT .. "|" .. tostring(sid) .. "|" .. tostring(branch)
+        .. "|" .. tostring(marker) .. "|failed=" .. tostring(#fails)
     local now = log_now()
-    local at = log_state_read(key)
-    if at and (not now or (now - at) < LOGWINDOW) then return end
+    if now then
+        local at = log_state_read(key)
+        if at and (now - at) < LOGWINDOW then return end
+    end
     local parts = {
         log_stamp(),
         IDENT,
@@ -197,14 +287,18 @@ local function gate_log(sid, branch, via, marker, items, okc)
     end
     local line = table.concat(parts, " | ")
     log_rotate()
+    local wrote = false
     pcall(function()
         local f = io.open(LOGFILE, "a")
         if f then
             f:write(line .. "\n")
             f:close()
+            wrote = true
         end
     end)
-    log_state_write(now, key)
+    -- Only remember the line once it was actually appended, so a failed append
+    -- cannot suppress the next report.
+    if wrote and now then log_state_write(now, key) end
 end
 
 local function session_guid()
@@ -223,6 +317,8 @@ local function via_for(sid_num)
 end
 
 
+local SIG = marker_sig_of(#ITEMS)
+
 for i = 1, #ALWAYS_UNLOCKED do
     local ok, err = pcall(ts.Unlock.SetUnlockNet, ALWAYS_UNLOCKED[i])
     if not ok then note_fail(ALWAYS_UNLOCKED[i], "keep_unlocked:" .. tostring(err)) end
@@ -232,7 +328,6 @@ end
 -- API is unavailable this stays nil and the script takes the restore path; the
 -- hide trigger still re-locks Marudia every 2 s.
 local sid, sid_num = session_guid()
-local marker_before = marker_exists(MARKER)
 
 if sid_num == HIDE_SESSION then
     local okc = 0
@@ -240,17 +335,17 @@ if sid_num == HIDE_SESSION then
         local ok, err = pcall(ts.Unlock.SetRelockNet, ITEMS[i])
         if ok then okc = okc + 1 else note_fail(ITEMS[i], err) end
     end
-    if marker_before then
-        pcall(os.remove, MARKER)
-    end
+    local marker_before = marker_exists(MARKER)
+    marker_remove(MARKER)
+    marker_remove(MARKER_CREATIVE)
     gate_log(sid, "hide", "hide", marker_before and "present" or "absent", #ITEMS, okc)
     return
 end
 
-if marker_before then
-    -- A repeat after the marker exists: the settle/arrival re-run or a trigger
-    -- re-arm. Neither is distinguishable without a script parameter, so both
-    -- log as branch=settle. No item action is taken on this path.
+if marker_valid(MARKER, SIG, MARKER_AGE) then
+    -- A repeat after a successful restore: the settle/arrival re-run or a
+    -- trigger re-arm. Neither is distinguishable without a script parameter,
+    -- so both log as branch=settle. No item action is taken on this path.
     gate_log(sid, "settle", "settle", "present", #ITEMS, 0)
     return
 end
@@ -272,26 +367,34 @@ end
 
 local okc = 0
 for i = 1, #ITEMS do
-    local qok, t = pcall(ts.ToolOneDataHelper.GetUnlockTriggerForAsset, ITEMS[i])
-    if not (qok and t and tonumber(t) and tonumber(t) ~= 0) then
-        local ok, err = pcall(ts.Unlock.SetUnlockNet, ITEMS[i])
-        if ok then okc = okc + 1 else note_fail(ITEMS[i], err) end
-    else
+    local g = ITEMS[i]
+    local qok, t = pcall(ts.ToolOneDataHelper.GetUnlockTriggerForAsset, g)
+    if not qok then
+        -- An exception is NOT "no progression trigger". Never fall through to a
+        -- direct unlock after a failed lookup: that grants an unearned item.
+        note_fail(g, "lookup:" .. tostring(t))
+    elseif t and tonumber(t) and tonumber(t) ~= 0 then
         local tt = tonumber(t)
-        if reg_ok[tt] == false then
-            note_fail(ITEMS[i], reg_err[tt])
-        else
+        -- Success is counted only for a trigger this run actually registered.
+        -- A trigger first seen on this second lookup was never registered.
+        if reg_ok[tt] == true then
             okc = okc + 1
+        else
+            note_fail(g, reg_err[tt] or "trigger not registered")
         end
+    else
+        local ok, err = pcall(ts.Unlock.SetUnlockNet, g)
+        if ok then okc = okc + 1 else note_fail(g, err) end
     end
 end
 
-pcall(function()
-    local out = io.open(MARKER, "w")
-    if out then
-        out:write("1\n")
-        out:close()
-    end
-end)
+-- The marker is written only when every item succeeded: a failure is retried
+-- on the next visit instead of being latched. It carries the signature and
+-- os.time so a survivor of a failed removal expires (MARKER_AGE) and a change
+-- in the item list invalidates it.
+if okc == #ITEMS and #fails == 0 then
+    local now = marker_now()
+    if now then marker_write(MARKER, SIG, now) end
+end
 
 gate_log(sid, "restore", via_for(sid_num), "absent", #ITEMS, okc)

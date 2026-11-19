@@ -1111,6 +1111,25 @@
                                 </Values>
                             </SubTrigger>
                         </Item>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionActiveSession</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionActiveSession>
+                                                    <ActiveSession>2001202000</ActiveSession>
+                                                    <SessionBlacklist>1</SessionBlacklist>
+                                                </ConditionActiveSession>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
                     </SubTriggers>
                     <ResetTrigger>
                         <Template>AutoCreateTrigger</Template>
@@ -1193,6 +1212,25 @@
                                                 <ConditionPropsNegatable />
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionActiveSession</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionActiveSession>
+                                                    <ActiveSession>2001202000</ActiveSession>
+                                                    <SessionBlacklist>1</SessionBlacklist>
+                                                </ConditionActiveSession>
                                             </Values>
                                         </TriggerCondition>
                                     </Trigger>
@@ -2334,6 +2372,25 @@
                                 </Values>
                             </SubTrigger>
                         </Item>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionActiveSession</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionActiveSession>
+                                                    <ActiveSession>2001202000</ActiveSession>
+                                                    <SessionBlacklist>1</SessionBlacklist>
+                                                </ConditionActiveSession>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
                     </SubTriggers>
                     <ResetTrigger>
                         <Template>AutoCreateTrigger</Template>
@@ -2416,6 +2473,25 @@
                                                 <ConditionPropsNegatable />
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionActiveSession</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionActiveSession>
+                                                    <ActiveSession>2001202000</ActiveSession>
+                                                    <SessionBlacklist>1</SessionBlacklist>
+                                                </ConditionActiveSession>
                                             </Values>
                                         </TriggerCondition>
                                     </Trigger>

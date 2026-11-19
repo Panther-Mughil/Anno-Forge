@@ -53,8 +53,13 @@ Trigger GUIDs:
 - `2001202271` + `2001202272`–`2001202281`, `2001202482`/`2001202483`,
   `2001202487`–`2001202489` — the same five groups for the installed-mods module
 
-Both restore paths run the same `<module>_restore.lua` and are idempotent
-through `logs/menugate_<module>.restore`, so they cannot fight.
+The normal restore paths run the same `<module>_restore.lua` and are idempotent
+through `logs/menugate_<module>.restore`, so they cannot fight. The creative
+script uses `logs/menugate_<module>.restore_creative`. Both markers are
+stamped: a marker is honoured only if its signature (script ident + item count)
+matches and it is younger than 6 hours (`marker_max_age_seconds`). A marker is
+written only when every item succeeded, and one that cannot be deleted on hide
+is overwritten with an invalid stamp.
 
 ### Arrival cue
 
@@ -66,6 +71,12 @@ the arriving session win when the player switches within the delay, and the
 self-lock makes the cue one-shot: it cannot loop. A delayed action cannot run
 an `ActionExecuteScript` (the XSD rejects it), which is why the flag pair is
 used.
+
+The settle triggers also carry `ConditionActiveSession` with
+`SessionBlacklist=1` against Marudia, so a pending cue can never run a restore
+script inside Marudia; it waits for the next session entry. Because the generic
+trigger re-arms every 2 s, the cue still costs one flag unlock every 2 s;
+the restore scripts themselves are no-ops once their marker exists.
 
 ## Runtime log
 
@@ -90,18 +101,23 @@ The logging block is emitted by `generate.py`, so regenerating never loses it.
   other session), `settle` (repeat after the restore marker exists), `hide`.
   `ActionExecuteScript` takes only `ScriptFileName`, so the trigger cannot pass
   a parameter; this is inference from session and marker state.
-- `marker` — `absent` / `present` / `none` (creative).
-- `items` — gate list size; `ok` — successful per-item calls; `failed` — failed
-  calls, with up to five `fail=GUID:error` pairs then `...`.
+- `marker` — `absent` / `present`; `none` only on a creative hide line.
+- `items` — gate list size; `ok` — **item** calls that succeeded (the two
+  `keep_unlocked` street unlocks are not counted); `failed` — failed calls
+  (items, streets, and marker write/remove failures), with up to five
+  `fail=GUID:error` pairs then `...`.
 
 `branch=settle` is the repeat path: no item action is taken (`ok=0`), because
-the marker says the restore already ran.
+the marker says the restore already ran. A `via=named` on a settle or generic
+line is possible: the caller is inferred, never reported.
 
 Bounded: at 256 KB `logs/menugate.log` rotates to `logs/menugate.prev.log`,
-one backup kept. An identical ident+session+branch+marker line is suppressed
-for 60 s (dedup state in `logs/menugate.cursor`). Create
-`logs/menugate_debug.off` to silence it. Every file call is `pcall`-wrapped, so
-logging cannot break the gate.
+one backup kept (rename first; a failed rename never loses the log). An
+identical ident+session+branch+marker+failed-count line is suppressed for 60 s
+(dedup state in `logs/menugate.cursor`, rewritten through a temp file); with no
+`os.time`, dedupe is skipped. Create `logs/menugate_debug.off` to silence it.
+Every `io`/`os` call is evaluated inside `pcall(function() ... end)`, so a
+missing table cannot break the gate.
 
 After a bad run, send `logs/menugate.log`, `logs/menugate.prev.log` and
 `mod-loader.log`.
@@ -125,8 +141,10 @@ write the same fields; only `ident` differs.
 | Any other GUID | e.g. `1999999999` | — | `session=1999999999(unknown)`, `branch=restore`, `via=generic` |
 
 Creative saves log `branch=creative` instead of `branch=restore`; `via` is
-unchanged. A `branch=settle` line may follow a restore ~500 ms later — that is
-the arrival cue, not a second restore.
+unchanged. The first creative entry is the only one that unlocks; later
+entries log `branch=settle` (`ok=0`) because the creative marker exists. A
+`branch=settle` line may follow a normal restore ~500 ms later — that is the
+arrival cue, not a second restore.
 
 **New Horizons and Return to the Orient are recognised for logging and
 verification only.** New Horizons adds session `Asia_session` / `133700000`
@@ -143,9 +161,10 @@ this component generates no trigger for either region: the generic
 
 - **Normal saves:** hide in Marudia; outside it, re-register the game's own
   unlock triggers (progression decides).
-- **Creative saves:** hide in Marudia; outside it, unlock every item directly.
-  Vanilla progression triggers are gated off in creative, so re-registering
-  them there does nothing.
+- **Creative saves:** hide in Marudia; outside it, unlock every item directly,
+  once per visit (the creative marker makes the 2 s re-arm a no-op). Vanilla
+  progression triggers are gated off in creative, so re-registering them there
+  does nothing.
 
 ## Modules
 
