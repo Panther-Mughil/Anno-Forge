@@ -79,6 +79,14 @@
       "name": "Orient (Return to the Orient)",
       "region": 1404000006,
       "region_name": "Region Orient"
+    },
+    {
+      "guid": 180039,
+      "name": "World Map (vanilla)"
+    },
+    {
+      "guid": 2121100,
+      "name": "Kingsgrove (mod)"
     }
   ],
   "modules": [

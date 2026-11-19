@@ -55,6 +55,8 @@ local KNOWN_SESSIONS = {
     [110934] = { name = "Sunken Treasures" },
     [133700000] = { name = "Asia (New Horizons)", region = 133700001, region_name = "Region Asia" },
     [1404000000] = { name = "Orient (Return to the Orient)", region = 1404000006, region_name = "Region Orient" },
+    [180039] = { name = "World Map (vanilla)" },
+    [2121100] = { name = "Kingsgrove (mod)" },
 }
 
 local fails = {}
