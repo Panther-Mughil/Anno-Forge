@@ -1,0 +1,58 @@
+{
+  "Anno": 7,
+  "Version": "0.1.0",
+  "ModID": "panther_sandbox_regions",
+  "IncompatibleIds": [],
+  "ModDependencies": [
+    "NewHorizons",
+    "new_horizons_session",
+    "natoncy_return_to_the_orient",
+    "Taludas_NewWorldExpanded_Mayabeque"
+  ],
+  "LoadAfterIds": [
+    "NewHorizons",
+    "new_horizons_session",
+    "natoncy_return_to_the_orient",
+    "Taludas_NewWorldExpanded_Mayabeque"
+  ],
+  "Category": {
+    "Chinese": "Gameplay",
+    "English": "Gameplay",
+    "French": "Gameplay",
+    "German": "Gameplay",
+    "Italian": "Gameplay",
+    "Japanese": "Gameplay",
+    "Korean": "Gameplay",
+    "Polish": "Gameplay",
+    "Russian": "Gameplay",
+    "Spanish": "Gameplay",
+    "Taiwanese": "Gameplay"
+  },
+  "ModName": {
+    "Chinese": "Sandbox Regions",
+    "English": "Sandbox Regions",
+    "French": "Sandbox Regions",
+    "German": "Sandbox Regions",
+    "Italian": "Sandbox Regions",
+    "Japanese": "Sandbox Regions",
+    "Korean": "Sandbox Regions",
+    "Polish": "Sandbox Regions",
+    "Russian": "Sandbox Regions",
+    "Spanish": "Sandbox Regions",
+    "Taiwanese": "Sandbox Regions"
+  },
+  "Description": {
+    "Chinese": "Unlocks every session at game start in a normal save, including the sessions added by map mods, so regions can be tested without creative mode. Local testing mod.",
+    "English": "Unlocks every session at game start in a normal save, including the sessions added by map mods, so regions can be tested without creative mode. Local testing mod.",
+    "French": "Unlocks every session at game start in a normal save, including the sessions added by map mods, so regions can be tested without creative mode. Local testing mod.",
+    "German": "Unlocks every session at game start in a normal save, including the sessions added by map mods, so regions can be tested without creative mode. Local testing mod.",
+    "Italian": "Unlocks every session at game start in a normal save, including the sessions added by map mods, so regions can be tested without creative mode. Local testing mod.",
+    "Japanese": "Unlocks every session at game start in a normal save, including the sessions added by map mods, so regions can be tested without creative mode. Local testing mod.",
+    "Korean": "Unlocks every session at game start in a normal save, including the sessions added by map mods, so regions can be tested without creative mode. Local testing mod.",
+    "Polish": "Unlocks every session at game start in a normal save, including the sessions added by map mods, so regions can be tested without creative mode. Local testing mod.",
+    "Russian": "Unlocks every session at game start in a normal save, including the sessions added by map mods, so regions can be tested without creative mode. Local testing mod.",
+    "Spanish": "Unlocks every session at game start in a normal save, including the sessions added by map mods, so regions can be tested without creative mode. Local testing mod.",
+    "Taiwanese": "Unlocks every session at game start in a normal save, including the sessions added by map mods, so regions can be tested without creative mode. Local testing mod."
+  },
+  "CreatorName": "Panther"
+}
