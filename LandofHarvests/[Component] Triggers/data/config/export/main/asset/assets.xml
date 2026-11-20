@@ -1,6 +1,7 @@
 <ModOps>
     <!-- Land of Harvests' own content only. The vanilla tier tabs are handled
-         by [Component] MenuGate (LoH_menugate).
+         by [Shared] Session Based Regions; Land of Harvests donates the Marudia
+         hide trigger 2001202255 to it.
 
            content_unlock_in_marudia (2001202253)
                While Marudia is the active session -> unlock the Uzhavar/Vanigar
@@ -10,6 +11,11 @@
            content_lock_in_new_world (2001202254)
                While the New World is the active session -> lock the same list
                so it does not appear outside Marudia.
+
+           donated_hide_trigger (2001202255)
+               Owned by [Shared] Session Based Regions, not defined in this
+               component: Land of Harvests donates this GUID as the Marudia
+               hide trigger.
 
          Both use ConditionActiveSession (not the one-shot SessionEnter event)
          so they re-apply every time the session becomes active. The action is

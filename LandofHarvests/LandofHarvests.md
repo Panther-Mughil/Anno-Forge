@@ -23,8 +23,11 @@
 - **Sandhai v2 is final:** Enbesa Bazaar base, Tamil Nadu reskin (white lime
   walls, dark-red tile roof, jute awnings), two canopy stalls, 97 props.
   Asset `2001202102`, graphics under `data/panther/buildings/public/sandhai_bazaar/`.
-- Session menu gate (`LoH_menugate`) hides the three base New World tabs inside
-  Marudia and restores them everywhere else, normal and creative.
+- Session menu gate (`[Shared] Session Based Regions`) hides the three base New
+  World tabs inside Marudia and restores them everywhere else, normal and
+  creative. Land of Harvests donates the Marudia hide trigger `2001202255`; the
+  old `LoH_menugate` component is archived at
+  `Archives/LoH-menugate-2026-11-21/`.
 - Character hats removed globally (invisible overlay meshes).
 - Products, fertilities and all production chains below are **designed, not
   built**: the product includes are still disabled.
