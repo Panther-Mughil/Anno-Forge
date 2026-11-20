@@ -23,12 +23,14 @@
 - **Sandhai v2 is final:** Enbesa Bazaar base, Tamil Nadu reskin (white lime
   walls, dark-red tile roof, jute awnings), two canopy stalls, 97 props.
   Asset `2001202102`, graphics under `data/panther/buildings/public/sandhai_bazaar/`.
-- Session menu gate (`[Shared] Session Based Regions`) hides the three base New
-  World tabs inside Marudia and restores them everywhere else, normal and
-  creative. The Marudia hide trigger `2001202255` lives in LoH's own
-  `[Component] Triggers` and calls the shared `data/script/sbr_restore.lua`;
-  LoH depends on `session_based_regions` (not the reverse). The old
-  `LoH_menugate` component is archived at `Archives/LoH-menugate-2026-11-21/`.
+- `[Shared] Session Based Regions` owns all session locking and unlocking.
+  It hides the three base New World tabs inside Marudia, unlocks Marudia's own
+  content (the 83 `content_items` declared in the SBR registry), and restores
+  or relocks everywhere else, normal and creative. LoH declares the session and
+  its content in the SBR registry and depends on `session_based_regions` (not
+  the reverse); it owns no session trigger. The old `[Component] Triggers` is
+  archived at `Archives/LoH-content-triggers-2026-11-21/`, and `LoH_menugate`
+  at `Archives/LoH-menugate-2026-11-21/`.
 - Character hats removed globally (invisible overlay meshes).
 - Products, fertilities and all production chains below are **designed, not
   built**: the product includes are still disabled.
@@ -266,12 +268,16 @@ zzz
 ### Triggers
 
 > **(2.001.202.250 - 2.001.202.299) (50 GUIDs)**
+>
+> Archived 2026-11-21 with `[Component] Triggers`: session content is now
+> owned by `[Shared] Session Based Regions`. Numbers 6 onwards are the retired
+> MenuGate allocations and are free.
 
 1. 2001202250 - 100 Farmers unlocks
-2. 2001202251 - Lock in New World
+2. 2001202251 - free (was: Lock in New World, archived)
 3. 2001202252 - free (was: Creative Unlock, archived)
-4. 2001202253 - free (was: Lock in Marudia, archived)
-5. 2001202254 - free (was: Unlock in New World, archived)
+4. 2001202253 - free (was: Unlock Land of Harvests in Marudia, moved to SBR)
+5. 2001202254 - free (was: Lock Land of Harvests in New World, moved to SBR)
 6. 2001202260 - Menu gate: hide base game in Marudia
 7. 2001202261 - Menu gate: restore in New World
 8. 2001202262 - Menu gate: restore in Old World
