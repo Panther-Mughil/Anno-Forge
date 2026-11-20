@@ -13,14 +13,14 @@ Both content triggers are `Trigger` assets added as siblings of vanilla trigger
 |---|---|---|---|
 | `2001202253` | Unlock Land of Harvests in Marudia | Marudia `2001202000` | `ActionExecuteScript` → `data/script/content_unlock_in_marudia.lua` |
 | `2001202254` | Lock Land of Harvests in New World | New World `180025` | `ActionExecuteScript` → `data/script/content_lock_in_new_world.lua` |
-| `2001202255` | Hide Session Based Regions in Marudia (donated) | Marudia `2001202000` | owned by `[Shared] Session Based Regions` |
+| `2001202255` | Hide Session Based Regions in Marudia | Marudia `2001202000` | `ActionExecuteScript` → `data/script/sbr_restore.lua` |
 
-`2001202255` is Land of Harvests' donated Marudia hide trigger. The
-`[Shared] Session Based Regions` package defines and owns it (it points at that
-package's `data/script/sbr_restore.lua`); it is recorded here so the LoH trigger
-range stays complete.
+`2001202255` is defined here, in Land of Harvests' own band. It runs the shared
+restore script that ships in `[Shared] Session Based Regions`
+(`session_based_regions`), which Land of Harvests declares in both
+`ModDependencies` and `LoadAfterIds`; the dependency runs one way only.
 
-Both use the same structure:
+All three use the same structure:
 
 - `ConditionActiveSession` as the main condition;
 - a 1 s `ConditionTimer` `ResetTrigger`, so the action re-fires;
@@ -35,7 +35,7 @@ Land of Harvests content to both lists, keeping them identical.
 
 ## Files
 
-- `data/config/export/main/asset/assets.xml` — includes the trigger files.
+- `data/config/export/main/asset/assets.xml` — `2001202255`, plus the includes.
 - `data/panther/content_unlock_in_marudia.include.xml` — `2001202253`.
 - `data/panther/content_lock_in_new_world.include.xml` — `2001202254`.
 - `data/script/content_unlock_in_marudia.lua` — the unlock list.

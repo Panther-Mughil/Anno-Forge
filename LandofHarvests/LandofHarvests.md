@@ -25,9 +25,10 @@
   Asset `2001202102`, graphics under `data/panther/buildings/public/sandhai_bazaar/`.
 - Session menu gate (`[Shared] Session Based Regions`) hides the three base New
   World tabs inside Marudia and restores them everywhere else, normal and
-  creative. Land of Harvests donates the Marudia hide trigger `2001202255`; the
-  old `LoH_menugate` component is archived at
-  `Archives/LoH-menugate-2026-11-21/`.
+  creative. The Marudia hide trigger `2001202255` lives in LoH's own
+  `[Component] Triggers` and calls the shared `data/script/sbr_restore.lua`;
+  LoH depends on `session_based_regions` (not the reverse). The old
+  `LoH_menugate` component is archived at `Archives/LoH-menugate-2026-11-21/`.
 - Character hats removed globally (invisible overlay meshes).
 - Products, fertilities and all production chains below are **designed, not
   built**: the product includes are still disabled.

@@ -4,11 +4,13 @@
   "IncompatibleIds": [],
   "ModDependencies": [
     "Streets_Unified",
-    "rice-newhorizons"
+    "rice-newhorizons",
+    "session_based_regions"
   ],
   "LoadAfterIds": [
     "Streets_Unified",
-    "rice-newhorizons"
+    "rice-newhorizons",
+    "session_based_regions"
   ],
   "Category": {
     "Chinese": "Gameplay",
