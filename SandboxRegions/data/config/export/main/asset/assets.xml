@@ -4,9 +4,8 @@
      MECHANISM
      Set Locked/DefaultLockedState to 0 on the session asset. This is the same flag the
      map mods use: Kingsgrove (2121100) ships it as 0 in its own session asset and Marudia
-     (2001202000) does the same, and both are reachable with no expedition and no
-     ActionLoadSession anywhere in their mods. Vanilla sets the flag to 1 on the sessions
-     it gates.
+     (2001202000) does the same, and neither mod declares an expedition target or an
+     ActionLoadSession for its session. Vanilla sets the flag to 1 on the sessions it gates.
 
      merge, never replace: merge changes DefaultLockedState and keeps each session's
      DLCDependency, so a session whose DLC is not installed stays locked.
@@ -26,7 +25,7 @@
 <ModOps>
 
   <!-- New World — SouthAmerica_Session (180025).
-       Vanilla: Extracted/vanilla/.../assets.xml:1255994 — <Locked /> with no
+       Vanilla: assets.xml:1255994 — <Locked /> with no
        DefaultLockedState; the SessionSouthAmerica template declares no default, so the
        Locked property default (1, properties.xml:4222) applies. -->
   <ModOp Type="merge" GUID="180025" Path="/Values/Locked">
