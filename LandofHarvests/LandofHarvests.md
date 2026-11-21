@@ -120,6 +120,7 @@ Luxury: **Vetrilai Pakku** (betel farm + areca grove → preparation house) ·
    - 2001202003 - Background for the session (Trading)
    - 2001202004 - Icon for the session (Trading)
    - 2001202005 - WorldMapCardBackground / Background for the session card (World map)
+   - 2001202006 - Marudia gate trigger (SBR) — allocated to [Shared] Session Based Regions; do not reuse
 
 ***
 
