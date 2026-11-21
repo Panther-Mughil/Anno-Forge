@@ -1,0 +1,690 @@
+<ModOps>
+    <!-- Land of Harvests - [Component] Triggers (ModID LoH_triggers)
+         Marudia two-tier progression, mirroring Enbesa's Shepherds (114329)
+         and Elders (114330) schedule.
+
+         GUID allocation: 2001202282-2001202290 (inside the Land of Harvests
+         Triggers band 2001202250-2001202299, above the retired MenuGate
+         block 2001202260-2001202281). This file defines, in order:
+             2001202282  Uzhavar entry, ConditionActiveSession Marudia
+             2001202283  Uzhavar 50,  ConditionPlayerCounter 2001202021
+             2001202284  Uzhavar 150, ConditionPlayerCounter 2001202021
+             2001202285  Uzhavar 300, ConditionPlayerCounter 2001202021
+             2001202286  Vanigar entry, ConditionPlayerCounter 2001202031
+             2001202287  Vanigar 300, ConditionPlayerCounter 2001202031
+             2001202288  Vanigar 600, ConditionPlayerCounter 2001202031
+             2001202289  Vanigar 1000, ConditionPlayerCounter 2001202031
+             2001202290  Creative mode, ConditionIsCreativeMode
+
+         Copied structurally from vanilla Trigger 114331-114334 (Africa 1.x)
+         and 114336-114339 (Africa 2.x): ActionUnlockAsset with UnlockAssets
+         (unlock) and UnhideAssets (grey menu preview). The ResetTrigger is
+         the vanilla one-shot shape (IsBaseAutoCreateAsset 1 +
+         EmptyAutoCreateValue), as in 114332 and creative trigger 11919.
+         AutoRegisterTrigger 1 and the addNextSibling of 130248 are the
+         proven Land of Harvests injection shape. Every gate-set asset
+         already carries <Locked>, so no lock block is added here.
+
+         The GUIDs are deliberately above the retired block. A saved trigger
+         instance is keyed by GUID and never updates from edited XML, so the
+         old 2001202250-2001202258 identities must not be reused.
+
+         Deliberate deviation from Enbesa: the Uzhavar entry trigger is
+         scoped to Marudia with ConditionActiveSession because the Uzhavar
+         and Vanigar items live in the shared Colony01 construction menu.
+         The threshold triggers are unscoped because the two population
+         levels exist only in Marudia. -->
+
+    <!-- 2001202282 - Uzhavar entry.
+         Unlocks the Uzhavar category, its marketplace, its residence, the
+         first godown and the four opening production chains. Unhides the
+         Kallu chain as a grey preview. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202282</GUID>
+                    <Name>Marudia Uzhavar entry</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202150</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202102</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202104</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202136</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202160</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202161</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202162</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202163</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202283 - Uzhavar 50.
+         Unlocks the Kallu chain and unhides the Therukoothu Theatre. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202283</GUID>
+                    <Name>Marudia Uzhavar population 50</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>2001202021</Context>
+                                <CounterAmount>50</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202163</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202135</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202284 - Uzhavar 150.
+         Unlocks the Therukoothu Theatre and unhides the Vanigar Residence. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202284</GUID>
+                    <Name>Marudia Uzhavar population 150</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>2001202021</Context>
+                                <CounterAmount>150</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202135</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202106</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202285 - Uzhavar 300.
+         Unlocks the Vanigar Residence. No grey preview remains. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202285</GUID>
+                    <Name>Marudia Uzhavar population 300</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>2001202021</Context>
+                                <CounterAmount>300</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202106</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202286 - Vanigar entry.
+         Unlocks the Vanigar category and the Soru chain, and unhides the
+         Godhumai Rotti chain as a grey preview. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202286</GUID>
+                    <Name>Marudia Vanigar entry</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>2001202031</Context>
+                                <CounterAmount>1</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202151</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202164</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202165</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202287 - Vanigar 300.
+         Unlocks the Godhumai Rotti chain and unhides the Angavastram and
+         Olai Suvadi chains. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202287</GUID>
+                    <Name>Marudia Vanigar population 300</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>2001202031</Context>
+                                <CounterAmount>300</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202165</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202166</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202167</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202288 - Vanigar 600.
+         Unlocks the Angavastram and Olai Suvadi chains and unhides the three
+         closing chains. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202288</GUID>
+                    <Name>Marudia Vanigar population 600</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>2001202031</Context>
+                                <CounterAmount>600</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202166</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202167</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202168</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202169</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202170</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202289 - Vanigar 1000.
+         Unlocks the three closing chains. No grey preview remains. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202289</GUID>
+                    <Name>Marudia Vanigar population 1000</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>2001202031</Context>
+                                <CounterAmount>1000</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202168</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202169</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202170</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202290 - Creative mode.
+         Progression triggers are disabled in creative mode, so this trigger
+         unlocks and unhides the whole gate set directly. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202290</GUID>
+                    <Name>Marudia creative mode unlock</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionIsCreativeMode />
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202150</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202151</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202102</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202104</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202106</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202135</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202136</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202160</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202161</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202162</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202163</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202164</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202165</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202166</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202167</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202168</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202169</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202170</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202150</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202151</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202102</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202104</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202106</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202135</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202136</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202160</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202161</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202162</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202163</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202164</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202165</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202166</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202167</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202168</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202169</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202170</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>

@@ -1,0 +1,48 @@
+{
+  "Version": "0.1.0",
+  "ModID": "LoH_triggers",
+  "LoadAfterIds": [
+    "land_of_harvests"
+  ],
+  "Category": {
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
+  },
+  "ModName": {
+    "Chinese": "LoH_triggers",
+    "English": "LoH_triggers",
+    "French": "LoH_triggers",
+    "German": "LoH_triggers",
+    "Italian": "LoH_triggers",
+    "Japanese": "LoH_triggers",
+    "Korean": "LoH_triggers",
+    "Polish": "LoH_triggers",
+    "Russian": "LoH_triggers",
+    "Spanish": "LoH_triggers",
+    "Taiwanese": "LoH_triggers"
+  },
+  "Description": {
+    "Chinese": "Population-driven progression triggers for Land of Harvests in Marudia.",
+    "English": "Population-driven progression triggers for Land of Harvests in Marudia.",
+    "French": "Population-driven progression triggers for Land of Harvests in Marudia.",
+    "German": "Population-driven progression triggers for Land of Harvests in Marudia.",
+    "Italian": "Population-driven progression triggers for Land of Harvests in Marudia.",
+    "Japanese": "Population-driven progression triggers for Land of Harvests in Marudia.",
+    "Korean": "Population-driven progression triggers for Land of Harvests in Marudia.",
+    "Polish": "Population-driven progression triggers for Land of Harvests in Marudia.",
+    "Russian": "Population-driven progression triggers for Land of Harvests in Marudia.",
+    "Spanish": "Population-driven progression triggers for Land of Harvests in Marudia.",
+    "Taiwanese": "Population-driven progression triggers for Land of Harvests in Marudia."
+  },
+  "KnownIssues": [],
+  "CreatorName": "Panther"
+}

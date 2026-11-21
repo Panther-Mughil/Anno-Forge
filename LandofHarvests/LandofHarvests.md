@@ -16,7 +16,7 @@
   (`[Shared] Rice` sub-mod, copied from New Horizons and credited), DLC06
   (Land of Lions) for the Bazaar-based model.
 
-## CURRENT STATE (2026-11-16)
+## CURRENT STATE (2026-11-22)
 
 - Marudia session, two population tiers (Uzhavar → Vanigar) and both
   residences exist; Vanigar is upgrade-only.
@@ -28,12 +28,15 @@
   content (the 83 `content_items` declared in the SBR registry), and restores
   or relocks everywhere else, normal and creative. LoH declares the session and
   its content in the SBR registry and depends on `session_based_regions` (not
-  the reverse); it owns no session trigger. The old `[Component] Triggers` is
-  archived at `Archives/LoH-content-triggers-2026-11-21/`, and `LoH_menugate`
-  at `Archives/LoH-menugate-2026-11-21/`.
+  the reverse). The old session-trigger component is archived at
+  `Archives/LoH-content-triggers-2026-11-21/`, and `LoH_menugate` at
+  `Archives/LoH-menugate-2026-11-21/`.
+- `[Component] Triggers` (`LoH_triggers`) was rebuilt on 2026-11-22 as
+  **progression only**: nine `Trigger` assets mirror Enbesa's two-tier
+  schedule. It contains no session locking and no Lua.
 - Character hats removed globally (invisible overlay meshes).
-- Products, fertilities and all production chains below are **designed, not
-  built**: the product includes are still disabled.
+- Products, fertilities and all production chains are built and active; every
+  `*.include.xml` under the four content components is enabled.
 
 ## DESIGN SUMMARY
 
@@ -264,32 +267,51 @@ Chain buildings (2026-11-16):
 
 ***
 
-zzz
-
 ### Triggers
 
 > **(2.001.202.250 - 2.001.202.299) (50 GUIDs)**
 >
-> Archived 2026-11-21 with `[Component] Triggers`: session content is now
-> owned by `[Shared] Session Based Regions`. Numbers 6 onwards are the retired
-> MenuGate allocations and are free.
+> `[Component] Triggers` (`LoH_triggers`) owns **progression only**. Session
+> locking and session content stay with `[Shared] Session Based Regions`.
 
-1. 2001202250 - 100 Farmers unlocks
-2. 2001202251 - free (was: Lock in New World, archived)
-3. 2001202252 - free (was: Creative Unlock, archived)
-4. 2001202253 - free (was: Unlock Land of Harvests in Marudia, moved to SBR)
-5. 2001202254 - free (was: Lock Land of Harvests in New World, moved to SBR)
-6. 2001202260 - Menu gate: hide base game in Marudia
-7. 2001202261 - Menu gate: restore in New World
-8. 2001202262 - Menu gate: restore in Old World
-9. 2001202263 - Menu gate: restore in Enbesa
-10. 2001202264 - Menu gate: restore in Arctic
-11. 2001202265 - Menu gate: restore in Sunken Treasures
-12. 2001202266 - Menu gate: creative restore in New World
-13. 2001202267 - Menu gate: creative restore in Old World
-14. 2001202268 - Menu gate: creative restore in Enbesa
-15. 2001202269 - Menu gate: creative restore in Arctic
-16. 2001202270 - Menu gate: creative restore in Sunken Treasures
+**Progression triggers — allocated 2026-11-22** (`2001202282`–`2001202290`):
+
+| GUID | Name | Condition |
+|---|---|---|
+| 2001202282 | Uzhavar entry | `ConditionActiveSession` Marudia `2001202000` |
+| 2001202283 | Uzhavar 50 | `ConditionPlayerCounter` Uzhavar `2001202021` = 50 |
+| 2001202284 | Uzhavar 150 | `ConditionPlayerCounter` Uzhavar `2001202021` = 150 |
+| 2001202285 | Uzhavar 300 | `ConditionPlayerCounter` Uzhavar `2001202021` = 300 |
+| 2001202286 | Vanigar entry | `ConditionPlayerCounter` Vanigar `2001202031` = 1 |
+| 2001202287 | Vanigar 300 | `ConditionPlayerCounter` Vanigar `2001202031` = 300 |
+| 2001202288 | Vanigar 600 | `ConditionPlayerCounter` Vanigar `2001202031` = 600 |
+| 2001202289 | Vanigar 1000 | `ConditionPlayerCounter` Vanigar `2001202031` = 1000 |
+| 2001202290 | Creative unlock-all | `ConditionIsCreativeMode` |
+
+Schedule (vanilla Enbesa reference: `114331`–`114334` at 1/50/150/300 and
+`114336`–`114339` at 1/300/600/1000):
+
+| Step | Unlocks (buildable) | Unhides (grey preview) |
+|---|---|---|
+| Uzhavar entry | Uzhavar tab `2001202150`, Sandhai `2001202102`, Uzhavar Residence `2001202104`, Godown I `2001202136`, Koozh `2001202160`, Veshti `2001202161`, Paai `2001202162` | Kallu `2001202163` |
+| Uzhavar 50 | Kallu `2001202163` | Therukoothu `2001202135` |
+| Uzhavar 150 | Therukoothu `2001202135` | Vanigar Residence `2001202106` |
+| Uzhavar 300 | Vanigar Residence `2001202106` | — |
+| Vanigar entry | Vanigar tab `2001202151`, Soru `2001202164` | Rotti `2001202165` |
+| Vanigar 300 | Rotti `2001202165` | Angavastram `2001202166`, Olai Suvadi `2001202167` |
+| Vanigar 600 | Angavastram `2001202166`, Olai Suvadi `2001202167` | Chappals `2001202168`, Vetrilai Pakku `2001202169`, Attar `2001202170` |
+| Vanigar 1000 | Chappals `2001202168`, Vetrilai Pakku `2001202169`, Attar `2001202170` | — |
+| Creative | all 18 | all 18 |
+
+Every target already carries its own `<Locked>` block, so no other component
+is edited. `2001202250`–`2001202258` are **not reused**: a saved trigger
+instance is keyed by GUID and never picks up edited XML, and `2253`–`2255`
+were live until 2026-11-21. The retired `2001202260`–`2001202281` block was
+the MenuGate emission.
+
+**Dependency:** SBR's registry still force-unlocks all 18 on every Marudia
+entry. Until those 18 leave SBR's `content_items` (SBR work item 3.6), the
+progression fires into an already-unlocked menu and is not visible in game.
 
 ***
 
