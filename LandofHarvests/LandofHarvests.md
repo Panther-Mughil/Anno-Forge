@@ -273,6 +273,15 @@ in all 11 Buildables text files. Do not use LineIDs 2455–2457: they are vanill
 2. 2001202151 - Vanigar Construction Category
 3. 2001202171 - Marudia Timber Chain (clone of vanilla `colony01 timber chain` 500904;
    buildings `2001202140`/`2001202141`)
+4. 2001202152 - Marudia Materials (sorted view: farms, mills, Marudia Timber)
+5. 2001202153 - Marudia City (Sandhai, Uzhavar Residence, Small Godown)
+6. 2001202154 - Marudia Public Services (Therukoothu)
+7. 2001202155 - Marudia Needs (all 11 chains)
+
+The four sorted-view tabs are inserted into
+`RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories`, not the Tier branch. The host New
+World six stay hidden in Marudia by the gate; Harbour is omitted because no Marudia item belongs
+there, and `2001202156` stays reserved.
 
 ***
 

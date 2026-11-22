@@ -118,4 +118,252 @@
         </Item>
     </ModOp>
     <!-- END ADD CONSTRUCTION MENU -->
+
+    <!-- START SORTED CATEGORY MARUDIA MATERIALS -->
+    <!-- Sorted (BuildingCategory) branch. Same tab pattern as Uzhavar/Vanigar,
+         but added to Colony01/CategoryMode/BuildingCategory/Categories so the
+         sorted view is not empty inside Marudia. Farms, mills and Marudia
+         Timber. -->
+    <ModOp Type="addNextSibling" GUID='2001202151'>
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202152</GUID>
+                    <Name>Marudia Materials</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_build_menu.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                            <Item>
+                                <Building>2001202108</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202112</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202114</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202115</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202117</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202118</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202120</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202123</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202125</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202128</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202129</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202131</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202133</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202134</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202139</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202171</Building>
+                            </Item>
+                        </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Marudia Materials</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END SORTED CATEGORY MARUDIA MATERIALS -->
+
+    <!-- START SORTED CATEGORY MARUDIA CITY -->
+    <!-- Residences, Sandhai and the Small Godown. Vanigar Residence
+         (2001202106) and the Medium/Large Godowns (2001202137/2001202138) are
+         upgrade-only and stay out of every BuildingList. -->
+    <ModOp Type="addNextSibling" GUID='2001202152'>
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202153</GUID>
+                    <Name>Marudia City</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_stance_flee.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                            <Item>
+                                <Building>2001202102</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202104</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202136</Building>
+                            </Item>
+                        </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Marudia City</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END SORTED CATEGORY MARUDIA CITY -->
+
+    <!-- START SORTED CATEGORY MARUDIA PUBLIC SERVICES -->
+    <ModOp Type="addNextSibling" GUID='2001202153'>
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202154</GUID>
+                    <Name>Marudia Public Services</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_marketplace_2d.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                            <Item>
+                                <Building>2001202135</Building>
+                            </Item>
+                        </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Marudia Public Services</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END SORTED CATEGORY MARUDIA PUBLIC SERVICES -->
+
+    <!-- START SORTED CATEGORY MARUDIA NEEDS -->
+    <!-- The Uzhavar and Vanigar needs/supply chains. -->
+    <ModOp Type="addNextSibling" GUID='2001202154'>
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202155</GUID>
+                    <Name>Marudia Needs</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_itemsockets_01.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                            <Item>
+                                <Building>2001202160</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202161</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202162</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202163</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202164</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202165</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202166</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202167</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202168</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202169</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202170</Building>
+                            </Item>
+                        </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Marudia Needs</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END SORTED CATEGORY MARUDIA NEEDS -->
+
+    <!-- START ADD SORTED CONSTRUCTION MENU -->
+    <!-- The four Marudia sorted tabs are added to Colony01's BuildingCategory
+         branch, never to the Tier branch. Each add is guarded on its own
+         category so a reload cannot double the entry. No Marudia item belongs
+         in a Harbour tab, so no Harbour tab is created. -->
+    <ModOp Type="add" GUID='25000035'
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001202152']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        <Item>
+            <Category>2001202152</Category>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID='25000035'
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001202153']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        <Item>
+            <Category>2001202153</Category>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID='25000035'
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001202154']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        <Item>
+            <Category>2001202154</Category>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID='25000035'
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001202155']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        <Item>
+            <Category>2001202155</Category>
+        </Item>
+    </ModOp>
+    <!-- END ADD SORTED CONSTRUCTION MENU -->
 </ModOps>
