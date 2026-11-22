@@ -64,6 +64,14 @@ so it is not part of the trigger gate set above.
 | `2001202289` Vanigar 1000 | `2001202168`, `2001202169`, `2001202170` | — |
 | `2001202290` Creative | all 18 gate-set assets | all 18 |
 
+## Save compatibility
+
+`2001202282`–`2001202285` existed in the first 2026-11-22 progression build and were edited in
+place when the schedule changed. A save that registered them keeps the old actions: the engine
+keys a saved trigger instance by GUID and never updates it from edited XML. Test the current
+schedule on a **fresh save**. Before a public release, version the changed triggers with new
+GUIDs; `2001202291` is the precedent.
+
 ## Shape
 
 Each trigger is an `addNextSibling` of vanilla trigger `130248` (intermediate

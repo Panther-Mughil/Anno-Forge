@@ -322,6 +322,12 @@ directly. The triggers own only thresholds and previews. `2001202250`–`2001202
 reused (saved trigger instances are keyed by GUID), and the retired
 `2001202260`–`2001202281` block was the MenuGate emission.
 
+**Save compatibility:** `2001202282`–`2001202285` existed in the first 2026-11-22 progression
+build and were edited in place when the schedule changed. A save that registered them keeps the
+old actions — the engine never updates a saved trigger instance from edited XML. Use a **fresh
+save** to test this schedule. Before a public release, version the changed triggers with new
+GUIDs; `2001202291` (100 Uzhavar) is the precedent.
+
 ***
 
 ### Island Paths
