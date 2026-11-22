@@ -49,12 +49,10 @@
                 </Standard>
                 <Trigger>
                     <TriggerCondition>
-                        <Template>ConditionActiveSession</Template>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                         <Values>
                             <Condition />
-                            <ConditionActiveSession>
-                                <ActiveSession>2001202000</ActiveSession>
-                            </ConditionActiveSession>
+                            <ConditionAlwaysTrue />
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -98,24 +96,14 @@
                         </Item>
                     </TriggerActions>
                     <ResetTrigger>
-                        <Template>AutoCreateTrigger</Template>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                         <Values>
-                            <Trigger>
-                                <TriggerCondition>
-                                    <Template>ConditionTimer</Template>
-                                    <Values>
-                                        <Condition />
-                                        <ConditionTimer>
-                                            <TimeLimit>2000</TimeLimit>
-                                        </ConditionTimer>
-                                    </Values>
-                                </TriggerCondition>
-                            </Trigger>
+                            <EmptyAutoCreateValue />
                         </Values>
                     </ResetTrigger>
                 </Trigger>
                 <TriggerSetup>
-                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                    <AutoRegisterTrigger>0</AutoRegisterTrigger>
                 </TriggerSetup>
             </Values>
         </Asset>
