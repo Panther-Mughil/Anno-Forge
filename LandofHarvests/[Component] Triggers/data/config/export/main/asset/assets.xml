@@ -98,9 +98,19 @@
                         </Item>
                     </TriggerActions>
                     <ResetTrigger>
-                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Template>AutoCreateTrigger</Template>
                         <Values>
-                            <EmptyAutoCreateValue />
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
