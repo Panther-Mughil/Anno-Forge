@@ -8,4 +8,5 @@
     <Include File="../../../../panther/farms.include.xml" />
     <Include File="../../../../panther/modules.include.xml" />
     <Include File="../../../../panther/therukoothu.include.xml" />
+    <Include File="../../../../panther/timber.include.xml" />
 </ModOps>

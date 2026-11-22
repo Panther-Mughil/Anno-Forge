@@ -383,5 +383,17 @@
             <GUID>2001202471</GUID>
             <Text>Korai Field</Text>
         </Text>
+        <Text>
+            <GUID>2001202140</GUID>
+            <Text>Marudia Timber Yard</Text>
+        </Text>
+        <Text>
+            <GUID>2001202141</GUID>
+            <Text>Marudia Lumberjack</Text>
+        </Text>
+        <Text>
+            <GUID>2001202171</GUID>
+            <Text>Marudia Timber Chain</Text>
+        </Text>
     </ModOp>
 </ModOps>
