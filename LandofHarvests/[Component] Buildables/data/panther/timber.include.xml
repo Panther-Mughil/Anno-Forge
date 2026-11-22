@@ -5,10 +5,14 @@
            factory_colony01_01         (101261)  BaseAssetGUID 100451, Timber Factory
            agriculture_colony01_06     (101260)  BaseAssetGUID 1010266, Timber Yard
          GUIDs: 2001202171 chain, 2001202140 Timber Yard (101261 clone),
-         2001202141 Lumberjack (101260 clone). Models/cfg, product, costs and
-         AssociatedRegions stay vanilla; only GUID, Name, text and the chain's
-         building references change. Both factory blocks keep IsMainFactory 0
-         from vanilla, so no vanilla factory loses its main-factory slot. -->
+         2001202141 Lumberjack (101260 clone). Models/cfg, product, costs,
+         maintenance amounts and AssociatedRegions stay vanilla; only GUID,
+         Name, text, the chain's building references and the workforce change.
+         Workforce: the vanilla Colony01 blocks consume the colony workforce 1
+         product (the Jornalero workforce); these clones consume Uzhavar
+         Workforce 2001202027, like every other LoH building. Both factory
+         blocks keep IsMainFactory 0 from vanilla, so no vanilla factory loses
+         its main-factory slot. -->
 
     <!-- Marudia Timber Yard - clone of vanilla factory_colony01_01 (101261) -->
     <ModOp Type="addNextSibling" GUID="1010217">
@@ -205,7 +209,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001202027</Product>
                             <Amount>20</Amount>
                         </Item>
                     </Maintenances>
@@ -414,7 +418,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001202027</Product>
                             <Amount>10</Amount>
                         </Item>
                     </Maintenances>

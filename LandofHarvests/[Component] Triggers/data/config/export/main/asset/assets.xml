@@ -3,10 +3,10 @@
          Marudia two-tier progression, mirroring Enbesa's Shepherds (114329)
          and Elders (114330) schedule.
 
-         GUID allocation: 2001202282-2001202291 (inside the Land of Harvests
+         GUID allocation: 2001202283-2001202292 (inside the Land of Harvests
          Triggers band 2001202250-2001202299, above the retired MenuGate
          block 2001202260-2001202281). This file defines, in order:
-             2001202282  Koozh preview, ConditionAlwaysTrue
+             2001202292  Koozh preview at 1 Uzhavar, ConditionPlayerCounter 2001202021
              2001202283  Uzhavar 50,  ConditionPlayerCounter 2001202021
              2001202291  Uzhavar 100, ConditionPlayerCounter 2001202021
              2001202284  Uzhavar 200, ConditionPlayerCounter 2001202021
@@ -30,30 +30,42 @@
          instance is keyed by GUID and never updates from edited XML, so the
          old 2001202250-2001202258 identities must not be reused.
 
-         The Koozh preview (2001202282) is ConditionAlwaysTrue and unhides
-         the Koozh chain only; it unlocks nothing, because the entry baseline
-         (Uzhavar category, Sandhai, residence, Small Godown, Marudia Timber
-         chain) is SBR's always_on_entry list. The threshold triggers are
-         unscoped because the two population levels exist only in Marudia. -->
+         The Koozh preview (2001202292) unhides the Koozh chain only and
+         unlocks nothing, because the entry baseline (Uzhavar category,
+         Sandhai, residence, Small Godown, Marudia Timber chain) is SBR's
+         always_on_entry list. It fires in-session at 1 Uzhavar rather than at
+         load, so it runs after SBR's session-entry restore and its unhide is
+         not relocked. 2001202283 still unlocks Koozh at 50. The threshold
+         triggers are unscoped because the two population levels exist only in
+         Marudia. -->
 
-    <!-- 2001202282 - Koozh preview.
+    <!-- 2001202292 - Koozh preview at 1 Uzhavar.
          Shows the Koozh chain greyed out in the Uzhavar menu without unlocking
-         it. The entry-baseline buildings come from SBR's always_on_entry list,
-         not from this trigger. -->
+         it, firing after SBR's session-entry restore. Replaces the retired
+         2001202282 (ConditionAlwaysTrue), which fired at load before entry and
+         whose unhide SBR's restore then relocked. A fresh GUID is used because
+         2001202282 existed in saves; a new trigger GUID works in an existing
+         save, while the old 2001202282 instance stays retired. The
+         entry-baseline buildings come from SBR's always_on_entry list, not from
+         this trigger. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
             <Values>
                 <Standard>
-                    <GUID>2001202282</GUID>
-                    <Name>Marudia Koozh preview</Name>
+                    <GUID>2001202292</GUID>
+                    <Name>Marudia Koozh preview at 1 Uzhavar</Name>
                 </Standard>
                 <Trigger>
                     <TriggerCondition>
-                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Template>ConditionPlayerCounter</Template>
                         <Values>
                             <Condition />
-                            <ConditionAlwaysTrue />
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>2001202021</Context>
+                                <CounterAmount>1</CounterAmount>
+                            </ConditionPlayerCounter>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>

@@ -254,6 +254,11 @@ Chain buildings (2026-11-16):
 - 2001202140 - Marudia Timber Yard (clone of vanilla `factory_colony01_01` 101261)
 - 2001202141 - Marudia Lumberjack (clone of vanilla `agriculture_colony01_06` 101260)
 
+Both timber clones consume **Uzhavar Workforce `2001202027`**, not the vanilla Colony01
+workforce the source blocks carry (`colony workforce 1` `1010366`, the Jornalero workforce).
+The `Maintenance` item's `Product` was changed to `2001202027` in each building; the
+inheritance map and the vanilla amounts (20 Timber Yard, 10 Lumberjack) are unchanged.
+
 The three timber names are keyed by their asset GUIDs (`2001202140`, `2001202141`, `2001202171`)
 in all 11 Buildables text files. Do not use LineIDs 2455–2457: they are vanilla labels
 (Artisans, Engineers, Drop Goods).
@@ -287,11 +292,11 @@ in all 11 Buildables text files. Do not use LineIDs 2455–2457: they are vanill
 > `[Component] Triggers` (`LoH_triggers`) owns **progression only**. Session
 > locking and session content stay with `[Shared] Session Based Regions`.
 
-**Progression triggers — allocated 2026-11-22, revised the same day** (`2001202282`–`2001202291`):
+**Progression triggers — allocated 2026-11-22, revised the same day** (`2001202283`–`2001202292`):
 
 | GUID | Name | Condition |
 |---|---|---|
-| 2001202282 | Marudia Koozh preview | `ConditionAlwaysTrue`, unhide only |
+| 2001202292 | Marudia Koozh preview at 1 Uzhavar | `ConditionPlayerCounter` Uzhavar `2001202021` = 1, unhide only |
 | 2001202283 | Uzhavar 50 | `ConditionPlayerCounter` Uzhavar `2001202021` = 50 |
 | 2001202291 | Uzhavar 100 | `ConditionPlayerCounter` Uzhavar `2001202021` = 100 |
 | 2001202284 | Uzhavar 200 | `ConditionPlayerCounter` Uzhavar `2001202021` = 200 |
@@ -306,7 +311,8 @@ The schedule mirrors the vanilla New World pacing (50/100/200/300):
 
 | Step | Unlocks (buildable) | Unhides (grey preview) |
 |---|---|---|
-| Entry (SBR `always_on_entry`) | Uzhavar tab `2001202150`, Sandhai `2001202102`, Uzhavar Residence `2001202104`, Godown I `2001202136`, Marudia Timber Chain `2001202171`, Timber Yard `2001202140`, Lumberjack `2001202141` | Koozh `2001202160` (by `2001202282`) |
+| Entry (SBR `always_on_entry`) | Uzhavar tab `2001202150`, Sandhai `2001202102`, Uzhavar Residence `2001202104`, Godown I `2001202136`, Marudia Timber Chain `2001202171`, Timber Yard `2001202140`, Lumberjack `2001202141` | — |
+| Uzhavar 1 | — | Koozh `2001202160` (by `2001202292`) |
 | Uzhavar 50 | Koozh `2001202160` | Veshti `2001202161` |
 | Uzhavar 100 | Veshti `2001202161` | Korai Paai `2001202162` |
 | Uzhavar 200 | Korai Paai `2001202162`, Kallu `2001202163` | Therukoothu `2001202135` |
@@ -327,6 +333,11 @@ build and were edited in place when the schedule changed. A save that registered
 old actions — the engine never updates a saved trigger instance from edited XML. Use a **fresh
 save** to test this schedule. Before a public release, version the changed triggers with new
 GUIDs; `2001202291` (100 Uzhavar) is the precedent.
+
+The Koozh preview moved from the retired `2001202282` (`ConditionAlwaysTrue`, fired at load)
+to a new GUID, `2001202292` (1 Uzhavar, fires in-session after SBR's restore), because
+`2001202282` existed in saves. A new trigger GUID works in an existing save; the old
+`2001202282` instance stays retired and is never reused.
 
 ***
 

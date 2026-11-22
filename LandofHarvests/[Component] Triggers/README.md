@@ -14,7 +14,7 @@ The vanilla reference assets are `114331`–`114334` (Africa 1.0–1.3) and
 ## GUID allocation
 
 Band: `2001202250`–`2001202299` (Land of Harvests Triggers). Allocation:
-`2001202282`–`2001202291`, above the retired MenuGate block
+`2001202283`–`2001202292`, above the retired MenuGate block
 `2001202260`–`2001202281`. The old `2001202250`–`2001202258` identities are
 not reused: a saved trigger instance is keyed by GUID and never updates from
 edited XML (HARD-RULES #38), and `2253`/`2254`/`2255` were live until
@@ -22,7 +22,7 @@ edited XML (HARD-RULES #38), and `2253`/`2254`/`2255` were live until
 
 | GUID | Name | Condition |
 |---|---|---|
-| `2001202282` | Marudia Koozh preview | `ConditionAlwaysTrue` |
+| `2001202292` | Marudia Koozh preview at 1 Uzhavar | `ConditionPlayerCounter` `2001202021` = 1 |
 | `2001202283` | Marudia Uzhavar population 50 | `ConditionPlayerCounter` `2001202021` = 50 |
 | `2001202291` | Marudia Uzhavar population 100 | `ConditionPlayerCounter` `2001202021` = 100 |
 | `2001202284` | Marudia Uzhavar population 200 | `ConditionPlayerCounter` `2001202021` = 200 |
@@ -35,8 +35,9 @@ edited XML (HARD-RULES #38), and `2253`/`2254`/`2255` were live until
 
 `ConditionPlayerCounter` uses `PlayerCounter` `PopulationByLevel`. The two
 population levels exist only in Marudia, so the threshold triggers need no
-session scope. `2001202282` is now a Koozh grey preview only: it unlocks
-nothing, because the entry baseline (Uzhavar category, Sandhai, residence,
+session scope. `2001202292` is the Koozh grey preview only: it unlocks
+nothing and fires in-session at 1 Uzhavar (after SBR's session-entry restore),
+because the entry baseline (Uzhavar category, Sandhai, residence,
 Small Godown, Marudia Timber chain `2001202171`) is SBR's `always_on_entry`
 list.
 
@@ -53,7 +54,7 @@ so it is not part of the trigger gate set above.
 
 | Trigger | Unlock | Unhide (grey preview) |
 |---|---|---|
-| `2001202282` Koozh preview | — | `2001202160` |
+| `2001202292` Koozh preview at 1 Uzhavar | — | `2001202160` |
 | `2001202283` Uzhavar 50 | `2001202160` | `2001202161` |
 | `2001202291` Uzhavar 100 | `2001202161` | `2001202162` |
 | `2001202284` Uzhavar 200 | `2001202162`, `2001202163` | `2001202135` |
@@ -71,6 +72,10 @@ place when the schedule changed. A save that registered them keeps the old actio
 keys a saved trigger instance by GUID and never updates it from edited XML. Test the current
 schedule on a **fresh save**. Before a public release, version the changed triggers with new
 GUIDs; `2001202291` is the precedent.
+
+The Koozh preview was moved from the retired `2001202282` (`ConditionAlwaysTrue`) to a new GUID,
+`2001202292`, because `2001202282` existed in saves. A new trigger GUID works in an existing
+save; the old `2001202282` instance stays retired and is never reused.
 
 ## Shape
 
