@@ -46,6 +46,11 @@ Full detail, including open technical questions, is in `Docs/DESIGN.md`.
 
 - Old World start → worker tier + population threshold → build and complete an
   **expedition** → claim a Marudia island → Uzhavar → (all needs) → Vanigar.
+- **Marudia starting economy (2026-11-22):** at 0 Uzhavar only Sandhai, the
+  Uzhavar Residence, Small Godown and the Marudia Timber chain are available;
+  Koozh is greyed. 50 Koozh, 100 Veshti, 200 Paai + Kallu, 300 Therukoothu +
+  Vanigar Residence. The entry baseline is SBR's `always_on_entry`; the
+  thresholds are LoH triggers; the previews are unhide-only.
 - **Claiming**: the island claim builds the region's trading post, so its
   vanilla cost stands — 2,500 coins + 10 timber + **8 steel beams**. A cloned
   kontor with bricks was tested and ignored by the game; steel beams are
@@ -246,6 +251,12 @@ Chain buildings (2026-11-16):
 - 2001202137 - Godown II (copy of vanilla Warehouse II)
 - 2001202138 - Godown III (copy of vanilla Warehouse III)
 - 2001202139 - Korai Farm (copy of vanilla Sugar Cane Farm)
+- 2001202140 - Marudia Timber Yard (clone of vanilla `factory_colony01_01` 101261)
+- 2001202141 - Marudia Lumberjack (clone of vanilla `agriculture_colony01_06` 101260)
+
+The three timber names are keyed by their asset GUIDs (`2001202140`, `2001202141`, `2001202171`)
+in all 11 Buildables text files. Do not use LineIDs 2455–2457: they are vanilla labels
+(Artisans, Engineers, Drop Goods).
 
 ***
 
@@ -255,6 +266,8 @@ Chain buildings (2026-11-16):
 
 1. 2001202150 - Uzhavar Construction Category
 2. 2001202151 - Vanigar Construction Category
+3. 2001202171 - Marudia Timber Chain (clone of vanilla `colony01 timber chain` 500904;
+   buildings `2001202140`/`2001202141`)
 
 ***
 
@@ -274,13 +287,14 @@ Chain buildings (2026-11-16):
 > `[Component] Triggers` (`LoH_triggers`) owns **progression only**. Session
 > locking and session content stay with `[Shared] Session Based Regions`.
 
-**Progression triggers — allocated 2026-11-22** (`2001202282`–`2001202290`):
+**Progression triggers — allocated 2026-11-22, revised the same day** (`2001202282`–`2001202291`):
 
 | GUID | Name | Condition |
 |---|---|---|
-| 2001202282 | Uzhavar entry | `ConditionActiveSession` Marudia `2001202000` |
+| 2001202282 | Marudia Koozh preview | `ConditionAlwaysTrue`, unhide only |
 | 2001202283 | Uzhavar 50 | `ConditionPlayerCounter` Uzhavar `2001202021` = 50 |
-| 2001202284 | Uzhavar 150 | `ConditionPlayerCounter` Uzhavar `2001202021` = 150 |
+| 2001202291 | Uzhavar 100 | `ConditionPlayerCounter` Uzhavar `2001202021` = 100 |
+| 2001202284 | Uzhavar 200 | `ConditionPlayerCounter` Uzhavar `2001202021` = 200 |
 | 2001202285 | Uzhavar 300 | `ConditionPlayerCounter` Uzhavar `2001202021` = 300 |
 | 2001202286 | Vanigar entry | `ConditionPlayerCounter` Vanigar `2001202031` = 1 |
 | 2001202287 | Vanigar 300 | `ConditionPlayerCounter` Vanigar `2001202031` = 300 |
@@ -288,30 +302,25 @@ Chain buildings (2026-11-16):
 | 2001202289 | Vanigar 1000 | `ConditionPlayerCounter` Vanigar `2001202031` = 1000 |
 | 2001202290 | Creative unlock-all | `ConditionIsCreativeMode` |
 
-Schedule (vanilla Enbesa reference: `114331`–`114334` at 1/50/150/300 and
-`114336`–`114339` at 1/300/600/1000):
+The schedule mirrors the vanilla New World pacing (50/100/200/300):
 
 | Step | Unlocks (buildable) | Unhides (grey preview) |
 |---|---|---|
-| Uzhavar entry | Uzhavar tab `2001202150`, Sandhai `2001202102`, Uzhavar Residence `2001202104`, Godown I `2001202136`, Koozh `2001202160`, Veshti `2001202161`, Paai `2001202162` | Kallu `2001202163` |
-| Uzhavar 50 | Kallu `2001202163` | Therukoothu `2001202135` |
-| Uzhavar 150 | Therukoothu `2001202135` | Vanigar Residence `2001202106` |
-| Uzhavar 300 | Vanigar Residence `2001202106` | — |
+| Entry (SBR `always_on_entry`) | Uzhavar tab `2001202150`, Sandhai `2001202102`, Uzhavar Residence `2001202104`, Godown I `2001202136`, Marudia Timber Chain `2001202171`, Timber Yard `2001202140`, Lumberjack `2001202141` | Koozh `2001202160` (by `2001202282`) |
+| Uzhavar 50 | Koozh `2001202160` | Veshti `2001202161` |
+| Uzhavar 100 | Veshti `2001202161` | Korai Paai `2001202162` |
+| Uzhavar 200 | Korai Paai `2001202162`, Kallu `2001202163` | Therukoothu `2001202135` |
+| Uzhavar 300 | Therukoothu `2001202135`, Vanigar Residence `2001202106` | — |
 | Vanigar entry | Vanigar tab `2001202151`, Soru `2001202164` | Rotti `2001202165` |
 | Vanigar 300 | Rotti `2001202165` | Angavastram `2001202166`, Olai Suvadi `2001202167` |
 | Vanigar 600 | Angavastram `2001202166`, Olai Suvadi `2001202167` | Chappals `2001202168`, Vetrilai Pakku `2001202169`, Attar `2001202170` |
 | Vanigar 1000 | Chappals `2001202168`, Vetrilai Pakku `2001202169`, Attar `2001202170` | — |
 | Creative | all 18 | all 18 |
 
-Every target already carries its own `<Locked>` block, so no other component
-is edited. `2001202250`–`2001202258` are **not reused**: a saved trigger
-instance is keyed by GUID and never picks up edited XML, and `2253`–`2255`
-were live until 2026-11-21. The retired `2001202260`–`2001202281` block was
-the MenuGate emission.
-
-**Dependency:** SBR's registry still force-unlocks all 18 on every Marudia
-entry. Until those 18 leave SBR's `content_items` (SBR work item 3.6), the
-progression fires into an already-unlocked menu and is not visible in game.
+The entry baseline is **not** a trigger: SBR declares it in `always_on_entry` and unlocks it
+directly. The triggers own only thresholds and previews. `2001202250`–`2001202258` are not
+reused (saved trigger instances are keyed by GUID), and the retired
+`2001202260`–`2001202281` block was the MenuGate emission.
 
 ***
 
