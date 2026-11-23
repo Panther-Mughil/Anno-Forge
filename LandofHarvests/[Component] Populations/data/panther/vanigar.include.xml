@@ -129,7 +129,7 @@
                     <PopulationOutputs>
                         <Item>
                             <Product>2001202037</Product>
-                            <Amount>40</Amount>
+                            <Amount>100</Amount>
                         </Item>
                     </PopulationOutputs>
                     <CategoryIcon>data/ui/2kimages/main/icons/icon_arrow.png</CategoryIcon>

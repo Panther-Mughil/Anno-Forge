@@ -97,6 +97,105 @@
     </ModOp>
     <!-- END ADD WORKFORCE TIERS TO WORKFORCE LIST -->
 
+    <!-- START ADD MARUDIA FACTORIES TO BOOSTABLE LIST -->
+    <!-- Working-conditions slider. Every Marudia production building joins
+         WorkforceMenu/BoostableFactories so it renders the same productivity
+         slider as vanilla factories. Guarded on the first entry so a reload
+         cannot double the set. -->
+    <ModOp Type="add" GUID="25000087" Condition="!~/Values/WorkforceMenu/BoostableFactories/Item[Factory='2001202108']" Path="/Values/WorkforceMenu/BoostableFactories">
+        <Item>
+            <Factory>2001202108</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202109</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202110</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202111</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202112</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202113</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202114</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202115</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202116</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202117</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202118</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202119</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202120</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202121</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202122</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202123</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202124</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202125</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202126</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202127</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202128</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202129</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202130</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202131</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202132</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202133</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202134</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202139</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202140</Factory>
+        </Item>
+        <Item>
+            <Factory>2001202141</Factory>
+        </Item>
+    </ModOp>
+    <!-- END ADD MARUDIA FACTORIES TO BOOSTABLE LIST -->
+
     <!-- START ADD WORKFORCE VALUES TO GOODVALUEBALANCING -->
     <!-- Vanilla Colony01 values are 1.262857 (tier 1) and 3.00122 (tier 2);
          use the same values for the matching Marudia tiers. -->
