@@ -168,4 +168,54 @@
             </Values>
         </Asset>
     </ModOp>
+    <!-- Minimap legend: MinimapScene (500204) draws one fertility icon per entry in
+         FertilityOrder, so a custom fertility with no entry there has no icon slot.
+         Each of the nine Marudia fertilities is added as a sibling of Banana Fertility
+         (120040), guarded so a second load adds nothing. Rice Fertility (1414007001)
+         belongs to the [Shared] Rice dependency and is only referenced here. -->
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202230']">
+        <Item>
+            <GUID>2001202230</GUID>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202231']">
+        <Item>
+            <GUID>2001202231</GUID>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202235']">
+        <Item>
+            <GUID>2001202235</GUID>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202236']">
+        <Item>
+            <GUID>2001202236</GUID>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202237']">
+        <Item>
+            <GUID>2001202237</GUID>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202238']">
+        <Item>
+            <GUID>2001202238</GUID>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202239']">
+        <Item>
+            <GUID>2001202239</GUID>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202240']">
+        <Item>
+            <GUID>2001202240</GUID>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='1414007001']">
+        <Item>
+            <GUID>1414007001</GUID>
+        </Item>
+    </ModOp>
 </ModOps>
