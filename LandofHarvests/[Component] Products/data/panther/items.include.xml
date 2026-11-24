@@ -592,7 +592,7 @@
                 <Standard>
                     <GUID>2001202075</GUID>
                     <Name>Cattle</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cattle.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_cattle.png</IconFilename>
                     <InfoDescription>2001202415</InfoDescription>
                 </Standard>
                 <Text>
@@ -787,7 +787,7 @@
                 <Standard>
                     <GUID>2001202080</GUID>
                     <Name>Coconut Oil</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_oil.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_coconutoil.png</IconFilename>
                     <InfoDescription>2001202420</InfoDescription>
                 </Standard>
                 <Text>
