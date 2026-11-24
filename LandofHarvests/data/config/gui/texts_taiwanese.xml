@@ -46,5 +46,9 @@
             <GUID>2001202237</GUID>
             <Text>Jasmine</Text>
         </Text>
+        <Text>
+            <GUID>2001202241</GUID>
+            <Text>Rice</Text>
+        </Text>
     </ModOp>
 </ModOps>

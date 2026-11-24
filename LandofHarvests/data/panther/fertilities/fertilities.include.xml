@@ -1,5 +1,5 @@
 <ModOps>
-    <!-- Rice is provided by the shared [Shared] Rice sub-mod (1414007001). -->
+    <!-- Rice is a Land of Harvests fertility (2001202241). -->
     <ModOp Type="addNextSibling" GUID="1010571">
         <Asset>
             <Template>Fertility</Template>
@@ -168,12 +168,31 @@
             </Values>
         </Asset>
     </ModOp>
+    <ModOp Type="addNextSibling" GUID="1010571">
+        <Asset>
+            <Template>Fertility</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202241</GUID>
+                    <Name>Rice Fertility</Name>
+                    <IconFilename>data/graphics/icons/icon_paddy.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Rice</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Fertility />
+            </Values>
+        </Asset>
+    </ModOp>
     <!-- Minimap legend: MinimapScene (500204) draws one fertility icon per entry in
          FertilityOrder, so a custom fertility with no entry there has no icon slot.
-         Eight Marudia fertilities are added as a sibling of Banana Fertility (120040),
-         guarded so a second load adds nothing. Rice Fertility (1414007001) is added the
-         same way only when New Horizons' Fertilities component is absent; that component
-         adds the same GUID with an unguarded add. -->
+         Nine Marudia fertilities are added as siblings of Banana Fertility (120040),
+         guarded so a second load adds nothing. -->
     <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202230']">
         <Item>
             <GUID>2001202230</GUID>
@@ -214,11 +233,9 @@
             <GUID>2001202240</GUID>
         </Item>
     </ModOp>
-    <Group Condition="!#new_horizons_fertilities">
-        <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='1414007001']">
-            <Item>
-                <GUID>1414007001</GUID>
-            </Item>
-        </ModOp>
-    </Group>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202241']">
+        <Item>
+            <GUID>2001202241</GUID>
+        </Item>
+    </ModOp>
 </ModOps>
