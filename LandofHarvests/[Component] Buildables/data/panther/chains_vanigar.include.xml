@@ -319,7 +319,7 @@
                 <Standard>
                     <GUID>2001202118</GUID>
                     <Name>Flour Mill</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_flour.png</IconFilename>
+                    <IconFilename>data/graphics/icons/buildings/icon_flour_mill.png</IconFilename>
                     <InfoDescription>2001202433</InfoDescription>
                 </Standard>
                 <Building>
@@ -476,7 +476,7 @@
                 <Standard>
                     <GUID>2001202119</GUID>
                     <Name>Rotti Kitchen</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_bread.png</IconFilename>
+                    <IconFilename>data/graphics/icons/goods/icon_godhumairotti.png</IconFilename>
                     <InfoDescription>2001202434</InfoDescription>
                 </Standard>
                 <Building>
@@ -630,7 +630,7 @@
                 <Standard>
                     <GUID>2001202121</GUID>
                     <Name>Flax Workshop</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_wool.png</IconFilename>
+                    <IconFilename>data/graphics/icons/buildings/icon_flax_workshop.png</IconFilename>
                     <InfoDescription>2001202436</InfoDescription>
                 </Standard>
                 <Building>
@@ -767,7 +767,7 @@
                 <Standard>
                     <GUID>2001202122</GUID>
                     <Name>Weaving House II</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_working_cloth.png</IconFilename>
+                    <IconFilename>data/graphics/icons/goods/icon_angavastram.png</IconFilename>
                     <InfoDescription>2001202437</InfoDescription>
                 </Standard>
                 <Building>
@@ -905,7 +905,7 @@
                 <Standard>
                     <GUID>2001202124</GUID>
                     <Name>Palm Processing</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_plantation.png</IconFilename>
+                    <IconFilename>data/graphics/icons/goods/icon_olaisuvadi.png</IconFilename>
                     <InfoDescription>2001202439</InfoDescription>
                 </Standard>
                 <Building>
@@ -1014,7 +1014,7 @@
                 <Standard>
                     <GUID>2001202126</GUID>
                     <Name>Tannery</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_wool.png</IconFilename>
+                    <IconFilename>data/graphics/icons/goods/icon_cowleather.png</IconFilename>
                     <InfoDescription>2001202441</InfoDescription>
                 </Standard>
                 <Building>
@@ -1165,7 +1165,7 @@
                 <Standard>
                     <GUID>2001202127</GUID>
                     <Name>Chappal Workshop</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_working_cloth.png</IconFilename>
+                    <IconFilename>data/graphics/icons/goods/icon_chappal.png</IconFilename>
                     <InfoDescription>2001202442</InfoDescription>
                 </Standard>
                 <Building>
@@ -1299,7 +1299,7 @@
                 <Standard>
                     <GUID>2001202130</GUID>
                     <Name>Betel Preparation House</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_plantation.png</IconFilename>
+                    <IconFilename>data/graphics/icons/goods/icon_vetrilaipakku.png</IconFilename>
                     <InfoDescription>2001202445</InfoDescription>
                 </Standard>
                 <Building>
@@ -1437,7 +1437,7 @@
                 <Standard>
                     <GUID>2001202132</GUID>
                     <Name>Perfume Shop</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_schnapps_3.png</IconFilename>
+                    <IconFilename>data/graphics/icons/goods/icon_attar.png</IconFilename>
                     <InfoDescription>2001202447</InfoDescription>
                 </Standard>
                 <Building>
