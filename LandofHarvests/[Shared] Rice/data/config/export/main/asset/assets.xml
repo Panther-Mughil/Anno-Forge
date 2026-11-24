@@ -1,5 +1,5 @@
 <ModOps>
-  <ModOp Type="addNextSibling" GUID="1010217">
+  <ModOp Type="addNextSibling" GUID="1010217" Condition="!#rice-newhorizons">
     <Asset>
       <Template>Product</Template>
       <Values>
@@ -50,6 +50,7 @@
     </Item>
   </ModOp>
 
+  <Group Condition="!#rice-newhorizons">
   <ModOp Type="addNextSibling" GUID="131764" Condition="!//FactoryBase[FactoryOutputs/Item/Product='1440200']/IsMainFactory[text()='1']">
     <Asset>
       <Template>FarmBuilding</Template>
@@ -113,9 +114,10 @@
       </Values>
     </Asset>
   </ModOp>
+  </Group>
 
   <!-- Rice Fertility - NH shared GUID, kept identical across mods. -->
-  <ModOp Type="addNextSibling" GUID="1010571">
+  <ModOp Type="addNextSibling" GUID="1010571" Condition="!#new_horizons_fertilities">
     <Asset>
       <Template>Fertility</Template>
       <Values>
