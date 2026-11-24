@@ -3,7 +3,7 @@
     <!-- Rice Mill -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202115</GUID>
@@ -149,10 +149,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -160,7 +156,7 @@
     <!-- Cooking House -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202116</GUID>
@@ -299,10 +295,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider>
                     <AffectedQuality>Air</AffectedQuality>
                     <DeltaValue>-1</DeltaValue>
@@ -314,7 +306,7 @@
     <!-- Flour Mill -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202118</GUID>
@@ -460,10 +452,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -471,7 +459,7 @@
     <!-- Rotti Kitchen -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202119</GUID>
@@ -610,10 +598,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider>
                     <AffectedQuality>Air</AffectedQuality>
                     <DeltaValue>-1</DeltaValue>
@@ -625,7 +609,7 @@
     <!-- Flax Workshop -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202121</GUID>
@@ -751,10 +735,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -762,7 +742,7 @@
     <!-- Weaving House II -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202122</GUID>
@@ -888,10 +868,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
 </Values>
         </Asset>
@@ -900,7 +876,7 @@
     <!-- Palm Processing -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202124</GUID>
@@ -997,10 +973,6 @@
                 <Industrializable />
                 <Culture />
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
 </Values>
         </Asset>
@@ -1009,7 +981,7 @@
     <!-- Tannery -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202126</GUID>
@@ -1149,10 +1121,6 @@
                     <CultureType>Military</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -1160,7 +1128,7 @@
     <!-- Chappal Workshop -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202127</GUID>
@@ -1281,10 +1249,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
 </Values>
         </Asset>
@@ -1294,7 +1258,7 @@
     <!-- Betel Preparation House -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202130</GUID>
@@ -1420,10 +1384,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
 </Values>
         </Asset>
@@ -1432,7 +1392,7 @@
     <!-- Perfume Shop -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202132</GUID>
@@ -1558,10 +1518,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
 </Values>
         </Asset>
@@ -1569,7 +1525,7 @@
     <!-- Coconut Oil Press -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202133</GUID>
@@ -1709,10 +1665,6 @@
                     <CultureType>Military</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>

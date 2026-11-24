@@ -1779,7 +1779,7 @@
     <!-- Cattle Farm (copy of vanilla 101269) -->
     <ModOp Type="addNextSibling" GUID="1010217">
 <Asset>
-                          <Template>FarmBuilding_Electrifiable</Template>
+                          <Template>FarmBuilding</Template>
                           <Values>
                             <Standard>
                               <GUID>2001202125</GUID>
@@ -2080,10 +2080,6 @@
                             </Motorizable>
                             <EcoSystemProvider />
                             <MonoCulture />
-                            <Electrifiable>
-                              <ElectricityBoost>0</ElectricityBoost>
-                              <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                            </Electrifiable>
                           </Values>
                         </Asset>
     </ModOp>

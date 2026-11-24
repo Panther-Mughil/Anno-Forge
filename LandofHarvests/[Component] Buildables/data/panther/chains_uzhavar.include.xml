@@ -3,7 +3,7 @@
     <!-- Koozh Kitchen -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202109</GUID>
@@ -129,10 +129,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
 </Values>
         </Asset>
@@ -140,7 +136,7 @@
     <!-- Weaving House -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202110</GUID>
@@ -266,10 +262,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
 </Values>
         </Asset>
@@ -277,7 +269,7 @@
     <!-- Mat Weaving House -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202111</GUID>
@@ -403,10 +395,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
 </Values>
         </Asset>
@@ -415,7 +403,7 @@
     <!-- Toddy Hut -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202113</GUID>
@@ -536,10 +524,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
 </Values>
         </Asset>
