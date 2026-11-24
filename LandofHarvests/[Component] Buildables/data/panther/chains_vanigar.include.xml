@@ -8,7 +8,7 @@
                 <Standard>
                     <GUID>2001202115</GUID>
                     <Name>Rice Mill</Name>
-                    <IconFilename>data/graphics/icons/icon_ricemill.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_ricegrains.png</IconFilename>
                     <InfoDescription>2001202430</InfoDescription>
                 </Standard>
                 <Building>
@@ -86,15 +86,14 @@
                     </FactoryInputs>
                     <FactoryOutputs>
                         <Item>
-                            <Product>1440200</Product>
+                            <Product>2001202064</Product>
                             <Amount>1</Amount>
                             <StorageAmount>4</StorageAmount>
                         </Item>
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
-                    <!-- Rice is a shared product: the [Shared] Rice sub-mod owns its
-                         main factory (1440251). Never claim it here. -->
-                    <IsMainFactory>0</IsMainFactory>
+                    <!-- Rice Grains is a LoH intermediate; this mill is its only factory. -->
+                    <IsMainFactory>1</IsMainFactory>
                 </FactoryBase>
                 <LogisticNode />
                 <AmbientMoodProvider>
@@ -228,19 +227,22 @@
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
-                            <Product>1440200</Product>
+                            <Product>2001202064</Product>
                             <Amount>1</Amount>
                             <StorageAmount>4</StorageAmount>
                         </Item>
                     </FactoryInputs>
                     <FactoryOutputs>
                         <Item>
-                            <Product>2001202064</Product>
+                            <Product>1440200</Product>
                             <Amount>1</Amount>
                             <StorageAmount>4</StorageAmount>
                         </Item>
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
+                    <!-- Rice is a shared product: the [Shared] Rice sub-mod owns its
+                         main factory (1440251). Never claim it here. -->
+                    <IsMainFactory>0</IsMainFactory>
                 </FactoryBase>
                 <LogisticNode />
                 <AmbientMoodProvider>

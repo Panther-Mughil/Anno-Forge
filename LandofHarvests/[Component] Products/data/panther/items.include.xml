@@ -155,21 +155,21 @@
             </Values>
         </Asset>
     </ModOp>
-    <!-- Soru -->
+    <!-- Rice Grains -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>Product</Template>
             <Values>
                 <Standard>
                     <GUID>2001202064</GUID>
-                    <Name>Soru</Name>
-                    <IconFilename>data/graphics/ui/icons/goods/icon_rice.png</IconFilename>
+                    <Name>Rice Grains</Name>
+                    <IconFilename>data/graphics/icons/icon_ricegrains.png</IconFilename>
                     <InfoDescription>2001202404</InfoDescription>
                 </Standard>
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Soru</Text>
+                            <Text>Rice Grains</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

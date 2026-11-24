@@ -132,14 +132,14 @@
         </Asset>
     </ModOp>
 
-    <!-- Soru -->
+    <!-- Rice chain -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
             <Values>
                 <Standard>
                     <GUID>2001202164</GUID>
-                    <Name>Soru chain</Name>
+                    <Name>Rice chain</Name>
                     <IconFilename>data/graphics/ui/icons/goods/icon_rice.png</IconFilename>
                 </Standard>
                 <ProductionChain>
@@ -160,7 +160,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Soru</Text>
+                            <Text>Rice chain</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

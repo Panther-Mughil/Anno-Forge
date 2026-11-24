@@ -333,7 +333,7 @@
     </ModOp>
 
     <!-- 2001202286 - Vanigar entry.
-         Unlocks the Vanigar category and the Soru chain, and unhides the
+         Unlocks the Vanigar category and the Rice chain, and unhides the
          Godhumai Rotti chain as a grey preview. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>

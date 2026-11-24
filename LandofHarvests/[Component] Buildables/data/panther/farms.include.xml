@@ -1371,6 +1371,9 @@
                                   <ModuleGUID>2001202462</ModuleGUID>
                                 </Item>
                               </ConstructionOptions>
+                              <FertilizerModuleData>
+                                <Module>2001202472</Module>
+                              </FertilizerModuleData>
                               <ModuleBuildRadius>0</ModuleBuildRadius>
                               <FarmType>PlantFarm</FarmType>
                             </ModuleOwner>
@@ -1549,6 +1552,9 @@
                                   <ModuleGUID>2001202463</ModuleGUID>
                                 </Item>
                               </ConstructionOptions>
+                              <FertilizerModuleData>
+                                <Module>2001202472</Module>
+                              </FertilizerModuleData>
                               <ModuleBuildRadius>0</ModuleBuildRadius>
                               <HardFarmsConfig>1</HardFarmsConfig>
                               <FarmType>PlantFarm</FarmType>
@@ -1722,6 +1728,9 @@
                                   <ModuleGUID>2001202464</ModuleGUID>
                                 </Item>
                               </ConstructionOptions>
+                              <FertilizerModuleData>
+                                <Module>2001202472</Module>
+                              </FertilizerModuleData>
                               <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
                               <ModuleBuildRadius>0</ModuleBuildRadius>
                               <HardFarmsConfig>1</HardFarmsConfig>
@@ -1946,6 +1955,9 @@
                                   <ModuleGUID>2001202466</ModuleGUID>
                                 </Item>
                               </ConstructionOptions>
+                              <FertilizerModuleData>
+                                <Module>2001202472</Module>
+                              </FertilizerModuleData>
                               <AddModuleLimit>0</AddModuleLimit>
                               <FarmType>AnimalFarm</FarmType>
                             </ModuleOwner>
@@ -2193,6 +2205,9 @@
                                   <ModuleGUID>2001202467</ModuleGUID>
                                 </Item>
                               </ConstructionOptions>
+                              <FertilizerModuleData>
+                                <Module>2001202472</Module>
+                              </FertilizerModuleData>
                               <ModuleBuildRadius>0</ModuleBuildRadius>
                               <HardFarmsConfig>2</HardFarmsConfig>
                               <FarmType>PlantFarm</FarmType>
@@ -2355,6 +2370,9 @@
                                   <ModuleGUID>2001202468</ModuleGUID>
                                 </Item>
                               </ConstructionOptions>
+                              <FertilizerModuleData>
+                                <Module>2001202472</Module>
+                              </FertilizerModuleData>
                               <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
                               <ModuleBuildRadius>0</ModuleBuildRadius>
                               <HardFarmsConfig>1</HardFarmsConfig>
@@ -2518,6 +2536,9 @@
                                   <ModuleGUID>2001202469</ModuleGUID>
                                 </Item>
                               </ConstructionOptions>
+                              <FertilizerModuleData>
+                                <Module>2001202472</Module>
+                              </FertilizerModuleData>
                               <ModuleBuildRadius>0</ModuleBuildRadius>
                               <HardFarmsConfig>2</HardFarmsConfig>
                               <FarmType>PlantFarm</FarmType>
@@ -2680,6 +2701,9 @@
                                   <ModuleGUID>2001202470</ModuleGUID>
                                 </Item>
                               </ConstructionOptions>
+                              <FertilizerModuleData>
+                                <Module>2001202472</Module>
+                              </FertilizerModuleData>
                               <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
                               <ModuleBuildRadius>0</ModuleBuildRadius>
                               <HardFarmsConfig>1</HardFarmsConfig>
