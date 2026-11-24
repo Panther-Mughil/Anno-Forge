@@ -12,7 +12,7 @@
                 <Standard>
                     <GUID>2001202160</GUID>
                     <Name>Koozh chain</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_koozh.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_koozh.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202109</Building>
@@ -44,7 +44,7 @@
                 <Standard>
                     <GUID>2001202161</GUID>
                     <Name>Veshti chain</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_veshti.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_veshti.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202110</Building>
@@ -76,7 +76,7 @@
                 <Standard>
                     <GUID>2001202162</GUID>
                     <Name>Korai Paai chain</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_paai.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_paai.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202111</Building>
@@ -108,7 +108,7 @@
                 <Standard>
                     <GUID>2001202163</GUID>
                     <Name>Kallu chain</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_kallu.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_kallu.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202113</Building>
@@ -177,7 +177,7 @@
                 <Standard>
                     <GUID>2001202165</GUID>
                     <Name>Godhumai Rotti chain</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_godhumairotti.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_godhumairotti.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202119</Building>
@@ -214,7 +214,7 @@
                 <Standard>
                     <GUID>2001202166</GUID>
                     <Name>Angavastram chain</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_angavastram.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_angavastram.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202122</Building>
@@ -251,7 +251,7 @@
                 <Standard>
                     <GUID>2001202167</GUID>
                     <Name>Olai Suvadi chain</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_olaisuvadi.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_olaisuvadi.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202124</Building>
@@ -283,7 +283,7 @@
                 <Standard>
                     <GUID>2001202168</GUID>
                     <Name>Chappals chain</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_chappal.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_chappal.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202127</Building>
@@ -320,7 +320,7 @@
                 <Standard>
                     <GUID>2001202169</GUID>
                     <Name>Vetrilai Pakku chain</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_vetrilaipakku.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_vetrilaipakku.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202130</Building>
@@ -355,7 +355,7 @@
                 <Standard>
                     <GUID>2001202170</GUID>
                     <Name>Attar chain</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_attar.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_attar.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202132</Building>

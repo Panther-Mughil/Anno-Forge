@@ -8,7 +8,7 @@
                 <Standard>
                     <GUID>2001202109</GUID>
                     <Name>Koozh Kitchen</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_koozh.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_koozh.png</IconFilename>
                     <InfoDescription>2001202424</InfoDescription>
                 </Standard>
                 <Building>
@@ -145,7 +145,7 @@
                 <Standard>
                     <GUID>2001202110</GUID>
                     <Name>Weaving House</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_veshti.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_veshti.png</IconFilename>
                     <InfoDescription>2001202425</InfoDescription>
                 </Standard>
                 <Building>
@@ -282,7 +282,7 @@
                 <Standard>
                     <GUID>2001202111</GUID>
                     <Name>Mat Weaving House</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_paai.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_paai.png</IconFilename>
                     <InfoDescription>2001202426</InfoDescription>
                 </Standard>
                 <Building>
@@ -420,7 +420,7 @@
                 <Standard>
                     <GUID>2001202113</GUID>
                     <Name>Toddy Hut</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_kallu.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_kallu.png</IconFilename>
                     <InfoDescription>2001202428</InfoDescription>
                 </Standard>
                 <Building>

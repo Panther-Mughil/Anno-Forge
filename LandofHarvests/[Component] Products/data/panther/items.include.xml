@@ -7,7 +7,7 @@
                 <Standard>
                     <GUID>2001202060</GUID>
                     <Name>Koozh</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_koozh.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_koozh.png</IconFilename>
                     <InfoDescription>2001202400</InfoDescription>
                 </Standard>
                 <Text>
@@ -46,7 +46,7 @@
                 <Standard>
                     <GUID>2001202061</GUID>
                     <Name>Veshti</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_veshti.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_veshti.png</IconFilename>
                     <InfoDescription>2001202401</InfoDescription>
                 </Standard>
                 <Text>
@@ -85,7 +85,7 @@
                 <Standard>
                     <GUID>2001202062</GUID>
                     <Name>Paai</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_paai.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_paai.png</IconFilename>
                     <InfoDescription>2001202402</InfoDescription>
                 </Standard>
                 <Text>
@@ -124,7 +124,7 @@
                 <Standard>
                     <GUID>2001202063</GUID>
                     <Name>Kallu</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_kallu.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_kallu.png</IconFilename>
                     <InfoDescription>2001202403</InfoDescription>
                 </Standard>
                 <Text>
@@ -202,7 +202,7 @@
                 <Standard>
                     <GUID>2001202065</GUID>
                     <Name>Godhumai Rotti</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_godhumairotti.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_godhumairotti.png</IconFilename>
                     <InfoDescription>2001202405</InfoDescription>
                 </Standard>
                 <Text>
@@ -241,7 +241,7 @@
                 <Standard>
                     <GUID>2001202066</GUID>
                     <Name>Angavastram</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_angavastram.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_angavastram.png</IconFilename>
                     <InfoDescription>2001202406</InfoDescription>
                 </Standard>
                 <Text>
@@ -280,7 +280,7 @@
                 <Standard>
                     <GUID>2001202067</GUID>
                     <Name>Olai Suvadi</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_olaisuvadi.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_olaisuvadi.png</IconFilename>
                     <InfoDescription>2001202407</InfoDescription>
                 </Standard>
                 <Text>
@@ -319,7 +319,7 @@
                 <Standard>
                     <GUID>2001202068</GUID>
                     <Name>Chappals</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_chappal.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_chappal.png</IconFilename>
                     <InfoDescription>2001202408</InfoDescription>
                 </Standard>
                 <Text>
@@ -358,7 +358,7 @@
                 <Standard>
                     <GUID>2001202069</GUID>
                     <Name>Vetrilai Pakku</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_vetrilaipakku.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_vetrilaipakku.png</IconFilename>
                     <InfoDescription>2001202409</InfoDescription>
                 </Standard>
                 <Text>
@@ -397,7 +397,7 @@
                 <Standard>
                     <GUID>2001202070</GUID>
                     <Name>Attar</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_attar.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_attar.png</IconFilename>
                     <InfoDescription>2001202410</InfoDescription>
                 </Standard>
                 <Text>
@@ -436,7 +436,7 @@
                 <Standard>
                     <GUID>2001202071</GUID>
                     <Name>Kambu</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_kambu.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_kambu.png</IconFilename>
                     <InfoDescription>2001202411</InfoDescription>
                 </Standard>
                 <Text>
@@ -475,7 +475,7 @@
                 <Standard>
                     <GUID>2001202072</GUID>
                     <Name>Korai</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_korai.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_korai.png</IconFilename>
                     <InfoDescription>2001202412</InfoDescription>
                 </Standard>
                 <Text>
@@ -514,7 +514,7 @@
                 <Standard>
                     <GUID>2001202073</GUID>
                     <Name>Coconut</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_coconut.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_coconut.png</IconFilename>
                     <InfoDescription>2001202413</InfoDescription>
                 </Standard>
                 <Text>
@@ -553,7 +553,7 @@
                 <Standard>
                     <GUID>2001202074</GUID>
                     <Name>Palm Leaf</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_palm.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_palm.png</IconFilename>
                     <InfoDescription>2001202414</InfoDescription>
                 </Standard>
                 <Text>
@@ -631,7 +631,7 @@
                 <Standard>
                     <GUID>2001202076</GUID>
                     <Name>Betel Leaf</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_betel.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_betel.png</IconFilename>
                     <InfoDescription>2001202416</InfoDescription>
                 </Standard>
                 <Text>
@@ -670,7 +670,7 @@
                 <Standard>
                     <GUID>2001202077</GUID>
                     <Name>Areca Nut</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_areca.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_areca.png</IconFilename>
                     <InfoDescription>2001202417</InfoDescription>
                 </Standard>
                 <Text>
@@ -709,7 +709,7 @@
                 <Standard>
                     <GUID>2001202078</GUID>
                     <Name>Jasmine</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_jasmine.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_jasmine.png</IconFilename>
                     <InfoDescription>2001202418</InfoDescription>
                 </Standard>
                 <Text>
@@ -748,7 +748,7 @@
                 <Standard>
                     <GUID>2001202079</GUID>
                     <Name>Paddy</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_paddy.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_paddy.png</IconFilename>
                     <InfoDescription>2001202419</InfoDescription>
                 </Standard>
                 <Text>
@@ -865,7 +865,7 @@
                 <Standard>
                     <GUID>2001202082</GUID>
                     <Name>Leather</Name>
-                    <IconFilename>data/graphics/icons/goods/icon_cowleather.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_cowleather.png</IconFilename>
                     <InfoDescription>2001202422</InfoDescription>
                 </Standard>
                 <Text>
