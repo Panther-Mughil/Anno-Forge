@@ -8,7 +8,7 @@
                 <Standard>
                     <GUID>2001202115</GUID>
                     <Name>Rice Mill</Name>
-                    <IconFilename>data/graphics/ui/icons/goods/icon_rice.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_ricemill.png</IconFilename>
                     <InfoDescription>2001202430</InfoDescription>
                 </Standard>
                 <Building>
@@ -161,7 +161,7 @@
                 <Standard>
                     <GUID>2001202116</GUID>
                     <Name>Cooking House</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_bread.png</IconFilename>
+                    <IconFilename>data/graphics/ui/icons/goods/icon_rice.png</IconFilename>
                     <InfoDescription>2001202431</InfoDescription>
                 </Standard>
                 <Building>
