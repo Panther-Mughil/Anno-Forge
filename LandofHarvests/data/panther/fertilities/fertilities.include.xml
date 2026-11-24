@@ -170,9 +170,10 @@
     </ModOp>
     <!-- Minimap legend: MinimapScene (500204) draws one fertility icon per entry in
          FertilityOrder, so a custom fertility with no entry there has no icon slot.
-         Each of the nine Marudia fertilities is added as a sibling of Banana Fertility
-         (120040), guarded so a second load adds nothing. Rice Fertility (1414007001)
-         belongs to the [Shared] Rice dependency and is only referenced here. -->
+         Eight Marudia fertilities are added as a sibling of Banana Fertility (120040),
+         guarded so a second load adds nothing. Rice Fertility (1414007001) is added the
+         same way only when New Horizons' Fertilities component is absent; that component
+         adds the same GUID with an unguarded add. -->
     <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202230']">
         <Item>
             <GUID>2001202230</GUID>
@@ -213,9 +214,11 @@
             <GUID>2001202240</GUID>
         </Item>
     </ModOp>
-    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='1414007001']">
-        <Item>
-            <GUID>1414007001</GUID>
-        </Item>
-    </ModOp>
+    <Group Condition="!#new_horizons_fertilities">
+        <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='1414007001']">
+            <Item>
+                <GUID>1414007001</GUID>
+            </Item>
+        </ModOp>
+    </Group>
 </ModOps>
