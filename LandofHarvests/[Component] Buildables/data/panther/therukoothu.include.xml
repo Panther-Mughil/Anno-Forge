@@ -15,6 +15,10 @@
                               <AssociatedRegions>Colony01</AssociatedRegions>
                             </Building>
                             <Blocking />
+                            <!-- Tier-1 building: Money + timber only, shaped like a vanilla
+                                 tier-1 public service (New World marketplace 101257). Bricks,
+                                 beams and windows are not charged, and the dangling inherited
+                                 cost slot from the Cabaret copy is removed. -->
                             <Cost>
                               <Costs>
                                 <Item>
@@ -24,29 +28,6 @@
                                 <Item>
                                   <Ingredient>1010196</Ingredient>
                                   <Amount>30</Amount>
-                                </Item>
-                                <Item>
-                                  <Ingredient>1010205</Ingredient>
-                                  <Amount>50</Amount>
-                                </Item>
-                                <Item>
-                                  <Ingredient>1010218</Ingredient>
-                                  <Amount>40</Amount>
-                                </Item>
-                                <Item>
-                                  <Ingredient>1010207</Ingredient>
-                                  <Amount>40</Amount>
-                                </Item>
-                                <Item>
-                                  <VectorElement>
-                                    <InheritedIndex>5</InheritedIndex>
-                                    <InheritanceMapV2>
-                                      <Entry>
-                                        <TemplateName>PublicServiceBuildingWithBus</TemplateName>
-                                        <Index>5</Index>
-                                      </Entry>
-                                    </InheritanceMapV2>
-                                  </VectorElement>
                                 </Item>
                               </Costs>
                             </Cost>

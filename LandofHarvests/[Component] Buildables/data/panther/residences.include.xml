@@ -83,10 +83,16 @@
                 </SoundEmitter>
                 <Infolayer />
                 <FeedbackController />
+                <!-- The Uzhavar basic needs attract 15 residents in total (SupplyWeight
+                     5+5+3+2 in uzhavar.include.xml), so the house's real full count is 15,
+                     not the 20 it used to declare. The engine caps the house at the supplied
+                     count, and with a 20 requirement it could never fill and never upgrade.
+                     Vanilla keeps ResidentMax and ResidentsRequiredForUpgrade equal, so both
+                     are 15 here. If the needs are ever given more SupplyWeight, raise both. -->
                 <Residence7>
                     <PopulationLevel7>2001202021</PopulationLevel7>
-                    <ResidentMax>20</ResidentMax>
-                    <ResidentsRequiredForUpgrade>20</ResidentsRequiredForUpgrade>
+                    <ResidentMax>15</ResidentMax>
+                    <ResidentsRequiredForUpgrade>15</ResidentsRequiredForUpgrade>
                     <IsBaseResidence>1</IsBaseResidence>
                 </Residence7>
                 <LogisticNode />
