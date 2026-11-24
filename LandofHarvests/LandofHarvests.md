@@ -69,7 +69,7 @@ Luxury: **Kallu** (coconut grove → toddy hut) · **Therukoothu** (folk theatre
 
 | Need | Chain |
 |---|---|
-| Soru (rice) | Paddy farm → Rice mill → Cooking house |
+| Rice (shared) | Paddy farm → Rice mill (Rice Grains) → Cooking house (shared Rice) |
 | Godhumai Rotti | Wheat farm → Flour mill → Rotti kitchen |
 | Angavastram | Flax farm → Flax workshop → Weaving house |
 | Olai Suvadi | Palm farm → Processing → Manuscript workshop |
@@ -171,7 +171,7 @@ Luxury: **Vetrilai Pakku** (betel farm + areca grove → preparation house) ·
 - 2001202061 - Veshti (supply)
 - 2001202062 - Paai (supply)
 - 2001202063 - Kallu (happiness)
-- 2001202064 - Soru (supply)
+- 2001202064 - Rice Grains (intermediate; final Rice is the shared 1440200)
 - 2001202065 - Godhumai Rotti (supply)
 - 2001202066 - Angavastram (supply)
 - 2001202067 - Olai Suvadi (supply)
@@ -227,7 +227,7 @@ Chain buildings (2026-11-16):
 - 2001202113 - Toddy Hut (Kallu)
 - 2001202114 - Paddy Farm
 - 2001202115 - Rice Mill
-- 2001202116 - Cooking House (Soru)
+- 2001202116 - Cooking House (shared Rice)
 - 2001202117 - Wheat Farm (full copy of vanilla Grain Farm)
 - 2001202118 - Flour Mill
 - 2001202119 - Rotti Kitchen
@@ -326,7 +326,7 @@ The schedule mirrors the vanilla New World pacing (50/100/200/300):
 | Uzhavar 100 | Veshti `2001202161` | Korai Paai `2001202162` |
 | Uzhavar 200 | Korai Paai `2001202162`, Kallu `2001202163` | Therukoothu `2001202135` |
 | Uzhavar 300 | Therukoothu `2001202135`, Vanigar Residence `2001202106` | — |
-| Vanigar entry | Vanigar tab `2001202151`, Soru `2001202164` | Rotti `2001202165` |
+| Vanigar entry | Vanigar tab `2001202151`, Rice chain `2001202164` | Rotti `2001202165` |
 | Vanigar 300 | Rotti `2001202165` | Angavastram `2001202166`, Olai Suvadi `2001202167` |
 | Vanigar 600 | Angavastram `2001202166`, Olai Suvadi `2001202167` | Chappals `2001202168`, Vetrilai Pakku `2001202169`, Attar `2001202170` |
 | Vanigar 1000 | Chappals `2001202168`, Vetrilai Pakku `2001202169`, Attar `2001202170` | — |
