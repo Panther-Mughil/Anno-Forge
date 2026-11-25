@@ -23,6 +23,9 @@
                             <Product>2001202063</Product>
                         </Item>
                         <Item>
+                            <Product>2001202064</Product>
+                        </Item>
+                        <Item>
                             <Product>1440200</Product>
                         </Item>
                         <Item>
@@ -85,4 +88,127 @@
         </Asset>
     </ModOp>
     <!-- END - StandardMarketplaceMarudiaStorageList -->
+
+    <!-- ============================================================
+         Marudia product picker wiring.
+         The dock and Statistics good pickers resolve through the
+         vanilla ProductList groups below (SouthAmerica sort for the
+         dock's KontorSouthAmerica 502029, Europe sort for the global
+         Statistics filter 501856). Each add is one Item guarded on
+         itself, the same idempotent shape as storage_lists.include.xml.
+         ============================================================ -->
+
+    <!-- AllConsumerGoods: UzhavarConsumerGoods 2001202028, VanigarConsumerGoods 2001202038 -->
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001202028']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202028</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001202038']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202038</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502031" Condition="!~/Values/ProductList/List/Item[Product='2001202028']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202028</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502031" Condition="!~/Values/ProductList/List/Item[Product='2001202038']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202038</Product>
+        </Item>
+    </ModOp>
+
+    <!-- AllGoodsUnlock: UzhavarUnlockGoods 2001202029, VanigarUnlockGoods 2001202039 -->
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001202029']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202029</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001202039']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202039</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502016" Condition="!~/Values/ProductList/List/Item[Product='2001202029']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202029</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502016" Condition="!~/Values/ProductList/List/Item[Product='2001202039']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202039</Product>
+        </Item>
+    </ModOp>
+
+    <!-- AgriculturalGoods_SouthAmerica 502038: the nine Resource goods -->
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001202071']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202071</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001202072']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202072</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001202073']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202073</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001202074']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202074</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001202075']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202075</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001202076']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202076</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001202077']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202077</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001202078']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202078</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001202079']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202079</Product>
+        </Item>
+    </ModOp>
+
+    <!-- IntermediateGoods_SouthAmerica 502044: the three Intermediate goods
+         and Rice Grains 2001202064 (ProductCategory 11703, a Processing Good) -->
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001202080']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202080</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001202081']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202081</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001202082']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202082</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001202064']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202064</Product>
+        </Item>
+    </ModOp>
 </ModOps>
