@@ -20,10 +20,11 @@
 
          Copied structurally from vanilla Trigger 114331-114334 (Africa 1.x)
          and 114336-114339 (Africa 2.x): ActionUnlockAsset with UnlockAssets
-         (unlock) and UnhideAssets (grey menu preview). The ResetTrigger is
-         the vanilla one-shot shape (IsBaseAutoCreateAsset 1 +
-         EmptyAutoCreateValue), as in 114332 and creative trigger 11919.
-         AutoRegisterTrigger 1 and the addNextSibling of 130248 are the
+         (unlock) and UnhideAssets (grey menu preview). Every ResetTrigger
+         re-arms on a 2 s ConditionTimer so each trigger fires again after a
+         host round trip (S1 §3.7); a one-shot EmptyAutoCreateValue reset
+         never re-fires, which left the 300 and 1000 unlocks unrecovered on
+         return. AutoRegisterTrigger 1 and the addNextSibling of 130248 are the
          proven Land of Harvests injection shape. Every gate-set asset
          already carries <Locked>, so no lock block is added here.
 
@@ -467,9 +468,19 @@
                         </Item>
                     </SubTriggers>
                     <ResetTrigger>
-                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Template>AutoCreateTrigger</Template>
                         <Values>
-                            <EmptyAutoCreateValue />
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
@@ -831,9 +842,19 @@
                         </Item>
                     </SubTriggers>
                     <ResetTrigger>
-                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Template>AutoCreateTrigger</Template>
                         <Values>
-                            <EmptyAutoCreateValue />
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
                         </Values>
                     </ResetTrigger>
                 </Trigger>
