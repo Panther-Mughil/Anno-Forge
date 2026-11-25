@@ -689,7 +689,7 @@
                                             <Item>
                                                 <Asset>2001202151</Asset>
                                             </Item>
-                                            <!-- [TEST] irrigation rig: category, farm, water pump -->
+                                            <!-- [TEST] irrigation rig: category, farm, water pump, well -->
                                             <Item>
                                                 <Asset>2001202483</Asset>
                                             </Item>
@@ -698,6 +698,9 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001202482</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202484</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202102</Asset>
@@ -755,7 +758,7 @@
                                             <Item>
                                                 <Asset>2001202151</Asset>
                                             </Item>
-                                            <!-- [TEST] irrigation rig: category, farm, water pump -->
+                                            <!-- [TEST] irrigation rig: category, farm, water pump, well -->
                                             <Item>
                                                 <Asset>2001202483</Asset>
                                             </Item>
@@ -764,6 +767,9 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001202482</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202484</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202102</Asset>

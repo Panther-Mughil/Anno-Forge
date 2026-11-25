@@ -7,13 +7,14 @@
          one <Include> line for it in
          [Component] Buildables/data/config/export/main/asset/assets.xml.
 
-         GUID sub-band 2001202480-2001202483 (Land of Harvests band
+         GUID sub-band 2001202480-2001202484 (Land of Harvests band
          2001202000-2001202499; verified free on 2026-11-26):
 
            2001202480  [TEST] Irrigation Farm       <- Teff Farm (114450)
            2001202481  [TEST] Irrigation Field      <- Teff Grass Field (114492)
            2001202482  [TEST] Slotless Water Pump   <- Water Pump (114544)
            2001202483  [TEST] Irrigation (category)
+           2001202484  [TEST] Eri Well              <- Simple Well (114552)
 
          NOTE ON THE VANILLA PAIR: vanilla 114448 is Flax Farm, whose field
          is Flax Field (114490). Vanilla 114492 is the Teff Grass Field,
@@ -672,9 +673,87 @@
         </Asset>
     </ModOp>
 
-    <!-- [TEST] Irrigation category. Holds only the two test buildings.
+    <!-- [TEST] Eri Well - variant 2 of the irrigation test rig: copy of
+         Simple Well (114552), a dormant FertilizerBaseBuilding whose only job
+         is IrrigationSource/AutoWaterBaseTile = Source_River. It uses the rig's
+         LoHEriWell template (vanilla FertilizerBaseBuilding property list plus
+         Cost and Locked), so it can carry a build price and stay hidden in
+         normal play. Changes from Simple Well: AssociatedRegions Africa ->
+         Colony01, LineID dropped, cost, icon and Locked added. The experiment:
+         does Source_River water the footprint with no river slot, no canal and
+         no season? -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>LoHEriWell</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202484</GUID>
+                    <Name>[TEST] Eri Well</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_water_pump.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>[TEST] Eri Well</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Building>
+                    <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>114356</Ingredient>
+                            <Amount>3</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>23852</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>Resident_tier01_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Constructable />
+                <Locked />
+                <IrrigationSource>
+                    <AutoWaterBaseTile>Source_River</AutoWaterBaseTile>
+                </IrrigationSource>
+                <SoundEmitter />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- [TEST] Irrigation category. Holds the three test buildings.
          Locked, so it renders no tab in normal play; the LoH creative
-         trigger 2001202290 unlocks and unhides it (and the two items) in
+         trigger 2001202290 unlocks and unhides it (and the three buildings) in
          creative mode, in the vanilla New World and in Marudia alike. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
@@ -692,6 +771,9 @@
                         </Item>
                         <Item>
                             <Building>2001202482</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001202484</Building>
                         </Item>
                     </BuildingList>
                 </ConstructionCategory>
