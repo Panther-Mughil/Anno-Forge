@@ -395,5 +395,21 @@
             <GUID>2001202171</GUID>
             <Text>Marudia Timber Chain</Text>
         </Text>
+        <Text>
+            <GUID>2001202480</GUID>
+            <Text>[TEST] Irrigation Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202481</GUID>
+            <Text>[TEST] Irrigation Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202482</GUID>
+            <Text>[TEST] Slotless Water Pump</Text>
+        </Text>
+        <Text>
+            <GUID>2001202483</GUID>
+            <Text>[TEST] Irrigation</Text>
+        </Text>
     </ModOp>
 </ModOps>
