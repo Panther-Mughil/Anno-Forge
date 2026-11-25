@@ -1,6 +1,6 @@
 # LAND OF HARVESTS
 
-> Design brief: `Docs/DESIGN.md` · Open work: `Docs/TODO.md` · State:
+> Design brief: `Docs/DESIGN.md` · Open work: `Docs/TODO-2026-11-26.md` · State:
 > `Docs/PROJECT-STATE.md` · Reskin record: `Docs/RESKIN-BAZAAR.md`.
 
 ## OVERVIEW
