@@ -15,7 +15,8 @@
              2001202287  Vanigar 300, ConditionPlayerCounter 2001202031
              2001202288  Vanigar 600, ConditionPlayerCounter 2001202031
              2001202289  Vanigar 1000, ConditionPlayerCounter 2001202031
-             2001202290  Creative mode, ConditionIsCreativeMode
+             2001202290  Creative mode in Marudia, ConditionActiveSession 2001202000
+                         (AND ConditionIsCreativeMode as a SubTrigger)
 
          Copied structurally from vanilla Trigger 114331-114334 (Africa 1.x)
          and 114336-114339 (Africa 2.x): ActionUnlockAsset with UnlockAssets
@@ -656,9 +657,15 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001202290 - Creative mode.
+    <!-- 2001202290 - Creative mode, scoped to Marudia.
          Progression triggers are disabled in creative mode, so this trigger
-         unlocks and unhides the whole gate set directly. -->
+         unlocks and unhides the whole gate set directly. It is gated on the
+         active session (2001202000, Marudia) with ConditionIsCreativeMode as a
+         SubTrigger, so creative AND in Marudia. Without the session gate it
+         fired in every creative save and leaked the Uzhavar/Vanigar tabs into
+         the host New World menu. The primary condition plus SubTrigger is the
+         vanilla AND shape (e.g. the ActionUnlockAsset trigger at
+         assets.xml:669979) and matches Session Based Regions' own triggers. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -669,10 +676,12 @@
                 </Standard>
                 <Trigger>
                     <TriggerCondition>
-                        <Template>ConditionIsCreativeMode</Template>
+                        <Template>ConditionActiveSession</Template>
                         <Values>
                             <Condition />
-                            <ConditionIsCreativeMode />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
                         </Values>
                     </TriggerCondition>
                     <TriggerActions>
@@ -799,6 +808,25 @@
                             </TriggerAction>
                         </Item>
                     </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsCreativeMode</Template>
+                                            <Values>
+                                                <ConditionPropsNegatable />
+                                                <Condition />
+                                                <ConditionIsCreativeMode />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
                     <ResetTrigger>
                         <Template>AutoCreateTrigger</Template>
                         <Values>

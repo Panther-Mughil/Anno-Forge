@@ -31,7 +31,7 @@ edited XML (HARD-RULES #38), and `2253`/`2254`/`2255` were live until
 | `2001202287` | Marudia Vanigar population 300 | `ConditionPlayerCounter` `2001202031` = 300 |
 | `2001202288` | Marudia Vanigar population 600 | `ConditionPlayerCounter` `2001202031` = 600 |
 | `2001202289` | Marudia Vanigar population 1000 | `ConditionPlayerCounter` `2001202031` = 1000 |
-| `2001202290` | Marudia creative mode unlock | `ConditionIsCreativeMode` |
+| `2001202290` | Marudia creative mode unlock | `ConditionActiveSession` `2001202000`, AND `ConditionIsCreativeMode` as a SubTrigger |
 
 `ConditionPlayerCounter` uses `PlayerCounter` `PopulationByLevel`. The two
 population levels exist only in Marudia, so the threshold triggers need no
@@ -63,7 +63,7 @@ so it is not part of the trigger gate set above.
 | `2001202287` Vanigar 300 | `2001202165` | `2001202166`, `2001202167` |
 | `2001202288` Vanigar 600 | `2001202166`, `2001202167` | `2001202168`, `2001202169`, `2001202170` |
 | `2001202289` Vanigar 1000 | `2001202168`, `2001202169`, `2001202170` | — |
-| `2001202290` Creative | all 18 gate-set assets | all 18 |
+| `2001202290` Creative (Marudia only) | all 18 gate-set assets | all 18 |
 
 ## Save compatibility
 

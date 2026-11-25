@@ -314,7 +314,7 @@ there, and `2001202156` stays reserved.
 | 2001202287 | Vanigar 300 | `ConditionPlayerCounter` Vanigar `2001202031` = 300 |
 | 2001202288 | Vanigar 600 | `ConditionPlayerCounter` Vanigar `2001202031` = 600 |
 | 2001202289 | Vanigar 1000 | `ConditionPlayerCounter` Vanigar `2001202031` = 1000 |
-| 2001202290 | Creative unlock-all | `ConditionIsCreativeMode` |
+| 2001202290 | Creative unlock-all, Marudia only | `ConditionActiveSession` `2001202000` + `ConditionIsCreativeMode` SubTrigger |
 
 The schedule mirrors the vanilla New World pacing (50/100/200/300):
 
