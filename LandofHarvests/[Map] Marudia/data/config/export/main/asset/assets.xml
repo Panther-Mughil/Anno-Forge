@@ -271,19 +271,4 @@
             </Values>
         </Asset>
     </ModOp>
-
-    <!-- [TEST] IRRIGATION TEST RIG - variant 1 region patch.
-         Gives the shared New World region an IrrigationConfig so the
-         slotless water pump can propagate. Region South America (5000001)
-         is the vanilla New World region, so this affects EVERY session that
-         uses region 5000001 - the vanilla New World AND Marudia - not just
-         Marudia. It adds Enbesa-style irrigation tiles/water plane and the
-         IrrigationIslandSeeds from IrrigationConfig01 (114759). Revert:
-         delete this ModOp and relaunch; a Region is load-time data, not save
-         state, so nothing is baked into a save. -->
-    <ModOp Type="add" GUID="5000001"
-        Condition="!~/Values/Region/IrrigationConfig"
-        Path="/Values/Region">
-        <IrrigationConfig>114759</IrrigationConfig>
-    </ModOp>
 </ModOps>

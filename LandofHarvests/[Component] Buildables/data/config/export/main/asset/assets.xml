@@ -9,7 +9,4 @@
     <Include File="../../../../panther/modules.include.xml" />
     <Include File="../../../../panther/therukoothu.include.xml" />
     <Include File="../../../../panther/timber.include.xml" />
-    <!-- [TEST] irrigation test rig (variant 1). Delete this line and
-         data/panther/test_irrigation.include.xml to remove the rig. -->
-    <Include File="../../../../panther/test_irrigation.include.xml" />
 </ModOps>
