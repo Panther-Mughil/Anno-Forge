@@ -141,38 +141,4 @@
         </Template>
     </ModOp>
 
-    <!-- [TEST] LoHEriWell - variant 2 of the irrigation test rig.
-         Verbatim copy of vanilla FertilizerBaseBuilding's property list, plus
-         <Cost /> and <Locked />. A plain FertilizerBaseBuilding asset cannot
-         carry those two (its template does not declare them): Cost gives the
-         test well a build price, and Locked keeps the [TEST] tab out of normal
-         play, because a locked category only hides when every leaf is locked.
-         Delete this ModOp and the well asset to remove the variant. -->
-    <ModOp Type="addNextSibling" Path="//Template[Name='FertilizerBaseBuilding']">
-        <Template>
-            <Name>LoHEriWell</Name>
-            <Properties>
-                <Standard />
-                <Text />
-                <Building />
-                <Blocking />
-                <Cost />
-                <Object />
-                <Mesh />
-                <Selection>
-                    <OnSelection>
-                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
-                        <Values>
-                            <ActionList />
-                        </Values>
-                    </OnSelection>
-                </Selection>
-                <Constructable />
-                <Locked />
-                <IrrigationSource />
-                <SoundEmitter />
-            </Properties>
-        </Template>
-    </ModOp>
-
 </ModOps>

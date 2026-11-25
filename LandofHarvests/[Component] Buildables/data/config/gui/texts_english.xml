@@ -411,9 +411,5 @@
             <GUID>2001202483</GUID>
             <Text>[TEST] Irrigation</Text>
         </Text>
-        <Text>
-            <GUID>2001202484</GUID>
-            <Text>[TEST] Eri Well</Text>
-        </Text>
     </ModOp>
 </ModOps>
