@@ -11,4 +11,5 @@
     <Include File="../../../../panther/services.include.xml" />
     <Include File="../../../../panther/timber.include.xml" />
     <Include File="../../../../panther/bricks.include.xml" />
+    <Include File="../../../../panther/harbour.include.xml" />
 </ModOps>

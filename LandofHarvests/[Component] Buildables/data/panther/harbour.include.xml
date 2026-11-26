@@ -1,0 +1,1524 @@
+<ModOps>
+    <!-- Land of Harvests - Marudia harbour set (eight buildings).
+         GUID allocation (Land of Harvests band 2001202000-2001202499):
+           buildings     2001202149 Quay, 2001202157 Depot, 2001202158 Harbourmaster's Office,
+                         2001202159 Mounted Guns, 2001202173 Cannon Tower, 2001202174 Pier,
+                         2001202175 Repair Crane, 2001202176 Commuter Pier.
+           descriptions  2001202473-2001202480 (the 2400-2472 description/farm-field slots
+                         are full; these are the next free slots in the band).
+           category      2001202156 Marudia Harbour (sorted-view tab).
+
+         Method: each asset is the complete vanilla base of the same template, copied
+         verbatim and then edited only where the New World (Colony01) overlay differs:
+         AssociatedRegions -> Colony01, the Blocking ground decals -> the Colony01 quay
+         base 102460/102459, and the Object variation filename -> the Colony01 model.
+         Radius, capacity, coverage, hit points, attack values and cost are kept exactly
+         as the vanilla base, including the bricks 1010205 cost line. Placing a base
+         asset's Old World model in Marudia would look wrong, so the Colony01 model from
+         vanilla's own colony01 overlay is used; the mechanism (a complete asset, no
+         BaseAssetGUID) is the mod's proven clone pattern.
+
+         Workforce rule: a service staffs from its own tier. The 0-Uzhavar pieces (Quay,
+         Pier) carry Uzhavar workforce 2001202027; the 300-Uzhavar pieces carry Vanigar
+         workforce 2001202037. The Quay is a Street, and streets carry no Maintenance by
+         vanilla design, so it has no workforce line.
+
+         None of these needs a harbour-slot type: they are harbour-area buildings placed
+         on the shoreline, and no base block references a HarbourSlot/KontorSlot. The
+         Commuter Pier keeps vanilla's BuildingUnique WorkforceConnector/Area flag. -->
+
+    <!-- =====================================================================
+         Marudia Quay (2001202149)
+         Vanilla source: Quay System (1010567), Template Street.
+         The Colony01 variant is vanilla 101339 (Quay System Colony01), a Street that
+         points at the colony quay cfg with InternalID 30. New GUID, new ID, the colony
+         cfg, a free InternalID (32; vanilla uses 11 and 30, 31 is the decal base), and
+         the picking asset point at the new GUID. Cost is the base quay cost verbatim.
+         ===================================================================== -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Street</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202149</GUID>
+                    <Name>Marudia Quay</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_quay.png</IconFilename>
+                    <ID>QuaySystemMarudia</ID>
+                    <InfoDescription>2001202473</InfoDescription>
+                </Standard>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>5</Amount>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>1</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>Street</TemplateName>
+                                        <Index>1</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>2</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>Street</TemplateName>
+                                        <Index>2</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>3</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>Street</TemplateName>
+                                        <Index>3</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>4</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>Street</TemplateName>
+                                        <Index>4</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>5</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>Street</TemplateName>
+                                        <Index>5</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Street>
+                    <CfgFileName>data/graphics/buildings/special/quay_system_colony01_01/props/quay_system_colony01_01.cfg</CfgFileName>
+                    <InternalID>32</InternalID>
+                    <DecalMapping>data/config/street/quay_new.txt.bin</DecalMapping>
+                    <DecalVariation>data/config/street/quay_new_var.txt</DecalVariation>
+                    <StyleRows>8</StyleRows>
+                    <StyleCols>8</StyleCols>
+                    <OverbuildRule>Harbour</OverbuildRule>
+                    <IsLogicRoad>0</IsLogicRoad>
+                    <IsHarbour>1</IsHarbour>
+                    <IsPlazza>1</IsPlazza>
+                    <HasFeedbackPathPlanningPenalty>0</HasFeedbackPathPlanningPenalty>
+                    <AdaptToNeighbors>
+                        <AdaptGroups>Quay_And_QuaySpecial;Quay_And_QuayBase_And_HiddenFences</AdaptGroups>
+                        <NeighborsThatMakeUsAdapt>Quay_And_QuaySpecial;QuayStreet</NeighborsThatMakeUsAdapt>
+                    </AdaptToNeighbors>
+                    <NeighbourToTransitionRule>44</NeighbourToTransitionRule>
+                </Street>
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <DestroySounds>
+                        <Item>
+                            <Sound>9818756</Sound>
+                        </Item>
+                    </DestroySounds>
+                    <ConstructionSounds>
+                        <BuildSuccessful>
+                            <Item>
+                                <Sound>215916</Sound>
+                            </Item>
+                        </BuildSuccessful>
+                        <BuildMoveStart>
+                            <Item>
+                                <Sound>9818755</Sound>
+                            </Item>
+                        </BuildMoveStart>
+                        <BuildMoveSuccess>
+                            <Item>
+                                <Sound>203995</Sound>
+                            </Item>
+                        </BuildMoveSuccess>
+                        <BuildMoveEnd>
+                            <Item>
+                                <Sound>200141</Sound>
+                            </Item>
+                        </BuildMoveEnd>
+                    </ConstructionSounds>
+                    <ConstructionStreetSounds>
+                        <BuildAddWaypoint>
+                            <Item>
+                                <Sound>215918</Sound>
+                            </Item>
+                        </BuildAddWaypoint>
+                    </ConstructionStreetSounds>
+                </SoundEmitter>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Marudia Quay</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Building>
+                    <BuildingCategoryName>11150</BuildingCategoryName>
+                    <Movable>0</Movable>
+                    <PickingAsset>2001202149</PickingAsset>
+                    <TerrainType>Water_Including_Coast</TerrainType>
+                </Building>
+                <Ornament />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- =====================================================================
+         Marudia Depot (2001202157)
+         Vanilla source: harbor_01 (Depot) (1010519), Template HarborDepot.
+         Colony01 variant is vanilla 101278. Cost kept verbatim (money 2500, timber 10,
+         bricks 10, beams, etc.). Workforce Vanigar 2001202037.
+         ===================================================================== -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>HarborDepot</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202157</GUID>
+                    <Name>Marudia Depot</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_depot.png</IconFilename>
+                    <InfoDescription>2001202474</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildingCategoryName>11150</BuildingCategoryName>
+                    <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                </Blocking>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/harbor_01_colony_01/harbor_01_colony_01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/harbor_01_colony_01/harbor_01_colony_01_var02.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202157</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <AmbientMoodProvider>
+                    <Murmur>Harbor</Murmur>
+                </AmbientMoodProvider>
+                <Constructable />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Attackable>
+                    <AttackableType>HarbourBuilding</AttackableType>
+                    <MaximumHitPoints>3000</MaximumHitPoints>
+                    <PausedTimeIfAttacked>0</PausedTimeIfAttacked>
+                    <HPBarOffset>8</HPBarOffset>
+                    <DefenseByAIFactor>151</DefenseByAIFactor>
+                    <MoralePower>25</MoralePower>
+                    <IslandWarFlag>102303</IslandWarFlag>
+                    <ExplosionEffects>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborDepot</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <ExplosionEffectFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_02.cfg</ExplosionEffectFilePath>
+                        </Item>
+                    </ExplosionEffects>
+                    <ExplosionEffectsMin>1</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>2</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>5</SelfHealPerHealTick>
+                </Attackable>
+                <Warehouse>
+                    <WarehouseStorage>
+                        <StorageMax>50</StorageMax>
+                    </WarehouseStorage>
+                </Warehouse>
+                <StorageBase />
+                <Locked />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>20</Amount>
+                            <InactiveAmount>20</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Pausable />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200896</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>200892</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <DestroySounds>
+                        <Item>
+                            <Sound>9818756</Sound>
+                        </Item>
+                    </DestroySounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <Infolayer />
+                <UpgradeList />
+                <LogisticNode>
+                    <TransporterCountMax>0</TransporterCountMax>
+                </LogisticNode>
+                <FeedbackController />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- =====================================================================
+         Marudia Harbourmaster's Office (2001202158)
+         Vanilla source: harbor_office (100586), Template HarborOffice.
+         Colony01 variant is vanilla 101286. Cost verbatim. Workforce Vanigar 2001202037.
+         ===================================================================== -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>HarborOffice</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202158</GUID>
+                    <Name>Marudia Harbourmaster's Office</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_kontor.png</IconFilename>
+                    <InfoDescription>2001202475</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildingCategoryName>11152</BuildingCategoryName>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                </Blocking>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>20</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/harbor_office_colony01/harbor_office_colony01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202158</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ConstructionSounds>
+                        <BuildSuccessful>
+                            <Item>
+                                <Sound>206544</Sound>
+                            </Item>
+                        </BuildSuccessful>
+                    </ConstructionSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <ItemContainer>
+                    <UnsocketSound>247106</UnsocketSound>
+                </ItemContainer>
+                <UpgradeList />
+                <Attackable>
+                    <AttackableType>HarbourBuilding</AttackableType>
+                    <MaximumHitPoints>5000</MaximumHitPoints>
+                    <PausedTimeIfAttacked>0</PausedTimeIfAttacked>
+                    <DefenseByAIFactor>333</DefenseByAIFactor>
+                    <MoralePower>100</MoralePower>
+                    <IslandWarFlag>102303</IslandWarFlag>
+                    <RuinSmokeParticles>
+                        <Item>
+                            <SmokeParticleFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_02.cfg</SmokeParticleFilePath>
+                        </Item>
+                        <Item>
+                            <SmokeParticleFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_03.cfg</SmokeParticleFilePath>
+                        </Item>
+                    </RuinSmokeParticles>
+                    <RuinSmokeParticlesMin>1</RuinSmokeParticlesMin>
+                    <RuinSmokeParticlesMax>4</RuinSmokeParticlesMax>
+                    <RuinSmokeParticleRectBorderPercent>0.2</RuinSmokeParticleRectBorderPercent>
+                    <ExplosionEffects>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborOffice</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <ExplosionEffectFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_03.cfg</ExplosionEffectFilePath>
+                        </Item>
+                    </ExplosionEffects>
+                    <ExplosionEffectsMin>2</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>2</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>5</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>50</Amount>
+                            <InactiveAmount>25</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Culture />
+                <Warehouse />
+                <LogisticNode>
+                    <TransporterCountMax>0</TransporterCountMax>
+                </LogisticNode>
+                <StorageBase>
+                    <ProductStorageList>120055</ProductStorageList>
+                </StorageBase>
+                <Distribution />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- =====================================================================
+         Marudia Mounted Guns (2001202159)
+         Vanilla source: harbor_04 (Tower 01, Puckle Gun) (1010522),
+         Template HarborBuildingAttacker. Display name "Mounted Guns" (vanilla Text).
+         Colony01 variant is vanilla 101563. Cost and attack values verbatim.
+         Workforce Vanigar 2001202037.
+         ===================================================================== -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>HarborBuildingAttacker</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202159</GUID>
+                    <Name>Marudia Mounted Guns</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_defense_tower_pucklegun.png</IconFilename>
+                    <InfoDescription>2001202476</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildingCategoryName>11150</BuildingCategoryName>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                    <RemoveGrass>0</RemoveGrass>
+                </Blocking>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/harbor_04_colony01/harbor_04_colony01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202159</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <AmbientMoodProvider />
+                <Constructable />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2000</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010221</Ingredient>
+                            <Amount>5</Amount>
+                        </Item>
+                    </Costs>
+                    <InfluenceCostType>DefenseBuilding</InfluenceCostType>
+                    <InfluenceCostPoints>3</InfluenceCostPoints>
+                </Cost>
+                <Attackable>
+                    <AttackableType>HarbourBuilding</AttackableType>
+                    <MaximumHitPoints>3200</MaximumHitPoints>
+                    <DefenseByAIFactor>200</DefenseByAIFactor>
+                    <MilitaryDefensePoints>2</MilitaryDefensePoints>
+                    <MoralePower>50</MoralePower>
+                    <IslandWarFlag>102307</IslandWarFlag>
+                    <ExplosionEffects>
+                        <Item>
+                            <ExplosionEffectFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_03.cfg</ExplosionEffectFilePath>
+                        </Item>
+                    </ExplosionEffects>
+                    <ExplosionEffectsMin>1</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>1</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>5</SelfHealPerHealTick>
+                </Attackable>
+                <Attacker>
+                    <BasicAttackType>HarbourTower</BasicAttackType>
+                    <BaseDamage>23</BaseDamage>
+                    <AttackRange>72</AttackRange>
+                    <LineOfSightRange>72</LineOfSightRange>
+                    <Turrets>
+                        <Item>
+                            <TurnSpan>360</TurnSpan>
+                            <TurretCfg>data/graphics/buildings/special/harbor_04/harbor_04_turret.cfg</TurretCfg>
+                        </Item>
+                    </Turrets>
+                    <ProjectileAsset>102217</ProjectileAsset>
+                    <MuzzleEffectAssets>
+                        <Item>
+                            <MuzzleEffectAsset>101975</MuzzleEffectAsset>
+                        </Item>
+                    </MuzzleEffectAssets>
+                    <AccuracyBase>21</AccuracyBase>
+                    <AccuracyIncreaseOverDistance>20</AccuracyIncreaseOverDistance>
+                    <AccuracyByDistance>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborBuildingAttacker</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <AccuracyByDistancePair>
+                                <CorrespondingAccuracy>5</CorrespondingAccuracy>
+                            </AccuracyByDistancePair>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>1</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborBuildingAttacker</TemplateName>
+                                        <Index>1</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <AccuracyByDistancePair>
+                                <EnemyDistanceRelToAttackRange>40</EnemyDistanceRelToAttackRange>
+                                <CorrespondingAccuracy>5</CorrespondingAccuracy>
+                            </AccuracyByDistancePair>
+                        </Item>
+                        <Item>
+                            <AccuracyByDistancePair>
+                                <EnemyDistanceRelToAttackRange>55</EnemyDistanceRelToAttackRange>
+                                <CorrespondingAccuracy>20</CorrespondingAccuracy>
+                            </AccuracyByDistancePair>
+                        </Item>
+                        <Item>
+                            <AccuracyByDistancePair>
+                                <EnemyDistanceRelToAttackRange>70</EnemyDistanceRelToAttackRange>
+                                <CorrespondingAccuracy>25</CorrespondingAccuracy>
+                            </AccuracyByDistancePair>
+                        </Item>
+                        <Item>
+                            <AccuracyByDistancePair>
+                                <EnemyDistanceRelToAttackRange>100</EnemyDistanceRelToAttackRange>
+                            </AccuracyByDistancePair>
+                        </Item>
+                    </AccuracyByDistance>
+                </Attacker>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>10</Amount>
+                            <InactiveAmount>5</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>5</Amount>
+                        </Item>
+                    </Maintenances>
+                    <ConsumerPriority>1</ConsumerPriority>
+                </Maintenance>
+                <Locked />
+                <DelayedConstruction />
+                <Pausable />
+                <Infolayer />
+                <SoundEmitter>
+                    <DestroySounds>
+                        <Item>
+                            <Sound>9818756</Sound>
+                        </Item>
+                    </DestroySounds>
+                    <ConstructionSounds>
+                        <BuildSuccessful>
+                            <Item>
+                                <Sound>206544</Sound>
+                            </Item>
+                        </BuildSuccessful>
+                        <BuildFailed>
+                            <Item>
+                                <Sound>9818387</Sound>
+                            </Item>
+                        </BuildFailed>
+                        <BuildMoveStart>
+                            <Item>
+                                <Sound>9818755</Sound>
+                            </Item>
+                        </BuildMoveStart>
+                        <BuildMoveEnd>
+                            <Item>
+                                <Sound>200141</Sound>
+                            </Item>
+                        </BuildMoveEnd>
+                    </ConstructionSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <CommandQueue />
+                <Culture>
+                    <Attractiveness>0</Attractiveness>
+                </Culture>
+                <UpgradeList />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- =====================================================================
+         Marudia Cannon Tower (2001202173)
+         Vanilla source: harbor_05 (Tower 02, Cannon Tower) (1010523),
+         Template HarborBuildingAttacker. Colony01 variant is vanilla 101570.
+         Cost and attack values verbatim. Workforce Vanigar 2001202037.
+         ===================================================================== -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>HarborBuildingAttacker</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202173</GUID>
+                    <Name>Marudia Cannon Tower</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_defense_tower_cannon.png</IconFilename>
+                    <InfoDescription>2001202477</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildingCategoryName>11150</BuildingCategoryName>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                    <RemoveGrass>0</RemoveGrass>
+                </Blocking>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/harbor_05_colony01/harbor_05_colony01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202173</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <AmbientMoodProvider />
+                <Constructable />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>4000</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                            <Amount>8</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010221</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Costs>
+                    <InfluenceCostType>DefenseBuilding</InfluenceCostType>
+                    <InfluenceCostPoints>7</InfluenceCostPoints>
+                </Cost>
+                <Attackable>
+                    <AttackableType>HarbourBuilding</AttackableType>
+                    <MaximumHitPoints>4800</MaximumHitPoints>
+                    <DefenseByAIFactor>301</DefenseByAIFactor>
+                    <MilitaryDefensePoints>3.5</MilitaryDefensePoints>
+                    <MoralePower>50</MoralePower>
+                    <IslandWarFlag>102307</IslandWarFlag>
+                    <ExplosionEffects>
+                        <Item>
+                            <ExplosionEffectFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_02.cfg</ExplosionEffectFilePath>
+                        </Item>
+                    </ExplosionEffects>
+                    <ExplosionEffectsMin>1</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>1</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>5</SelfHealPerHealTick>
+                </Attackable>
+                <Attacker>
+                    <BasicAttackType>HarbourTower</BasicAttackType>
+                    <BaseDamage>150</BaseDamage>
+                    <ReloadTime>50</ReloadTime>
+                    <AttackRange>92</AttackRange>
+                    <LineOfSightRange>92</LineOfSightRange>
+                    <Turrets>
+                        <Item>
+                            <TurnSpan>360</TurnSpan>
+                            <TurretCfg>data/graphics/buildings/special/harbor_05/harbor_05_turret.cfg</TurretCfg>
+                        </Item>
+                    </Turrets>
+                    <ProjectileAsset>101974</ProjectileAsset>
+                    <MuzzleEffectAssets>
+                        <Item>
+                            <MuzzleEffectAsset>102220</MuzzleEffectAsset>
+                        </Item>
+                    </MuzzleEffectAssets>
+                    <EmitProjectileTimeAfterStartAnimation>0.3</EmitProjectileTimeAfterStartAnimation>
+                    <AccuracyBase>1</AccuracyBase>
+                    <AccuracyIncreaseOverDistance>100</AccuracyIncreaseOverDistance>
+                    <AccuracyByDistance>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborBuildingAttacker</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>1</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborBuildingAttacker</TemplateName>
+                                        <Index>1</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <AccuracyByDistancePair>
+                                <CorrespondingAccuracy>100</CorrespondingAccuracy>
+                            </AccuracyByDistancePair>
+                        </Item>
+                    </AccuracyByDistance>
+                </Attacker>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>30</Amount>
+                            <InactiveAmount>15</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                    <ConsumerPriority>1</ConsumerPriority>
+                </Maintenance>
+                <Locked />
+                <DelayedConstruction />
+                <Pausable />
+                <Infolayer />
+                <SoundEmitter>
+                    <DestroySounds>
+                        <Item>
+                            <Sound>9818756</Sound>
+                        </Item>
+                    </DestroySounds>
+                    <ConstructionSounds>
+                        <BuildSuccessful>
+                            <Item>
+                                <Sound>206544</Sound>
+                            </Item>
+                        </BuildSuccessful>
+                        <BuildFailed>
+                            <Item>
+                                <Sound>9818387</Sound>
+                            </Item>
+                        </BuildFailed>
+                        <BuildMoveStart>
+                            <Item>
+                                <Sound>9818755</Sound>
+                            </Item>
+                        </BuildMoveStart>
+                        <BuildMoveEnd>
+                            <Item>
+                                <Sound>200141</Sound>
+                            </Item>
+                        </BuildMoveEnd>
+                    </ConstructionSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <CommandQueue />
+                <Culture>
+                    <Attractiveness>0</Attractiveness>
+                </Culture>
+                <UpgradeList />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- =====================================================================
+         Marudia Pier (2001202174)
+         Vanilla source: harbor_08 (Pier) (100519), Template HarborLandingStage7.
+         Colony01 variant is vanilla 101344. Cost verbatim. The vanilla Upgradable
+         target (Advanced Pier 125028) is emptied so no vanilla building is linked into
+         Marudia. Workforce Uzhavar 2001202027.
+         ===================================================================== -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>HarborLandingStage7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202174</GUID>
+                    <Name>Marudia Pier</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_pier.png</IconFilename>
+                    <InfoDescription>2001202478</InfoDescription>
+                </Standard>
+                <Text />
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAssetExtra>100691</GroundDecalAssetExtra>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                    <HarbourAreaExpand>1</HarbourAreaExpand>
+                </Blocking>
+                <Building>
+                    <BuildingCategoryName>11150</BuildingCategoryName>
+                    <Destructable>1</Destructable>
+                    <TerrainType>Water_Including_Coast</TerrainType>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>30</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>50</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                            <Amount>40</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                            <Amount>40</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Selection>
+                    <GUIType>Pier</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/harbor_08_colony/harbor_08_colony.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202174</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <Constructable />
+                <Mesh />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200896</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <ConstructionSounds>
+                        <BuildSuccessful>
+                            <Item>
+                                <Sound>206544</Sound>
+                            </Item>
+                        </BuildSuccessful>
+                    </ConstructionSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <Locked />
+                <Infolayer />
+                <FeedbackController />
+                <MinimapToken />
+                <AmbientMoodProvider />
+                <LoadingPier>
+                    <NumOfPiers>1</NumOfPiers>
+                    <LoadingSpeed>2</LoadingSpeed>
+                    <MinLoadingTime>5</MinLoadingTime>
+                </LoadingPier>
+                <Attackable>
+                    <AttackableType>HarbourBuilding</AttackableType>
+                    <MaximumHitPoints>4000</MaximumHitPoints>
+                    <PausedTimeIfAttacked>0</PausedTimeIfAttacked>
+                    <HPBarOffset>5.5</HPBarOffset>
+                    <MoralePower>50</MoralePower>
+                    <IslandWarFlag>102303</IslandWarFlag>
+                    <HasRuinState>1</HasRuinState>
+                    <ExplosionEffects>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborLandingStage7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <ExplosionEffectFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_02.cfg</ExplosionEffectFilePath>
+                        </Item>
+                    </ExplosionEffects>
+                    <ExplosionEffectsMin>2</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>2</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>5</SelfHealPerHealTick>
+                </Attackable>
+                <StorageBase>
+                    <ProductStorageList>120060</ProductStorageList>
+                </StorageBase>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>50</Amount>
+                            <InactiveAmount>25</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202027</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <UpgradeList />
+                <LogisticNode>
+                    <TransporterCountMax>0</TransporterCountMax>
+                </LogisticNode>
+                <Upgradable />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- =====================================================================
+         Marudia Repair Crane (2001202175)
+         Vanilla source: harbor_07 (Repair Crane) (1010525), Template RepairCrane.
+         Colony01 variant is vanilla 101573. The HealRadius 20 is kept verbatim.
+         Cost verbatim. Workforce Vanigar 2001202037.
+         ===================================================================== -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>RepairCrane</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202175</GUID>
+                    <Name>Marudia Repair Crane</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_repair_crane.png</IconFilename>
+                    <InfoDescription>2001202479</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildingCategoryName>11150</BuildingCategoryName>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                </Blocking>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/harbor_07_colony_01/harbor_07_colony_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202175</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <AmbientMoodProvider />
+                <Constructable />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>15</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>15</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                            <Amount>25</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                    </Costs>
+                    <InfluenceCostType>DefenseBuilding</InfluenceCostType>
+                    <InfluenceCostPoints>3</InfluenceCostPoints>
+                </Cost>
+                <Attackable>
+                    <AttackableType>HarbourBuilding</AttackableType>
+                    <MaximumHitPoints>4000</MaximumHitPoints>
+                    <PausedTimeIfAttacked>0</PausedTimeIfAttacked>
+                    <HPBarOffset>6.5</HPBarOffset>
+                    <DefenseByAIFactor>201</DefenseByAIFactor>
+                    <MilitaryDefensePoints>1.5</MilitaryDefensePoints>
+                    <MilitaryAirDefensePoints>1.25</MilitaryAirDefensePoints>
+                    <MoralePower>50</MoralePower>
+                    <IslandWarFlag>102308</IslandWarFlag>
+                    <HasRuinState>1</HasRuinState>
+                    <ExplosionEffects>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>RepairCrane</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <ExplosionEffectFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_02.cfg</ExplosionEffectFilePath>
+                        </Item>
+                    </ExplosionEffects>
+                    <ExplosionEffectsMin>1</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>1</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>5</SelfHealPerHealTick>
+                </Attackable>
+                <Infolayer />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>50</Amount>
+                            <InactiveAmount>25</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Locked />
+                <RepairCrane>
+                    <HealRadius>20</HealRadius>
+                    <HealPerMinute>600</HealPerMinute>
+                    <HealBuildingsPerMinute>600</HealBuildingsPerMinute>
+                </RepairCrane>
+                <Pausable />
+                <DelayedConstruction />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200896</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <ConstructionSounds>
+                        <BuildSuccessful>
+                            <Item>
+                                <Sound>206544</Sound>
+                            </Item>
+                        </BuildSuccessful>
+                    </ConstructionSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <UpgradeList />
+                <FeedbackController />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- =====================================================================
+         Marudia Commuter Pier (2001202176)
+         Vanilla source: harbor_16 (Commuter Pier) (101642), Template WorkforceConnector.
+         Vanilla has no Colony01 variant, so the region is added to the Building block
+         and the region-agnostic workforce_transfer_building.cfg model is kept. Cost and
+         the WorkforceConnector/Area unique flag verbatim. Workforce Vanigar 2001202037.
+         ===================================================================== -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>WorkforceConnector</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202176</GUID>
+                    <Name>Marudia Commuter Pier</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_commuter_pier.png</IconFilename>
+                    <InfoDescription>2001202480</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildingCategoryName>11150</BuildingCategoryName>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAssetExtra>100691</GroundDecalAssetExtra>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                </Blocking>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/workforce_transfer_building/workforce_transfer_building.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202176</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <AmbientMoodProvider>
+                    <Murmur>Harbor</Murmur>
+                </AmbientMoodProvider>
+                <Constructable />
+                <Selection>
+                    <GUIType>WorkforceConnector</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>WorkforceConnector</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Amount>25000</Amount>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>1</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>WorkforceConnector</TemplateName>
+                                        <Index>1</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Ingredient>1010218</Ingredient>
+                            <Amount>50</Amount>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>2</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>WorkforceConnector</TemplateName>
+                                        <Index>2</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Ingredient>1010207</Ingredient>
+                            <Amount>40</Amount>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>3</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>WorkforceConnector</TemplateName>
+                                        <Index>3</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Ingredient>1010202</Ingredient>
+                            <Amount>30</Amount>
+                        </Item>
+                    </Costs>
+                    <InfluenceCostType>WorkforceTransfer</InfluenceCostType>
+                </Cost>
+                <Locked />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>1000</Amount>
+                            <InactiveAmount>500</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>20</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Infolayer />
+                <Attackable>
+                    <AttackableType>HarbourBuilding</AttackableType>
+                    <MaximumHitPoints>5000</MaximumHitPoints>
+                    <PausedTimeIfAttacked>0</PausedTimeIfAttacked>
+                    <HPBarOffset>5</HPBarOffset>
+                    <MoralePower>100</MoralePower>
+                    <IslandWarFlag>102303</IslandWarFlag>
+                    <ExplosionEffects>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>WorkforceConnector</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <ExplosionEffectFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_02.cfg</ExplosionEffectFilePath>
+                        </Item>
+                    </ExplosionEffects>
+                    <ExplosionEffectsMin>2</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>3</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>5</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable>
+                    <CanPauseManually>1</CanPauseManually>
+                </Pausable>
+                <SoundEmitter>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <IncidentInfectable />
+                <FeedbackController />
+                <WorkforceConnector />
+                <UpgradeList />
+                <BuildingUnique>
+                    <Uniques>
+                        <Item>
+                            <UniqueType>WorkforceConnector</UniqueType>
+                            <UniqueScope>Area</UniqueScope>
+                        </Item>
+                    </Uniques>
+                </BuildingUnique>
+                <StreetActivation />
+                <LogisticNode>
+                    <TransporterCountMax>0</TransporterCountMax>
+                </LogisticNode>
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>

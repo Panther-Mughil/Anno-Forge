@@ -50,6 +50,12 @@
                             <Item>
                                 <Building>2001202144</Building>
                             </Item>
+                            <Item>
+                                <Building>2001202149</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202174</Building>
+                            </Item>
                         </BuildingList>
                 </ConstructionCategory>
                 <Text>
@@ -104,6 +110,24 @@
                             </Item>
                             <Item>
                                 <Building>2001202148</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202157</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202158</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202159</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202173</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202175</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202176</Building>
                             </Item>
                         </BuildingList>
                 </ConstructionCategory>
@@ -323,11 +347,66 @@
     </ModOp>
     <!-- END SORTED CATEGORY MARUDIA NEEDS -->
 
+    <!-- START SORTED CATEGORY MARUDIA HARBOUR -->
+    <!-- The eight harbour buildings. The tab renders at entry because Quay
+         (2001202149) and Pier (2001202174) are unlocked at entry; the other six
+         are greyed until the 300-Uzhavar trigger 2001202285 unlocks them. -->
+    <ModOp Type="addNextSibling" GUID='2001202155'>
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202156</GUID>
+                    <Name>Marudia Harbour</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_buildings.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                            <Item>
+                                <Building>2001202149</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202174</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202157</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202158</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202159</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202173</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202175</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202176</Building>
+                            </Item>
+                        </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Marudia Harbour</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END SORTED CATEGORY MARUDIA HARBOUR -->
+
     <!-- START ADD SORTED CONSTRUCTION MENU -->
-    <!-- The four Marudia sorted tabs are added to Colony01's BuildingCategory
+    <!-- The five Marudia sorted tabs are added to Colony01's BuildingCategory
          branch, never to the Tier branch. Each add is guarded on its own
-         category so a reload cannot double the entry. No Marudia item belongs
-         in a Harbour tab, so no Harbour tab is created. -->
+         category so a reload cannot double the entry. Marudia Harbour
+         (2001202156) is the fifth tab and lists the eight harbour buildings. -->
     <ModOp Type="add" GUID='25000035'
         Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001202152']"
         Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
@@ -354,6 +433,13 @@
         Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
         <Item>
             <Category>2001202155</Category>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID='25000035'
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001202156']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        <Item>
+            <Category>2001202156</Category>
         </Item>
     </ModOp>
     <!-- END ADD SORTED CONSTRUCTION MENU -->

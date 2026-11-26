@@ -455,5 +455,73 @@
             <GUID>2001202465</GUID>
             <Text>The administrative heart of the town, serving the whole island.</Text>
         </Text>
+        <Text>
+            <GUID>2001202149</GUID>
+            <Text>Marudia Quay</Text>
+        </Text>
+        <Text>
+            <GUID>2001202473</GUID>
+            <Text>A stone quay for mooring ships and reclaiming land from the harbour.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202157</GUID>
+            <Text>Marudia Depot</Text>
+        </Text>
+        <Text>
+            <GUID>2001202474</GUID>
+            <Text>A small harbour store that holds goods before they are shipped.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202158</GUID>
+            <Text>Marudia Harbourmaster's Office</Text>
+        </Text>
+        <Text>
+            <GUID>2001202475</GUID>
+            <Text>The harbour administration, with item slots that boost nearby harbour buildings.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202159</GUID>
+            <Text>Marudia Mounted Guns</Text>
+        </Text>
+        <Text>
+            <GUID>2001202476</GUID>
+            <Text>A light coastal defence that fires on hostile ships.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202173</GUID>
+            <Text>Marudia Cannon Tower</Text>
+        </Text>
+        <Text>
+            <GUID>2001202477</GUID>
+            <Text>A heavy coastal defence that fires on hostile ships.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202174</GUID>
+            <Text>Marudia Pier</Text>
+        </Text>
+        <Text>
+            <GUID>2001202478</GUID>
+            <Text>A landing stage where ships load and unload cargo.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202175</GUID>
+            <Text>Marudia Repair Crane</Text>
+        </Text>
+        <Text>
+            <GUID>2001202479</GUID>
+            <Text>Repairs damaged ships and harbour buildings within its radius.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202176</GUID>
+            <Text>Marudia Commuter Pier</Text>
+        </Text>
+        <Text>
+            <GUID>2001202480</GUID>
+            <Text>Connects the island's workforce pools across the harbour.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202156</GUID>
+            <Text>Marudia Harbour</Text>
+        </Text>
     </ModOp>
 </ModOps>

@@ -297,10 +297,33 @@ namespace and are ours; they key the three service descriptions.
 6. 2001202154 - Marudia Public Services (Therukoothu)
 7. 2001202155 - Marudia Needs (all 11 chains)
 
-The four sorted-view tabs are inserted into
+The five sorted-view tabs are inserted into
 `RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories`, not the Tier branch. The host New
-World six stay hidden in Marudia by the gate; Harbour is omitted because no Marudia item belongs
-there, and `2001202156` stays reserved.
+World six stay hidden in Marudia by the gate. `2001202156` is the Marudia Harbour tab, a fifth
+sorted tab listing the eight harbour buildings below.
+
+### Harbour buildings (2026-11-26)
+
+Each is a clone of the complete vanilla base asset, given `AssociatedRegions Colony01`, the
+Colony01 model and the Colony01 quay-base ground decals (102460/102459), and workforce in
+`Maintenance`. Building GUIDs from the free slots `2001202149`, `2001202157`-`2001202159`,
+`2001202173`-`2001202176`; descriptions from the next free slots after the full 2400-2472 band,
+`2001202473`-`2001202480`. All eight are members of `[Component] Buildables/data/panther/
+harbour.include.xml` and the SBR fragment's `content_items`.
+
+| Marudia building | GUID | Description | Vanilla base (Template) | Unlock |
+|---|---|---|---|---|
+| Quay | 2001202149 | 2001202473 | Quay System `1010567` (Street) | 0 Uzhavar (SBR always_on_entry) |
+| Depot | 2001202157 | 2001202474 | `harbor_01 (Depot)` `1010519` (HarborDepot) | 300 Uzhavar (trigger 2001202285) |
+| Harbourmaster's Office | 2001202158 | 2001202475 | `harbor_office` `100586` (HarborOffice) | 300 Uzhavar |
+| Mounted Guns | 2001202159 | 2001202476 | `harbor_04 (Tower 01, Puckle Gun)` `1010522` (HarborBuildingAttacker) | 300 Uzhavar |
+| Cannon Tower | 2001202173 | 2001202477 | `harbor_05 (Tower 02, Cannon Tower)` `1010523` (HarborBuildingAttacker) | 300 Uzhavar |
+| Pier | 2001202174 | 2001202478 | `harbor_08 (Pier)` `100519` (HarborLandingStage7) | 0 Uzhavar (SBR always_on_entry) |
+| Repair Crane | 2001202175 | 2001202479 | `harbor_07 (Repair Crane)` `1010525` (RepairCrane) | 300 Uzhavar |
+| Commuter Pier | 2001202176 | 2001202480 | `harbor_16 (Commuter Pier)` `101642` (WorkforceConnector) | 300 Uzhavar |
+
+The Quay is a Street, so it carries no `Maintenance` and no workforce line. The Pier's vanilla
+`Upgradable` (Advanced Pier `125028`) is emptied. In-game rendering is not yet verified.
 
 ***
 
