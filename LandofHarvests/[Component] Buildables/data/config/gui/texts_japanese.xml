@@ -395,5 +395,21 @@
             <GUID>2001202171</GUID>
             <Text>Marudia Timber Chain</Text>
         </Text>
+        <Text>
+            <GUID>2001202142</GUID>
+            <Text>Marudia Trade Union</Text>
+        </Text>
+        <Text>
+            <GUID>2001202455</GUID>
+            <Text>A guild house where specialists and items are slotted to boost nearby production.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202143</GUID>
+            <Text>Marudia Fire Station</Text>
+        </Text>
+        <Text>
+            <GUID>2001202456</GUID>
+            <Text>Houses the fire brigade that answers fires within its radius.</Text>
+        </Text>
     </ModOp>
 </ModOps>

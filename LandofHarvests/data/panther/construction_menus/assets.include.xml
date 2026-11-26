@@ -38,6 +38,12 @@
                             <Item>
                                 <Building>2001202135</Building>
                             </Item>
+                            <Item>
+                                <Building>2001202142</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202143</Building>
+                            </Item>
                         </BuildingList>
                 </ConstructionCategory>
                 <Text>
@@ -178,6 +184,9 @@
                             <Item>
                                 <Building>2001202136</Building>
                             </Item>
+                            <Item>
+                                <Building>2001202142</Building>
+                            </Item>
                         </BuildingList>
                 </ConstructionCategory>
                 <Text>
@@ -208,6 +217,9 @@
                     <BuildingList>
                             <Item>
                                 <Building>2001202135</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202143</Building>
                             </Item>
                         </BuildingList>
                 </ConstructionCategory>
