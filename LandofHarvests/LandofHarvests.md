@@ -1,7 +1,8 @@
 # LAND OF HARVESTS
 
-> Design brief: `Docs/DESIGN.md` · Open work: `Docs/TODO-2026-11-26.md` · State:
-> `Docs/PROJECT-STATE.md` · Reskin record: `Docs/RESKIN-BAZAAR.md`.
+> Design: `/mnt/F/Anno-Modding/PROJECT.md` §4 · Open work: §7.1 · State: §2.
+> The former `Docs/` tree is archived at
+> `/mnt/F/Anno-Modding/Archives/Docs-consolidated-2026-11-26/` (reskin record among it).
 
 ## OVERVIEW
 
@@ -40,7 +41,7 @@
 
 ## DESIGN SUMMARY
 
-Full detail, including open technical questions, is in `Docs/DESIGN.md`.
+Full detail, including open technical questions, is in `PROJECT.md` §4 at the workspace root.
 
 ### Progression
 
@@ -165,7 +166,7 @@ Luxury: **Vetrilai Pakku** (betel farm + areca grove → preparation house) ·
 ### Products
 
 > **(2.001.202.060 - 2.001.202.099) (40 GUIDs)** — 23 allocated, 17 free.
-> Full table in `Docs/PRODUCTS-FERTILITIES.md`; old set archived 2026-11-16.
+> Full table in `PROJECT.md` §6 at the workspace root; old set archived 2026-11-16.
 
 - 2001202060 - Koozh (supply)
 - 2001202061 - Veshti (supply)
