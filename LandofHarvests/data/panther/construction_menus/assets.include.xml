@@ -51,10 +51,7 @@
                                 <Building>2001202144</Building>
                             </Item>
                             <Item>
-                                <Building>2001202149</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202174</Building>
+                                <Building>2001202177</Building>
                             </Item>
                         </BuildingList>
                 </ConstructionCategory>
@@ -112,22 +109,7 @@
                                 <Building>2001202148</Building>
                             </Item>
                             <Item>
-                                <Building>2001202157</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202158</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202159</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202173</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202175</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202176</Building>
+                                <Building>2001202178</Building>
                             </Item>
                         </BuildingList>
                 </ConstructionCategory>
@@ -348,8 +330,11 @@
     <!-- END SORTED CATEGORY MARUDIA NEEDS -->
 
     <!-- START SORTED CATEGORY MARUDIA HARBOUR -->
-    <!-- The eight harbour buildings. The tab renders at entry because Quay
-         (2001202149) and Pier (2001202174) are unlocked at entry; the other six
+    <!-- The eight harbour buildings in the sorted view (the flat Harbour tab is
+         kept beside the two tier subcategories). At entry it shows Quay
+         (2001202149), Depot (2001202157), Harbourmaster's Office (2001202158),
+         Mounted Guns (2001202159) and Repair Crane (2001202175); Pier
+         (2001202174), Commuter Pier (2001202176) and Cannon Tower (2001202173)
          are greyed until the 300-Uzhavar trigger 2001202285 unlocks them. -->
     <ModOp Type="addNextSibling" GUID='2001202155'>
         <Asset>
@@ -401,6 +386,104 @@
         </Asset>
     </ModOp>
     <!-- END SORTED CATEGORY MARUDIA HARBOUR -->
+
+    <!-- START HARBOUR SUBCATEGORY SMALL HARBOUR -->
+    <!-- The Uzhavar tier's harbour subcategory. Vanilla nests a
+         ConstructionCategory child into a tier's BuildingList with
+         <Item><Building>...</Building></Item>; vanilla's equivalent is
+         moderate construction menu harbour01 (tier) (500952, "Small
+         Harbour"), which the Worker tier (25000190) references the same
+         way and which no trigger unlocks. Like vanilla, this child carries
+         <Locked /> and renders under the unlocked Uzhavar tier; it is added
+         to the creative-mode trigger 2001202290 so the whole menu unlocks in
+         creative too. Membership: Quay 2001202149, Depot 2001202157,
+         Harbourmaster's Office 2001202158, Repair Crane 2001202175,
+         Mounted Guns 2001202159. -->
+    <ModOp Type="addNextSibling" GUID='2001202156'>
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202177</GUID>
+                    <Name>Small Harbour</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_buildings.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                            <Item>
+                                <Building>2001202149</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202157</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202158</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202175</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202159</Building>
+                            </Item>
+                        </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Small Harbour</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END HARBOUR SUBCATEGORY SMALL HARBOUR -->
+
+    <!-- START HARBOUR SUBCATEGORY BIG HARBOUR -->
+    <!-- The Vanigar tier's harbour subcategory. Vanilla's tier-mode label at
+         this position is moderate construction menu harbour02 (tier) (500953,
+         "Medium Harbour"); "Big Harbour" is vanilla's Colony01 harbour label
+         (501008). This module names it "Big Harbour" for the top Marudia tier,
+         as the owner asked. Membership: Pier 2001202174, Commuter Pier
+         2001202176, Cannon Tower 2001202173. Same child-category structure as
+         2001202177. -->
+    <ModOp Type="addNextSibling" GUID='2001202177'>
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202178</GUID>
+                    <Name>Big Harbour</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_buildings.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                            <Item>
+                                <Building>2001202174</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202176</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202173</Building>
+                            </Item>
+                        </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Big Harbour</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END HARBOUR SUBCATEGORY BIG HARBOUR -->
 
     <!-- START ADD SORTED CONSTRUCTION MENU -->
     <!-- The five Marudia sorted tabs are added to Colony01's BuildingCategory

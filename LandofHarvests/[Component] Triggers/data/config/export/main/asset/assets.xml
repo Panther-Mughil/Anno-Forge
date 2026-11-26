@@ -406,7 +406,11 @@
     </ModOp>
 
     <!-- 2001202285 - Uzhavar 300.
-         Unlocks the Therukoothu Theatre and the Vanigar Residence. -->
+         Unlocks the Therukoothu Theatre, the Vanigar Residence, the Marudia
+         Hospital and Town Hall, and the three upper-tier harbour buildings
+         (Pier 2001202174, Cannon Tower 2001202173, Commuter Pier 2001202176).
+         The five Uzhavar-tier harbour buildings moved to 0 Uzhavar (SBR
+         always_on_entry) and are no longer in this list. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -446,19 +450,10 @@
                                                 <Asset>2001202148</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001202157</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202158</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202159</Asset>
+                                                <Asset>2001202174</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202173</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202175</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202176</Asset>
@@ -934,6 +929,12 @@
                                                 <Asset>2001202156</Asset>
                                             </Item>
                                             <Item>
+                                                <Asset>2001202177</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202178</Asset>
+                                            </Item>
+                                            <Item>
                                                 <Asset>2001202149</Asset>
                                             </Item>
                                             <Item>
@@ -1015,6 +1016,12 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001202156</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202177</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202178</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202149</Asset>

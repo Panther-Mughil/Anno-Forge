@@ -24,6 +24,14 @@
             <GUID>2001202155</GUID>
             <Text>Marudia Needs</Text>
         </Text>
+        <Text>
+            <GUID>2001202177</GUID>
+            <Text>Small Harbour</Text>
+        </Text>
+        <Text>
+            <GUID>2001202178</GUID>
+            <Text>Big Harbour</Text>
+        </Text>
         <!-- Fertilities (defined in data/panther/fertilities/fertilities.include.xml).
              2238-2240 are defined in [Component] Buildables' texts file. -->
         <Text>
