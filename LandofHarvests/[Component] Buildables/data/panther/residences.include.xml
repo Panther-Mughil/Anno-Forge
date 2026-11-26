@@ -30,11 +30,19 @@
                     <Variations>
                         <Item>
                             <Filename>
-                                data/panther/buildings/residence/uzhavar_tier01/residence_colony01_tier01_estate02/residence_colony01_tier01_estate02.cfg</Filename>
+                                data/panther/buildings/residence/uzhavar_tier01_enbesa/residence_colony02_tier01_estate01/residence_colony02_tier01_estate01.cfg</Filename>
                         </Item>
                         <Item>
                             <Filename>
-                                data/panther/buildings/residence/uzhavar_tier01/residence_colony01_tier01_estate03/residence_colony01_tier01_estate03.cfg</Filename>
+                                data/panther/buildings/residence/uzhavar_tier01_enbesa/residence_colony02_tier01_estate02/residence_colony02_tier01_estate02.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>
+                                data/panther/buildings/residence/uzhavar_tier01_enbesa/residence_colony02_tier01_estate03/residence_colony02_tier01_estate03.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>
+                                data/panther/buildings/residence/uzhavar_tier01_enbesa/residence_colony02_tier01_estate04/residence_colony02_tier01_estate04.cfg</Filename>
                         </Item>
                     </Variations>
                     <DefaultParticipant>SA_Resident_tier01</DefaultParticipant>
