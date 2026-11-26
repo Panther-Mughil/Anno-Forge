@@ -419,5 +419,25 @@
             <GUID>2001202457</GUID>
             <Text>Keeps the peace, answering riots within its radius.</Text>
         </Text>
+        <Text>
+            <GUID>2001202145</GUID>
+            <Text>Marudia Clay Pit</Text>
+        </Text>
+        <Text>
+            <GUID>2001202458</GUID>
+            <Text>Digs clay from the island's clay deposits for the brickworks.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202146</GUID>
+            <Text>Marudia Brick Factory</Text>
+        </Text>
+        <Text>
+            <GUID>2001202459</GUID>
+            <Text>Fires clay into bricks for the trade union and fire station.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202172</GUID>
+            <Text>Marudia Brick Chain</Text>
+        </Text>
     </ModOp>
 </ModOps>
