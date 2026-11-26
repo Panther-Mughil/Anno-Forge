@@ -254,14 +254,23 @@ Chain buildings (2026-11-16):
 - 2001202140 - Marudia Timber Yard (clone of vanilla `factory_colony01_01` 101261)
 - 2001202141 - Marudia Lumberjack (clone of vanilla `agriculture_colony01_06` 101260)
 
+Uzhavar services (2026-11-26):
+- 2001202142 - Marudia Trade Union (clone of vanilla `guild_house` 1010516)
+- 2001202143 - Marudia Fire Station (clone of vanilla `institution_02` 1010463)
+- 2001202144 - Marudia Police Station (clone of vanilla `institution_01` 1010462)
+
+Their descriptions are 2001202455, 2001202456 and 2001202457. The trade union still
+carries the vanilla 5-brick cost, so it is not buildable until bricks exist.
+
 Both timber clones consume **Uzhavar Workforce `2001202027`**, not the vanilla Colony01
 workforce the source blocks carry (`colony workforce 1` `1010366`, the Jornalero workforce).
 The `Maintenance` item's `Product` was changed to `2001202027` in each building; the
 inheritance map and the vanilla amounts (20 Timber Yard, 10 Lumberjack) are unchanged.
 
 The three timber names are keyed by their asset GUIDs (`2001202140`, `2001202141`, `2001202171`)
-in all 11 Buildables text files. Do not use LineIDs 2455–2457: they are vanilla labels
-(Artisans, Engineers, Drop Goods).
+in all 11 Buildables text files. Do not use **LineIDs** 2455–2457: they are vanilla labels
+(Artisans, Engineers, Drop Goods). The GUIDs `2001202455`–`2001202457` are a different
+namespace and are ours; they key the three service descriptions.
 
 ***
 
