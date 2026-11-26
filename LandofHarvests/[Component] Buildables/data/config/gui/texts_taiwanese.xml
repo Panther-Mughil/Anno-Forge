@@ -411,5 +411,13 @@
             <GUID>2001202456</GUID>
             <Text>Houses the fire brigade that answers fires within its radius.</Text>
         </Text>
+        <Text>
+            <GUID>2001202144</GUID>
+            <Text>Marudia Police Station</Text>
+        </Text>
+        <Text>
+            <GUID>2001202457</GUID>
+            <Text>Keeps the peace, answering riots within its radius.</Text>
+        </Text>
     </ModOp>
 </ModOps>

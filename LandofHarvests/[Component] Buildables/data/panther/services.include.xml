@@ -1,7 +1,8 @@
 <ModOps>
-    <!-- GUIDs: buildings 2001202142 (Trade Union) and 2001202143 (Fire Station);
-         descriptions 2001202455 and 2001202456. Inside the Land of Harvests band
-         2001202000-2001202499, in the free slots 2142-2149 and 2455-2459. -->
+    <!-- GUIDs: buildings 2001202142 (Trade Union), 2001202143 (Fire Station) and
+         2001202144 (Police Station); descriptions 2001202455, 2001202456 and 2001202457.
+         Inside the Land of Harvests band 2001202000-2001202499, in the free slots
+         2142-2149 and 2455-2459. -->
     <!-- Marudia Trade Union: verbatim clone of vanilla Trade Union (guild_house 1010516,
          Template Guildhouse). New GUID, Marudia name and text, Colony01 region, Uzhavar
          workforce. The ItemContainer (SocketScopeRadius 15) is kept exactly as vanilla so
@@ -279,6 +280,153 @@
                             <Influence>-7</Influence>
                             <Distance>9</Distance>
                         </Explosion>
+                    </Influence>
+                </IncidentInfluencer>
+                <DelayedConstruction />
+                <AmbientMoodProvider>
+                    <AmbientMood>ResidenceTier1</AmbientMood>
+                </AmbientMoodProvider>
+                <Culture />
+                <QuestObject />
+                <Upgradable />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Marudia Police Station: verbatim clone of vanilla Police Station (institution_01
+         1010462, Template CityInstitutionBuilding). New GUID, Marudia name and text,
+         Colony01 region, Uzhavar workforce. The Riot IncidentResolver and the -7/15 Riot
+         IncidentInfluencer radius are kept exactly as vanilla. Cost: vanilla is Money
+         1010017 x2500, timber 1010196 x8 and bricks 1010205 x10. Marudia cannot produce
+         bricks, and vanilla never lists one ingredient twice in a Cost block (0 of 2070
+         vanilla Cost blocks), so the bricks line is removed and its value is paid into
+         the two lines that already exist: Money 2500 -> 3000 and timber 8 -> 18. The three
+         no-amount template lines (1010218, 1010207, 1010202) are kept verbatim. The
+         Upgradable target (vanilla Advanced Police Station 6353) is dropped to an empty
+         Upgradable so no vanilla building is linked into Marudia. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>CityInstitutionBuilding</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202144</GUID>
+                    <Name>Marudia Police Station</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/city_institution/icon_police.png</IconFilename>
+                    <InfoDescription>2001202457</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>3000</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>18</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/public/institution_01/institution_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202144</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc09/icon_policestation_default.png</OverrideDefaultIcon>
+                        <SkinList>
+                            <Item>
+                                <SkinAssetGuid>5230</SkinAssetGuid>
+                            </Item>
+                        </SkinList>
+                    </Skins>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <GUIType>CityInstitution</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>239530</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <IncidentResolver>
+                    <ResolverUnit>100581</ResolverUnit>
+                    <SpecialUnit>100582</SpecialUnit>
+                    <ResolvableIncidents>Riot</ResolvableIncidents>
+                    <DuringConstructionText>17464</DuringConstructionText>
+                    <DuringIncidentHeadline>3780</DuringIncidentHeadline>
+                    <ActionButtonText>3690</ActionButtonText>
+                    <DuringIncidentHeadlineIcon>500322</DuringIncidentHeadlineIcon>
+                </IncidentResolver>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>50</Amount>
+                            <InactiveAmount>50</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202027</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>4500</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfluencer>
+                    <Influence>
+                        <Riot>
+                            <Influence>-7</Influence>
+                            <Distance>15</Distance>
+                        </Riot>
                     </Influence>
                 </IncidentInfluencer>
                 <DelayedConstruction />
