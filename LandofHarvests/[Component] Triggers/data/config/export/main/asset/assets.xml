@@ -439,6 +439,12 @@
                                             <Item>
                                                 <Asset>2001202106</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001202147</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202148</Asset>
+                                            </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
                                 </Values>

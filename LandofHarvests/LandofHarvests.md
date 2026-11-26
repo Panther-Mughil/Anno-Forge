@@ -262,6 +262,16 @@ Uzhavar services (2026-11-26):
 Their descriptions are 2001202455, 2001202456 and 2001202457. The trade union still
 carries the vanilla 5-brick cost, so it is not buildable until bricks exist.
 
+Vanigar services (2026-11-26):
+- 2001202147 - Marudia Hospital (clone of vanilla `institution_03` 1010464)
+- 2001202148 - Marudia Town Hall (clone of vanilla `town hall` 100415)
+
+Their descriptions are 2001202461 and 2001202465, reusing the two retired farm-field
+slots because the 2400-2459 description band is full. Both consume **Vanigar Workforce
+`2001202037`** in Maintenance, sit in the Vanigar category `2001202151`, and are gated
+at 300 Uzhavar by trigger `2001202285`. The Hospital joins Marudia Public Services
+`2001202154`; the Town Hall joins Marudia City `2001202153`.
+
 Both timber clones consume **Uzhavar Workforce `2001202027`**, not the vanilla Colony01
 workforce the source blocks carry (`colony workforce 1` `1010366`, the Jornalero workforce).
 The `Maintenance` item's `Product` was changed to `2001202027` in each building; the

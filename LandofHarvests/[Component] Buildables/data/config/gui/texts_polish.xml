@@ -439,5 +439,21 @@
             <GUID>2001202172</GUID>
             <Text>Marudia Brick Chain</Text>
         </Text>
+        <Text>
+            <GUID>2001202147</GUID>
+            <Text>Marudia Hospital</Text>
+        </Text>
+        <Text>
+            <GUID>2001202461</GUID>
+            <Text>Heals the sick within its radius.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202148</GUID>
+            <Text>Marudia Town Hall</Text>
+        </Text>
+        <Text>
+            <GUID>2001202465</GUID>
+            <Text>The administrative heart of the town, serving the whole island.</Text>
+        </Text>
     </ModOp>
 </ModOps>

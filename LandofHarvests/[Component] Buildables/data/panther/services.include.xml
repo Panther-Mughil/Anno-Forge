@@ -1,8 +1,10 @@
 <ModOps>
-    <!-- GUIDs: buildings 2001202142 (Trade Union), 2001202143 (Fire Station) and
-         2001202144 (Police Station); descriptions 2001202455, 2001202456 and 2001202457.
-         Inside the Land of Harvests band 2001202000-2001202499, in the free slots
-         2142-2149 and 2455-2459. -->
+    <!-- GUIDs: buildings 2001202142 (Trade Union), 2001202143 (Fire Station),
+         2001202144 (Police Station), 2001202147 (Hospital) and 2001202148 (Town Hall);
+         descriptions 2001202455, 2001202456, 2001202457, 2001202461 and 2001202465.
+         Inside the Land of Harvests band 2001202000-2001202499, in the free building
+         slots 2142-2149 and the free description slots 2461 and 2465 (retired farm-field
+         slots; the 2400-2459 description band is full). -->
     <!-- Marudia Trade Union: verbatim clone of vanilla Trade Union (guild_house 1010516,
          Template Guildhouse). New GUID, Marudia name and text, Colony01 region, Uzhavar
          workforce. The ItemContainer (SocketScopeRadius 15) is kept exactly as vanilla so
@@ -436,6 +438,303 @@
                 <Culture />
                 <QuestObject />
                 <Upgradable />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Marudia Hospital: verbatim clone of vanilla Hospital (institution_03 1010464,
+         Template CityInstitutionBuilding). New GUID, Marudia name and text, Colony01
+         region, Vanigar workforce. Cost and the Illness IncidentResolver and the -7/20
+         Illness IncidentInfluencer radius are kept exactly as vanilla. The Upgradable
+         target (vanilla Advanced Hospital 6355) is dropped to an empty Upgradable so no
+         vanilla building is linked into Marudia. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>CityInstitutionBuilding</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202147</GUID>
+                    <Name>Marudia Hospital</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/city_institution/icon_hospital.png</IconFilename>
+                    <InfoDescription>2001202461</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>10000</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>12</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>20</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                            <Amount>16</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                            <Amount>40</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/public/institution_03/institution_03.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202147</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc13/icon_hospital_default.png</OverrideDefaultIcon>
+                        <SkinList>
+                            <Item>
+                                <SkinAssetGuid>30477</SkinAssetGuid>
+                            </Item>
+                        </SkinList>
+                    </Skins>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <GUIType>CityInstitution</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>239532</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <FeedbackController>
+                    <NightBehavior>HideAll</NightBehavior>
+                </FeedbackController>
+                <Infolayer />
+                <UpgradeList />
+                <IncidentResolver>
+                    <ResolverUnit>100583</ResolverUnit>
+                    <ResolverUnitCount>2</ResolverUnitCount>
+                    <SpecialUnit>100584</SpecialUnit>
+                    <ResolvableIncidents>Illness</ResolvableIncidents>
+                    <DuringConstructionText>15224</DuringConstructionText>
+                    <DuringIncidentHeadline>3781</DuringIncidentHeadline>
+                    <ActionButtonText>3690</ActionButtonText>
+                    <DuringIncidentHeadlineIcon>501922</DuringIncidentHeadlineIcon>
+                </IncidentResolver>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>100</Amount>
+                            <InactiveAmount>100</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>5500</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfluencer>
+                    <Influence>
+                        <Illness>
+                            <Influence>-7</Influence>
+                            <Distance>20</Distance>
+                        </Illness>
+                    </Influence>
+                </IncidentInfluencer>
+                <DelayedConstruction />
+                <AmbientMoodProvider>
+                    <AmbientMood>ResidenceTier1</AmbientMood>
+                </AmbientMoodProvider>
+                <Culture />
+                <QuestObject />
+                <Upgradable />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Marudia Town Hall: verbatim clone of vanilla Town Hall (100415, Template
+         Guildhouse). New GUID, Marudia name and text, Colony01 region, Vanigar
+         workforce. Cost, the InfluenceCostType, the Town Hall ItemContainer socket and
+         the BuildingUnique flag are kept exactly as vanilla. Vanilla has no Upgradable
+         block, so none is added. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Guildhouse</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202148</GUID>
+                    <Name>Marudia Town Hall</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_townhall.png</IconFilename>
+                    <InfoDescription>2001202465</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildingCategoryName>11152</BuildingCategoryName>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>20</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>25</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                            <Amount>20</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                            <Amount>5</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                    </Costs>
+                    <InfluenceCostType>Townhall</InfluenceCostType>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/town_hall/town_hall.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202148</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc09/icon_townhall_default.png</OverrideDefaultIcon>
+                        <SkinList>
+                            <Item>
+                                <SkinAssetGuid>5227</SkinAssetGuid>
+                            </Item>
+                        </SkinList>
+                    </Skins>
+                </Object>
+                <Mesh>
+                    <DefaultSequence>default</DefaultSequence>
+                </Mesh>
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <ItemContainer>
+                    <SocketAllocation>RadiusBuilding;TownHall</SocketAllocation>
+                    <SocketScopeRadiusOverlapCategory>Townhall</SocketScopeRadiusOverlapCategory>
+                    <UnsocketSound>247106</UnsocketSound>
+                </ItemContainer>
+                <UpgradeList />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>4000</MaximumHitPoints>
+                    <ExplosionEffectsMin>1</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>1</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>50</Amount>
+                            <InactiveAmount>25</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <IncidentInfluencer />
+                <Culture />
+                <StorageBase />
+                <Warehouse />
+                <LogisticNode />
+                <Distribution />
+                <InfluenceSource>
+                    <InfluenceSource>Culture</InfluenceSource>
+                </InfluenceSource>
+                <BuildingUnique />
             </Values>
         </Asset>
     </ModOp>
