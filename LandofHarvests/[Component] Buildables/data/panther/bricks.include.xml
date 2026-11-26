@@ -14,108 +14,70 @@
          2001202027, like every other LoH building. Both factory blocks keep
          IsMainFactory 0 from vanilla, so no vanilla factory loses its
          main-factory slot. Products are vanilla: clay (1010201) and
-         bricks (1010205). -->
+         bricks (1010205).
 
-    <!-- Marudia Clay Pit - clone of vanilla factory_colony01_04 (101267) -->
+         Electricity: FactoryBuilding7 and SlotFactoryBuilding7 both declare
+         Electrifiable, so the clones showed the "improved by electricity" line.
+         Each clone now declares the electricity-free template LoHFactoryBuilding7 /
+         LoHSlotFactoryBuilding7 directly (declared in this component's
+         templates.xml), and the values it used to inherit from factory_04 (1010283)
+         and factory_11 (100416) are written into it. Both carry IsMainFactory 0, so
+         no vanilla factory loses its main-factory slot. -->
+
+    <!-- Marudia Clay Pit - clone of vanilla factory_colony01_04 (101267), built
+         from factory_11 (Clay Pit) (100416) with the electricity-free
+         LoHSlotFactoryBuilding7 template and the clone's own name, region, cost,
+         model, text and workforce. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <BaseAssetGUID>100416</BaseAssetGUID>
+            <Template>LoHSlotFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202145</GUID>
                     <Name>Marudia Clay Pit</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_clay.png</IconFilename>
                     <InfoDescription>2001202458</InfoDescription>
                 </Standard>
                 <Building>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>0</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>SlotFactoryBuilding7</TemplateName>
-                                        <Index>0</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010017</Ingredient>
                             <Amount>2500</Amount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>1</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>SlotFactoryBuilding7</TemplateName>
-                                        <Index>1</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>4</Amount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>2</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>SlotFactoryBuilding7</TemplateName>
-                                        <Index>2</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010205</Ingredient>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>3</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>SlotFactoryBuilding7</TemplateName>
-                                        <Index>3</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010218</Ingredient>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>4</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>SlotFactoryBuilding7</TemplateName>
-                                        <Index>4</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010207</Ingredient>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>5</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>SlotFactoryBuilding7</TemplateName>
-                                        <Index>5</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010202</Ingredient>
                         </Item>
                     </Costs>
                 </Cost>
                 <Object>
                     <Variations>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>0</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>SlotFactoryBuilding7</TemplateName>
-                                        <Index>0</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
                             <Filename>data/graphics/buildings/production/factory_colony_01_04/factory_colony_01_04.cfg</Filename>
                         </Item>
                     </Variations>
+                    <Skins>
+                        <DefaultSkinName>100416</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
                 </Object>
                 <Mesh />
                 <Selection>
@@ -126,6 +88,9 @@
                         </Values>
                     </OnSelection>
                     <ParticipantMessageArcheType>SA_Resident_tier02_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
                 </Selection>
                 <Text>
                     <LocaText>
@@ -146,6 +111,19 @@
                             <Sound>200599</Sound>
                         </Item>
                     </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                    <MaterialType>Soil</MaterialType>
                 </SoundEmitter>
                 <FeedbackController />
                 <Infolayer />
@@ -166,157 +144,123 @@
                     <SlotType>Clay</SlotType>
                     <WorkArea>100418</WorkArea>
                 </Slot>
-                <AmbientMoodProvider />
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                </AmbientMoodProvider>
                 <Maintenance>
                     <Maintenances>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>0</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>SlotFactoryBuilding7</TemplateName>
-                                        <Index>0</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Product>1010017</Product>
+                            <Amount>10</Amount>
+                            <InactiveAmount>5</InactiveAmount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>1</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>SlotFactoryBuilding7</TemplateName>
-                                        <Index>1</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
                             <Product>2001202027</Product>
                             <Amount>100</Amount>
                         </Item>
                     </Maintenances>
                 </Maintenance>
                 <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>2750</MaximumHitPoints>
                     <SelfHealPerHealTick>4</SelfHealPerHealTick>
                 </Attackable>
                 <Pausable />
                 <IncidentInfectable>
-                    <IncidentInfectionChanceFactors>
+                    <Infectable>
+                        <Illness>
+                            <Escalated>0</Escalated>
+                        </Illness>
                         <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                        <DamageExplosionChance>0</DamageExplosionChance>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                        <Explosion>
+                            <BaseChance>0</BaseChance>
                             <FactoryProductivityFactor>0</FactoryProductivityFactor>
                             <FactoryOvertimeFactor>0</FactoryOvertimeFactor>
                         </Explosion>
                     </IncidentInfectionChanceFactors>
                 </IncidentInfectable>
-                <Culture />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
                 <Industrializable />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
             </Values>
         </Asset>
     </ModOp>
 
-    <!-- Marudia Brick Factory - clone of vanilla factory_colony01_05 (101268) -->
+    <!-- Marudia Brick Factory - clone of vanilla factory_colony01_05 (101268), built
+         from factory_04 (Brick Factory) (1010283) with the electricity-free
+         LoHFactoryBuilding7 template and the clone's own name, region, cost, model,
+         text and workforce. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <BaseAssetGUID>1010283</BaseAssetGUID>
+            <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202146</GUID>
                     <Name>Marudia Brick Factory</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_bricks.png</IconFilename>
                     <InfoDescription>2001202459</InfoDescription>
                 </Standard>
                 <Building>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
                     <Costs>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>0</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>FactoryBuilding7</TemplateName>
-                                        <Index>0</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010017</Ingredient>
                             <Amount>2500</Amount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>1</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>FactoryBuilding7</TemplateName>
-                                        <Index>1</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>8</Amount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>2</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>FactoryBuilding7</TemplateName>
-                                        <Index>2</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010205</Ingredient>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>3</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>FactoryBuilding7</TemplateName>
-                                        <Index>3</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010218</Ingredient>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>4</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>FactoryBuilding7</TemplateName>
-                                        <Index>4</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010207</Ingredient>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>5</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>FactoryBuilding7</TemplateName>
-                                        <Index>5</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010202</Ingredient>
                         </Item>
                     </Costs>
                 </Cost>
                 <Object>
                     <Variations>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>0</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>FactoryBuilding7</TemplateName>
-                                        <Index>0</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
                             <Filename>data/graphics/buildings/production/factory_colony_01_05/factory_colony_01_05.cfg</Filename>
                         </Item>
                     </Variations>
+                    <Skins>
+                        <DefaultSkinName>1010283</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
                 </Object>
                 <Mesh />
                 <Selection>
@@ -327,6 +271,9 @@
                         </Values>
                     </OnSelection>
                     <ParticipantMessageArcheType>SA_Resident_tier02_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
                 </Selection>
                 <Text>
                     <LocaText>
@@ -347,6 +294,14 @@
                             <Sound>200601</Sound>
                         </Item>
                     </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <MaterialType>Soil</MaterialType>
                 </SoundEmitter>
                 <FeedbackController />
                 <Infolayer />
@@ -371,47 +326,58 @@
                     <IsMainFactory>0</IsMainFactory>
                 </FactoryBase>
                 <LogisticNode />
-                <AmbientMoodProvider />
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
                 <Maintenance>
                     <Maintenances>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>0</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>FactoryBuilding7</TemplateName>
-                                        <Index>0</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Product>1010017</Product>
+                            <Amount>20</Amount>
+                            <InactiveAmount>10</InactiveAmount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>1</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>FactoryBuilding7</TemplateName>
-                                        <Index>1</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
                             <Product>2001202027</Product>
                             <Amount>50</Amount>
                         </Item>
                     </Maintenances>
                 </Maintenance>
                 <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>2500</MaximumHitPoints>
                     <SelfHealPerHealTick>4</SelfHealPerHealTick>
                 </Attackable>
                 <Pausable />
-                <IncidentInfectable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
                 <Industrializable />
-                <Culture />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
