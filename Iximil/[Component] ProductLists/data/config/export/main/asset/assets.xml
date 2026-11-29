@@ -23,7 +23,13 @@
             502067  AllGoodsUnlock_SouthAmericaSort_WithoutOil (Colony01 good picker)
             502034  AllConsumerGoods_SouthAmericaSort (supply + happiness goods sort)
             502038  AgriculturalGoods_SouthAmerica (resource/agricultural sort)
-            502044  IntermediateGoods_SouthAmerica (intermediate goods sort) -->
+            502044  IntermediateGoods_SouthAmerica (intermediate goods sort)
+
+         This file also owns:
+            501962  KeywordFilter (each tier keyword -> its UnlockGoods list)
+            2001204220-2001204222  per-tier ConsumerGoods ProductLists (in 502034)
+            2001204223-2001204225  per-tier UnlockGoods ProductLists (in 502067)
+         and the Limestone 2001204060 membership (task 1). -->
 
     <!-- StandardProductStorageList (120055): all ten Iximil products -->
     <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204050']" Path="/Values/ProductStorageList/ProductList">
@@ -77,97 +83,42 @@
         </Item>
     </ModOp>
 
-    <!-- AllGoodsUnlock_SouthAmericaSort_WithoutOil (502067): all ten Iximil products -->
-    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204050']" Path="/Values/ProductList/List">
+    <!-- AllGoodsUnlock_SouthAmericaSort_WithoutOil (502067): the three per-tier
+         UnlockGoods sub-lists, referenced as sub-lists, never raw products. This is
+         the list-of-lists shape vanilla and LoH use (502067 holds 502022, 502023,
+         7397, not their contents). -->
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204223']" Path="/Values/ProductList/List">
         <Item>
-            <Product>2001204050</Product>
+            <Product>2001204223</Product>
         </Item>
     </ModOp>
-    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204051']" Path="/Values/ProductList/List">
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204224']" Path="/Values/ProductList/List">
         <Item>
-            <Product>2001204051</Product>
+            <Product>2001204224</Product>
         </Item>
     </ModOp>
-    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204052']" Path="/Values/ProductList/List">
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204225']" Path="/Values/ProductList/List">
         <Item>
-            <Product>2001204052</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204053']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204053</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204054']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204054</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204055']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204055</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204056']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204056</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204057']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204057</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204058']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204058</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204059']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204059</Product>
+            <Product>2001204225</Product>
         </Item>
     </ModOp>
 
-    <!-- AllConsumerGoods_SouthAmericaSort (502034): the eight supply and happiness goods -->
-    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204052']" Path="/Values/ProductList/List">
+    <!-- AllConsumerGoods_SouthAmericaSort (502034): the three per-tier ConsumerGoods
+         sub-lists, referenced as sub-lists, never raw products. The lists stay disjoint
+         among themselves, so no Iximil product appears twice in this aggregate. -->
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204220']" Path="/Values/ProductList/List">
         <Item>
-            <Product>2001204052</Product>
+            <Product>2001204220</Product>
         </Item>
     </ModOp>
-    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204053']" Path="/Values/ProductList/List">
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204221']" Path="/Values/ProductList/List">
         <Item>
-            <Product>2001204053</Product>
+            <Product>2001204221</Product>
         </Item>
     </ModOp>
-    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204054']" Path="/Values/ProductList/List">
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204222']" Path="/Values/ProductList/List">
         <Item>
-            <Product>2001204054</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204055']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204055</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204056']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204056</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204057']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204057</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204058']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204058</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204059']" Path="/Values/ProductList/List">
-        <Item>
-            <Product>2001204059</Product>
+            <Product>2001204222</Product>
         </Item>
     </ModOp>
 
@@ -182,6 +133,253 @@
     <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001204051']" Path="/Values/ProductList/List">
         <Item>
             <Product>2001204051</Product>
+        </Item>
+    </ModOp>
+
+    <!-- ====================================================================
+         Limestone 2001204060 - the eleventh product (ProductCategory 11703,
+         Intermediate Good). Added to general storage and the intermediate
+         classification list. It reaches the Colony01 good picker through
+         MilperoUnlockGoods (2001204223), not as a raw entry in 502067.
+         ==================================================================== -->
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204060']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204060</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001204060']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204060</Product>
+        </Item>
+    </ModOp>
+
+    <!-- ====================================================================
+         Per-tier ConsumerGoods ProductLists (the consumption side). Each is a
+         hand-written clone of the matching vanilla New World list, holding that
+         tier's own goods. The three lists are disjoint, so 502034 shows no Iximil
+         product twice.
+         ==================================================================== -->
+
+    <!-- MilperoConsumerGoods 2001204220 - clone of JornaleroConsumerGoods (502000) -->
+    <ModOp Type="addNextSibling" GUID="502000">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204220</GUID>
+                    <Name>MilperoConsumerGoods</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_jornalero.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>2001204054</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204055</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204052</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204057</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204056</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- HenequeneroConsumerGoods 2001204221 - clone of ObreroConsumerGoods (502001) -->
+    <ModOp Type="addNextSibling" GUID="502001">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204221</GUID>
+                    <Name>HenequeneroConsumerGoods</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_obrera.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>2001204053</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204058</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204059</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ComercianteConsumerGoods 2001204222 - clone of ArtistaConsumerGoods (7398) -->
+    <ModOp Type="addNextSibling" GUID="7398">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204222</GUID>
+                    <Name>ComercianteConsumerGoods</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_artista.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010258</Product>
+                        </Item>
+                        <Item>
+                            <Product>114370</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ====================================================================
+         Per-tier UnlockGoods ProductLists, the production/unlock side. The three
+         lists are disjoint among themselves (each Iximil product appears once), so
+         502067 shows no Iximil product twice. Vanilla inputs are the real vanilla
+         GUIDs (wood, planks, bricks, corn, cotton, honey, chocolate).
+         ==================================================================== -->
+
+    <!-- IximilMilperoUnlockGoods 2001204223 - clone of JornaleroUnlockGoods (502022) -->
+    <ModOp Type="addNextSibling" GUID="502022">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204223</GUID>
+                    <Name>IximilMilperoUnlockGoods</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_jornalero.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>120008</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010196</Product>
+                        </Item>
+                        <Item>
+                            <Product>120034</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204054</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010253</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204055</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204050</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204051</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204052</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204057</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204060</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204056</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- IximilHenequeneroUnlockGoods 2001204224 - clone of ObreroUnlockGoods (502023) -->
+    <ModOp Type="addNextSibling" GUID="502023">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204224</GUID>
+                    <Name>IximilHenequeneroUnlockGoods</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_obrera.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010205</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204053</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204058</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204059</Product>
+                        </Item>
+                        <Item>
+                            <Product>114370</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- IximilComercianteUnlockGoods 2001204225 - clone of ArtistaUnlockGoods (7397) -->
+    <ModOp Type="addNextSibling" GUID="7397">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204225</GUID>
+                    <Name>IximilComercianteUnlockGoods</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_artista.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>1010258</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ====================================================================
+         KeywordFilter 501962. Each Iximil tier keyword is its PopulationLevel GUID
+         (2001204010/11/12) and resolves to that tier's UnlockGoods list, exactly as
+         vanilla Colony01 maps 15000005->502022, 15000006->502023, 5403->7397.
+         ==================================================================== -->
+    <ModOp Type="add" GUID="501962" Condition="!~/Values/KeywordFilter/Keywords/Item[Keyword='2001204010']" Path="/Values/KeywordFilter/Keywords">
+        <Item>
+            <Keyword>2001204010</Keyword>
+            <ProductList>2001204223</ProductList>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="501962" Condition="!~/Values/KeywordFilter/Keywords/Item[Keyword='2001204011']" Path="/Values/KeywordFilter/Keywords">
+        <Item>
+            <Keyword>2001204011</Keyword>
+            <ProductList>2001204224</ProductList>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="501962" Condition="!~/Values/KeywordFilter/Keywords/Item[Keyword='2001204012']" Path="/Values/KeywordFilter/Keywords">
+        <Item>
+            <Keyword>2001204012</Keyword>
+            <ProductList>2001204225</ProductList>
         </Item>
     </ModOp>
 </ModOps>
