@@ -1,7 +1,355 @@
 <ModOps>
-    <!-- Iximil skeleton component.
+    <!-- Iximil - [Component] Expeditions (ModID iximil_expeditions)
          GUID block: 2001204000-2001204999 (Iximil's allocation, DESIGN.md section 3).
-         Empty skeleton: the inert Skip="1" ModOp keeps assets.xsd valid and the
-         loader skips it; replace it when the first real asset lands. -->
-    <ModOp Type="merge" Skip="1" />
+         Discovery set, all inside 2001204270-2001204279 plus two texts:
+             2001204270  Expedition      Iximil Discovery
+             2001204271  ExpeditionSlot  Iximil_Unlock (SouthAmerica special slot)
+             2001204272  Trigger         Old World Artisan 1 unlocks the expedition
+             2001204273  Trigger         creative twin: expedition and session
+             2001204274  Trigger         reveal: unlock and unhide the session
+             2001204400  Text            expedition name
+             2001204401  Text            expedition description
+
+         The Expedition copies vanilla Discovery South America Sandbox (800777):
+         same template, same child order, ExpeditionRegion SouthAmerica, and the
+         same vanilla event pool, morale amounts and world-map marker. Only the
+         GUID, name, target session, name/description texts and the icon's owner
+         differ. ExpeditionTargetSession points at the Iximil session
+         2001204000, which ships DefaultLockedState 1 in [Map] Iximil and is never
+         changed here.
+
+         The slot copies Return to the Orient ExpeditionSlot Orient_Unlock
+         (1404001015) and is added as a sibling of vanilla SouthAmerica_Unlock
+         slot 800390, inside the vanilla SouthAmerica slot group.
+
+         The reward is vanilla Reward Event Discovery Expeditions (801585), the
+         decision Date vanilla Discovery South America Sandbox uses, so it
+         resolves without a new asset. Swapping it for an Iximil specialist pool
+         belongs to the Items phase.
+
+         The three triggers use the Land of Harvests trigger shape
+         (AutoRegisterTrigger 1, a 2 s ConditionTimer ResetTrigger) but are not
+         session-scoped: the expedition is an Old World discovery, so it must be
+         offered outside Iximil. -->
+
+    <!-- 2001204270 - Iximil Discovery expedition.
+         Locked until the Artisan trigger 2001204272 unlocks it. Region
+         SouthAmerica, target session 2001204000. -->
+    <ModOp Type="addNextSibling" GUID="803420">
+        <Asset>
+            <Template>Expedition</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204270</GUID>
+                    <Name>Iximil Discovery</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/expeditions/icon_expedition_exploration.png</IconFilename>
+                </Standard>
+                <Expedition>
+                    <ExpeditionCategory>Discovery</ExpeditionCategory>
+                    <HasCustomName>1</HasCustomName>
+                    <ExpeditionName>2001204400</ExpeditionName>
+                    <HasCustomDescription>1</HasCustomDescription>
+                    <ExpeditionDescription>2001204401</ExpeditionDescription>
+                    <ExpeditionRegion>SouthAmerica</ExpeditionRegion>
+                    <IsMandatory>1</IsMandatory>
+                    <FillEventPool>800037</FillEventPool>
+                    <FillThreats>1</FillThreats>
+                    <MinPauseBetweenEvents>300000</MinPauseBetweenEvents>
+                    <MaxPauseBetweenEvents>300000</MaxPauseBetweenEvents>
+                    <MoraleAmounts>
+                        <AddHigh>15</AddHigh>
+                        <AddMedium>10</AddMedium>
+                        <AddFew>5</AddFew>
+                        <None>0</None>
+                        <RemoveContinue>-10</RemoveContinue>
+                        <RemoveFew>-5</RemoveFew>
+                        <RemoveMedium>-10</RemoveMedium>
+                        <RemoveHigh>-15</RemoveHigh>
+                        <RemoveVeryHigh>-20</RemoveVeryHigh>
+                    </MoraleAmounts>
+                    <ExpeditionTargetSession>2001204000</ExpeditionTargetSession>
+                    <WorldMapCardBG>500895</WorldMapCardBG>
+                    <ExpeditionWorldMapAsset>data/graphics/ui/3d_objects/expedition_marker/expedition_marker_02.cfg</ExpeditionWorldMapAsset>
+                    <Reward>801585</Reward>
+                    <BackgroundVideo>data/ui/video/expedition/south_america_a.bk2</BackgroundVideo>
+                </Expedition>
+                <Locked />
+                <WorldMapSound />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204271 - Iximil_Unlock slot. Holds the discovery expedition as a
+         special SouthAmerica expedition, the Orient_Unlock pattern. -->
+    <ModOp Type="addNextSibling" GUID="800390">
+        <Asset>
+            <Template>ExpeditionSlot</Template>
+            <Values>
+                <ExpeditionSlot>
+                    <SlotRegion>SouthAmerica</SlotRegion>
+                    <SpecialExpeditionsSlot>
+                        <Item>
+                            <Expedition>2001204270</Expedition>
+                        </Item>
+                    </SpecialExpeditionsSlot>
+                </ExpeditionSlot>
+                <Standard>
+                    <GUID>2001204271</GUID>
+                    <Name>Iximil_Unlock</Name>
+                </Standard>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204400 / 2001204401 - expedition name and description texts.
+         Both are Text assets so every GUID reference resolves offline; the
+         localised strings are in texts_<lang>.xml for all 11 languages. -->
+    <ModOp Type="addNextSibling" GUID="118750">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204400</GUID>
+                    <Name>Iximil Expedition Name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Into the Yucatan</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204401</GUID>
+                    <Name>Iximil Expedition Description</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Beyond the known coast lies a land of maize and henequen. Find a way to Iximil and open a trade route to its people.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204272 - Old World Artisan gate.
+         At 1 Artisan (PopulationByLevel Context 15000002, the vanilla Artisan
+         PopulationLevel7) this unlocks the Iximil Discovery expedition
+         (2001204270). A mod invention with no direct vanilla precursor, so
+         in-game timing is UNVERIFIED; the trigger shape is the proven LoH one. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204272</GUID>
+                    <Name>Iximil expedition available at 1 Artisan</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>15000002</Context>
+                                <CounterAmount>1</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001204270</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204273 - Creative twin for the expedition.
+         Progression triggers are disabled in creative mode, so this unlocks the
+         discovery expedition and also unlocks and unhides the Iximil session so
+         a creative player can reach it. The reveal trigger 2001204274 cannot do
+         this in creative because it too is a progression trigger. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204273</GUID>
+                    <Name>Iximil expedition creative unlock</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <ConditionPropsNegatable />
+                            <Condition />
+                            <ConditionIsCreativeMode />
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001204270</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204000</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001204000</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204274 - Reveal, after the Beaufort Bay trigger (2030000001).
+         When the Iximil Discovery expedition (2001204270) is unlocked, unhide
+         and unlock the Iximil session 2001204000 so it appears on the world map.
+         The world-map release entry and the session-scene entry are added
+         unconditionally by [Map] Iximil and the session lock hides the result;
+         this is the Beaufort Bay reveal pattern. The condition fires when the
+         expedition becomes available (1 Artisan), not strictly on expedition
+         success; the engine also unlocks the ExpeditionTargetSession when the
+         expedition succeeds. Which path opens the session first is UNVERIFIED
+         until a game launch. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204274</GUID>
+                    <Name>Iximil reveal on world map</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionUnlocked</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionUnlocked>
+                                <UnlockNeeded>2001204270</UnlockNeeded>
+                            </ConditionUnlocked>
+                            <ConditionPropsNegatable />
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001204000</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001204000</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>

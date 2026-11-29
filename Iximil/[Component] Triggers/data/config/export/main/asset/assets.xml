@@ -1,26 +1,527 @@
 <ModOps>
     <!-- Iximil - [Component] Triggers (ModID iximil_triggers)
-         GUID block: 2001204000-2001204999 (Iximil's allocation, DESIGN.md section 3)
-         Primary slice for this component: 4270-4319 triggers
-         (progression and the unique system).
+         GUID block: 2001204000-2001204999 (Iximil's allocation, DESIGN.md section 3).
+         Trigger slice: 4270-4319 (progression and the unique system).
+         Iximil trigger allocation in this file:
+             2001204280  Tier 2 at 200 Milpero
+             2001204281  Tier 3 at 1000 Henequenero
+             2001204282  Creative mode, Iximil only (all menu content)
 
-         Slice table (DESIGN.md section 3):
-             4000-4009  session / map / world map
-             4010-4049  populations
-             4050-4099  products
-             4100-4179  buildables (buildings, modules, chains)
-             4180-4219  construction menus (tier and sorted tabs)
-             4220-4249  lists / misc (product lists, storage, pools)
-             4250-4269  fertilities (henequen, copal, sapodilla)
-             4270-4319  triggers (progression and the unique system)
-             4320-4419  texts / descriptions (11-language entries)
-             4900-4929  SBR trigger slice (declared as guid_range)
-             4420-4899, 4930-4999  spare (held back)
+         The discovery set (Expedition, ExpeditionSlot, the three discovery
+         triggers and the two expedition texts) lives in [Component] Expeditions
+         at 2001204270-2001204274 and 2001204400-2001204401, so the progression
+         triggers start at 4280 to leave that space clear. The SBR trigger slice
+         2001204900-2001204929 is declared to SBR separately and is not used here.
 
-         Empty skeleton. Content phases append their ModOps below this header.
-         The single <ModOp> carries Skip="1": assets.xsd requires at least one
-         child of <ModOps>, and the loader skips any element with Skip before
-         evaluating it (xml_operations.cc:911-913). It makes the file schema-valid
-         and does nothing; delete it when the first real ModOp lands. -->
-    <ModOp Type="merge" Skip="1" />
+         Shape copied from Land of Harvests [Component] Triggers (the proven
+         Marudia model): ActionUnlockAsset, AutoRegisterTrigger 1, a complete
+         <Asset> added as a sibling of vanilla trigger 130248, the population
+         counter carried as a SubTrigger under ConditionActiveSession, and a 2 s
+         ConditionTimer ResetTrigger so the unlock re-fires after a host round
+         trip (a one-shot empty reset never re-fires).
+
+         ConditionActiveSession 2001204000 scopes each trigger to Iximil.
+         PopulationByLevel counts globally and ActionUnlockAsset is
+         participant-global, so without the gate the Henequenero and Comerciante
+         tabs would leak back into the host New World menu after a save round
+         trip. Every asset unlocked here already carries <Locked /> in the
+         component that defines it; no lock block is written in this file.
+
+         Tier 1 (Milpero) content is the session entry baseline owned by SBR's
+         always_on_entry list (Phase 6). These triggers cover Tier 2, Tier 3 and
+         the creative path only. -->
+
+    <!-- 2001204280 - Tier 2 at 200 Milpero.
+         Unlocks the Henequenero tab (2001204181), the Tier 2 public buildings
+         (Town Hall 2001204110, Hospital 2001204111, Ballcourt 2001204112), the
+         Big Harbour subcategory (2001204189) with its three buildings
+         (Big Quay 2001204113, Big Depot 2001204114, Commuter Pier 2001204115),
+         the Sisal Loom (2001204123), the Sapadilla Grove (2001204129) and the
+         upgrade-only Henequeno Residence (2001204021). -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204280</GUID>
+                    <Name>Iximil Tier 2 at 200 Milpero</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001204000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001204181</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204110</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204111</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204112</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204189</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204113</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204114</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204115</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204123</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204129</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204021</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionPlayerCounter</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionPlayerCounter>
+                                                    <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                                    <Context>2001204010</Context>
+                                                    <CounterAmount>200</CounterAmount>
+                                                </ConditionPlayerCounter>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204281 - Tier 3 at 1000 Henequenero.
+         Unlocks the Comerciante tab (2001204182), the Balche Brewery
+         (2001204130) and the upgrade-only Comerciante Manor (2001204022).
+         The Comerciante tab appears only once the Buildables component has added
+         2001204182 to RegionMenu and given it content; this trigger owns the
+         unlock, not the menu membership. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204281</GUID>
+                    <Name>Iximil Tier 3 at 1000 Henequenero</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001204000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001204182</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204130</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204022</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionPlayerCounter</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionPlayerCounter>
+                                                    <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                                    <Context>2001204011</Context>
+                                                    <CounterAmount>1000</CounterAmount>
+                                                </ConditionPlayerCounter>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204282 - Creative mode, scoped to Iximil.
+         Progression triggers are disabled in creative mode, so this trigger
+         unlocks and unhides the whole Iximil menu directly: the ten construction
+         categories 2001204180-2001204189, the three residences
+         2001204020/2001204021/2001204022, the sixteen public and harbour
+         buildings 2001204100-2001204115 and the known production buildings
+         (Sisal Loom 2001204123, Sapadilla Grove 2001204129, Balche Brewery
+         2001204130). It is gated on ConditionActiveSession 2001204000 with
+         ConditionIsCreativeMode as a SubTrigger, so it fires only in creative
+         AND inside Iximil; without the session gate it leaked the Iximil tabs
+         into the host New World menu. The primary condition plus SubTrigger is
+         the same shape Land of Harvests uses for Marudia (2001202290).
+         The production set grows with the Buildables batch; extend both lists
+         when those GUIDs land. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204282</GUID>
+                    <Name>Iximil creative mode unlock</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001204000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001204180</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204181</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204182</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204183</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204184</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204185</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204186</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204187</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204188</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204189</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204020</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204021</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204022</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204100</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204101</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204102</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204103</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204104</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204105</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204106</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204107</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204108</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204109</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204110</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204111</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204112</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204113</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204114</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204115</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204123</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204129</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204130</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001204180</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204181</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204182</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204183</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204184</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204185</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204186</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204187</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204188</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204189</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204020</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204021</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204022</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204100</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204101</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204102</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204103</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204104</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204105</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204106</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204107</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204108</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204109</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204110</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204111</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204112</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204113</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204114</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204115</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204123</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204129</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204130</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsCreativeMode</Template>
+                                            <Values>
+                                                <ConditionPropsNegatable />
+                                                <Condition />
+                                                <ConditionIsCreativeMode />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>
