@@ -26,6 +26,15 @@ Source of truth for the mod until `PROJECT.md` gains an Iximil section.
 5. Commit after every batch, inside `Projects/Anno-Forge`, then the root pointer.
 6. At most two forge agents at a time.
 7. Final full report.
+8. No ornaments. The mod ships none.
+9. Streets Unified is a dependency, exactly as in LoH, and the two Colony01 streets stay
+   unlocked everywhere (`101308`, `101309`).
+10. The region is discovered by an expedition and unlocks at Old World Artisans at a set
+    population, the way the vanilla New World is discovered.
+11. Specialists are part of the content set: enough of them, with real effects, to cover
+    every chain in the region.
+12. A completeness pass must compare the mod against New Horizons and Return to the Orient
+    before the final report.
 
 ## 3. GUID block
 
@@ -155,6 +164,22 @@ One fragment at `Projects/Session Based Regions/Source/configs/sessions/iximil.j
 `2001204900`–`2001204929`, all categories, all menu items, all content items, the entry
 baseline, the progression items and thresholds. No SBR source change.
 
+Streets Unified (`Streets_Unified`) is a dependency and a `LoadAfterIds` entry, as it is
+for LoH. The two Colony01 streets `101308` and `101309` stay in `keep_unlocked`.
+
+## 9.1 Expedition, discovery and specialists
+
+- **Discovery:** Iximil is hidden at game start. An Old World trigger, gated on reaching
+  the Artisan tier at a set population, unlocks the expedition and the world-map entry,
+  the way the vanilla New World expedition is gated. The session asset ships
+  `Locked`/`DefaultLockedState` so it cannot be entered early.
+- **Expedition:** one expedition event, modelled on the vanilla New World discovery, that
+  reveals the session. Forge picks the exact vanilla mechanism from precedent.
+- **Specialists:** 12–16 specialist items, each with a real effect on one Iximil chain
+  (productivity, input replacement or extra goods), acquired through the expedition, the
+  specialist pool and trade. Placeholder icons until the art pass.
+- **No ornaments.**
+
 ## 10. Unique system — The Green Gold Cycle
 
 A three-phase world-market cycle, announced in the newspaper. Each phase lasts about
@@ -177,13 +202,16 @@ announcements and the buffs are removed. The mod must still be complete without 
 
 ## 11. Build phases
 
-1. Verify the four unknowns (below) and scaffold the mod.
-2. Map, session asset, world map, travel.
-3. Populations, products, fertilities, needs.
-4. Building clones, chains, menus, texts.
-5. Progression triggers and the Green Gold Cycle.
-6. SBR fragment, emit, registry.
-7. Gates, offline test cases, full report.
+1. Verify the mechanics and scaffold the mod.
+2. Completeness pass against New Horizons and Return to the Orient: expedition, specialists,
+   unlock gating, Streets Unified, the full asset checklist.
+3. Map, session asset, world map, travel.
+4. Populations, products, fertilities, needs.
+5. Building clones, chains, menus, texts.
+6. Progression triggers, the expedition and the specialist set.
+7. The Green Gold Cycle.
+8. SBR fragment, emit, registry.
+9. Gates, offline test cases, full report.
 
 ## 12. Verified mechanics and remaining unknowns
 
