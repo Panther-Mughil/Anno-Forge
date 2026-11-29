@@ -30,8 +30,10 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 
 ## Phase 2 — products, fertilities, lists
 
-- [ ] Ten products: Henequén Fibre, Sisal Rope, Hammock, Sisal Cloth, Tortillas, Manta,
+- [x] Ten products: Henequén Fibre, Sisal Rope, Hammock, Sisal Cloth, Tortillas, Manta,
   Lime, Copal Incense, Chicle Gum, Balché.
+- [ ] Eleventh product: Limestone `2001204060` as the quarry intermediate, added with
+  the buildables batch.
 - [ ] Product descriptions in all 11 languages (English placeholder text).
 - [ ] Three fertilities: Henequén, Copal, Sapodilla.
 - [ ] Product lists and trade/storage membership.

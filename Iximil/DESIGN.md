@@ -112,9 +112,10 @@ New products (all in the Iximil band):
 | Sisal Cloth | Henequén Fibre | Sisal Loom |
 | Tortillas | Corn (vanilla `120034`) | Tortillería |
 | Manta | Cotton (vanilla `1010253`) | Manta Loom |
-| Lime | limestone | Limestone Quarry → Lime Kiln |
-| Copal Incense | copal fertility | Copal Grove → Copal Workshop |
-| Chicle Gum | sapodilla fertility | Sapodilla Grove → Chicle Works |
+| Limestone | quarry | Limestone Quarry (intermediate) |
+| Lime | Limestone | Lime Kiln |
+| Copal Incense | copal fertility | Copal Grove (single stage) |
+| Chicle Gum | sapodilla fertility | Sapadilla Grove (single stage) |
 | Balché | Honey (vanilla `114370`) | Balché Brewery |
 
 Vanilla goods are used as inputs only. No vanilla good is redefined.
