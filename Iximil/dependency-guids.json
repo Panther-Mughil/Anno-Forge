@@ -1,0 +1,10 @@
+{
+  "_note": "GUIDs defined by a mod that Iximil loads after but does not ship. The lint reads this file beside the mod root so a legitimate cross-mod reference resolves; any GUID not listed here still fails. The only entry is the Marudia session (Land of Harvests), the inbound travel anchor in the map component's assets.xml.",
+  "land_of_harvests": {
+    "version": "0.1.0",
+    "source": "Land of Harvests, Marudia session (declared in the root modinfo LoadAfterIds)",
+    "guids": {
+      "2001202000": "Session Marudia"
+    }
+  }
+}

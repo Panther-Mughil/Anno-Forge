@@ -1,0 +1,12 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2001204000</GUID>
+      <Text>Iximil</Text>
+    </Text>
+    <Text>
+      <GUID>2001204001</GUID>
+      <Text>Enter "Iximil"</Text>
+    </Text>
+  </ModOp>
+</ModOps>

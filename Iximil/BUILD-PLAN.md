@@ -20,13 +20,15 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 
 ## Phase 1 — map and session
 
-- [ ] `iximil.a7t` / `.a7te` / `.a7tinfo`, 19-20 elements, 2560x2560.
-- [ ] `[Map] Iximil` map template asset.
-- [ ] Session asset `SessionSouthAmerica`, `Region 5000001`, locked until discovery.
-- [ ] World map: release, session list, coop icons, keybinding, marker, splines.
-- [ ] Inbound travel ModOp to Marudia, additive and idempotent.
-- [ ] Travel times both ways.
-- [ ] Map checked offline: element count, positions /8, distinct models, pool fit.
+- [x] `iximil.a7t` / `.a7te` / `.a7tinfo`, 20 elements including the start point, 2560x2560.
+- [x] `[Map] Iximil` map template asset.
+- [x] Session asset `SessionSouthAmerica`, `Region 5000001`, locked until discovery.
+- [x] World map: release, session list, coop icons, keybinding, marker, six spline pairs.
+- [x] Inbound travel ModOp to Marudia, additive and idempotent, with a per-mod
+  dependency allowlist so the gate stays strict.
+- [x] Travel times both ways.
+- [x] Map checked offline: element count, positions /8, distinct models, pool fit,
+  five fertility GUIDs per slot, compiled `.a7tinfo` matches the authored XML.
 
 ## Phase 2 — products, fertilities, lists
 
