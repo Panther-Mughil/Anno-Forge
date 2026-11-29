@@ -1,0 +1,35 @@
+{
+  "Anno": 7,
+  "Version": "0.1.0",
+  "ModID": "iximil_buildables",
+  "LoadAfterIds": [
+    "iximil"
+  ],
+  "Category": {
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
+  },
+  "ModName": {
+    "Chinese": "iximil_buildables",
+    "English": "iximil_buildables",
+    "French": "iximil_buildables",
+    "German": "iximil_buildables",
+    "Italian": "iximil_buildables",
+    "Japanese": "iximil_buildables",
+    "Korean": "iximil_buildables",
+    "Polish": "iximil_buildables",
+    "Russian": "iximil_buildables",
+    "Spanish": "iximil_buildables",
+    "Taiwanese": "iximil_buildables"
+  },
+  "CreatorName": "Panther"
+}

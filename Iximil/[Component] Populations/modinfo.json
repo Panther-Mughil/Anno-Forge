@@ -1,0 +1,35 @@
+{
+  "Anno": 7,
+  "Version": "0.1.0",
+  "ModID": "iximil_populations",
+  "LoadAfterIds": [
+    "iximil"
+  ],
+  "Category": {
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
+  },
+  "ModName": {
+    "Chinese": "iximil_populations",
+    "English": "iximil_populations",
+    "French": "iximil_populations",
+    "German": "iximil_populations",
+    "Italian": "iximil_populations",
+    "Japanese": "iximil_populations",
+    "Korean": "iximil_populations",
+    "Polish": "iximil_populations",
+    "Russian": "iximil_populations",
+    "Spanish": "iximil_populations",
+    "Taiwanese": "iximil_populations"
+  },
+  "CreatorName": "Panther"
+}

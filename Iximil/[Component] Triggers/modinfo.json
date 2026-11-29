@@ -1,0 +1,35 @@
+{
+  "Anno": 7,
+  "Version": "0.1.0",
+  "ModID": "iximil_triggers",
+  "LoadAfterIds": [
+    "iximil"
+  ],
+  "Category": {
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
+  },
+  "ModName": {
+    "Chinese": "iximil_triggers",
+    "English": "iximil_triggers",
+    "French": "iximil_triggers",
+    "German": "iximil_triggers",
+    "Italian": "iximil_triggers",
+    "Japanese": "iximil_triggers",
+    "Korean": "iximil_triggers",
+    "Polish": "iximil_triggers",
+    "Russian": "iximil_triggers",
+    "Spanish": "iximil_triggers",
+    "Taiwanese": "iximil_triggers"
+  },
+  "CreatorName": "Panther"
+}

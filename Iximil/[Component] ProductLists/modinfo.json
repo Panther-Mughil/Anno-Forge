@@ -1,0 +1,35 @@
+{
+  "Anno": 7,
+  "Version": "0.1.0",
+  "ModID": "iximil_productlists",
+  "LoadAfterIds": [
+    "iximil"
+  ],
+  "Category": {
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
+  },
+  "ModName": {
+    "Chinese": "iximil_productlists",
+    "English": "iximil_productlists",
+    "French": "iximil_productlists",
+    "German": "iximil_productlists",
+    "Italian": "iximil_productlists",
+    "Japanese": "iximil_productlists",
+    "Korean": "iximil_productlists",
+    "Polish": "iximil_productlists",
+    "Russian": "iximil_productlists",
+    "Spanish": "iximil_productlists",
+    "Taiwanese": "iximil_productlists"
+  },
+  "CreatorName": "Panther"
+}

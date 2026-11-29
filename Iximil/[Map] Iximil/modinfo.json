@@ -1,0 +1,35 @@
+{
+  "Anno": 7,
+  "Version": "0.1.0",
+  "ModID": "iximil_map",
+  "LoadAfterIds": [
+    "iximil"
+  ],
+  "Category": {
+    "Chinese": "Map",
+    "English": "Map",
+    "French": "Map",
+    "German": "Map",
+    "Italian": "Map",
+    "Japanese": "Map",
+    "Korean": "Map",
+    "Polish": "Map",
+    "Russian": "Map",
+    "Spanish": "Map",
+    "Taiwanese": "Map"
+  },
+  "ModName": {
+    "Chinese": "iximil_map",
+    "English": "iximil_map",
+    "French": "iximil_map",
+    "German": "iximil_map",
+    "Italian": "iximil_map",
+    "Japanese": "iximil_map",
+    "Korean": "iximil_map",
+    "Polish": "iximil_map",
+    "Russian": "iximil_map",
+    "Spanish": "iximil_map",
+    "Taiwanese": "iximil_map"
+  },
+  "CreatorName": "Panther"
+}

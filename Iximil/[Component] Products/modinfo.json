@@ -1,0 +1,35 @@
+{
+  "Anno": 7,
+  "Version": "0.1.0",
+  "ModID": "iximil_products",
+  "LoadAfterIds": [
+    "iximil"
+  ],
+  "Category": {
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
+  },
+  "ModName": {
+    "Chinese": "iximil_products",
+    "English": "iximil_products",
+    "French": "iximil_products",
+    "German": "iximil_products",
+    "Italian": "iximil_products",
+    "Japanese": "iximil_products",
+    "Korean": "iximil_products",
+    "Polish": "iximil_products",
+    "Russian": "iximil_products",
+    "Spanish": "iximil_products",
+    "Taiwanese": "iximil_products"
+  },
+  "CreatorName": "Panther"
+}

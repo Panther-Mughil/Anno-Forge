@@ -1,0 +1,68 @@
+{
+  "Anno": 7,
+  "Version": "0.1.0",
+  "ModID": "iximil",
+  "IncompatibleIds": [],
+  "ModDependencies": [
+    "session_based_regions"
+  ],
+  "LoadAfterIds": [
+    "session_based_regions"
+  ],
+  "Category": {
+    "Chinese": "Gameplay",
+    "English": "Gameplay",
+    "French": "Gameplay",
+    "German": "Gameplay",
+    "Italian": "Gameplay",
+    "Japanese": "Gameplay",
+    "Korean": "Gameplay",
+    "Polish": "Gameplay",
+    "Russian": "Gameplay",
+    "Spanish": "Gameplay",
+    "Taiwanese": "Gameplay"
+  },
+  "ModName": {
+    "Chinese": "Iximil",
+    "English": "Iximil",
+    "French": "Iximil",
+    "German": "Iximil",
+    "Italian": "Iximil",
+    "Japanese": "Iximil",
+    "Korean": "Iximil",
+    "Polish": "Iximil",
+    "Russian": "Iximil",
+    "Spanish": "Iximil",
+    "Taiwanese": "Iximil"
+  },
+  "Description": {
+    "Chinese": "An 1800s Yucatan-inspired Iximil session in the New World with three population tiers and their production chains.",
+    "English": "An 1800s Yucatan-inspired Iximil session in the New World with three population tiers and their production chains.",
+    "French": "An 1800s Yucatan-inspired Iximil session in the New World with three population tiers and their production chains.",
+    "German": "An 1800s Yucatan-inspired Iximil session in the New World with three population tiers and their production chains.",
+    "Italian": "An 1800s Yucatan-inspired Iximil session in the New World with three population tiers and their production chains.",
+    "Japanese": "An 1800s Yucatan-inspired Iximil session in the New World with three population tiers and their production chains.",
+    "Korean": "An 1800s Yucatan-inspired Iximil session in the New World with three population tiers and their production chains.",
+    "Polish": "An 1800s Yucatan-inspired Iximil session in the New World with three population tiers and their production chains.",
+    "Russian": "An 1800s Yucatan-inspired Iximil session in the New World with three population tiers and their production chains.",
+    "Spanish": "An 1800s Yucatan-inspired Iximil session in the New World with three population tiers and their production chains.",
+    "Taiwanese": "An 1800s Yucatan-inspired Iximil session in the New World with three population tiers and their production chains."
+  },
+  "KnownIssues": [
+    {
+      "Chinese": null,
+      "English": null,
+      "French": null,
+      "German": null,
+      "Italian": null,
+      "Japanese": null,
+      "Korean": null,
+      "Polish": null,
+      "Russian": null,
+      "Spanish": null,
+      "Taiwanese": null
+    }
+  ],
+  "CreatorName": "Panther",
+  "CreatorContact": "Panther"
+}
