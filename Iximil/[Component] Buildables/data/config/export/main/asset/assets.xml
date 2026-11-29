@@ -17,10 +17,11 @@
              4900-4929  SBR trigger slice (declared as guid_range)
              4420-4899, 4930-4999  spare (held back)
 
-         Empty skeleton. Content phases append their ModOps below this header.
-         The single <ModOp> carries Skip="1": assets.xsd requires at least one
-         child of <ModOps>, and the loader skips any element with Skip before
-         evaluating it (xml_operations.cc:911-913). It makes the file schema-valid
-         and does nothing; delete it when the first real ModOp lands. -->
-    <ModOp Type="merge" Skip="1" />
+         Entry point. The content phases are wired as includes; every asset and
+         menu entry is hand-written in the include named here.
+           public_buildings    the 16 public building clones (2001204100-2001204115)
+           construction_menus  the tier/sorted tabs and the RegionMenu patches
+                               (2001204180-2001204189) -->
+    <Include File="../../../../panther/public_buildings.include.xml" />
+    <Include File="../../../../panther/construction_menus/assets.include.xml" />
 </ModOps>

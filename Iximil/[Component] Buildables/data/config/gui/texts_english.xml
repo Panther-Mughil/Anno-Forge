@@ -1,0 +1,176 @@
+<ModOps>
+    <!-- Iximil buildables: public building names and descriptions, and the menu tab
+         names. English wording is repeated verbatim in every language file, per the
+         placeholder-text rule. Building names carry the asset GUID; descriptions use
+         the 2001204330-2001204345 slice. -->
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001204100</GUID>
+            <Text>Iximil Marketplace</Text>
+        </Text>
+        <Text>
+            <GUID>2001204330</GUID>
+            <Text>A place where the people of Iximil trade their goods.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204101</GUID>
+            <Text>Iximil Trade Union</Text>
+        </Text>
+        <Text>
+            <GUID>2001204331</GUID>
+            <Text>Extends the reach of nearby production buildings and holds specialist items.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204102</GUID>
+            <Text>Iximil Fire Station</Text>
+        </Text>
+        <Text>
+            <GUID>2001204332</GUID>
+            <Text>Sends fire crews to put out fires in the district.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204103</GUID>
+            <Text>Iximil Police Station</Text>
+        </Text>
+        <Text>
+            <GUID>2001204333</GUID>
+            <Text>Keeps order and stops riots in the district.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204104</GUID>
+            <Text>Iximil Chapel</Text>
+        </Text>
+        <Text>
+            <GUID>2001204334</GUID>
+            <Text>A place of worship that keeps the residents content.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204105</GUID>
+            <Text>Iximil Warehouse</Text>
+        </Text>
+        <Text>
+            <GUID>2001204335</GUID>
+            <Text>Stores goods for the whole island.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204106</GUID>
+            <Text>Iximil Quay</Text>
+        </Text>
+        <Text>
+            <GUID>2001204336</GUID>
+            <Text>A waterfront quay where ships can dock.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204107</GUID>
+            <Text>Iximil Depot</Text>
+        </Text>
+        <Text>
+            <GUID>2001204337</GUID>
+            <Text>A small harbour depot for storing and moving goods.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204108</GUID>
+            <Text>Iximil Harbourmaster's Office</Text>
+        </Text>
+        <Text>
+            <GUID>2001204338</GUID>
+            <Text>Manages the island's harbour and trade.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204109</GUID>
+            <Text>Iximil Pier</Text>
+        </Text>
+        <Text>
+            <GUID>2001204339</GUID>
+            <Text>A landing pier where trading ships load and unload.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204110</GUID>
+            <Text>Iximil Town Hall</Text>
+        </Text>
+        <Text>
+            <GUID>2001204340</GUID>
+            <Text>Runs the island's policies and holds specialist items.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204111</GUID>
+            <Text>Iximil Hospital</Text>
+        </Text>
+        <Text>
+            <GUID>2001204341</GUID>
+            <Text>Treats the sick and stops illness from spreading.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204112</GUID>
+            <Text>Iximil Ballcourt</Text>
+        </Text>
+        <Text>
+            <GUID>2001204342</GUID>
+            <Text>A playing court that entertains the residents.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204113</GUID>
+            <Text>Iximil Big Quay</Text>
+        </Text>
+        <Text>
+            <GUID>2001204343</GUID>
+            <Text>A wide waterfront quay for a busy harbour.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204114</GUID>
+            <Text>Iximil Big Depot</Text>
+        </Text>
+        <Text>
+            <GUID>2001204344</GUID>
+            <Text>A large harbour depot for a busy harbour.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204115</GUID>
+            <Text>Iximil Commuter Pier</Text>
+        </Text>
+        <Text>
+            <GUID>2001204345</GUID>
+            <Text>Shares workforce between islands that have one.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204180</GUID>
+            <Text>Milpero</Text>
+        </Text>
+        <Text>
+            <GUID>2001204181</GUID>
+            <Text>Henequenero</Text>
+        </Text>
+        <Text>
+            <GUID>2001204182</GUID>
+            <Text>Comerciante</Text>
+        </Text>
+        <Text>
+            <GUID>2001204183</GUID>
+            <Text>Materials</Text>
+        </Text>
+        <Text>
+            <GUID>2001204184</GUID>
+            <Text>City</Text>
+        </Text>
+        <Text>
+            <GUID>2001204185</GUID>
+            <Text>Public Services</Text>
+        </Text>
+        <Text>
+            <GUID>2001204186</GUID>
+            <Text>Needs</Text>
+        </Text>
+        <Text>
+            <GUID>2001204187</GUID>
+            <Text>Harbour</Text>
+        </Text>
+        <Text>
+            <GUID>2001204188</GUID>
+            <Text>Small Harbour</Text>
+        </Text>
+        <Text>
+            <GUID>2001204189</GUID>
+            <Text>Big Harbour</Text>
+        </Text>
+    </ModOp>
+</ModOps>

@@ -51,14 +51,15 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 
 ## Phase 4 — buildings, chains, menus
 
-- [ ] Clones: Marketplace, Trade Union, Fire, Police, Chapel, Warehouse, Small Harbour
+- [x] Clones: Marketplace, Trade Union, Fire, Police, Chapel, Warehouse, Small Harbour
   set, Town Hall, Hospital, Ballcourt, Big Harbour set.
 - [ ] Production buildings for every chain: farms, mills, workshops, quarry, kiln.
 - [ ] Every cloned `FactoryBuilding7` carries `IsMainFactory 0`, hand-checked.
 - [ ] Chain assets and production recipes.
-- [ ] Three tier tabs and five sorted tabs, harbour subcategories nested by `Building`.
-- [ ] `ConstructionMenu (25000035)` Colony01 lists patched additively.
-- [ ] No ornaments.
+- [x] Three tier tabs and five sorted tabs, harbour subcategories nested by `Building`.
+- [x] `ConstructionMenu (25000035)` Colony01 lists patched additively; the Comerciante tab
+  joins when it has content.
+- [x] No ornaments.
 
 ## Phase 5 — progression, expedition, specialists, unique system
 

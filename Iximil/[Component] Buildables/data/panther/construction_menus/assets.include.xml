@@ -1,0 +1,457 @@
+<ModOps>
+    <!-- Iximil - [Component] Buildables - construction menus.
+         Menu GUIDs 2001204180-2001204219 (DESIGN.md section 3).
+         Tier tabs:  2001204180 Milpero, 2001204181 Henequenero, 2001204182 Comerciante.
+         Sorted tabs: 2001204183 Materials, 2001204184 City, 2001204185 Public Services,
+                      2001204186 Needs, 2001204187 Harbour.
+         Harbour subcategories: 2001204188 Small Harbour (under Milpero),
+                                2001204189 Big Harbour (under Henequenero).
+
+         A child ConstructionCategory nests by its GUID appearing as
+         <Item><Building>..</Building></Item> in the parent's BuildingList (vanilla
+         Jornalero -> Small Harbour 501007 pattern). The nested child is NOT also added
+         to RegionMenu. Comerciante (2001204182) is created but not added to RegionMenu
+         until the production batch gives it content. Every building list entry is a
+         <Locked /> cloned building; the unlock trigger is Phase 5. -->
+
+    <!-- ============================== TIER TABS ============================== -->
+
+    <!-- 2001204180 Milpero - tier 1. Marketplace, Trade Union, Fire, Police, Chapel,
+         Warehouse, Milpero Hut (2001204020) and the Small Harbour subcategory. -->
+    <ModOp Type="addNextSibling" GUID="5466">
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204180</GUID>
+                    <Name>Milpero</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_build_menu.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                        <Item>
+                            <Building>2001204100</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204101</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204102</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204103</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204104</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204105</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204020</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204188</Building>
+                        </Item>
+                    </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Milpero</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204181 Henequenero - tier 2. Town Hall, Hospital, Ballcourt and the Big
+         Harbour subcategory. -->
+    <ModOp Type="addNextSibling" GUID="2001204180">
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204181</GUID>
+                    <Name>Henequenero</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_build_menu.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                        <Item>
+                            <Building>2001204110</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204111</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204112</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204189</Building>
+                        </Item>
+                    </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Henequenero</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204182 Comerciante - tier 3. Created empty; not added to RegionMenu until
+         the production batch fills it. -->
+    <ModOp Type="addNextSibling" GUID="2001204181">
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204182</GUID>
+                    <Name>Comerciante</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_build_menu.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList />
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Comerciante</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ============================== SORTED TABS ============================== -->
+
+    <!-- 2001204183 Materials - empty until the production batch. -->
+    <ModOp Type="addNextSibling" GUID="2001204182">
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204183</GUID>
+                    <Name>Materials</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_build_menu.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList />
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Materials</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204184 City - the residence, Marketplace and Warehouse. -->
+    <ModOp Type="addNextSibling" GUID="2001204183">
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204184</GUID>
+                    <Name>City</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_stance_flee.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                        <Item>
+                            <Building>2001204020</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204100</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204105</Building>
+                        </Item>
+                    </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>City</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204185 Public Services - Chapel, Fire, Police, Town Hall, Hospital,
+         Ballcourt, Trade Union. -->
+    <ModOp Type="addNextSibling" GUID="2001204184">
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204185</GUID>
+                    <Name>Public Services</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_marketplace_2d.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                        <Item>
+                            <Building>2001204104</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204102</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204103</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204110</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204111</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204112</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204101</Building>
+                        </Item>
+                    </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Public Services</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204186 Needs - empty until the production batch. -->
+    <ModOp Type="addNextSibling" GUID="2001204185">
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204186</GUID>
+                    <Name>Needs</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_itemsockets_01.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList />
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Needs</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204187 Harbour - the seven harbour buildings. -->
+    <ModOp Type="addNextSibling" GUID="2001204186">
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204187</GUID>
+                    <Name>Harbour</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_buildings.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                        <Item>
+                            <Building>2001204106</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204107</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204108</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204109</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204113</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204114</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204115</Building>
+                        </Item>
+                    </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Harbour</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ========================= HARBOUR SUBCATEGORIES ========================= -->
+
+    <!-- 2001204188 Small Harbour - nested under Milpero by GUID, not in RegionMenu.
+         Quay, Depot, Harbourmaster's Office, Pier. -->
+    <ModOp Type="addNextSibling" GUID="2001204187">
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204188</GUID>
+                    <Name>Small Harbour</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_buildings.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                        <Item>
+                            <Building>2001204106</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204107</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204108</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204109</Building>
+                        </Item>
+                    </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Small Harbour</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204189 Big Harbour - nested under Henequenero by GUID. Big Quay, Big
+         Depot, Commuter Pier. -->
+    <ModOp Type="addNextSibling" GUID="2001204188">
+        <Asset>
+            <Template>ConstructionCategory</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204189</GUID>
+                    <Name>Big Harbour</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_buildings.png</IconFilename>
+                </Standard>
+                <ConstructionCategory>
+                    <BuildingList>
+                        <Item>
+                            <Building>2001204113</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204114</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204115</Building>
+                        </Item>
+                    </BuildingList>
+                </ConstructionCategory>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Big Harbour</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ========================= REGIONMENU PATCHES ========================= -->
+    <!-- Tier tabs Milpero and Henequenero. Comerciante is withheld (empty). -->
+    <ModOp Type="add" GUID="25000035"
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/Item[Category='2001204180']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/">
+        <Item>
+            <Category>2001204180</Category>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="25000035"
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/Item[Category='2001204181']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/">
+        <Item>
+            <Category>2001204181</Category>
+        </Item>
+    </ModOp>
+
+    <!-- Sorted tabs. Materials and Needs are present but empty until the next batch. -->
+    <ModOp Type="add" GUID="25000035"
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001204183']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        <Item>
+            <Category>2001204183</Category>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="25000035"
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001204184']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        <Item>
+            <Category>2001204184</Category>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="25000035"
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001204185']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        <Item>
+            <Category>2001204185</Category>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="25000035"
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001204186']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        <Item>
+            <Category>2001204186</Category>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="25000035"
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001204187']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        <Item>
+            <Category>2001204187</Category>
+        </Item>
+    </ModOp>
+</ModOps>
