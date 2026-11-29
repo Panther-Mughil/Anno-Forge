@@ -66,7 +66,8 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 - [ ] Tier 2 and tier 3 progression triggers with catch-up thresholds.
 - [ ] Discovery `Expedition` + `SouthAmerica` `ExpeditionSlot`, gated at Old World
   Artisans, with a creative twin and the Beaufort Bay reveal trigger.
-- [ ] 12-16 specialists with real chain effects, in `[Component] Items`.
+- [x] 14 specialists with real chain effects, in `[Component] Items`, delivered by the
+  Iximil Discovery reward instead of a vanilla pool.
 - [ ] Green Gold Cycle: three phases, buff pools, newspaper articles, timed state machine.
 
 ## Phase 6 — SBR and Streets Unified

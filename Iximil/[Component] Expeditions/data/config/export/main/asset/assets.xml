@@ -22,10 +22,11 @@
          (1404001015) and is added as a sibling of vanilla SouthAmerica_Unlock
          slot 800390, inside the vanilla SouthAmerica slot group.
 
-         The reward is vanilla Reward Event Discovery Expeditions (801585), the
-         decision Date vanilla Discovery South America Sandbox uses, so it
-         resolves without a new asset. Swapping it for an Iximil specialist pool
-         belongs to the Items phase.
+         The reward is the Iximil Discovery reward decision 2001204522 (from
+         [Component] Items), which points at RewardPool 2001204521 carrying the 14
+         Iximil specialists. It replaces vanilla Reward Event Discovery Expeditions
+         (801585); the shape is the same: <Reward> takes an ExpeditionDecision, and
+         the decision's RewardAssets item references a RewardPool.
 
          The three triggers use the Land of Harvests trigger shape
          (AutoRegisterTrigger 1, a 2 s ConditionTimer ResetTrigger) but are not
@@ -70,7 +71,7 @@
                     <ExpeditionTargetSession>2001204000</ExpeditionTargetSession>
                     <WorldMapCardBG>500895</WorldMapCardBG>
                     <ExpeditionWorldMapAsset>data/graphics/ui/3d_objects/expedition_marker/expedition_marker_02.cfg</ExpeditionWorldMapAsset>
-                    <Reward>801585</Reward>
+                    <Reward>2001204522</Reward>
                     <BackgroundVideo>data/ui/video/expedition/south_america_a.bk2</BackgroundVideo>
                 </Expedition>
                 <Locked />
