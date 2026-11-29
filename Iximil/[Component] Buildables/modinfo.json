@@ -31,5 +31,18 @@
     "Spanish": "iximil_buildables",
     "Taiwanese": "iximil_buildables"
   },
+  "Description": {
+    "Chinese": "Iximil buildable assets: residences, production buildings, production chains and construction menus.",
+    "English": "Iximil buildable assets: residences, production buildings, production chains and construction menus.",
+    "French": "Iximil buildable assets: residences, production buildings, production chains and construction menus.",
+    "German": "Iximil buildable assets: residences, production buildings, production chains and construction menus.",
+    "Italian": "Iximil buildable assets: residences, production buildings, production chains and construction menus.",
+    "Japanese": "Iximil buildable assets: residences, production buildings, production chains and construction menus.",
+    "Korean": "Iximil buildable assets: residences, production buildings, production chains and construction menus.",
+    "Polish": "Iximil buildable assets: residences, production buildings, production chains and construction menus.",
+    "Russian": "Iximil buildable assets: residences, production buildings, production chains and construction menus.",
+    "Spanish": "Iximil buildable assets: residences, production buildings, production chains and construction menus.",
+    "Taiwanese": "Iximil buildable assets: residences, production buildings, production chains and construction menus."
+  },
   "CreatorName": "Panther"
 }

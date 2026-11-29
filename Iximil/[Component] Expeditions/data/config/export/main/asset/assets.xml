@@ -1,0 +1,7 @@
+<ModOps>
+    <!-- Iximil skeleton component.
+         GUID block: 2001204000-2001204999 (Iximil's allocation, DESIGN.md section 3).
+         Empty skeleton: the inert Skip="1" ModOp keeps assets.xsd valid and the
+         loader skips it; replace it when the first real asset lands. -->
+    <ModOp Type="merge" Skip="1" />
+</ModOps>

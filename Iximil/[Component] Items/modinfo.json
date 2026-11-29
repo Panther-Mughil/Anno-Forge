@@ -1,0 +1,48 @@
+{
+  "Anno": 7,
+  "Version": "0.1.0",
+  "ModID": "iximil_items",
+  "LoadAfterIds": [
+    "iximil"
+  ],
+  "Category": {
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
+  },
+  "ModName": {
+    "Chinese": "iximil_items",
+    "English": "iximil_items",
+    "French": "iximil_items",
+    "German": "iximil_items",
+    "Italian": "iximil_items",
+    "Japanese": "iximil_items",
+    "Korean": "iximil_items",
+    "Polish": "iximil_items",
+    "Russian": "iximil_items",
+    "Spanish": "iximil_items",
+    "Taiwanese": "iximil_items"
+  },
+  "Description": {
+    "Chinese": "Iximil specialist items and other item assets.",
+    "English": "Iximil specialist items and other item assets.",
+    "French": "Iximil specialist items and other item assets.",
+    "German": "Iximil specialist items and other item assets.",
+    "Italian": "Iximil specialist items and other item assets.",
+    "Japanese": "Iximil specialist items and other item assets.",
+    "Korean": "Iximil specialist items and other item assets.",
+    "Polish": "Iximil specialist items and other item assets.",
+    "Russian": "Iximil specialist items and other item assets.",
+    "Spanish": "Iximil specialist items and other item assets.",
+    "Taiwanese": "Iximil specialist items and other item assets."
+  },
+  "CreatorName": "Panther"
+}

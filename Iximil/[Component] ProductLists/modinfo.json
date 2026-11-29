@@ -31,5 +31,18 @@
     "Spanish": "iximil_productlists",
     "Taiwanese": "iximil_productlists"
   },
+  "Description": {
+    "Chinese": "Iximil product, storage and trade-list membership.",
+    "English": "Iximil product, storage and trade-list membership.",
+    "French": "Iximil product, storage and trade-list membership.",
+    "German": "Iximil product, storage and trade-list membership.",
+    "Italian": "Iximil product, storage and trade-list membership.",
+    "Japanese": "Iximil product, storage and trade-list membership.",
+    "Korean": "Iximil product, storage and trade-list membership.",
+    "Polish": "Iximil product, storage and trade-list membership.",
+    "Russian": "Iximil product, storage and trade-list membership.",
+    "Spanish": "Iximil product, storage and trade-list membership.",
+    "Taiwanese": "Iximil product, storage and trade-list membership."
+  },
   "CreatorName": "Panther"
 }

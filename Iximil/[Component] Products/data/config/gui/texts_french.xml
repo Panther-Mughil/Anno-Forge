@@ -1,0 +1,58 @@
+<ModOps>
+    <!-- Iximil product and fertility names. English wording is repeated verbatim
+         in every language file, per the placeholder-text rule. -->
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001204050</GUID>
+            <Text>Henequén Fibre</Text>
+        </Text>
+        <Text>
+            <GUID>2001204051</GUID>
+            <Text>Sisal Rope</Text>
+        </Text>
+        <Text>
+            <GUID>2001204052</GUID>
+            <Text>Hammock</Text>
+        </Text>
+        <Text>
+            <GUID>2001204053</GUID>
+            <Text>Sisal Cloth</Text>
+        </Text>
+        <Text>
+            <GUID>2001204054</GUID>
+            <Text>Tortillas</Text>
+        </Text>
+        <Text>
+            <GUID>2001204055</GUID>
+            <Text>Manta</Text>
+        </Text>
+        <Text>
+            <GUID>2001204056</GUID>
+            <Text>Lime</Text>
+        </Text>
+        <Text>
+            <GUID>2001204057</GUID>
+            <Text>Copal Incense</Text>
+        </Text>
+        <Text>
+            <GUID>2001204058</GUID>
+            <Text>Chicle Gum</Text>
+        </Text>
+        <Text>
+            <GUID>2001204059</GUID>
+            <Text>Balché</Text>
+        </Text>
+        <Text>
+            <GUID>2001204250</GUID>
+            <Text>Henequén</Text>
+        </Text>
+        <Text>
+            <GUID>2001204251</GUID>
+            <Text>Copal</Text>
+        </Text>
+        <Text>
+            <GUID>2001204252</GUID>
+            <Text>Sapodilla</Text>
+        </Text>
+    </ModOp>
+</ModOps>

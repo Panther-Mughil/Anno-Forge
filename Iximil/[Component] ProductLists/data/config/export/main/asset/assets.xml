@@ -17,10 +17,171 @@
              4900-4929  SBR trigger slice (declared as guid_range)
              4420-4899, 4930-4999  spare (held back)
 
-         Empty skeleton. Content phases append their ModOps below this header.
-         The single <ModOp> carries Skip="1": assets.xsd requires at least one
-         child of <ModOps>, and the loader skips any element with Skip before
-         evaluating it (xml_operations.cc:911-913). It makes the file schema-valid
-         and does nothing; delete it when the first real ModOp lands. -->
-    <ModOp Type="merge" Skip="1" />
+         List membership. Every add is guarded on the exact entry it inserts, so a
+         second load adds nothing. The vanilla lists patched are:
+            120055  StandardProductStorageList (general warehouse/depot storage)
+            502067  AllGoodsUnlock_SouthAmericaSort_WithoutOil (Colony01 good picker)
+            502034  AllConsumerGoods_SouthAmericaSort (supply + happiness goods sort)
+            502038  AgriculturalGoods_SouthAmerica (resource/agricultural sort)
+            502044  IntermediateGoods_SouthAmerica (intermediate goods sort) -->
+
+    <!-- StandardProductStorageList (120055): all ten Iximil products -->
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204050']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204050</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204051']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204051</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204052']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204052</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204053']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204053</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204054']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204054</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204055']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204055</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204056']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204056</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204057']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204057</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204058']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204058</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204059']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204059</Product>
+        </Item>
+    </ModOp>
+
+    <!-- AllGoodsUnlock_SouthAmericaSort_WithoutOil (502067): all ten Iximil products -->
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204050']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204050</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204051']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204051</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204052']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204052</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204053']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204053</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204054']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204054</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204055']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204055</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204056']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204056</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204057']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204057</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204058']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204058</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502067" Condition="!~/Values/ProductList/List/Item[Product='2001204059']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204059</Product>
+        </Item>
+    </ModOp>
+
+    <!-- AllConsumerGoods_SouthAmericaSort (502034): the eight supply and happiness goods -->
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204052']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204052</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204053']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204053</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204054']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204054</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204055']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204055</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204056']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204056</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204057']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204057</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204058']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204058</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502034" Condition="!~/Values/ProductList/List/Item[Product='2001204059']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204059</Product>
+        </Item>
+    </ModOp>
+
+    <!-- AgriculturalGoods_SouthAmerica (502038): Henequen Fibre, the agricultural resource -->
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001204050']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204050</Product>
+        </Item>
+    </ModOp>
+
+    <!-- IntermediateGoods_SouthAmerica (502044): Sisal Rope, the intermediate good -->
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001204051']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204051</Product>
+        </Item>
+    </ModOp>
 </ModOps>
