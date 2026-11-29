@@ -1,0 +1,196 @@
+# Iximil — design spec
+
+Status: draft for build. Owner decisions are fixed and are not open for debate.
+Source of truth for the mod until `PROJECT.md` gains an Iximil section.
+
+## 1. Identity
+
+- **Mod:** Iximil, ModID `iximil`.
+- **Type:** a session-based region inside the vanilla New World region
+  (`Region South America (5000001)`, menu key `Colony01`), registered with SBR.
+- **Inspiration:** 1800s Yucatán, Mexico, during the henequén (sisal) boom.
+- **Region name:** Iximil, from *ixim*, Maya for maize.
+- **Tiers:** Milpero (maize farmer, tier 1), Henequenero (henequén worker, tier 2),
+  Comerciante (merchant, tier 3).
+- **Signature industry:** henequén fibre into rope, and rope plus cotton into hammocks.
+- **Placeholder art:** vanilla models and icons until the art pass.
+
+## 2. Owner constraints
+
+1. Land of Harvests is never modified. Iximil may read it and copy patterns, not files.
+2. `[Shared]` products are never modified. Copy a whole folder only when it is usable
+   as-is. Otherwise create our own.
+3. SBR core is never modified. Iximil is added only as a session fragment and its own
+   triggers, emitted by the existing emitter.
+4. No game launch until the mod is complete. All checks are offline.
+5. Commit after every batch, inside `Projects/Anno-Forge`, then the root pointer.
+6. At most two forge agents at a time.
+7. Final full report.
+
+## 3. GUID block
+
+Iximil owns **`2001204000`–`2001204999`** (1,000 IDs).
+
+| Slice | Range | Use |
+|---|---|---|
+| Session / map / world map | 4000–4009 | session, map template, icons, card, text |
+| Populations | 4010–4049 | levels, groups, residences, workforce |
+| Products | 4050–4099 | goods and descriptions |
+| Buildables | 4100–4179 | buildings, modules, chains |
+| Construction menus | 4180–4219 | tier and sorted tabs |
+| Lists / misc | 4220–4249 | product lists, storage, pools |
+| Fertilities | 4250–4269 | henequén, copal, sapodilla |
+| Triggers | 4270–4319 | progression and the unique system |
+| Texts / descriptions | 4320–4419 | 11-language text entries |
+| SBR trigger slice | 4900–4929 | declared to SBR as `guid_range` |
+| Spare | 4420–4899, 4930–4999 | held back |
+
+LoH extension reserved separately by the owner: `2001202900`–`2001203099`.
+Safety gap: `2001203100`–`2001203999`.
+
+## 4. Population model
+
+Vanilla has no `NeedCategory` element. A need's category is implied by its fields:
+basic carries `SupplyWeight` + `MoneyValue`, luxury adds `HappinessValue`, and lifestyle
+adds `IsBonusNeed` + `ExcludePopulationFromMoneyAndConsumptionCalculation` +
+`AdditionalGlobalUnlockRequirement`.
+
+### 4.1 Tiers
+
+| | Milpero | Henequenero | Comerciante |
+|---|---|---|---|
+| Residents | 10 | 20 | 40 |
+| Upgrade at | 10 | 20 | terminal |
+| Residence | Milpero Hut | Henequenero House | Comerciante Manor |
+| Workforce | Milpero Workforce | Henequenero Workforce | Comerciante Workforce |
+
+The third tier is a structural clone of the Artista pattern (terminal, 40 residents) but
+built from base-game assets. Artista itself is DLC-gated (`DLCDependency 24963`) and is
+used as a shape reference only.
+
+### 4.2 Needs
+
+Every tier keeps the needs of the tier below and adds more.
+
+**Milpero**
+- Basic: Tortillas, Manta, Hammock.
+- Luxury: Copal Incense.
+- Lifestyle: Lime.
+
+**Henequenero**
+- Basic: Tortillas, Manta, Hammock, Sisal Cloth.
+- Luxury: Copal Incense, Chicle Gum.
+- Lifestyle: Lime, Balché.
+
+**Comerciante**
+- Basic: Tortillas, Manta, Hammock, Sisal Cloth.
+- Luxury: Copal Incense, Chicle Gum, Balché, Chocolate (vanilla `1010258`).
+- Lifestyle: Lime, Honey (vanilla `114370`).
+
+Exact `SupplyWeight`, `Amount`, `MoneyValue`, `HappinessValue` and unlock counts are set in
+the balancing pass, copied from the closest vanilla ratio (New World Jornalero/Obrero/
+Artista).
+
+## 5. Goods and chains
+
+New products (all in the Iximil band):
+
+| Good | Made from | Chain |
+|---|---|---|
+| Henequén Fibre | henequén fertility | Henequén Plantation → Fibre |
+| Sisal Rope | Henequén Fibre | Rope Walk |
+| Hammock | Sisal Rope + Cotton (vanilla) | Hammock Workshop |
+| Sisal Cloth | Henequén Fibre | Sisal Loom |
+| Tortillas | Corn (vanilla `120034`) | Tortillería |
+| Manta | Cotton (vanilla `1010253`) | Manta Loom |
+| Lime | limestone | Limestone Quarry → Lime Kiln |
+| Copal Incense | copal fertility | Copal Grove → Copal Workshop |
+| Chicle Gum | sapodilla fertility | Sapodilla Grove → Chicle Works |
+| Balché | Honey (vanilla `114370`) | Balché Brewery |
+
+Vanilla goods are used as inputs only. No vanilla good is redefined.
+
+## 6. Buildings and tier placement
+
+Cloned from vanilla, with new GUIDs. Nothing is shared with the New World menu.
+
+**Tier 1 (Milpero):** Milpero Hut, Marketplace, Trade Union, Fire Station, Police Station,
+Chapel, Warehouse, Small Harbour set (Quay, Depot, Harbourmaster, Pier), Maize Farm,
+Tortillería, Cotton Farm, Manta Loom, Henequén Plantation, Rope Walk, Hammock Workshop,
+Copal Grove, Copal Workshop, Limestone Quarry, Lime Kiln, Lumberjack, Timber Yard.
+
+**Tier 2 (Henequenero):** Henequenero House, Town Hall, Hospital, Ballcourt, Big Harbour
+set, Sisal Loom, Sapodilla Grove, Chicle Works, Balché Brewery.
+
+**Tier 3 (Comerciante):** Comerciante Manor, plus the unique estate building of the Green
+Gold Cycle.
+
+Vanilla unlock placement to mirror: Marketplace, Trade Union, Police, Fire and Chapel are
+tier 1; Town Hall and Hospital are tier 2.
+
+## 7. Menus and tabs
+
+- Three tier tabs: Milpero, Henequenero, Comerciante.
+- Five sorted tabs: Materials, City, Public Services, Needs, Harbour.
+- Small Harbour and Big Harbour nest under the tier tabs, the way LoH nests them.
+- Iximil items never enter the host sorted categories.
+
+## 8. Map and session
+
+- Custom map `iximil.a7t`, `iximil.a7te`, `iximil.a7tinfo`, 2560×2560.
+- Islands assembled from the Colony01 pool, river-free, 16–20 islands: one large
+  peninsula-shaped island plus cays.
+- Session asset: `Template SessionSouthAmerica`, `Region 5000001`, own map template,
+  full `TransferData`, `Locked/DefaultLockedState 0`.
+- `TemplateFilename` starts at `data/`, never contains `mods/`.
+- World map: release entry `180036`, session list `501680`, coop icons `500927`,
+  keybinding `2001271`, marker dummy in `world_map_01.fc.xml`, and trade-route splines.
+- Marudia cannot be edited. Any travel entry added to it is an additive, idempotent
+  ModOp shipped inside Iximil, never a change to LoH files.
+
+## 9. SBR registration
+
+One fragment at `Projects/Session Based Regions/Source/configs/sessions/iximil.json`:
+`mod_id`, `session_guid`, `region: Colony01`, `script_prefix: ixi`, `guid_range`
+`2001204900`–`2001204929`, all categories, all menu items, all content items, the entry
+baseline, the progression items and thresholds. No SBR source change.
+
+## 10. Unique system — The Green Gold Cycle
+
+A three-phase world-market cycle, announced in the newspaper. Each phase lasts about
+eight minutes and buffs one fibre chain, so the player is rewarded for diversifying
+rather than building one line.
+
+- **Rope Boom:** henequén plantations and rope walks gain productivity.
+- **Hammock Boom:** hammock workshops gain productivity.
+- **Cloth Boom:** sisal looms gain productivity.
+
+Wiring: a timed trigger state machine (A resets B, B resets C, C resets A), `ActionBuff`
+assets applied to chain-scoped target pools, and a newspaper article unlocked per phase
+(the vanilla `NewspaperArticle` pattern, e.g. `TortillaBuilt (141875)`).
+
+Offline checks: valid buff, pool and article assets, no DLC dependency, no global
+festival patch. In-game behaviour is UNVERIFIED until the owner's test.
+
+Fallback if the game rejects the cycle: the same three articles stay as static
+announcements and the buffs are removed. The mod must still be complete without them.
+
+## 11. Build phases
+
+1. Verify the four unknowns (below) and scaffold the mod.
+2. Map, session asset, world map, travel.
+3. Populations, products, fertilities, needs.
+4. Building clones, chains, menus, texts.
+5. Progression triggers and the Green Gold Cycle.
+6. SBR fragment, emit, registry.
+7. Gates, offline test cases, full report.
+
+## 12. Unknowns to verify before implementation
+
+1. How LoH nests Small Harbour under a tier tab, since vanilla
+   `ConstructionCategory` appears to have no child element.
+2. The distinct Colony01 island count in GU18.4, and whether 16–20 islands fit.
+3. Whether a base-game third tier can be cloned without any DLC dependency.
+4. Whether a player counter can read a building count for the unique system, or whether
+   only population counters are available.
+5. What the SBR emitter allocates from `guid_range`, so the slice is large enough.
