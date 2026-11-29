@@ -50,9 +50,10 @@ Iximil owns **`2001204000`–`2001204999`** (1,000 IDs).
 | Lists / misc | 4220–4249 | product lists, storage, pools |
 | Fertilities | 4250–4269 | henequén, copal, sapodilla |
 | Triggers | 4270–4319 | progression and the unique system |
-| Texts / descriptions | 4320–4419 | 11-language text entries |
+| Specialists / items | 4320–4399 | 12–16 items, effects and pools |
+| Standalone texts | 4400–4479 | text assets that are not names of other assets |
 | SBR trigger slice | 4900–4929 | declared to SBR as `guid_range` |
-| Spare | 4420–4899, 4930–4999 | held back |
+| Spare | 4480–4899, 4930–4999 | held back |
 
 LoH extension reserved separately by the owner: `2001202900`–`2001203099`.
 Safety gap: `2001203100`–`2001203999`.
