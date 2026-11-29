@@ -1,0 +1,87 @@
+# Iximil — build ledger
+
+Status: in progress. One line per batch. Update after every commit.
+
+Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
+
+## Phase 0 — foundations
+
+- [x] Design spec (`DESIGN.md`) committed.
+- [x] Mechanics verified: tab nesting, third-tier clone, counters, SBR allocation,
+  service needs.
+- [x] Map pool counted: 25 settleable vanilla models, 4 expanded, 20 decorative.
+- [x] Mod skeleton and six components built; gates exit 0.
+- [x] Restore points: Anno-Forge `2077d6e`, root `5913224d`.
+- [ ] Completeness pass against New Horizons and Return to the Orient.
+- [ ] Offline map-authoring recipe confirmed.
+
+## Phase 1 — map and session
+
+- [ ] `iximil.a7t` / `.a7te` / `.a7tinfo`, 19-20 elements, 2560x2560.
+- [ ] `[Map] Iximil` map template asset.
+- [ ] Session asset `SessionSouthAmerica`, `Region 5000001`, locked until discovery.
+- [ ] World map: release, session list, coop icons, keybinding, marker, splines.
+- [ ] Inbound travel ModOp to Marudia, additive and idempotent.
+- [ ] Travel times both ways.
+- [ ] Map checked offline: element count, positions /8, distinct models, pool fit.
+
+## Phase 2 — products, fertilities, lists
+
+- [ ] Ten products: Henequén Fibre, Sisal Rope, Hammock, Sisal Cloth, Tortillas, Manta,
+  Lime, Copal Incense, Chicle Gum, Balché.
+- [ ] Product descriptions in all 11 languages (English placeholder text).
+- [ ] Three fertilities: Henequén, Copal, Sapodilla.
+- [ ] Product lists and trade/storage membership.
+- [ ] Placeholder icons pointing at vanilla icon paths.
+
+## Phase 3 — populations, needs, residences
+
+- [ ] Three `PopulationLevel7`: Milpero, Henequenero, Comerciante.
+- [ ] One `PopulationGroup7` for Iximil, bound to Colony01.
+- [ ] Three residences, 10/20/40, upgrade chain 1 -> 2 -> 3, tier 3 terminal.
+- [ ] Basic, luxury and lifestyle needs per tier, using the field rules in DESIGN.md.
+- [ ] Three workforce products in `WorkforceMenu (25000087)`.
+
+## Phase 4 — buildings, chains, menus
+
+- [ ] Clones: Marketplace, Trade Union, Fire, Police, Chapel, Warehouse, Small Harbour
+  set, Town Hall, Hospital, Ballcourt, Big Harbour set.
+- [ ] Production buildings for every chain: farms, mills, workshops, quarry, kiln.
+- [ ] Chain assets and production recipes.
+- [ ] Three tier tabs and five sorted tabs, harbour subcategories nested by `Building`.
+- [ ] `ConstructionMenu (25000035)` Colony01 lists patched additively.
+- [ ] No ornaments.
+
+## Phase 5 — progression, expedition, specialists, unique system
+
+- [ ] Tier 2 and tier 3 progression triggers with catch-up thresholds.
+- [ ] Discovery expedition gated at Old World Artisans.
+- [ ] 12-16 specialists with real chain effects.
+- [ ] Green Gold Cycle: three phases, buff pools, newspaper articles, timed state machine.
+
+## Phase 6 — SBR and Streets Unified
+
+- [ ] Root dependency on `Streets_Unified`, `LoadAfterIds` on it.
+- [ ] Streets `101308` / `101309` in `keep_unlocked`.
+- [ ] SBR fragment `configs/sessions/iximil.json`, `guid_range` 4900-4929.
+- [ ] Emit SBR; registry updated; SBR tests pass.
+- [ ] No SBR core change.
+
+## Phase 7 — verification and report
+
+- [ ] `python3 -I Scratch/anno_lint.py` on Iximil, exit 0.
+- [ ] `python3 -I Scratch/validate_mod.py` on Iximil, exit 0.
+- [ ] XSD gate on all Iximil XML, exit 0.
+- [ ] `Bin/gate` on Iximil, exit 0.
+- [ ] Iximil-specific test suite: GUID uniqueness and range, product range, text
+  completeness, menu coverage, SBR fragment, no dead ModOps, no Vanilla GUID reuse.
+- [ ] Game symlink created at the end.
+- [ ] Full report.
+
+## Open risks
+
+1. Map authoring is GUI-shaped until the tooling research returns.
+2. Two sessions in one region is unproven in game.
+3. The Green Gold Cycle is unproven in a custom session.
+4. Third-tier rendering is unproven.
+5. Offline gates cannot prove game behaviour.
