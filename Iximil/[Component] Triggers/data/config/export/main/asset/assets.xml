@@ -6,6 +6,14 @@
              2001204280  Tier 2 at 200 Milpero
              2001204281  Tier 3 at 1000 Henequenero
              2001204282  Creative mode, Iximil only (all menu content)
+             2001204283  Green Gold Cycle - Rope Boom (phase A)
+             2001204284  Green Gold Cycle - Hammock Boom (phase B)
+             2001204285  Green Gold Cycle - Cloth Boom (phase C)
+             2001204286  Green Gold Cycle - session-entry kickoff
+         Green Gold Cycle buffs 2001204530-4532, target pools 2001204533-4535 and
+         newspaper articles 2001204536-4538 also live in this file; their text
+         (4530-4538 names, 4410-4418 descriptions, 4420-4425 headline/subline) is in
+         this component's texts_*.xml.
 
          The discovery set (Expedition, ExpeditionSlot, the three discovery
          triggers and the two expedition texts) lives in [Component] Expeditions
@@ -247,15 +255,16 @@
          unlocks and unhides the whole Iximil menu directly: the ten construction
          categories 2001204180-2001204189, the three residences
          2001204020/2001204021/2001204022, the sixteen public and harbour
-         buildings 2001204100-2001204115 and the known production buildings
-         (Sisal Loom 2001204123, Sapadilla Grove 2001204129, Balche Brewery
-         2001204130). It is gated on ConditionActiveSession 2001204000 with
-         ConditionIsCreativeMode as a SubTrigger, so it fires only in creative
-         AND inside Iximil; without the session gate it leaked the Iximil tabs
-         into the host New World menu. The primary condition plus SubTrigger is
-         the same shape Land of Harvests uses for Marudia (2001202290).
-         The production set grows with the Buildables batch; extend both lists
-         when those GUIDs land. -->
+         buildings 2001204100-2001204115, every production building
+         2001204120-2001204132, and the eleven production-chain entries
+         2001204140-2001204150 that appear in the menu BuildingLists. It is
+         gated on ConditionActiveSession 2001204000 with ConditionIsCreativeMode
+         as a SubTrigger, so it fires only in creative AND inside Iximil; without
+         the session gate it leaked the Iximil tabs into the host New World menu.
+         The primary condition plus SubTrigger is the same shape Land of Harvests
+         uses for Marudia (2001202290). The chains are not hidden, so their
+         UnhideAssets entries are a harmless no-op; the UnlockAssets entries are
+         what anno_lint check 9 reads. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -378,6 +387,69 @@
                                             <Item>
                                                 <Asset>2001204130</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001204120</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204121</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204122</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204124</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204125</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204126</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204127</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204128</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204131</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204132</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204140</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204141</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204142</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204143</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204144</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204145</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204146</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204147</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204148</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204149</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204150</Asset>
+                                            </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
@@ -476,6 +548,69 @@
                                             <Item>
                                                 <Asset>2001204130</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001204120</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204121</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204122</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204124</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204125</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204126</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204127</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204128</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204131</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204132</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204140</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204141</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204142</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204143</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204144</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204145</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204146</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204147</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204148</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204149</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204150</Asset>
+                                            </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>
@@ -517,6 +652,708 @@
                             </Trigger>
                         </Values>
                     </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ===================== GREEN GOLD CYCLE (DESIGN.md section 10) =====================
+         A three-phase world-market cycle scoped to Iximil. Each phase buffs one fibre
+         chain for about eight minutes:
+           Rope Boom    Henequen Plantation 2001204120 + Rope Walk 2001204121   buff 4530 pool 4533 article 4536
+           Hammock Boom Hammock Workshop 2001204122                            buff 4531 pool 4534 article 4537
+           Cloth Boom   Sisal Loom 2001204123                                  buff 4532 pool 4535 article 4538
+         The state machine is 4286 kickoff -> 4283(A) -> 4284(B) -> 4285(C) -> 4283(A).
+         A previous phase's buff is removed with ActionBuff/AddBuff 0: ActionRemoveBuff
+         does not exist (0 in the vanilla corpus, absent from templates.xml); AddBuff 0 is
+         the New Horizons seasons precedent. No DLC dependency and no global Festival
+         patch. The assets and the cycle are unbuffered by any festival; whether the
+         newspaper publishes and whether the timer chain repeats are UNVERIFIED until a
+         game launch (DESIGN.md section 10 fallback keeps the three articles static). -->
+
+    <!-- Buff 2001204530 Rope Boom - New Horizons season shape, vanilla GuildhouseBuff 190093. -->
+    <ModOp Type="addNextSibling" GUID="190093">
+        <Asset>
+            <Template>GuildhouseBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204530</GUID>
+                    <Name>Iximil Rope Boom</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cotton_fur.png</IconFilename>
+                    <InfoDescription>2001204410</InfoDescription>
+                </Standard>
+                <ItemEffect>
+                    <EffectTargets>
+                        <Item>
+                            <GUID>2001204533</GUID>
+                        </Item>
+                    </EffectTargets>
+                </ItemEffect>
+                <Text />
+                <FactoryUpgrade>
+                    <ProductivityUpgrade>
+                        <Value>50</Value>
+                        <Percental>1</Percental>
+                    </ProductivityUpgrade>
+                </FactoryUpgrade>
+                <BuildingUpgrade />
+                <Buff />
+                <CultureUpgrade>
+                    <HideBuff>1</HideBuff>
+                </CultureUpgrade>
+                <ModuleOwnerUpgrade />
+                <IncidentInfectableUpgrade />
+                <PowerplantUpgrade />
+                <IndustrializableUpgrade />
+                <ItemContainerUpgrade />
+                <IncidentInfluencerUpgrade />
+                <IrrigationUpgrade />
+                <EcoSystemProviderUpgrade />
+                <ResourceUpgrade />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Buff 2001204531 Hammock Boom - vanilla GuildhouseBuff 190093. -->
+    <ModOp Type="addNextSibling" GUID="190093">
+        <Asset>
+            <Template>GuildhouseBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204531</GUID>
+                    <Name>Iximil Hammock Boom</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_felt.png</IconFilename>
+                    <InfoDescription>2001204411</InfoDescription>
+                </Standard>
+                <ItemEffect>
+                    <EffectTargets>
+                        <Item>
+                            <GUID>2001204534</GUID>
+                        </Item>
+                    </EffectTargets>
+                </ItemEffect>
+                <Text />
+                <FactoryUpgrade>
+                    <ProductivityUpgrade>
+                        <Value>50</Value>
+                        <Percental>1</Percental>
+                    </ProductivityUpgrade>
+                </FactoryUpgrade>
+                <BuildingUpgrade />
+                <Buff />
+                <CultureUpgrade>
+                    <HideBuff>1</HideBuff>
+                </CultureUpgrade>
+                <ModuleOwnerUpgrade />
+                <IncidentInfectableUpgrade />
+                <PowerplantUpgrade />
+                <IndustrializableUpgrade />
+                <ItemContainerUpgrade />
+                <IncidentInfluencerUpgrade />
+                <IrrigationUpgrade />
+                <EcoSystemProviderUpgrade />
+                <ResourceUpgrade />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Buff 2001204532 Cloth Boom - vanilla GuildhouseBuff 190093. -->
+    <ModOp Type="addNextSibling" GUID="190093">
+        <Asset>
+            <Template>GuildhouseBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204532</GUID>
+                    <Name>Iximil Cloth Boom</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cotton.png</IconFilename>
+                    <InfoDescription>2001204412</InfoDescription>
+                </Standard>
+                <ItemEffect>
+                    <EffectTargets>
+                        <Item>
+                            <GUID>2001204535</GUID>
+                        </Item>
+                    </EffectTargets>
+                </ItemEffect>
+                <Text />
+                <FactoryUpgrade>
+                    <ProductivityUpgrade>
+                        <Value>50</Value>
+                        <Percental>1</Percental>
+                    </ProductivityUpgrade>
+                </FactoryUpgrade>
+                <BuildingUpgrade />
+                <Buff />
+                <CultureUpgrade>
+                    <HideBuff>1</HideBuff>
+                </CultureUpgrade>
+                <ModuleOwnerUpgrade />
+                <IncidentInfectableUpgrade />
+                <PowerplantUpgrade />
+                <IndustrializableUpgrade />
+                <ItemContainerUpgrade />
+                <IncidentInfluencerUpgrade />
+                <IrrigationUpgrade />
+                <EcoSystemProviderUpgrade />
+                <ResourceUpgrade />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Target pool 2001204533 Rope Boom - Rope chain, vanilla ItemEffectTargetPool 6000018. -->
+    <ModOp Type="addNextSibling" GUID="6000018">
+        <Asset>
+            <Template>ItemEffectTargetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204533</GUID>
+                    <Name>Iximil Rope Boom Targets</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_arrowpoint_right.png</IconFilename>
+                    <InfoDescription>2001204413</InfoDescription>
+                </Standard>
+                <Text />
+                <ItemEffectTargetPool>
+                    <EffectTargetGUIDs>
+                        <Item>
+                            <GUID>2001204120</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001204121</GUID>
+                        </Item>
+                    </EffectTargetGUIDs>
+                </ItemEffectTargetPool>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Target pool 2001204534 Hammock Boom - Hammock Workshop 2001204122. -->
+    <ModOp Type="addNextSibling" GUID="6000018">
+        <Asset>
+            <Template>ItemEffectTargetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204534</GUID>
+                    <Name>Iximil Hammock Boom Targets</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_arrowpoint_right.png</IconFilename>
+                    <InfoDescription>2001204414</InfoDescription>
+                </Standard>
+                <Text />
+                <ItemEffectTargetPool>
+                    <EffectTargetGUIDs>
+                        <Item>
+                            <GUID>2001204122</GUID>
+                        </Item>
+                    </EffectTargetGUIDs>
+                </ItemEffectTargetPool>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Target pool 2001204535 Cloth Boom - Sisal Loom 2001204123. -->
+    <ModOp Type="addNextSibling" GUID="6000018">
+        <Asset>
+            <Template>ItemEffectTargetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204535</GUID>
+                    <Name>Iximil Cloth Boom Targets</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_arrowpoint_right.png</IconFilename>
+                    <InfoDescription>2001204415</InfoDescription>
+                </Standard>
+                <Text />
+                <ItemEffectTargetPool>
+                    <EffectTargetGUIDs>
+                        <Item>
+                            <GUID>2001204123</GUID>
+                        </Item>
+                    </EffectTargetGUIDs>
+                </ItemEffectTargetPool>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Newspaper article 2001204536 Rope Boom - vanilla TortillaBuilt 141875 shape. -->
+    <ModOp Type="addNextSibling" GUID="141875">
+        <Asset>
+            <Template>NewspaperArticle</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204536</GUID>
+                    <Name>Iximil Rope Boom Article</Name>
+                    <InfoDescription>2001204416</InfoDescription>
+                </Standard>
+                <NewspaperArticle>
+                    <Headline>2001204420</Headline>
+                    <Subline>2001204421</Subline>
+                    <Image>142040</Image>
+                    <RequiresTownContext>1</RequiresTownContext>
+                    <NewsPriority>
+                        <StartValue>140</StartValue>
+                    </NewsPriority>
+                    <ArticleEffect>HappinessGlobal</ArticleEffect>
+                    <EffectValue>5</EffectValue>
+                </NewspaperArticle>
+                <Locked />
+                <Trigger>
+                    <TriggerCondition>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <Condition />
+                            <ConditionAlwaysTrue />
+                        </Values>
+                    </TriggerCondition>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Newspaper article 2001204537 Hammock Boom - vanilla TortillaBuilt 141875 shape. -->
+    <ModOp Type="addNextSibling" GUID="141875">
+        <Asset>
+            <Template>NewspaperArticle</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204537</GUID>
+                    <Name>Iximil Hammock Boom Article</Name>
+                    <InfoDescription>2001204417</InfoDescription>
+                </Standard>
+                <NewspaperArticle>
+                    <Headline>2001204422</Headline>
+                    <Subline>2001204423</Subline>
+                    <Image>142040</Image>
+                    <RequiresTownContext>1</RequiresTownContext>
+                    <NewsPriority>
+                        <StartValue>141</StartValue>
+                    </NewsPriority>
+                    <ArticleEffect>HappinessGlobal</ArticleEffect>
+                    <EffectValue>5</EffectValue>
+                </NewspaperArticle>
+                <Locked />
+                <Trigger>
+                    <TriggerCondition>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <Condition />
+                            <ConditionAlwaysTrue />
+                        </Values>
+                    </TriggerCondition>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Newspaper article 2001204538 Cloth Boom - vanilla TortillaBuilt 141875 shape. -->
+    <ModOp Type="addNextSibling" GUID="141875">
+        <Asset>
+            <Template>NewspaperArticle</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204538</GUID>
+                    <Name>Iximil Cloth Boom Article</Name>
+                    <InfoDescription>2001204418</InfoDescription>
+                </Standard>
+                <NewspaperArticle>
+                    <Headline>2001204424</Headline>
+                    <Subline>2001204425</Subline>
+                    <Image>142040</Image>
+                    <RequiresTownContext>1</RequiresTownContext>
+                    <NewsPriority>
+                        <StartValue>142</StartValue>
+                    </NewsPriority>
+                    <ArticleEffect>HappinessGlobal</ArticleEffect>
+                    <EffectValue>5</EffectValue>
+                </NewspaperArticle>
+                <Locked />
+                <Trigger>
+                    <TriggerCondition>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <Condition />
+                            <ConditionAlwaysTrue />
+                        </Values>
+                    </TriggerCondition>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ===================== GREEN GOLD CYCLE STATE MACHINE =====================
+         2001204286 kickoff: ConditionActiveSession Iximil fires once at session entry and
+           arms Phase A (2001204283) via ActionRegisterTrigger. AutoRegisterTrigger 1.
+         2001204283 A Rope Boom;  2001204284 B Hammock Boom;  2001204285 C Cloth Boom.
+           Each phase is a single trigger whose primary condition is ConditionActiveSession
+           2001204000 (never runs outside Iximil) and whose SubTrigger is a ConditionTimer of
+           480000 ms (~8 minutes). On firing it:
+             1. removes the wrapping previous phase's buff (ActionBuff, AddBuff 0);
+             2. adds its own buff (ActionBuff, AddBuff 1);
+             3. unlocks its newspaper article (ActionUnlockAsset);
+             4. arms the next phase (ActionRegisterTrigger).
+           A removes C then arms B; B removes A then arms C; C removes B then arms A.
+           Repeat relies on ActionRegisterTrigger creating a fresh instance of a completed
+           trigger (HARD-RULES 38 says it is a no-op only on a LIVE trigger). This is
+           UNVERIFIED in a custom session; if it does not repeat the cycle runs once and the
+           three articles remain as static announcements (DESIGN.md section 10 fallback).
+           No ResetTrigger is used, so a phase can never re-fire outside its turn. -->
+
+    <!-- 2001204283 Phase A - Rope Boom. Removes Cloth (C), adds Rope (A), arms B. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204283</GUID>
+                    <Name>Iximil Green Gold Cycle Rope Boom</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001204000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionBuff</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionBuff>
+                                        <BuffAsset>2001204532</BuffAsset>
+                                        <AddBuff>0</AddBuff>
+                                        <BuffProcessingParticipant>1</BuffProcessingParticipant>
+                                    </ActionBuff>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionBuff</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionBuff>
+                                        <BuffAsset>2001204530</BuffAsset>
+                                        <AddBuff>1</AddBuff>
+                                        <BuffProcessingParticipant>1</BuffProcessingParticipant>
+                                    </ActionBuff>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001204536</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionRegisterTrigger</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionRegisterTrigger>
+                                        <TriggerAsset>2001204284</TriggerAsset>
+                                    </ActionRegisterTrigger>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionTimer</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionTimer>
+                                                    <TimeLimit>480000</TimeLimit>
+                                                </ConditionTimer>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>0</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204284 Phase B - Hammock Boom. Removes Rope (A), adds Hammock (B), arms C. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204284</GUID>
+                    <Name>Iximil Green Gold Cycle Hammock Boom</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001204000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionBuff</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionBuff>
+                                        <BuffAsset>2001204530</BuffAsset>
+                                        <AddBuff>0</AddBuff>
+                                        <BuffProcessingParticipant>1</BuffProcessingParticipant>
+                                    </ActionBuff>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionBuff</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionBuff>
+                                        <BuffAsset>2001204531</BuffAsset>
+                                        <AddBuff>1</AddBuff>
+                                        <BuffProcessingParticipant>1</BuffProcessingParticipant>
+                                    </ActionBuff>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001204537</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionRegisterTrigger</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionRegisterTrigger>
+                                        <TriggerAsset>2001204285</TriggerAsset>
+                                    </ActionRegisterTrigger>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionTimer</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionTimer>
+                                                    <TimeLimit>480000</TimeLimit>
+                                                </ConditionTimer>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>0</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204285 Phase C - Cloth Boom. Removes Hammock (B), adds Cloth (C), arms A. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204285</GUID>
+                    <Name>Iximil Green Gold Cycle Cloth Boom</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001204000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionBuff</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionBuff>
+                                        <BuffAsset>2001204531</BuffAsset>
+                                        <AddBuff>0</AddBuff>
+                                        <BuffProcessingParticipant>1</BuffProcessingParticipant>
+                                    </ActionBuff>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionBuff</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionBuff>
+                                        <BuffAsset>2001204532</BuffAsset>
+                                        <AddBuff>1</AddBuff>
+                                        <BuffProcessingParticipant>1</BuffProcessingParticipant>
+                                    </ActionBuff>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001204538</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionRegisterTrigger</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionRegisterTrigger>
+                                        <TriggerAsset>2001204283</TriggerAsset>
+                                    </ActionRegisterTrigger>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionTimer</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionTimer>
+                                                    <TimeLimit>480000</TimeLimit>
+                                                </ConditionTimer>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>0</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204286 Kickoff - fires once at Iximil session entry and arms Phase A. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204286</GUID>
+                    <Name>Iximil Green Gold Cycle Start</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001204000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionRegisterTrigger</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionRegisterTrigger>
+                                        <TriggerAsset>2001204283</TriggerAsset>
+                                    </ActionRegisterTrigger>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
                 </Trigger>
                 <TriggerSetup>
                     <AutoRegisterTrigger>1</AutoRegisterTrigger>

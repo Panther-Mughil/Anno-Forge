@@ -176,10 +176,11 @@
 
     <!-- Production buildings (names 2001204120-2001204132, descriptions
          2001204346-2001204358) and the eleven production-chain names
-         (2001204140-2001204150). The three vanilla field-module GUIDs (1010336
-         Cotton Field, 101282 Cornfield, 25241 Fertiliser Silo) are restated with
-         their vanilla English wording because the farms reuse the vanilla field
-         modules and anno_lint check 8 requires a text entry in this component. -->
+         (2001204140-2001204150). The three field modules are now Iximil's own
+         forks (names 2001204160-2001204162, descriptions 2001204360-2001204362),
+         so this component no longer redefines the vanilla field-module text of
+         1010336, 101282 or 25241. anno_lint check 8 still requires the module
+         GUIDs named here because the farms reference them. -->
     <ModOp Type="add" Path="/TextExport/Texts">
         <Text>
             <GUID>2001204120</GUID>
@@ -330,16 +331,28 @@
             <Text>Balché</Text>
         </Text>
         <Text>
-            <GUID>1010336</GUID>
+            <GUID>2001204160</GUID>
             <Text>Cotton Field</Text>
         </Text>
         <Text>
-            <GUID>101282</GUID>
+            <GUID>2001204161</GUID>
             <Text>Cornfield</Text>
         </Text>
         <Text>
-            <GUID>25241</GUID>
+            <GUID>2001204162</GUID>
             <Text>Fertiliser Silo</Text>
+        </Text>
+        <Text>
+            <GUID>2001204360</GUID>
+            <Text>Plant cotton on the fields of this farm.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204361</GUID>
+            <Text>Plant maize on the fields of this farm.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204362</GUID>
+            <Text>Spread fertiliser over the farm's fields to raise their yield.</Text>
         </Text>
     </ModOp>
 </ModOps>

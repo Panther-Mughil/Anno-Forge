@@ -29,7 +29,7 @@
 
     <!-- 2001204120 Henequen Plantation - vanilla Cotton Farm agriculture_colony01_03
          (1010331), Fertility Henequen 2001204250, output Henequen Fibre 2001204050.
-         Cotton field module 1010336 kept (vanilla field). Milpero workforce. -->
+         Cotton Field module 2001204160 (Iximil fork), silo 2001204162. Milpero workforce. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>FarmBuilding</Template>
@@ -139,13 +139,13 @@
                     </ModuleLimits>
                     <ConstructionOptions>
                         <Item>
-                            <ModuleGUID>1010336</ModuleGUID>
+                            <ModuleGUID>2001204160</ModuleGUID>
                         </Item>
                     </ConstructionOptions>
                     <AdditionalModule>269848</AdditionalModule>
                     <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
                     <FertilizerModuleData>
-                        <Module>25241</Module>
+                        <Module>2001204162</Module>
                     </FertilizerModuleData>
                     <ModuleBuildRadius>0</ModuleBuildRadius>
                     <HardFarmsConfig>1</HardFarmsConfig>
@@ -1288,8 +1288,8 @@
     </ModOp>
 
     <!-- 2001204128 Copal Grove - vanilla Cotton Farm agriculture_colony01_03 (1010331),
-         Fertility Copal 2001204251, output Copal Incense 2001204057. Cotton field module
-         kept (vanilla field, placeholder for a tree grove). Milpero workforce. -->
+         Fertility Copal 2001204251, output Copal Incense 2001204057. Cotton Field module
+         2001204160 (Iximil fork, placeholder for a tree grove). Milpero workforce. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>FarmBuilding</Template>
@@ -1399,13 +1399,13 @@
                     </ModuleLimits>
                     <ConstructionOptions>
                         <Item>
-                            <ModuleGUID>1010336</ModuleGUID>
+                            <ModuleGUID>2001204160</ModuleGUID>
                         </Item>
                     </ConstructionOptions>
                     <AdditionalModule>269848</AdditionalModule>
                     <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
                     <FertilizerModuleData>
-                        <Module>25241</Module>
+                        <Module>2001204162</Module>
                     </FertilizerModuleData>
                     <ModuleBuildRadius>0</ModuleBuildRadius>
                     <HardFarmsConfig>1</HardFarmsConfig>
@@ -1576,13 +1576,13 @@
                     </ModuleLimits>
                     <ConstructionOptions>
                         <Item>
-                            <ModuleGUID>1010336</ModuleGUID>
+                            <ModuleGUID>2001204160</ModuleGUID>
                         </Item>
                     </ConstructionOptions>
                     <AdditionalModule>269848</AdditionalModule>
                     <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
                     <FertilizerModuleData>
-                        <Module>25241</Module>
+                        <Module>2001204162</Module>
                     </FertilizerModuleData>
                     <ModuleBuildRadius>0</ModuleBuildRadius>
                     <HardFarmsConfig>1</HardFarmsConfig>
@@ -1796,8 +1796,8 @@
     </ModOp>
 
     <!-- 2001204131 Maize Farm - vanilla Corn Farm agriculture_colony01_10 (101270),
-         Fertility Corn (120038), output Corn (120034). Corn field module 101282 kept.
-         Milpero workforce. -->
+         Fertility Corn (120038), output Corn (120034). Cornfield module 2001204161 (Iximil
+         fork). Milpero workforce. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>FarmBuilding</Template>
@@ -1955,12 +1955,12 @@
                     </ModuleLimits>
                     <ConstructionOptions>
                         <Item>
-                            <ModuleGUID>101282</ModuleGUID>
+                            <ModuleGUID>2001204161</ModuleGUID>
                         </Item>
                     </ConstructionOptions>
                     <AdditionalModule>269849</AdditionalModule>
                     <FertilizerModuleData>
-                        <Module>25241</Module>
+                        <Module>2001204162</Module>
                     </FertilizerModuleData>
                     <ModuleBuildRadius>0</ModuleBuildRadius>
                     <FarmType>PlantFarm</FarmType>
@@ -2019,8 +2019,8 @@
     </ModOp>
 
     <!-- 2001204132 Cotton Farm - vanilla Cotton Farm agriculture_colony01_03 (1010331),
-         Fertility Cotton (1010576), output Cotton (1010253). Cotton field module 1010336
-         kept. Milpero workforce. -->
+         Fertility Cotton (1010576), output Cotton (1010253). Cotton Field module 2001204160
+         (Iximil fork). Milpero workforce. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>FarmBuilding</Template>
@@ -2130,13 +2130,13 @@
                     </ModuleLimits>
                     <ConstructionOptions>
                         <Item>
-                            <ModuleGUID>1010336</ModuleGUID>
+                            <ModuleGUID>2001204160</ModuleGUID>
                         </Item>
                     </ConstructionOptions>
                     <AdditionalModule>269848</AdditionalModule>
                     <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
                     <FertilizerModuleData>
-                        <Module>25241</Module>
+                        <Module>2001204162</Module>
                     </FertilizerModuleData>
                     <ModuleBuildRadius>0</ModuleBuildRadius>
                     <HardFarmsConfig>1</HardFarmsConfig>
@@ -2239,5 +2239,437 @@
         <Item>
             <Factory>2001204132</Factory>
         </Item>
+    </ModOp>
+
+    <!-- ===================== FORKED FIELD MODULES ===================== -->
+    <!-- Iximil's own copies of the three field modules the farms use, so the mod never
+         redefines a vanilla GUID's text. Each is a verbatim copy of the named vanilla
+         asset, edited only in Standard/GUID, Standard/Name, Standard/InfoDescription,
+         Object/Skins/DefaultSkinName and the inline Text. Every other block, and every
+         child order, is the vanilla base's.
+           - 2001204160 Cotton Field   <- agriculture_colony01_03_field (1010336)
+           - 2001204161 Cornfield      <- agriculture_colony01_10_field (101282)
+           - 2001204162 Fertiliser Silo <- Farm Fertilizer Module Colony01 (25241)
+         Names are keyed at the module GUID; descriptions at 2001204360-2001204362
+         (texts shipped by iximil_buildables). The Fertiliser Silo keeps vanilla's
+         Seeds of Change DLCDependency 24961 so it behaves exactly as the vanilla
+         module the farms already referenced. -->
+
+    <!-- 2001204160 Cotton Field - copy of agriculture_colony01_03_field (1010336). -->
+    <ModOp Type="addNextSibling" GUID="1010336">
+        <Asset>
+            <Template>Farmfield</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204160</GUID>
+                    <Name>Iximil Cotton Field</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                    <InfoDescription>2001204360</InfoDescription>
+                </Standard>
+                <Building>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>101058</GroundDecalAsset>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                </Blocking>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>5</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_02.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_03.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_04.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_07.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_06.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_03/agriculture_colony01_03_field_05.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001204160</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                    </Skins>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Cotton Field</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>5306</LineID>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter />
+                <FeedbackController />
+                <Infolayer />
+                <BuildingModule />
+                <AmbientMoodProvider>
+                    <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                </AmbientMoodProvider>
+                <ModuleIrrigation />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204161 Cornfield - copy of agriculture_colony01_10_field (101282). -->
+    <ModOp Type="addNextSibling" GUID="101282">
+        <Asset>
+            <Template>Farmfield</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204161</GUID>
+                    <Name>Iximil Cornfield</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                    <InfoDescription>2001204361</InfoDescription>
+                </Standard>
+                <Building>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>101200</GroundDecalAsset>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                </Blocking>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>5</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_02.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_03.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_04.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_05.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_06.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_07.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_08.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_09.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_10.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_10/agriculture_colony01_10_field_11.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001204161</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                    </Skins>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Cornfield</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>13048</LineID>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter />
+                <FeedbackController />
+                <Infolayer />
+                <BuildingModule />
+                <AmbientMoodProvider>
+                    <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                </AmbientMoodProvider>
+                <ModuleIrrigation />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204162 Fertiliser Silo - copy of Farm Fertilizer Module Colony01 (25241).
+         Keeps vanilla's Seeds of Change DLCDependency 24961 and dlc10 model. -->
+    <ModOp Type="addNextSibling" GUID="25241">
+        <Asset>
+            <Template>BuffFactoryModule</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204162</GUID>
+                    <Name>Iximil Fertiliser Silo</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_silo.png</IconFilename>
+                    <InfoDescription>2001204362</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Fertiliser Silo</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>55231</LineID>
+                </Text>
+                <Building>
+                    <BuildingType>BuildingModule</BuildingType>
+                    <BuildingCategoryName>269960</BuildingCategoryName>
+                    <SkipUnlockMessage>1</SkipUnlockMessage>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <SecondPartyRelevant>0</SecondPartyRelevant>
+                </Building>
+                <Blocking />
+                <Mesh />
+                <BuffFactory>
+                    <ProductionBuffs>
+                        <Item>
+                            <ProductivityBuff>25713</ProductivityBuff>
+                        </Item>
+                    </ProductionBuffs>
+                </BuffFactory>
+                <FactoryBase>
+                    <FactoryInputs>
+                        <Item>
+                            <Product>24808</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>5</StorageAmount>
+                        </Item>
+                    </FactoryInputs>
+                    <CycleTime>300</CycleTime>
+                    <ClampMaxTransporterLogisticCost>1</ClampMaxTransporterLogisticCost>
+                    <ClampedMaxTransporterLogisticCost>60</ClampedMaxTransporterLogisticCost>
+                </FactoryBase>
+                <FeedbackController />
+                <Pausable />
+                <Selection>
+                    <StaticHelpEntryPoint>SeedsOfChangeFertilizer</StaticHelpEntryPoint>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <HasRuinState>1</HasRuinState>
+                </Attackable>
+                <Maintenance />
+                <AmbientMoodProvider />
+                <LogisticNode />
+                <Constructable />
+                <Locked>
+                    <DLCDependency>24961</DLCDependency>
+                </Locked>
+                <IncidentInfectable />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/dlc10/graphics/buildings/production/agriculture_silo_02/agriculture_silo_colony_02_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001204162</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>270121</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <DestroySounds>
+                        <Item>
+                            <Sound>9818756</Sound>
+                        </Item>
+                    </DestroySounds>
+                </SoundEmitter>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>BuffFactory</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                    <Entry>
+                                        <TemplateName>BuffFactoryModule</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Amount>1000</Amount>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>1</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>BuffFactory</TemplateName>
+                                        <Index>1</Index>
+                                    </Entry>
+                                    <Entry>
+                                        <TemplateName>BuffFactoryModule</TemplateName>
+                                        <Index>1</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Amount>20</Amount>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>2</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>BuffFactory</TemplateName>
+                                        <Index>2</Index>
+                                    </Entry>
+                                    <Entry>
+                                        <TemplateName>BuffFactoryModule</TemplateName>
+                                        <Index>2</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>3</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>BuffFactory</TemplateName>
+                                        <Index>3</Index>
+                                    </Entry>
+                                    <Entry>
+                                        <TemplateName>BuffFactoryModule</TemplateName>
+                                        <Index>3</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>4</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>BuffFactory</TemplateName>
+                                        <Index>4</Index>
+                                    </Entry>
+                                    <Entry>
+                                        <TemplateName>BuffFactoryModule</TemplateName>
+                                        <Index>4</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>5</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>BuffFactory</TemplateName>
+                                        <Index>5</Index>
+                                    </Entry>
+                                    <Entry>
+                                        <TemplateName>BuffFactoryModule</TemplateName>
+                                        <Index>5</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <BuildingModule>
+                    <ModuleType>FertilizerModule</ModuleType>
+                </BuildingModule>
+                <Infolayer />
+                <UpgradeList />
+            </Values>
+        </Asset>
     </ModOp>
 </ModOps>

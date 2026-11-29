@@ -68,7 +68,10 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
   Artisans, with a creative twin and the Beaufort Bay reveal trigger.
 - [x] 14 specialists with real chain effects, in `[Component] Items`, delivered by the
   Iximil Discovery reward instead of a vanilla pool.
-- [ ] Green Gold Cycle: three phases, buff pools, newspaper articles, timed state machine.
+- [x] Green Gold Cycle: three phases, buff pools, newspaper articles, timed state machine
+  scoped to Iximil, with the creative twin unlocking all production and chains.
+- [x] Forked field modules `2001204160`-`2001204162`; vanilla field-module text is no
+  longer redefined.
 
 ## Phase 6 — SBR and Streets Unified
 
