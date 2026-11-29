@@ -1,0 +1,359 @@
+<ModOps>
+    <!-- START - POPULATION - COMERCIANTE -->
+    <!-- Tier 3 of 3, terminal. Structural clone of the Artista pattern (40 residents,
+         terminal) but built only from base-game assets: residence cloned from Obrero
+         tier 2 (101255), never the DLC-gated Artista residence 5405 or level 5403.
+         Basic supply from market (5) + Tortillas (9) + Manta (9) + Hammock (9) +
+         Sisal Cloth (8) = 40, matching the 40 ResidentMax of Comerciante Manor.
+         Amount / money / happiness are copied from the Artista rows named per row; the
+         four SupplyWeights are raised to 9 / 9 / 9 / 8 because four basic goods must
+         reach a 40-resident capacity. -->
+
+    <!-- START COMERCIANTE - PopulationLevel7 (anchor 15000006, Colony01 Population 2) -->
+    <ModOp Type="addNextSibling" GUID="15000006">
+        <Asset>
+            <Template>PopulationLevel7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204012</GUID>
+                    <Name>Comerciante</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_artista.png</IconFilename>
+                </Standard>
+                <Text />
+                <PopulationLevel7>
+                    <PopulationInputs>
+                        <!-- market (120020) - base 5 supply -->
+                        <Item>
+                            <Product>120020</Product>
+                            <SupplyWeight>5</SupplyWeight>
+                            <FullWeightPopulationCount>0</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <RequiredBuildings>
+                                <Item>
+                                    <RequiredBuilding>2001204022</RequiredBuilding>
+                                </Item>
+                            </RequiredBuildings>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Tortillas (2001204054) basic - source Artista burrito (120035) -->
+                        <Item>
+                            <Product>2001204054</Product>
+                            <Amount>0.00047619</Amount>
+                            <SupplyWeight>9</SupplyWeight>
+                            <MoneyValue>20</MoneyValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Manta (2001204055) basic - source Artista sewing machines (1010206) -->
+                        <Item>
+                            <Product>2001204055</Product>
+                            <Amount>0.000416667</Amount>
+                            <SupplyWeight>9</SupplyWeight>
+                            <MoneyValue>40</MoneyValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Hammock (2001204052) basic - source Artista bombin (120037) -->
+                        <Item>
+                            <Product>2001204052</Product>
+                            <Amount>0.000444444</Amount>
+                            <SupplyWeight>9</SupplyWeight>
+                            <MoneyValue>10</MoneyValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Sisal Cloth (2001204053) basic - source Artista coffee (120032) -->
+                        <Item>
+                            <Product>2001204053</Product>
+                            <Amount>0.000196079</Amount>
+                            <SupplyWeight>8</SupplyWeight>
+                            <MoneyValue>20</MoneyValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Copal Incense (2001204057) luxury - source Artista beer (1010214) -->
+                        <Item>
+                            <Product>2001204057</Product>
+                            <Amount>0.000888888</Amount>
+                            <HappinessValue>3</HappinessValue>
+                            <MoneyValue>60</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                        </Item>
+                        <!-- Chicle Gum (2001204058) luxury - source Artista cigars (1010259) -->
+                        <Item>
+                            <Product>2001204058</Product>
+                            <Amount>0.000185185</Amount>
+                            <HappinessValue>3</HappinessValue>
+                            <MoneyValue>35</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Balche (2001204059) luxury - source Artista 5382 -->
+                        <Item>
+                            <Product>2001204059</Product>
+                            <Amount>0.0000899</Amount>
+                            <HappinessValue>4</HappinessValue>
+                            <MoneyValue>60</MoneyValue>
+                            <FullWeightPopulationCount>2700</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>1799</NoWeightPopulationCount>
+                        </Item>
+                        <!-- chocolate (1010258) luxury - source Artista Samba School (5831), no Amount -->
+                        <Item>
+                            <Product>1010258</Product>
+                            <HappinessValue>4</HappinessValue>
+                            <MoneyValue>30</MoneyValue>
+                            <FullWeightPopulationCount>4000</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>2699</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Lime (2001204056) lifestyle - source Artista glasses (120030);
+                             unlock population moved from vanilla Engineers to Comerciante 2001204012 -->
+                        <Item>
+                            <Product>2001204056</Product>
+                            <Amount>0.0003333333</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>12</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1750</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Honey (114370) lifestyle - source Artista 1010250 -->
+                        <Item>
+                            <Product>114370</Product>
+                            <Amount>0.0003333333</Amount>
+                            <SupplyWeight>6</SupplyWeight>
+                            <MoneyValue>45</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1750</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- chapel (120050) service - source Obrero chapel (Artista has no chapel) -->
+                        <Item>
+                            <Product>120050</Product>
+                            <HappinessValue>7</HappinessValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Boxing Arena (1010348) service - source Artista Boxing Arena, no Amount -->
+                        <Item>
+                            <Product>1010348</Product>
+                            <HappinessValue>4</HappinessValue>
+                            <MoneyValue>20</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                        </Item>
+                    </PopulationInputs>
+                    <DefaultResidence>2001204022</DefaultResidence>
+                    <PopulationOutputs>
+                        <Item>
+                            <Product>2001204027</Product>
+                            <Amount>100</Amount>
+                        </Item>
+                    </PopulationOutputs>
+                    <PopulationParticipant>SA_Resident_tier02</PopulationParticipant>
+                    <PopulationAtWorkParticipant>SA_Resident_tier02_atWork</PopulationAtWorkParticipant>
+                    <MoodText>
+                        <Angry>
+                            <Text>19788</Text>
+                        </Angry>
+                        <Unhappy>
+                            <Text>19789</Text>
+                        </Unhappy>
+                        <Neutral>
+                            <Text>19790</Text>
+                        </Neutral>
+                        <Happy>
+                            <Text>19791</Text>
+                        </Happy>
+                        <Euphoric>
+                            <Text>19792</Text>
+                        </Euphoric>
+                    </MoodText>
+                </PopulationLevel7>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END COMERCIANTE - PopulationLevel7 -->
+
+    <!-- START COMERCIANTE MANOR - ResidenceBuilding7_Colony (clone 101255, anchor 101254) -->
+    <!-- Terminal: Upgradable is empty, so Obrero's NextGUID 5405 (the DLC-gated Artista
+         residence) is cleared. 40 residents, no further upgrade. Upgrade-only. -->
+    <ModOp Type="addNextSibling" GUID="101254">
+        <Asset>
+            <Template>ResidenceBuilding7_Colony</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204022</GUID>
+                    <Name>Comerciante Manor</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_resident.png</IconFilename>
+                    <InfoDescription>2001204326</InfoDescription>
+                </Standard>
+                <Blocking />
+                <Building>
+                    <BuildingType>Residence</BuildingType>
+                    <PickingAsset>2001204020</PickingAsset>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>6</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier02_estate01/residence_colony01_tier02_estate01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier02_estate02/residence_colony01_tier02_estate02.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier02_estate03/residence_colony01_tier02_estate03.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier02_estate04/residence_colony01_tier02_estate04.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier02_estate05/residence_colony01_tier02_estate05.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <DefaultParticipant>SA_Resident_tier02</DefaultParticipant>
+                </Object>
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier02</ParticipantMessageArcheType>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Comerciante Manor</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked>
+                    <DefaultLockedState>1</DefaultLockedState>
+                </Locked>
+                <Upgradable />
+                <SoundEmitter>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                    <MaterialType>Wood</MaterialType>
+                </SoundEmitter>
+                <Infolayer />
+                <FeedbackController />
+                <Residence7>
+                    <PopulationLevel7>2001204012</PopulationLevel7>
+                    <ResidentMax>40</ResidentMax>
+                    <ResidentsRequiredForUpgrade>40</ResidentsRequiredForUpgrade>
+                    <IsBaseResidence>1</IsBaseResidence>
+                </Residence7>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                    <HappinessDependentMurmur>
+                        <Angry>
+                            <Murmur>OberaUnhappy</Murmur>
+                        </Angry>
+                        <Unhappy>
+                            <Murmur>OberaContent</Murmur>
+                        </Unhappy>
+                        <Neutral>
+                            <Murmur>OberaContent</Murmur>
+                        </Neutral>
+                        <Happy>
+                            <Murmur>OberaHappy</Murmur>
+                        </Happy>
+                        <Euphoric>
+                            <Murmur>OberaHappy</Murmur>
+                        </Euphoric>
+                    </HappinessDependentMurmur>
+                </AmbientMoodProvider>
+                <UpgradeList />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>2000</MaximumHitPoints>
+                </Attackable>
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <BaseChance>4.5</BaseChance>
+                            <DensityFactor>0.025</DensityFactor>
+                            <DensityDistance>15</DensityDistance>
+                        </Fire>
+                        <Riot>
+                            <ResidenceHappinessFactor>0.4</ResidenceHappinessFactor>
+                            <HappinessThreshold>10</HappinessThreshold>
+                        </Riot>
+                        <Illness>
+                            <BaseChance>4.5</BaseChance>
+                            <HitpointFactor>0.1</HitpointFactor>
+                            <DensityFactor>0.025</DensityFactor>
+                            <DensityDistance>15</DensityDistance>
+                            <DilapidatedFactor>10</DilapidatedFactor>
+                            <FactoryOvertimeFactor>0.3</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.15</FactoryUndertimeFactor>
+                            <ResidenceFullOvertimeChance>20</ResidenceFullOvertimeChance>
+                            <ResidenceFullUndertimeChance>-15</ResidenceFullUndertimeChance>
+                        </Illness>
+                        <Explosion>
+                            <ResidenceFullOvertimeChance>20</ResidenceFullOvertimeChance>
+                            <ResidenceFullUndertimeChance>-15</ResidenceFullUndertimeChance>
+                        </Explosion>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Pausable />
+                <Culture />
+                <StreetActivation />
+                <InfluenceSource />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END COMERCIANTE MANOR -->
+
+    <!-- START COMERCIANTE WORKFORCE - Product (clone 5406, anchor 1010367) -->
+    <ModOp Type="addNextSibling" GUID="1010367">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204027</GUID>
+                    <Name>Comerciante Workforce</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/workforce/icon_workforce_2.5d_artista.png</IconFilename>
+                </Standard>
+                <Text />
+                <Locked />
+                <Product>
+                    <StorageLevel>Area</StorageLevel>
+                    <DeltaOnly>1</DeltaOnly>
+                    <IsWorkforce>1</IsWorkforce>
+                </Product>
+                <ExpeditionAttribute />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END COMERCIANTE WORKFORCE -->
+    <!-- END - POPULATION - COMERCIANTE -->
+</ModOps>

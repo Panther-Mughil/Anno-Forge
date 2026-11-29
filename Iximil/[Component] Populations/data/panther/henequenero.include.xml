@@ -1,0 +1,359 @@
+<ModOps>
+    <!-- START - POPULATION - HENEQUENERO -->
+    <!-- Tier 2 of 3. Clone of vanilla Colony01 Population 2 (15000006, Obrero).
+         Basic supply from market (5) + Tortillas (4) + Manta (4) + Hammock (4) +
+         Sisal Cloth (3) = 20, matching the 20 ResidentMax of Henequenero House so the
+         house fills and upgrades. Amount / money / happiness are copied from the
+         Obrero rows named per row; the four SupplyWeights are raised from Obrero's
+         3 / 2 / 4 / 2 to 4 / 4 / 4 / 3 because this tier has four basic goods instead
+         of Obrero's seven, and the 20 capacity must still be reachable. -->
+
+    <!-- START HENEQUENERO - PopulationLevel7 (anchor 15000006, Colony01 Population 2) -->
+    <ModOp Type="addNextSibling" GUID="15000006">
+        <Asset>
+            <Template>PopulationLevel7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204011</GUID>
+                    <Name>Henequenero</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_obrera.png</IconFilename>
+                </Standard>
+                <Text />
+                <PopulationLevel7>
+                    <PopulationInputs>
+                        <!-- market (120020) - base 5 supply -->
+                        <Item>
+                            <Product>120020</Product>
+                            <SupplyWeight>5</SupplyWeight>
+                            <FullWeightPopulationCount>0</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <RequiredBuildings>
+                                <Item>
+                                    <RequiredBuilding>2001204021</RequiredBuilding>
+                                </Item>
+                            </RequiredBuildings>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Tortillas (2001204054) basic - source Obrero fried bananas (120033) -->
+                        <Item>
+                            <Product>2001204054</Product>
+                            <Amount>0.000952381</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Manta (2001204055) basic - source Obrero ponchos (120043) -->
+                        <Item>
+                            <Product>2001204055</Product>
+                            <Amount>0.000833333</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Hammock (2001204052) basic - source Obrero burrito (120035) -->
+                        <Item>
+                            <Product>2001204052</Product>
+                            <Amount>0.00047619</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>10</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Sisal Cloth (2001204053) basic - source Obrero coffee (120032) -->
+                        <Item>
+                            <Product>2001204053</Product>
+                            <Amount>0.000196079</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>10</MoneyValue>
+                            <FullWeightPopulationCount>600</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Copal Incense (2001204057) luxury - source Obrero rum (1010257) -->
+                        <Item>
+                            <Product>2001204057</Product>
+                            <Amount>0.000476191</Amount>
+                            <HappinessValue>3</HappinessValue>
+                            <MoneyValue>25</MoneyValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Chicle Gum (2001204058) luxury - source Obrero beer (1010214) -->
+                        <Item>
+                            <Product>2001204058</Product>
+                            <Amount>0.000444444</Amount>
+                            <HappinessValue>4</HappinessValue>
+                            <MoneyValue>30</MoneyValue>
+                            <FullWeightPopulationCount>1000</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>599</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Lime (2001204056) lifestyle - source Obrero glasses (120030);
+                             unlock population moved to Comerciante 2001204012 -->
+                        <Item>
+                            <Product>2001204056</Product>
+                            <Amount>0.0001333333</Amount>
+                            <SupplyWeight>1</SupplyWeight>
+                            <MoneyValue>5</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Balche (2001204059) lifestyle - source Obrero Scriptures (117698);
+                             unlock population moved to Comerciante 2001204012 -->
+                        <Item>
+                            <Product>2001204059</Product>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>26</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- chapel (120050) service - source Obrero chapel, no Amount -->
+                        <Item>
+                            <Product>120050</Product>
+                            <HappinessValue>7</HappinessValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Boxing Arena (1010348) service - source Obrero Boxing Arena, no Amount -->
+                        <Item>
+                            <Product>1010348</Product>
+                            <HappinessValue>4</HappinessValue>
+                            <MoneyValue>10</MoneyValue>
+                            <FullWeightPopulationCount>600</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                    </PopulationInputs>
+                    <DefaultResidence>2001204021</DefaultResidence>
+                    <PopulationOutputs>
+                        <Item>
+                            <Product>2001204026</Product>
+                            <Amount>100</Amount>
+                        </Item>
+                    </PopulationOutputs>
+                    <PopulationParticipant>SA_Resident_tier02</PopulationParticipant>
+                    <PopulationAtWorkParticipant>SA_Resident_tier02_atWork</PopulationAtWorkParticipant>
+                    <MoodText>
+                        <Angry>
+                            <Text>19788</Text>
+                        </Angry>
+                        <Unhappy>
+                            <Text>19789</Text>
+                        </Unhappy>
+                        <Neutral>
+                            <Text>19790</Text>
+                        </Neutral>
+                        <Happy>
+                            <Text>19791</Text>
+                        </Happy>
+                        <Euphoric>
+                            <Text>19792</Text>
+                        </Euphoric>
+                    </MoodText>
+                </PopulationLevel7>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END HENEQUENERO - PopulationLevel7 -->
+
+    <!-- START HENEQUENERO HOUSE - ResidenceBuilding7_Colony (clone 101255, anchor 101254) -->
+    <!-- Upgrade-only: not added to any BuildingList. 20 residents, upgrades at 20 to
+         Comerciante Manor (2001204022). -->
+    <ModOp Type="addNextSibling" GUID="101254">
+        <Asset>
+            <Template>ResidenceBuilding7_Colony</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204021</GUID>
+                    <Name>Henequenero House</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_resident.png</IconFilename>
+                    <InfoDescription>2001204325</InfoDescription>
+                </Standard>
+                <Blocking />
+                <Building>
+                    <BuildingType>Residence</BuildingType>
+                    <PickingAsset>2001204020</PickingAsset>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>3</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier02_estate01/residence_colony01_tier02_estate01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier02_estate02/residence_colony01_tier02_estate02.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier02_estate03/residence_colony01_tier02_estate03.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier02_estate04/residence_colony01_tier02_estate04.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier02_estate05/residence_colony01_tier02_estate05.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <DefaultParticipant>SA_Resident_tier02</DefaultParticipant>
+                </Object>
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier02</ParticipantMessageArcheType>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Henequenero House</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked>
+                    <DefaultLockedState>1</DefaultLockedState>
+                </Locked>
+                <Upgradable>
+                    <NextGUID>2001204022</NextGUID>
+                    <UpgradeCost>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>4</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>2</Amount>
+                        </Item>
+                    </UpgradeCost>
+                </Upgradable>
+                <SoundEmitter>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                    <MaterialType>Wood</MaterialType>
+                </SoundEmitter>
+                <Infolayer />
+                <FeedbackController />
+                <Residence7>
+                    <PopulationLevel7>2001204011</PopulationLevel7>
+                    <ResidentMax>20</ResidentMax>
+                    <ResidentsRequiredForUpgrade>20</ResidentsRequiredForUpgrade>
+                    <IsBaseResidence>1</IsBaseResidence>
+                </Residence7>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                    <HappinessDependentMurmur>
+                        <Angry>
+                            <Murmur>OberaUnhappy</Murmur>
+                        </Angry>
+                        <Unhappy>
+                            <Murmur>OberaContent</Murmur>
+                        </Unhappy>
+                        <Neutral>
+                            <Murmur>OberaContent</Murmur>
+                        </Neutral>
+                        <Happy>
+                            <Murmur>OberaHappy</Murmur>
+                        </Happy>
+                        <Euphoric>
+                            <Murmur>OberaHappy</Murmur>
+                        </Euphoric>
+                    </HappinessDependentMurmur>
+                </AmbientMoodProvider>
+                <UpgradeList />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>2000</MaximumHitPoints>
+                </Attackable>
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <BaseChance>4.5</BaseChance>
+                            <DensityFactor>0.025</DensityFactor>
+                            <DensityDistance>15</DensityDistance>
+                        </Fire>
+                        <Riot>
+                            <ResidenceHappinessFactor>0.4</ResidenceHappinessFactor>
+                            <HappinessThreshold>10</HappinessThreshold>
+                        </Riot>
+                        <Illness>
+                            <BaseChance>4.5</BaseChance>
+                            <HitpointFactor>0.1</HitpointFactor>
+                            <DensityFactor>0.025</DensityFactor>
+                            <DensityDistance>15</DensityDistance>
+                            <DilapidatedFactor>10</DilapidatedFactor>
+                            <FactoryOvertimeFactor>0.3</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.15</FactoryUndertimeFactor>
+                            <ResidenceFullOvertimeChance>20</ResidenceFullOvertimeChance>
+                            <ResidenceFullUndertimeChance>-15</ResidenceFullUndertimeChance>
+                        </Illness>
+                        <Explosion>
+                            <ResidenceFullOvertimeChance>20</ResidenceFullOvertimeChance>
+                            <ResidenceFullUndertimeChance>-15</ResidenceFullUndertimeChance>
+                        </Explosion>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Pausable />
+                <Culture />
+                <StreetActivation />
+                <InfluenceSource />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END HENEQUENERO HOUSE -->
+
+    <!-- START HENEQUENERO WORKFORCE - Product (clone 1010367, anchor 1010367) -->
+    <ModOp Type="addNextSibling" GUID="1010367">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204026</GUID>
+                    <Name>Henequenero Workforce</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/workforce/icon_workforce_2.5d_obrero.png</IconFilename>
+                </Standard>
+                <Text />
+                <Locked />
+                <Product>
+                    <StorageLevel>Area</StorageLevel>
+                    <DeltaOnly>1</DeltaOnly>
+                    <IsWorkforce>1</IsWorkforce>
+                </Product>
+                <ExpeditionAttribute />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END HENEQUENERO WORKFORCE -->
+    <!-- END - POPULATION - HENEQUENERO -->
+</ModOps>

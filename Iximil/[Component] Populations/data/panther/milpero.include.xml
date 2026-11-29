@@ -1,0 +1,316 @@
+<ModOps>
+    <!-- START - POPULATION - MILPERO -->
+    <!-- Tier 1 of 3. Clone of vanilla Colony01 Population 1 (15000005, Jornalero).
+         Basic supply from market (5) + Tortillas (3) + Manta (2) + Hammock (4) = 14,
+         above the 10 ResidentMax of Milpero Hut, so the hut fills and upgrades.
+         Each need row names the vanilla row its Amount / weight / money / happiness
+         was copied from. -->
+
+    <!-- START MILPERO - PopulationLevel7 (anchor 15000006, Colony01 Population 2) -->
+    <ModOp Type="addNextSibling" GUID="15000006">
+        <Asset>
+            <Template>PopulationLevel7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204010</GUID>
+                    <Name>Milpero</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_jornalero.png</IconFilename>
+                </Standard>
+                <Text />
+                <PopulationLevel7>
+                    <PopulationInputs>
+                        <!-- market (120020) - base 5 supply, source Jornalero 15000005 first row -->
+                        <Item>
+                            <Product>120020</Product>
+                            <SupplyWeight>5</SupplyWeight>
+                            <FullWeightPopulationCount>0</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <RequiredBuildings>
+                                <Item>
+                                    <RequiredBuilding>2001204020</RequiredBuilding>
+                                </Item>
+                            </RequiredBuildings>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Tortillas (2001204054) basic - source Jornalero fried bananas (120033) -->
+                        <Item>
+                            <Product>2001204054</Product>
+                            <Amount>0.00047619</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>49</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Manta (2001204055) basic - source Jornalero ponchos (120043) -->
+                        <Item>
+                            <Product>2001204055</Product>
+                            <Amount>0.000416667</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>199</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Hammock (2001204052) basic - source Jornalero schnapps (1010216);
+                             RequiredBuildings dropped so it needs no hacienda module -->
+                        <Item>
+                            <Product>2001204052</Product>
+                            <Amount>0.000555556</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Copal Incense (2001204057) luxury - source Jornalero rum (1010257) -->
+                        <Item>
+                            <Product>2001204057</Product>
+                            <Amount>0.000238095</Amount>
+                            <HappinessValue>6</HappinessValue>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>200</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>99</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Lime (2001204056) lifestyle - source Jornalero felt (120044);
+                             unlock population moved from vanilla Obrero to Henequenero 2001204011 -->
+                        <Item>
+                            <Product>2001204056</Product>
+                            <Amount>0.000375</Amount>
+                            <SupplyWeight>1</SupplyWeight>
+                            <MoneyValue>14</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204011</Population>
+                                <MinPopulationAmount>600</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- chapel (120050) service - source Jornalero chapel, no Amount -->
+                        <Item>
+                            <Product>120050</Product>
+                            <HappinessValue>14</HappinessValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                    </PopulationInputs>
+                    <DefaultResidence>2001204020</DefaultResidence>
+                    <PopulationOutputs>
+                        <Item>
+                            <Product>2001204025</Product>
+                            <Amount>100</Amount>
+                        </Item>
+                    </PopulationOutputs>
+                    <PopulationParticipant>SA_Resident_tier01</PopulationParticipant>
+                    <PopulationAtWorkParticipant>SA_Resident_tier01_atWork</PopulationAtWorkParticipant>
+                    <MoodText>
+                        <Angry>
+                            <Text>19783</Text>
+                        </Angry>
+                        <Unhappy>
+                            <Text>19784</Text>
+                        </Unhappy>
+                        <Neutral>
+                            <Text>19785</Text>
+                        </Neutral>
+                        <Happy>
+                            <Text>19786</Text>
+                        </Happy>
+                        <Euphoric>
+                            <Text>19787</Text>
+                        </Euphoric>
+                    </MoodText>
+                </PopulationLevel7>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END MILPERO - PopulationLevel7 -->
+
+    <!-- START MILPERO HUT - ResidenceBuilding7_Colony (clone 101254, anchor 101254) -->
+    <!-- Tier 1 only is the menu / base residence. 10 residents, upgrades at 10 to
+         Henequenero House (2001204021). -->
+    <ModOp Type="addNextSibling" GUID="101254">
+        <Asset>
+            <Template>ResidenceBuilding7_Colony</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204020</GUID>
+                    <Name>Milpero Hut</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_resident.png</IconFilename>
+                    <InfoDescription>2001204324</InfoDescription>
+                </Standard>
+                <Blocking />
+                <Building>
+                    <BuildingType>Residence</BuildingType>
+                    <SkipUnlockMessage>1</SkipUnlockMessage>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>2</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier01_estate01/residence_colony01_tier01_estate01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier01_estate02/residence_colony01_tier01_estate02.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/residence/residence_colony01_tier01_estate03/residence_colony01_tier01_estate03.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <DefaultParticipant>SA_Resident_tier01</DefaultParticipant>
+                </Object>
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier01</ParticipantMessageArcheType>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Milpero Hut</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked>
+                    <DefaultLockedState>1</DefaultLockedState>
+                </Locked>
+                <Upgradable>
+                    <NextGUID>2001204021</NextGUID>
+                    <UpgradeCost>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>4</Amount>
+                        </Item>
+                    </UpgradeCost>
+                </Upgradable>
+                <SoundEmitter>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                    <MaterialType>Wood</MaterialType>
+                </SoundEmitter>
+                <Infolayer />
+                <FeedbackController />
+                <Residence7>
+                    <PopulationLevel7>2001204010</PopulationLevel7>
+                    <ResidentMax>10</ResidentMax>
+                    <ResidentsRequiredForUpgrade>10</ResidentsRequiredForUpgrade>
+                    <IsBaseResidence>1</IsBaseResidence>
+                </Residence7>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                    <HappinessDependentMurmur>
+                        <Angry>
+                            <Murmur>JornaleroUnhappy</Murmur>
+                        </Angry>
+                        <Unhappy>
+                            <Murmur>JornaleroContent</Murmur>
+                        </Unhappy>
+                        <Neutral>
+                            <Murmur>JornaleroContent</Murmur>
+                        </Neutral>
+                        <Happy>
+                            <Murmur>JornaleroHappy</Murmur>
+                        </Happy>
+                        <Euphoric>
+                            <Murmur>JornaleroHappy</Murmur>
+                        </Euphoric>
+                    </HappinessDependentMurmur>
+                </AmbientMoodProvider>
+                <UpgradeList />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1500</MaximumHitPoints>
+                </Attackable>
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityFactor>0.025</DensityFactor>
+                            <DensityDistance>15</DensityDistance>
+                        </Fire>
+                        <Riot>
+                            <ResidenceHappinessFactor>0.4</ResidenceHappinessFactor>
+                            <HappinessThreshold>10</HappinessThreshold>
+                        </Riot>
+                        <Illness>
+                            <BaseChance>4</BaseChance>
+                            <HitpointFactor>0.1</HitpointFactor>
+                            <DensityFactor>0.025</DensityFactor>
+                            <DensityDistance>15</DensityDistance>
+                            <DilapidatedFactor>10</DilapidatedFactor>
+                            <FactoryOvertimeFactor>0.3</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.15</FactoryUndertimeFactor>
+                            <ResidenceFullOvertimeChance>20</ResidenceFullOvertimeChance>
+                            <ResidenceFullUndertimeChance>-15</ResidenceFullUndertimeChance>
+                            <EcoSystemFactor>50</EcoSystemFactor>
+                        </Illness>
+                        <Explosion>
+                            <ResidenceFullOvertimeChance>20</ResidenceFullOvertimeChance>
+                            <ResidenceFullUndertimeChance>-15</ResidenceFullUndertimeChance>
+                        </Explosion>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Pausable />
+                <Culture />
+                <StreetActivation />
+                <InfluenceSource />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END MILPERO HUT -->
+
+    <!-- START MILPERO WORKFORCE - Product (clone 1010366, anchor 1010367) -->
+    <ModOp Type="addNextSibling" GUID="1010367">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204025</GUID>
+                    <Name>Milpero Workforce</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/workforce/icon_workforce_2.5d_jornalero.png</IconFilename>
+                </Standard>
+                <Text />
+                <Locked />
+                <Product>
+                    <StorageLevel>Area</StorageLevel>
+                    <DeltaOnly>1</DeltaOnly>
+                    <IsWorkforce>1</IsWorkforce>
+                </Product>
+                <ExpeditionAttribute />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END MILPERO WORKFORCE -->
+    <!-- END - POPULATION - MILPERO -->
+</ModOps>

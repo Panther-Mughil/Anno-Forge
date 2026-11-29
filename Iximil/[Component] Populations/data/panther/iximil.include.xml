@@ -1,0 +1,134 @@
+<ModOps>
+    <!-- START - IXIMIL POPULATION GROUP AND WIRING -->
+    <!-- The group binds the three Iximil tiers to the New World region (Colony01),
+         the same way vanillaColony01 Population (15000083) binds Jornalero / Obrero /
+         Artista. The six add / addNextSibling patches below are the cross-component
+         wiring the population subsystem needs (see B6 section 2.7).
+         The KeywordFilter patch (501962) is deliberately NOT here: it maps each tier to
+         three product lists that [Component] ProductLists has not built yet, so it
+         belongs to that component's integration batch. -->
+
+    <!-- START Iximil PopulationGroup7 (anchor 15000083, Colony01 Population) -->
+    <ModOp Type="addNextSibling" GUID="15000083">
+        <Asset>
+            <Template>PopulationGroup7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204013</GUID>
+                    <Name>Iximil Population</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Population: Iximil</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <PopulationGroup7>
+                    <PopulationLevels>
+                        <Item>
+                            <Level>2001204010</Level>
+                        </Item>
+                        <Item>
+                            <Level>2001204011</Level>
+                        </Item>
+                        <Item>
+                            <Level>2001204012</Level>
+                        </Item>
+                    </PopulationLevels>
+                    <Regional>Colony01</Regional>
+                </PopulationGroup7>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END Iximil PopulationGroup7 -->
+
+    <!-- START ADD IXIMIL TIERS TO GLOBAL POPULATION (anchor 2001271 GlobalGUIBalancing) -->
+    <ModOp Type="addNextSibling" GUID="2001271"
+        Path="/Values/GUIConfig/PopulationLevelList/Item[PopulationLevel='15000006']">
+        <Item>
+            <PopulationLevel>2001204010</PopulationLevel>
+        </Item>
+        <Item>
+            <PopulationLevel>2001204011</PopulationLevel>
+        </Item>
+        <Item>
+            <PopulationLevel>2001204012</PopulationLevel>
+        </Item>
+    </ModOp>
+    <!-- END ADD IXIMIL TIERS TO GLOBAL POPULATION -->
+
+    <!-- START ADD IXIMIL TIERS TO RESIDENCE SCENE (anchor 25000118 ObjectmenuResidenceScene) -->
+    <ModOp Type="add" GUID="25000118"
+        Condition="!~/Values/ObjectmenuResidenceScene/HappinessConfigs/Item[PopulationLevel='2001204010']"
+        Path="/Values/ObjectmenuResidenceScene/HappinessConfigs">
+        <Item>
+            <PopulationLevel>2001204010</PopulationLevel>
+            <AssignedConfig>502287</AssignedConfig>
+        </Item>
+        <Item>
+            <PopulationLevel>2001204011</PopulationLevel>
+            <AssignedConfig>502287</AssignedConfig>
+        </Item>
+        <Item>
+            <PopulationLevel>2001204012</PopulationLevel>
+            <AssignedConfig>502287</AssignedConfig>
+        </Item>
+    </ModOp>
+    <!-- END ADD IXIMIL TIERS TO RESIDENCE SCENE -->
+
+    <!-- START ADD IXIMIL WORKFORCE TO ISLANDBARSCENE (anchor 25000121 IslandBarScene) -->
+    <ModOp Type="addNextSibling" GUID="25000121"
+        Path="/Values/IslandBarScene/WorkforceOrder/Item[WorkforceEntry='1010367']">
+        <Item>
+            <WorkforceEntry>2001204025</WorkforceEntry>
+        </Item>
+        <Item>
+            <WorkforceEntry>2001204026</WorkforceEntry>
+        </Item>
+        <Item>
+            <WorkforceEntry>2001204027</WorkforceEntry>
+        </Item>
+    </ModOp>
+    <!-- END ADD IXIMIL WORKFORCE TO ISLANDBARSCENE -->
+
+    <!-- START ADD IXIMIL WORKFORCE TO WORKFORCE LIST (anchor 25000087 WorkforceMenu) -->
+    <ModOp Type="add" GUID="25000087"
+        Condition="!~/Values/WorkforceMenu/WorkforceList/Item[Asset='2001204025']"
+        Path="/Values/WorkforceMenu/WorkforceList">
+        <Item>
+            <Asset>2001204025</Asset>
+        </Item>
+        <Item>
+            <Asset>2001204026</Asset>
+        </Item>
+        <Item>
+            <Asset>2001204027</Asset>
+        </Item>
+    </ModOp>
+    <!-- END ADD IXIMIL WORKFORCE TO WORKFORCE LIST -->
+
+    <!-- START ADD IXIMIL WORKFORCE VALUES TO GOODVALUEBALANCING (anchor 142977) -->
+    <!-- Vanilla Colony01 values are 1.262857 (tier 1), 3.00122 (tier 2) and 4.203594
+         (tier 3, Artista workforce 5406); the same values are reused for the matching
+         Iximil tiers. -->
+    <ModOp Type="add" GUID="142977"
+        Condition="!~/Values/GoodValueBalancing/WorkforceData/Colony01/Tiers/Item[WorkforceGUID='2001204025']"
+        Path="/Values/GoodValueBalancing/WorkforceData/Colony01/Tiers">
+        <Item>
+            <WorkforceValue>1.262857</WorkforceValue>
+            <WorkforceGUID>2001204025</WorkforceGUID>
+        </Item>
+        <Item>
+            <WorkforceValue>3.00122</WorkforceValue>
+            <WorkforceGUID>2001204026</WorkforceGUID>
+        </Item>
+        <Item>
+            <WorkforceValue>4.203594</WorkforceValue>
+            <WorkforceGUID>2001204027</WorkforceGUID>
+        </Item>
+    </ModOp>
+    <!-- END ADD IXIMIL WORKFORCE VALUES TO GOODVALUEBALANCING -->
+    <!-- END - IXIMIL POPULATION GROUP AND WIRING -->
+</ModOps>
