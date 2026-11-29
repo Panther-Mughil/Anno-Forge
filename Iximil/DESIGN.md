@@ -185,12 +185,26 @@ announcements and the buffs are removed. The mod must still be complete without 
 6. SBR fragment, emit, registry.
 7. Gates, offline test cases, full report.
 
-## 12. Unknowns to verify before implementation
+## 12. Verified mechanics and remaining unknowns
 
-1. How LoH nests Small Harbour under a tier tab, since vanilla
-   `ConstructionCategory` appears to have no child element.
-2. The distinct Colony01 island count in GU18.4, and whether 16–20 islands fit.
-3. Whether a base-game third tier can be cloned without any DLC dependency.
-4. Whether a player counter can read a building count for the unique system, or whether
-   only population counters are available.
-5. What the SBR emitter allocates from `guid_range`, so the slice is large enough.
+Verified 2026-11-30:
+
+- **Tab nesting:** a child `ConstructionCategory` nests by placing its GUID as
+  `<Item><Building>…</Building></Item>` in the parent's `ConstructionCategory/BuildingList`.
+  Vanilla uses this for Jornalero → Small Harbour (`501007`). Do not also list the child in
+  `RegionMenu/CategoryMode/Tier`, or it appears twice.
+- **Third tier:** clone `residence_colony01_tier02 (101255)`, raise `ResidentMax` to 40 and
+  clear `<Upgradable><NextGUID>5405</NextGUID>`. Never copy the DLC-gated Artista assets
+  `PopulationLevel 5403` or `residence 5405`. Tier-2 and tier-3 residences stay out of
+  every `BuildingList`.
+- **Building counters:** `PlayerCounter` has 78 tokens, including `ObjectBuilt`, which takes
+  a single object GUID as Context. A trigger can gate on a built building. Whether it is a
+  standing or cumulative count is UNVERIFIED.
+- **SBR allocation:** exactly three GUIDs per session (apply, hide, entry apply). The
+  `2001204900`–`2001204929` slice is ample.
+- **Service needs:** clone the plain `PublicServiceBuilding` Chapel (`101258`) or Boxing
+  Arena (`101259`) as the ballcourt base, not LoH's bus variant. A service need is a
+  `<Product>` entry with `HappinessValue` and **no** `Amount`.
+
+Remaining: the distinct Colony01 island count and the final island mix, pending the map
+research.
