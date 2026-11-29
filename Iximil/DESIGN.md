@@ -147,15 +147,23 @@ tier 1; Town Hall and Hospital are tier 2.
 ## 8. Map and session
 
 - Custom map `iximil.a7t`, `iximil.a7te`, `iximil.a7tinfo`, 2560×2560.
-- Islands assembled from the Colony01 pool, river-free, 16–20 islands: one large
-  peninsula-shaped island plus cays.
+- Island pool in GU18.4: 8 large, 10 medium and 7 small settleable vanilla models, plus
+  20 decorative and 2 third-party; Taludas' expanded pool adds 4 river large models.
+  Randomized models load at most once per map. Fixed islands may repeat (UNVERIFIED).
+- Planned mix: one fixed large anchor, 2 large Starter, 3 large Normal, 3 medium Normal,
+  4 small randomized, one third-party and 3–4 decorative, about 19–20 elements. All
+  positions are divisible by 8.
+- Vanilla New World islands are rounded. A true peninsula silhouette needs a custom mesh,
+  so the first map is a rounded main island with cays. Placeholder geometry only.
 - Session asset: `Template SessionSouthAmerica`, `Region 5000001`, own map template,
-  full `TransferData`, `Locked/DefaultLockedState 0`.
+  full `TransferData`, `Locked/DefaultLockedState 1` until the expedition unlocks it.
 - `TemplateFilename` starts at `data/`, never contains `mods/`.
 - World map: release entry `180036`, session list `501680`, coop icons `500927`,
-  keybinding `2001271`, marker dummy in `world_map_01.fc.xml`, and trade-route splines.
-- Marudia cannot be edited. Any travel entry added to it is an additive, idempotent
-  ModOp shipped inside Iximil, never a change to LoH files.
+  keybinding `2001271`, marker dummy in `world_map_01.fc.xml`, and trade-route splines
+  in both directions.
+- Marudia cannot be edited. The inbound travel entry is an additive, idempotent ModOp
+  shipped inside Iximil with a `!~/Values/Session/TransferData/Item[Session='…']`
+  condition, never a change to LoH files. Iximil declares `LoadAfterIds` on LoH.
 
 ## 9. SBR registration
 
