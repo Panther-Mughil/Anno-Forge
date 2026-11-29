@@ -177,12 +177,15 @@ for LoH. The two Colony01 streets `101308` and `101309` stay in `keep_unlocked`.
 
 ## 9.1 Expedition, discovery and specialists
 
-- **Discovery:** Iximil is hidden at game start. An Old World trigger, gated on reaching
-  the Artisan tier at a set population, unlocks the expedition and the world-map entry,
-  the way the vanilla New World expedition is gated. The session asset ships
-  `Locked`/`DefaultLockedState` so it cannot be entered early.
-- **Expedition:** one expedition event, modelled on the vanilla New World discovery, that
-  reveals the session. Forge picks the exact vanilla mechanism from precedent.
+- **Discovery:** Iximil ships `Locked/DefaultLockedState 1`. A discovery `Expedition`
+  (`ExpeditionCategory Discovery`, `ExpeditionRegion SouthAmerica`,
+  `ExpeditionTargetSession` = the Iximil session) is offered through a `SouthAmerica`
+  `ExpeditionSlot`, the Return to the Orient pattern. An Old World trigger gated on
+  `PopulationByLevel 15000002` (Artisan) at 1 unlocks the expedition, with a creative-mode
+  twin. That gate is a mod invention with no vanilla precedent, so it is UNVERIFIED until
+  the first game launch.
+- **Reveal:** the world-map lists are added unconditionally and the session lock hides it,
+  the Beaufort Bay pattern; expedition success unhides and unlocks the session.
 - **Specialists:** 12–16 specialist items, each with a real effect on one Iximil chain
   (productivity, input replacement or extra goods), acquired through the expedition, the
   specialist pool and trade. Placeholder icons until the art pass.

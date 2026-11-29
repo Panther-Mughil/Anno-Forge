@@ -12,8 +12,11 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 - [x] Map pool counted: 25 settleable vanilla models, 4 expanded, 20 decorative.
 - [x] Mod skeleton and six components built; gates exit 0.
 - [x] Restore points: Anno-Forge `2077d6e`, root `5913224d`.
-- [ ] Completeness pass against New Horizons and Return to the Orient.
-- [ ] Offline map-authoring recipe confirmed.
+- [x] Completeness pass against New Horizons and Return to the Orient.
+- [ ] Add `[Component] Items` and `[Component] Expeditions`; declare Streets Unified and
+  `LoadAfterIds` on LoH in the root manifest.
+- [x] Offline map-authoring recipe confirmed: copy the 2560 shell, author `.a7tinfo`,
+  pack with `Bin/fdb` and `Bin/rda-console`. No GUI.
 
 ## Phase 1 — map and session
 
@@ -47,6 +50,7 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 - [ ] Clones: Marketplace, Trade Union, Fire, Police, Chapel, Warehouse, Small Harbour
   set, Town Hall, Hospital, Ballcourt, Big Harbour set.
 - [ ] Production buildings for every chain: farms, mills, workshops, quarry, kiln.
+- [ ] Every cloned `FactoryBuilding7` carries `IsMainFactory 0`, hand-checked.
 - [ ] Chain assets and production recipes.
 - [ ] Three tier tabs and five sorted tabs, harbour subcategories nested by `Building`.
 - [ ] `ConstructionMenu (25000035)` Colony01 lists patched additively.
@@ -55,8 +59,9 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 ## Phase 5 — progression, expedition, specialists, unique system
 
 - [ ] Tier 2 and tier 3 progression triggers with catch-up thresholds.
-- [ ] Discovery expedition gated at Old World Artisans.
-- [ ] 12-16 specialists with real chain effects.
+- [ ] Discovery `Expedition` + `SouthAmerica` `ExpeditionSlot`, gated at Old World
+  Artisans, with a creative twin and the Beaufort Bay reveal trigger.
+- [ ] 12-16 specialists with real chain effects, in `[Component] Items`.
 - [ ] Green Gold Cycle: three phases, buff pools, newspaper articles, timed state machine.
 
 ## Phase 6 — SBR and Streets Unified
@@ -75,6 +80,8 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 - [ ] `Bin/gate` on Iximil, exit 0.
 - [ ] Iximil-specific test suite: GUID uniqueness and range, product range, text
   completeness, menu coverage, SBR fragment, no dead ModOps, no Vanilla GUID reuse.
+- [ ] Hand-check what the gates cannot see: products above `2001202082`, icon paths,
+  inline text, `120055` storage membership, `IsMainFactory`, slot resolution.
 - [ ] Game symlink created at the end.
 - [ ] Full report.
 
