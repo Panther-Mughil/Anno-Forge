@@ -75,24 +75,23 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 
 ## Phase 6 — SBR and Streets Unified
 
-- [ ] Root dependency on `Streets_Unified`, `LoadAfterIds` on it.
-- [ ] Streets `101308` / `101309` in `keep_unlocked`.
-- [ ] SBR fragment `configs/sessions/iximil.json`, `guid_range` 4900-4929.
-- [ ] Emit SBR; registry updated; SBR tests pass.
-- [ ] No SBR core change.
+- [x] Root dependency on `Streets_Unified`, `LoadAfterIds` on it.
+- [x] Streets `101308` / `101309` in `keep_unlocked`.
+- [x] SBR fragment `configs/sessions/iximil.json`, `guid_range` 4900-4929.
+- [x] Emit SBR; registry updated; 156 SBR tests pass.
+- [x] No SBR core change.
 
 ## Phase 7 — verification and report
 
-- [ ] `python3 -I Scratch/anno_lint.py` on Iximil, exit 0.
-- [ ] `python3 -I Scratch/validate_mod.py` on Iximil, exit 0.
-- [ ] XSD gate on all Iximil XML, exit 0.
-- [ ] `Bin/gate` on Iximil, exit 0.
-- [ ] Iximil-specific test suite: GUID uniqueness and range, product range, text
-  completeness, menu coverage, SBR fragment, no dead ModOps, no Vanilla GUID reuse.
-- [ ] Hand-check what the gates cannot see: products above `2001202082`, icon paths,
+- [x] `python3 -I Scratch/anno_lint.py` on Iximil, exit 0 (10/10).
+- [x] `python3 -I Scratch/validate_mod.py` on Iximil, exit 0.
+- [x] XSD gate on all Iximil XML, exit 0 (94 files).
+- [x] `Bin/gate` on Iximil, exit 0.
+- [x] Iximil-specific test suite `Scratch/test_iximil.py`: 11/11 checks, exit 0.
+- [x] Hand-check what the gates cannot see: products above `2001202082`, icon paths,
   inline text, `120055` storage membership, `IsMainFactory`, slot resolution.
-- [ ] Game symlink created at the end.
-- [ ] Full report.
+- [x] Game symlink created: `mods/Iximil`.
+- [x] Full report in `Iximil/REPORT.md` and the session reply.
 
 ## Open risks
 
