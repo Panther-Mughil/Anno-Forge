@@ -53,9 +53,9 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 
 - [x] Clones: Marketplace, Trade Union, Fire, Police, Chapel, Warehouse, Small Harbour
   set, Town Hall, Hospital, Ballcourt, Big Harbour set.
-- [ ] Production buildings for every chain: farms, mills, workshops, quarry, kiln.
-- [ ] Every cloned `FactoryBuilding7` carries `IsMainFactory 0`, hand-checked.
-- [ ] Chain assets and production recipes.
+- [x] Production buildings for every chain: farms, mills, workshops, quarry, kiln.
+- [x] Every cloned `FactoryBuilding7` carries `IsMainFactory 0`, hand-checked (13/13).
+- [x] Chain assets and production recipes, with workforce per building.
 - [x] Three tier tabs and five sorted tabs, harbour subcategories nested by `Building`.
 - [x] `ConstructionMenu (25000035)` Colony01 lists patched additively; the Comerciante tab
   joins when it has content.

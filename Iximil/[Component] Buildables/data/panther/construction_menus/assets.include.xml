@@ -53,6 +53,33 @@
                         <Item>
                             <Building>2001204188</Building>
                         </Item>
+                        <Item>
+                            <Building>2001204131</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204132</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204140</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204144</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204145</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204141</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204148</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204146</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204147</Building>
+                        </Item>
                     </BuildingList>
                 </ConstructionCategory>
                 <Text>
@@ -93,6 +120,15 @@
                         <Item>
                             <Building>2001204189</Building>
                         </Item>
+                        <Item>
+                            <Building>2001204143</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204142</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204149</Building>
+                        </Item>
                     </BuildingList>
                 </ConstructionCategory>
                 <Text>
@@ -120,7 +156,11 @@
                     <IconFilename>data/ui/2kimages/main/icons/icon_build_menu.png</IconFilename>
                 </Standard>
                 <ConstructionCategory>
-                    <BuildingList />
+                    <BuildingList>
+                        <Item>
+                            <Building>2001204150</Building>
+                        </Item>
+                    </BuildingList>
                 </ConstructionCategory>
                 <Text>
                     <LocaText>
@@ -148,7 +188,26 @@
                     <IconFilename>data/ui/2kimages/main/icons/icon_build_menu.png</IconFilename>
                 </Standard>
                 <ConstructionCategory>
-                    <BuildingList />
+                    <BuildingList>
+                        <Item>
+                            <Building>2001204131</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204132</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204140</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204148</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204149</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204146</Building>
+                        </Item>
+                    </BuildingList>
                 </ConstructionCategory>
                 <Text>
                     <LocaText>
@@ -259,7 +318,29 @@
                     <IconFilename>data/ui/2kimages/main/icons/icon_itemsockets_01.png</IconFilename>
                 </Standard>
                 <ConstructionCategory>
-                    <BuildingList />
+                    <BuildingList>
+                        <Item>
+                            <Building>2001204141</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204142</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204143</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204144</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204145</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204147</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204150</Building>
+                        </Item>
+                    </BuildingList>
                 </ConstructionCategory>
                 <Text>
                     <LocaText>
@@ -402,7 +483,8 @@
     </ModOp>
 
     <!-- ========================= REGIONMENU PATCHES ========================= -->
-    <!-- Tier tabs Milpero and Henequenero. Comerciante is withheld (empty). -->
+    <!-- Tier tabs Milpero, Henequenero and Comerciante. Comerciante now carries the
+         Balche chain, so it joins the RegionMenu tier list. -->
     <ModOp Type="add" GUID="25000035"
         Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/Item[Category='2001204180']"
         Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/">
@@ -415,6 +497,13 @@
         Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/">
         <Item>
             <Category>2001204181</Category>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="25000035"
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/Item[Category='2001204182']"
+        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/">
+        <Item>
+            <Category>2001204182</Category>
         </Item>
     </ModOp>
 

@@ -173,4 +173,173 @@
             <Text>Big Harbour</Text>
         </Text>
     </ModOp>
+
+    <!-- Production buildings (names 2001204120-2001204132, descriptions
+         2001204346-2001204358) and the eleven production-chain names
+         (2001204140-2001204150). The three vanilla field-module GUIDs (1010336
+         Cotton Field, 101282 Cornfield, 25241 Fertiliser Silo) are restated with
+         their vanilla English wording because the farms reuse the vanilla field
+         modules and anno_lint check 8 requires a text entry in this component. -->
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001204120</GUID>
+            <Text>Henequén Plantation</Text>
+        </Text>
+        <Text>
+            <GUID>2001204121</GUID>
+            <Text>Rope Walk</Text>
+        </Text>
+        <Text>
+            <GUID>2001204122</GUID>
+            <Text>Hammock Workshop</Text>
+        </Text>
+        <Text>
+            <GUID>2001204123</GUID>
+            <Text>Sisal Loom</Text>
+        </Text>
+        <Text>
+            <GUID>2001204124</GUID>
+            <Text>Tortillería</Text>
+        </Text>
+        <Text>
+            <GUID>2001204125</GUID>
+            <Text>Manta Loom</Text>
+        </Text>
+        <Text>
+            <GUID>2001204126</GUID>
+            <Text>Limestone Quarry</Text>
+        </Text>
+        <Text>
+            <GUID>2001204127</GUID>
+            <Text>Lime Kiln</Text>
+        </Text>
+        <Text>
+            <GUID>2001204128</GUID>
+            <Text>Copal Grove</Text>
+        </Text>
+        <Text>
+            <GUID>2001204129</GUID>
+            <Text>Sapadilla Grove</Text>
+        </Text>
+        <Text>
+            <GUID>2001204130</GUID>
+            <Text>Balché Brewery</Text>
+        </Text>
+        <Text>
+            <GUID>2001204131</GUID>
+            <Text>Maize Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001204132</GUID>
+            <Text>Cotton Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001204346</GUID>
+            <Text>Grows henequén on the fertile soil of Iximil and yields fibre for rope and cloth.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204347</GUID>
+            <Text>Twists henequén fibre into sisal rope.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204348</GUID>
+            <Text>Weaves sisal rope and cotton into hammocks.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204349</GUID>
+            <Text>Weaves henequén fibre into sisal cloth.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204350</GUID>
+            <Text>Grinds and cooks maize into tortillas.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204351</GUID>
+            <Text>Weaves cotton into manta cloth.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204352</GUID>
+            <Text>Cuts limestone from the Iximil bedrock.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204353</GUID>
+            <Text>Burns limestone into lime.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204354</GUID>
+            <Text>Taps copal trees for the resin burnt as incense.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204355</GUID>
+            <Text>Taps the sapodilla tree for chicle gum.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204356</GUID>
+            <Text>Ferments honey into balché.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204357</GUID>
+            <Text>Grows maize, the staple grain of Iximil.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204358</GUID>
+            <Text>Grows cotton for cloth and hammocks.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204140</GUID>
+            <Text>Henequén Fibre</Text>
+        </Text>
+        <Text>
+            <GUID>2001204141</GUID>
+            <Text>Sisal Rope</Text>
+        </Text>
+        <Text>
+            <GUID>2001204142</GUID>
+            <Text>Hammock</Text>
+        </Text>
+        <Text>
+            <GUID>2001204143</GUID>
+            <Text>Sisal Cloth</Text>
+        </Text>
+        <Text>
+            <GUID>2001204144</GUID>
+            <Text>Tortillas</Text>
+        </Text>
+        <Text>
+            <GUID>2001204145</GUID>
+            <Text>Manta</Text>
+        </Text>
+        <Text>
+            <GUID>2001204146</GUID>
+            <Text>Limestone</Text>
+        </Text>
+        <Text>
+            <GUID>2001204147</GUID>
+            <Text>Lime</Text>
+        </Text>
+        <Text>
+            <GUID>2001204148</GUID>
+            <Text>Copal Incense</Text>
+        </Text>
+        <Text>
+            <GUID>2001204149</GUID>
+            <Text>Chicle Gum</Text>
+        </Text>
+        <Text>
+            <GUID>2001204150</GUID>
+            <Text>Balché</Text>
+        </Text>
+        <Text>
+            <GUID>1010336</GUID>
+            <Text>Cotton Field</Text>
+        </Text>
+        <Text>
+            <GUID>101282</GUID>
+            <Text>Cornfield</Text>
+        </Text>
+        <Text>
+            <GUID>25241</GUID>
+            <Text>Fertiliser Silo</Text>
+        </Text>
+    </ModOp>
 </ModOps>

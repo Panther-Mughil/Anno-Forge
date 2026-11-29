@@ -1,0 +1,348 @@
+<ModOps>
+    <!-- Iximil - [Component] Buildables - production chains.
+         GUIDs 2001204140-2001204150 (DESIGN.md section 3, buildables slice). One asset
+         per new product, cloned from vanilla ProductionChain 500091 "timber chain";
+         ProductionChain is an <xs:all> block with Building (the finishing building) and
+         an optional Tier1 of upstream buildings, so a single-stage product carries
+         Building only. The build menu lists these chain GUIDs, not the root building
+         (the Land of Harvests chains.include.xml pattern). Each chain also carries an
+         inline Text for vanilla parity, and every chain GUID has a name in the 11
+         texts_<lang>.xml files (anno_lint check 8 requires it). -->
+
+    <!-- 2001204140 Henequen Fibre - single stage. Henequen Plantation 2001204120. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204140</GUID>
+                    <Name>Henequén Fibre chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cotton.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204120</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Henequén Fibre</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204141 Sisal Rope - Rope Walk 2001204121 from Henequen Plantation. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204141</GUID>
+                    <Name>Sisal Rope chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cotton_fur.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204121</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204120</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Sisal Rope</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204142 Hammock - Hammock Workshop 2001204122 from Rope Walk 2001204121 and
+         Cotton Farm 2001204132 (two parallel inputs). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204142</GUID>
+                    <Name>Hammock chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_poncho.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204122</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204121</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001204120</Building>
+                                </Item>
+                            </Tier2>
+                        </Item>
+                        <Item>
+                            <Building>2001204132</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Hammock</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204143 Sisal Cloth - Sisal Loom 2001204123 from Henequen Plantation. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204143</GUID>
+                    <Name>Sisal Cloth chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cotton_fur.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204123</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204120</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Sisal Cloth</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204144 Tortillas - Tortilleria 2001204124 from Maize Farm 2001204131. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204144</GUID>
+                    <Name>Tortillas chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_burrito.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204124</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204131</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Tortillas</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204145 Manta - Manta Loom 2001204125 from Cotton Farm 2001204132. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204145</GUID>
+                    <Name>Manta chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_felt.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204125</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204132</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Manta</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204146 Limestone - single stage. Limestone Quarry 2001204126. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204146</GUID>
+                    <Name>Limestone chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_bricks.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204126</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Limestone</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204147 Lime - Lime Kiln 2001204127 from Limestone Quarry 2001204126. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204147</GUID>
+                    <Name>Lime chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_salt.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204127</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204126</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Lime</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204148 Copal Incense - single stage. Copal Grove 2001204128. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204148</GUID>
+                    <Name>Copal Incense chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_tobacco.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204128</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Copal Incense</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204149 Chicle Gum - single stage. Sapadilla Grove 2001204129. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204149</GUID>
+                    <Name>Chicle Gum chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_highlife/icon_bubble_gum.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204129</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Chicle Gum</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204150 Balche - single stage (Honey is a vanilla input with no Iximil
+         building). Balche Brewery 2001204130. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204150</GUID>
+                    <Name>Balché chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_rum_barrel.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204130</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Balché</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>
