@@ -72,12 +72,17 @@ Per-tier consumer and unlock lists `2001204220`-`2001204225`, wired through
 - Public clones `2001204100`-`2001204116`: Marketplace, Trade Union, Fire, Police,
   Chapel, Warehouse, Quay, Depot, Harbourmaster, Pier, Town Hall, Hospital, Ballcourt,
   Big Quay, Big Depot, Commuter Pier, Teatro.
-- Production `2001204120`-`2001204139` and `2001204163`-`2001204164`: Henequén Plantation,
+- Production `2001204120`-`2001204139`, `2001204163`-`2001204166`: Henequén Plantation,
   Rope Walk, Hammock Workshop, Sisal Loom, Tortillería, Manta Loom, Limestone Quarry,
   Lime Kiln, Copal Grove, Sapadilla Grove, Balché Brewery, Maize Farm, Cotton Farm,
   Bean Farm, Squash Farm, Apiary, Chocolate Workshop, Atole Kitchen, Coffee Roastery,
-  Rum Distillery, Cigar Factory, Brewery. Twenty-two production buildings.
-- Chains `2001204140`-`2001204159`; every factory carries `IsMainFactory 0`.
+  Rum Distillery, Cigar Factory, Brewery, Lumberjack, Timber Yard. Twenty-four
+  production buildings.
+- Chains `2001204140`-`2001204159` and the Timber chain `2001204167`; every factory
+  carries `IsMainFactory 0`.
+- The menu lists chains for production, so a product name expands into its chain
+  buildings. Tier 1 order is Marketplace, Residence, Warehouse, Timber chain, then the
+  need chains. Trade Union, Fire Station and Police Station sit at tier 2.
 - The seven import-fed chains consume imported raws: Cocoa into Chocolate, Coffee Beans
   into Coffee, Sugar into Rum, Tobacco into Cigars, Hops and Malt into Beer. This is the
   cross-region pattern the owner asked for, not a pure import of finished goods.
@@ -118,10 +123,10 @@ Three market phases, each about eight minutes: Rope Boom, Hammock Boom, Cloth Bo
 ## 9. SBR registration
 
 - Fragment `Projects/Session Based Regions/Source/configs/sessions/iximil.json`:
-  10 categories, 40 menu items, 115 content items, 20 progression items, 20 thresholds,
-  39 entry items, 2 keep-unlocked streets.
+  10 categories, 41 menu items, 118 content items, 20 progression items, 20 thresholds,
+  15 entry items, 2 keep-unlocked streets.
 - Emitted triggers: apply `2001204900`, hide `2001204901`, entry apply `2001204902`.
-- Hide sets: Marudia 299, Iximil 290; each contains the other session's content.
+- Hide sets: Marudia 302, Iximil 290; each contains the other session's content.
 - Registry records the three allocations; no SBR core logic changed.
 - SBR suite: 156 tests, all pass.
 - Streets Unified is a dependency; `101308` and `101309` stay unlocked.
