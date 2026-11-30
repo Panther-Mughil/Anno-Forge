@@ -41,11 +41,12 @@ the owner must check at the first launch.
 
 | Tier | Residents | Rows | Basic | Luxury | Service | Lifestyle |
 |---|---|---|---|---|---|---|
-| Milpero `2001204010` | 10 | 17 (6/1/1/9) | Market, Tortillas, Manta, Hammock, Beans, Squash | Copal Incense | Chapel | Lime + 8 imports |
-| Henequenero `2001204011` | 20 | 24 (10/3/2/9) | + Sisal Cloth, Burrito, Atole, Ponchos | + Chicle Gum, Chocolate | + Ballcourt | the same nine |
-| Comerciante `2001204012` | 40 | 28 (13/3/3/9) | + Mezcal, Jalea, Perfume | Balché, Chocolate, Cigars | + Teatro | Lime + 8 imports incl. Cinnamon |
+| Milpero `2001204010` | 10 | 18 (6/2/1/9) | Market, Tortillas, Manta, Hammock, Beans, Squash | Copal Incense, Chocolate | Chapel | Lime + 8 imports |
+| Henequenero `2001204011` | 20 | 25 (10/4/2/9) | + Sisal Cloth, Burrito, Atole, Ponchos | + Chicle Gum, Honey | + Ballcourt | the same nine |
+| Comerciante `2001204012` | 40 | 31 (13/6/3/9) | + Mezcal, Jalea, Perfume | + Balché, Cigars | + Teatro | Lime + 8 imports incl. Cinnamon |
 
-The row counts and category split match vanilla Jornalero, Obrero and Artista exactly.
+The basic and lifestyle counts match vanilla Jornalero, Obrero and Artista. The luxury
+counts are deliberately 2, 4 and 6, above the vanilla 1, 3 and 3, by the owner's decision.
 Building-based rows sit where New Horizons puts them: the Market in basic, and Chapel,
 Ballcourt and Teatro as services. Luxury is consumed goods only. Lifestyle is eight
 imported goods plus Lime, the one local good.

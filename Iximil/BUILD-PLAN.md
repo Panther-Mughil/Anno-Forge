@@ -46,8 +46,9 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 - [x] Three `PopulationLevel7`: Milpero, Henequenero, Comerciante.
 - [x] One `PopulationGroup7` for Iximil, bound to Colony01.
 - [x] Three residences, 10/20/40, upgrade chain 1 -> 2 -> 3, tier 3 terminal.
-- [x] Needs match the vanilla ladder: 17 rows (6/1/1/9), 24 (10/3/2/9), 28 (13/3/3/9).
-  Building rows are the Market and the services; luxury is goods; lifestyle is imports.
+- [x] Needs: 18 rows (6/2/1/9), 25 (10/4/2/9), 31 (13/6/3/9). Basic and lifestyle match
+  vanilla; luxury is 2/4/6 by the owner's decision. Building rows are the Market and the
+  services; lifestyle is imports.
 - [x] Three workforce products in `WorkforceMenu (25000087)`.
 
 ## Phase 4 — buildings, chains, menus

@@ -83,20 +83,27 @@ used as a shape reference only.
 
 Every tier keeps the needs of the tier below and adds more.
 
+**Final counts:** 18 rows (6 basic, 2 luxury, 1 service, 9 lifestyle), 25 (10/4/2/9),
+31 (13/6/3/9). Basic and lifestyle match vanilla; luxury is 2/4/6, above the vanilla
+1/3/3, by the owner's decision.
+
 **Milpero**
-- Basic: Tortillas, Manta, Hammock.
-- Luxury: Copal Incense.
-- Lifestyle: Lime.
+- Basic: Market, Tortillas, Manta, Hammock, Beans, Squash.
+- Luxury: Copal Incense, Chocolate.
+- Service: Chapel.
+- Lifestyle: Lime, Coffee, Rum, Beer, Champagne, Perfume, Jewelry, Glasses, Scriptures.
 
 **Henequenero**
-- Basic: Tortillas, Manta, Hammock, Sisal Cloth.
-- Luxury: Copal Incense, Chicle Gum.
-- Lifestyle: Lime, Balché.
+- Basic: the six above plus Sisal Cloth, Burrito, Atole, Ponchos.
+- Luxury: Copal Incense, Chicle Gum, Chocolate, Honey.
+- Service: Chapel, Boxing Arena.
+- Lifestyle: the same nine.
 
 **Comerciante**
-- Basic: Tortillas, Manta, Hammock, Sisal Cloth.
-- Luxury: Copal Incense, Chicle Gum, Balché, Chocolate (vanilla `1010258`).
-- Lifestyle: Lime, Honey (vanilla `114370`).
+- Basic: the ten above plus Mezcal, Jalea, Perfume.
+- Luxury: Copal Incense, Chicle Gum, Chocolate, Honey, Balché, Cigars.
+- Service: Chapel, Boxing Arena, Teatro.
+- Lifestyle: Lime, Coffee, Rum, Beer, Champagne, Jewelry, Glasses, Scriptures, Cinnamon.
 
 Exact `SupplyWeight`, `Amount`, `MoneyValue`, `HappinessValue` and unlock counts are set in
 the balancing pass, copied from the closest vanilla ratio (New World Jornalero/Obrero/
