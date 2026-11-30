@@ -159,7 +159,8 @@
 
     <!-- 2001204281 - Tier 3 at 1000 Henequenero.
          Unlocks the Comerciante tab (2001204182), the Balche Brewery
-         (2001204130) and the upgrade-only Comerciante Manor (2001204022).
+         (2001204130), the Iximil Teatro (2001204116, a Comerciante building)
+         and the upgrade-only Comerciante Manor (2001204022).
          The Comerciante tab appears only once the Buildables component has added
          2001204182 to RegionMenu and given it content; this trigger owns the
          unlock, not the menu membership. -->
@@ -197,6 +198,9 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001204022</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204116</Asset>
                                             </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
@@ -254,10 +258,10 @@
          Progression triggers are disabled in creative mode, so this trigger
          unlocks and unhides the whole Iximil menu directly: the ten construction
          categories 2001204180-2001204189, the three residences
-         2001204020/2001204021/2001204022, the sixteen public and harbour
-         buildings 2001204100-2001204115, every production building
-         2001204120-2001204132, and the eleven production-chain entries
-         2001204140-2001204150 that appear in the menu BuildingLists. It is
+         2001204020/2001204021/2001204022, the seventeen public and harbour
+         buildings 2001204100-2001204116, every production building
+         2001204120-2001204132, and the thirteen production-chain entries
+         2001204140-2001204152 that appear in the menu BuildingLists. It is
          gated on ConditionActiveSession 2001204000 with ConditionIsCreativeMode
          as a SubTrigger, so it fires only in creative AND inside Iximil; without
          the session gate it leaked the Iximil tabs into the host New World menu.
@@ -450,6 +454,15 @@
                                             <Item>
                                                 <Asset>2001204150</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001204116</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204151</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204152</Asset>
+                                            </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
@@ -610,6 +623,15 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001204150</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204116</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204151</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204152</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
