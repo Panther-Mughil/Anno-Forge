@@ -55,9 +55,10 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 
 - [x] Clones: Marketplace, Trade Union, Fire, Police, Chapel, Warehouse, Small Harbour
   set, Town Hall, Hospital, Ballcourt, Big Harbour set.
-- [x] Fifteen production buildings for thirteen chains: farms, mills, workshops, quarry,
-  kiln, including the Bean Farm and Squash Farm.
-- [x] Every cloned `FactoryBuilding7` carries `IsMainFactory 0`, hand-checked (15/15).
+- [x] Twenty-two production buildings for twenty chains: farms, mills, workshops, quarry,
+  kiln, the Bean and Squash farms, and the seven import-fed factories (Honey, Chocolate,
+  Atole, Coffee, Rum, Cigars, Beer).
+- [x] Every cloned `FactoryBuilding7` carries `IsMainFactory 0`, hand-checked (22/22).
 - [x] Chain assets and production recipes, with workforce per building.
 - [x] Three tier tabs and five sorted tabs, harbour subcategories nested by `Building`.
 - [x] `ConstructionMenu (25000035)` Colony01 lists patched additively; the Comerciante tab

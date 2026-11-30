@@ -157,11 +157,12 @@ tier 1; Town Hall and Hospital are tier 2.
 ## 8. Map and session
 
 - Custom map `iximil.a7t`, `iximil.a7te`, `iximil.a7tinfo`, 2560×2560.
-- Island pool in GU18.4: 8 large, 10 medium and 7 small settleable vanilla models, plus
-  20 decorative and 2 third-party; Taludas' expanded pool adds 4 river large models.
-  Randomized models load at most once per map. Fixed islands may repeat (UNVERIFIED).
-- Planned mix: one fixed large anchor, 2 large Starter, 3 large Normal, 3 medium Normal,
-  4 small randomized, one third-party and 3–4 decorative, about 19–20 elements. All
+- Island pool in GU18.4: 8 large, 10 medium and 7 small settleable base models, plus 8
+  large and 10 medium river variants, 20 decorative and 2 third-party. Taludas' four
+  river models are fixed map targets, not random pool assets. Randomized models load at
+  most once per map. Fixed islands may repeat (UNVERIFIED).
+- Built mix: one fixed large anchor, 2 large Starter, 3 large Normal, 3 medium, 6 small
+  randomized, one third-party, three decorative and one start point, 20 elements. All
   positions are divisible by 8.
 - Vanilla New World islands are rounded. A true peninsula silhouette needs a custom mesh,
   so the first map is a rounded main island with cays. Placeholder geometry only.

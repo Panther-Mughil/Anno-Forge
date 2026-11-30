@@ -72,11 +72,15 @@ Per-tier consumer and unlock lists `2001204220`-`2001204225`, wired through
 - Public clones `2001204100`-`2001204116`: Marketplace, Trade Union, Fire, Police,
   Chapel, Warehouse, Quay, Depot, Harbourmaster, Pier, Town Hall, Hospital, Ballcourt,
   Big Quay, Big Depot, Commuter Pier, Teatro.
-- Production `2001204120`-`2001204134`: Henequén Plantation, Rope Walk, Hammock
-  Workshop, Sisal Loom, Tortillería, Manta Loom, Limestone Quarry, Lime Kiln, Copal
-  Grove, Sapadilla Grove, Balché Brewery, Maize Farm, Cotton Farm, Bean Farm,
-  Squash Farm.
-- Chains `2001204140`-`2001204152`; every factory carries `IsMainFactory 0`.
+- Production `2001204120`-`2001204139` and `2001204163`-`2001204164`: Henequén Plantation,
+  Rope Walk, Hammock Workshop, Sisal Loom, Tortillería, Manta Loom, Limestone Quarry,
+  Lime Kiln, Copal Grove, Sapadilla Grove, Balché Brewery, Maize Farm, Cotton Farm,
+  Bean Farm, Squash Farm, Apiary, Chocolate Workshop, Atole Kitchen, Coffee Roastery,
+  Rum Distillery, Cigar Factory, Brewery. Twenty-two production buildings.
+- Chains `2001204140`-`2001204159`; every factory carries `IsMainFactory 0`.
+- The seven import-fed chains consume imported raws: Cocoa into Chocolate, Coffee Beans
+  into Coffee, Sugar into Rum, Tobacco into Cigars, Hops and Malt into Beer. This is the
+  cross-region pattern the owner asked for, not a pure import of finished goods.
 - Forked field modules `2001204160`-`2001204162`; vanilla field text is no longer
   redefined.
 - Menus `2001204180`-`2001204189`: three tier tabs, five sorted tabs, Small and Big
@@ -113,10 +117,10 @@ Three market phases, each about eight minutes: Rope Boom, Hammock Boom, Cloth Bo
 ## 9. SBR registration
 
 - Fragment `Projects/Session Based Regions/Source/configs/sessions/iximil.json`:
-  10 categories, 33 menu items, 101 content items, 15 progression items, 15 thresholds,
-  37 entry items, 2 keep-unlocked streets.
+  10 categories, 40 menu items, 115 content items, 20 progression items, 20 thresholds,
+  39 entry items, 2 keep-unlocked streets.
 - Emitted triggers: apply `2001204900`, hide `2001204901`, entry apply `2001204902`.
-- Hide sets: Marudia 285, Iximil 290; each contains the other session's content.
+- Hide sets: Marudia 299, Iximil 290; each contains the other session's content.
 - Registry records the three allocations; no SBR core logic changed.
 - SBR suite: 156 tests, all pass.
 - Streets Unified is a dependency; `101308` and `101309` stay unlocked.
@@ -135,10 +139,10 @@ Three market phases, each about eight minutes: Rope Boom, Hammock Boom, Cloth Bo
 | `test_loh.py` | 0 | 11/11 |
 | `Bin/gate` on Land of Harvests | 0 | all checks |
 
-Test-suite evidence: 151 GUID definitions, 186 text GUIDs, 98,343 vanilla references
-scanned, 0 collisions; 11 products across 11 languages in the checked range; 61 assets
+Test-suite evidence: 165 GUID definitions, 207 text GUIDs, 98,343 vanilla references
+scanned, 0 collisions; 11 products across 11 languages in the checked range; 68 assets
 fully text-covered; every menu entry resolves; no in-tab duplicate; upgrade-only
-residences in no list; 15/15 factories `IsMainFactory 0`; field modules defined; the
+residences in no list; 22/22 factories `IsMainFactory 0`; field modules defined; the
 fragment and reward chain are consistent; 20 map elements with 0 positions off the /8
 grid; 8 component manifests load after `iximil`.
 

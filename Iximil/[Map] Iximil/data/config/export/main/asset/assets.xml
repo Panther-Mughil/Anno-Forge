@@ -254,7 +254,6 @@
                     <IslandSize>Large</IslandSize>
                     <TemplateFilename>data/sessions/maps/iximil/iximil.a7t</TemplateFilename>
                     <TemplateSize>Large</TemplateSize>
-                    <IsUsedByMapGenerator>0</IsUsedByMapGenerator>
                     <TemplateRegion>Colony01</TemplateRegion>
                     <TemplateSubRegion>SecondaryRegion</TemplateSubRegion>
                 </MapTemplate>
