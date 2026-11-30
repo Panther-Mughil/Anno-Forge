@@ -3,7 +3,9 @@
   "Version": "0.1.0",
   "ModID": "iximil_map",
   "LoadAfterIds": [
-    "iximil"
+    "iximil",
+    "land_of_harvests",
+    "LoH_marudia"
   ],
   "Category": {
     "Chinese": "Map",
