@@ -1,7 +1,9 @@
 <ModOps>
     <!-- Iximil - [Component] Buildables - production chains.
-         GUIDs 2001204140-2001204159 (DESIGN.md section 3, buildables slice). One asset
-         per new product, cloned from vanilla ProductionChain 500091 "timber chain";
+         GUIDs 2001204140-2001204159 and 2001204167 (DESIGN.md section 3, buildables
+         slice). One asset per new product, cloned from vanilla ProductionChain 500091
+         "timber chain"; 2001204167 is the timber chain itself, cloned from vanilla
+         colony01 timber chain (500904).
          ProductionChain is an <xs:all> block with Building (the finishing building) and
          an optional Tier1 of upstream buildings, so a single-stage product carries
          Building only. The build menu lists these chain GUIDs, not the root building
@@ -595,6 +597,43 @@
                     <LocaText>
                         <English>
                             <Text>Beer</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ===================== TIMBER CHAIN ===================== -->
+    <!-- 2001204167 Timber - the Iximil timber chain, the menu entry for the two
+         buildings added in production_buildings.include.xml. Clone of the vanilla
+         colony01 timber chain (500904): the Timber Yard (2001204166) finishes the
+         vanilla wood (120008) the Lumberjack (2001204165) produces into vanilla Timber
+         (1010196). The menu lists this chain GUID, not the two buildings. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204167</GUID>
+                    <Name>Timber chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_wooden_planks.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204166</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204165</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Timber</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

@@ -470,5 +470,17 @@
             <GUID>2001204159</GUID>
             <Text>Beer</Text>
         </Text>
+        <Text>
+            <GUID>2001204165</GUID>
+            <Text>Iximil Lumberjack</Text>
+        </Text>
+        <Text>
+            <GUID>2001204166</GUID>
+            <Text>Iximil Timber Yard</Text>
+        </Text>
+        <Text>
+            <GUID>2001204167</GUID>
+            <Text>Timber</Text>
+        </Text>
     </ModOp>
 </ModOps>
