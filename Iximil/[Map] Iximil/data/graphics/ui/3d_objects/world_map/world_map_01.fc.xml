@@ -1,6 +1,6 @@
 <ModOps>
   <!-- Iximil world map: session marker and trade-route splines.
-       Marker position: x 16.603, z 8.546 (distinct from Marudia at
+       Marker position: x 21.00, z -5.35 (distinct from Marudia at
        x 15.628237 z 7.544896 and from Mayabeque at x 19.5501 z 12.074).
        Spline pairs are added in both directions for 180025 (New World),
        180023 (Old World) and 2001202000 (Marudia). Shape follows the
@@ -16,9 +16,9 @@
           <hasValue>1</hasValue>
           <Name>2001204000_0</Name>
           <Position>
-            <x>16.603</x>
-            <y>0.165257</y>
-            <z>8.546</z>
+            <x>21.00</x>
+            <y>-0.240000</y>
+            <z>-5.35</z>
           </Position>
           <Orientation>
             <w>0.711145</w>
