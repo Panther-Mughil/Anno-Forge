@@ -1,7 +1,7 @@
 <ModOps>
   <!-- Iximil world map: session marker and trade-route splines.
-       Marker position: x 24.20, y -0.240000, z -0.30 on the marked
-       south coast of Kingsgrove.
+       Marker position: x 24.05, y -0.240000, z -0.45 inside the marked
+       southern shoreline, with Kingsgrove's camera-facing orientation.
        Spline pairs are added in both directions for 180025 (New World),
        180023 (Old World) and 2001202000 (Marudia). Shape follows the
        colony01_expanded / Colossus world map. -->
@@ -16,14 +16,14 @@
           <hasValue>1</hasValue>
           <Name>2001204000_0</Name>
           <Position>
-            <x>24.20</x>
+            <x>24.05</x>
             <y>-0.240000</y>
-            <z>-0.30</z>
+            <z>-0.45</z>
           </Position>
           <Orientation>
-            <w>0.711145</w>
-            <x>-0.000000</x>
-            <y>0.911570</y>
+            <w>-0.50043</w>
+            <x>0.000000</x>
+            <y>0.865778</y>
             <z>0.000000</z>
           </Orientation>
           <Extents>
@@ -31,7 +31,7 @@
             <y>0.100000</y>
             <z>0.100000</z>
           </Extents>
-          <RotationY>1.009012</RotationY>
+          <RotationY>3.989012</RotationY>
           <Id>$auto</Id>
           <HeightAdaptationMode>1</HeightAdaptationMode>
         </i>
