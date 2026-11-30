@@ -1,6 +1,6 @@
 <ModOps>
     <!-- Iximil - [Component] Buildables - production chains.
-         GUIDs 2001204140-2001204150 (DESIGN.md section 3, buildables slice). One asset
+         GUIDs 2001204140-2001204152 (DESIGN.md section 3, buildables slice). One asset
          per new product, cloned from vanilla ProductionChain 500091 "timber chain";
          ProductionChain is an <xs:all> block with Building (the finishing building) and
          an optional Tier1 of upstream buildings, so a single-stage product carries
@@ -338,6 +338,60 @@
                     <LocaText>
                         <English>
                             <Text>Balché</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204151 Beans - single stage. Bean Farm 2001204133. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204151</GUID>
+                    <Name>Beans chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_coffee_beans.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204133</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Beans</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204152 Squash - single stage. Squash Farm 2001204134. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204152</GUID>
+                    <Name>Squash chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_potatoes.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204134</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Squash</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

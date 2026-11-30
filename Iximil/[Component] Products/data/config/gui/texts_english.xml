@@ -58,5 +58,13 @@
             <GUID>2001204252</GUID>
             <Text>Sapodilla</Text>
         </Text>
+        <Text>
+            <GUID>2001204061</GUID>
+            <Text>Beans</Text>
+        </Text>
+        <Text>
+            <GUID>2001204062</GUID>
+            <Text>Squash</Text>
+        </Text>
     </ModOp>
 </ModOps>

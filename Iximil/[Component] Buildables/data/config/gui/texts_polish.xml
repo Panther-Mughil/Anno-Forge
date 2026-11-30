@@ -354,5 +354,37 @@
             <GUID>2001204362</GUID>
             <Text>Spread fertiliser over the farm's fields to raise their yield.</Text>
         </Text>
+        <Text>
+            <GUID>2001204133</GUID>
+            <Text>Bean Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001204363</GUID>
+            <Text>Grows beans, the second crop of the Iximil milpa.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204134</GUID>
+            <Text>Squash Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001204364</GUID>
+            <Text>Grows squash in the fields of Iximil.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204116</GUID>
+            <Text>Iximil Teatro</Text>
+        </Text>
+        <Text>
+            <GUID>2001204365</GUID>
+            <Text>A theatre where the merchants of Iximil enjoy a night's entertainment.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204151</GUID>
+            <Text>Beans</Text>
+        </Text>
+        <Text>
+            <GUID>2001204152</GUID>
+            <Text>Squash</Text>
+        </Text>
     </ModOp>
 </ModOps>

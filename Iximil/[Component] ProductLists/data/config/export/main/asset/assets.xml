@@ -137,6 +137,36 @@
     </ModOp>
 
     <!-- ====================================================================
+         Beans 2001204061 and Squash 2001204062 - the two new raw crops. They join
+         general warehouse storage (120055) and the agricultural sort (502038), and
+         reach the Milpero consumer list (2001204220) and unlock list (2001204223)
+         through the direct edits to those two local lists below. 502067 is the
+         list-of-lists form: it already holds 2001204223, so the crops reach the
+         Colony01 good picker through that sub-list, never as raw entries (the same
+         rule the existing three per-tier lists follow).
+         ==================================================================== -->
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204061']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204061</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204062']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204062</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001204061']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204061</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001204062']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204062</Product>
+        </Item>
+    </ModOp>
+
+    <!-- ====================================================================
          Limestone 2001204060 - the eleventh product (ProductCategory 11703,
          Intermediate Good). Added to general storage and the intermediate
          classification list. It reaches the Colony01 good picker through
@@ -186,6 +216,12 @@
                         </Item>
                         <Item>
                             <Product>2001204056</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204061</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204062</Product>
                         </Item>
                     </List>
                 </ProductList>
@@ -298,6 +334,12 @@
                         </Item>
                         <Item>
                             <Product>2001204056</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204061</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204062</Product>
                         </Item>
                     </List>
                 </ProductList>
