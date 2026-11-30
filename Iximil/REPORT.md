@@ -147,6 +147,16 @@ residences in no list; 22/22 factories `IsMainFactory 0`; field modules defined;
 fragment and reward chain are consistent; 20 map elements with 0 positions off the /8
 grid; 8 component manifests load after `iximil`.
 
+## 10.1 First launch — 2026-11-30
+
+- The game reached the main menu with 189 mods loaded.
+- All eight Iximil parts loaded: root, buildables, expeditions, items, populations,
+  productlists, products, triggers and the map.
+- One warning: the map's inbound Marudia ModOp ran before `LoH_marudia` existed, so the
+  travel entry was skipped. Fixed by adding `land_of_harvests` and `LoH_marudia` to the
+  map component's `LoadAfterIds`; it applies on the next launch.
+- Input was verified: a Space keypress advanced the start screen to the main menu.
+
 ## 11. Not verified in game
 
 - Whether the map loads and the session appears and locks correctly.

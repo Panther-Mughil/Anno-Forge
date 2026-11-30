@@ -96,6 +96,8 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 - [x] Hand-check what the gates cannot see: products above `2001202082`, icon paths,
   inline text, `120055` storage membership, `IsMainFactory`, slot resolution.
 - [x] Game symlink created: `mods/Iximil`.
+- [x] First launch 2026-11-30: all eight parts load and the game reaches the main menu.
+  One map load-order warning found and fixed; the travel link needs the next launch.
 - [x] Full report in `Iximil/REPORT.md` and the session reply.
 
 ## Open risks
