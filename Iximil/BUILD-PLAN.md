@@ -43,18 +43,20 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 
 ## Phase 3 — populations, needs, residences
 
-- [ ] Three `PopulationLevel7`: Milpero, Henequenero, Comerciante.
-- [ ] One `PopulationGroup7` for Iximil, bound to Colony01.
-- [ ] Three residences, 10/20/40, upgrade chain 1 -> 2 -> 3, tier 3 terminal.
-- [ ] Basic, luxury and lifestyle needs per tier, using the field rules in DESIGN.md.
-- [ ] Three workforce products in `WorkforceMenu (25000087)`.
+- [x] Three `PopulationLevel7`: Milpero, Henequenero, Comerciante.
+- [x] One `PopulationGroup7` for Iximil, bound to Colony01.
+- [x] Three residences, 10/20/40, upgrade chain 1 -> 2 -> 3, tier 3 terminal.
+- [x] Needs match the vanilla ladder: 17 rows (6/1/1/9), 24 (10/3/2/9), 28 (13/3/3/9).
+  Building rows are the Market and the services; luxury is goods; lifestyle is imports.
+- [x] Three workforce products in `WorkforceMenu (25000087)`.
 
 ## Phase 4 — buildings, chains, menus
 
 - [x] Clones: Marketplace, Trade Union, Fire, Police, Chapel, Warehouse, Small Harbour
   set, Town Hall, Hospital, Ballcourt, Big Harbour set.
-- [x] Production buildings for every chain: farms, mills, workshops, quarry, kiln.
-- [x] Every cloned `FactoryBuilding7` carries `IsMainFactory 0`, hand-checked (13/13).
+- [x] Fifteen production buildings for thirteen chains: farms, mills, workshops, quarry,
+  kiln, including the Bean Farm and Squash Farm.
+- [x] Every cloned `FactoryBuilding7` carries `IsMainFactory 0`, hand-checked (15/15).
 - [x] Chain assets and production recipes, with workforce per building.
 - [x] Three tier tabs and five sorted tabs, harbour subcategories nested by `Building`.
 - [x] `ConstructionMenu (25000035)` Colony01 lists patched additively; the Comerciante tab

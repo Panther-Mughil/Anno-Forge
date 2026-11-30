@@ -39,36 +39,43 @@ the owner must check at the first launch.
 
 ## 4. Population and needs
 
-| Tier | Residents | Upgrade | Basic needs | Luxury | Lifestyle |
-|---|---|---|---|---|---|
-| Milpero `2001204010` | 10 | 10 | Tortillas, Manta, Hammock | Copal Incense | Lime |
-| Henequenero `2001204011` | 20 | 20 | + Sisal Cloth | + Chicle Gum | + Balché |
-| Comerciante `2001204012` | 40 | terminal | same four | + Balché, Chocolate | + Honey |
+| Tier | Residents | Rows | Basic | Luxury | Service | Lifestyle |
+|---|---|---|---|---|---|---|
+| Milpero `2001204010` | 10 | 17 (6/1/1/9) | Market, Tortillas, Manta, Hammock, Beans, Squash | Copal Incense | Chapel | Lime + 8 imports |
+| Henequenero `2001204011` | 20 | 24 (10/3/2/9) | + Sisal Cloth, Burrito, Atole, Ponchos | + Chicle Gum, Chocolate | + Ballcourt | the same nine |
+| Comerciante `2001204012` | 40 | 28 (13/3/3/9) | + Mezcal, Jalea, Perfume | Balché, Chocolate, Cigars | + Teatro | Lime + 8 imports incl. Cinnamon |
+
+The row counts and category split match vanilla Jornalero, Obrero and Artista exactly.
+Building-based rows sit where New Horizons puts them: the Market in basic, and Chapel,
+Ballcourt and Teatro as services. Luxury is consumed goods only. Lifestyle is eight
+imported goods plus Lime, the one local good.
 
 - Population group `2001204013`, regional `Colony01`.
 - Residences `2001204020` (10), `2001204021` (20), `2001204022` (40, terminal). Tiers 2
   and 3 are upgrade-only and appear in no building list.
 - Three workforce products `2001204025`-`2001204027` in `WorkforceMenu 25000087`.
-- Service needs: Chapel (`120050`) and Boxing Arena (`1010348`) products with no
-  `Amount`, satisfied by radius.
+- Service needs: Chapel (`120050`), Boxing Arena (`1010348`) and variety theatre
+  (`1010352`, the Teatro) products with no `Amount`, satisfied by radius.
 
 ## 5. Products, fertilities and lists
 
-Eleven products: Henequén Fibre `2001204050`, Sisal Rope `4051`, Hammock `4052`, Sisal
+Thirteen products: Henequén Fibre `2001204050`, Sisal Rope `4051`, Hammock `4052`, Sisal
 Cloth `4053`, Tortillas `4054`, Manta `4055`, Lime `4056`, Copal Incense `4057`, Chicle
-Gum `4058`, Balché `4059`, Limestone `4060`. Three fertilities `2001204250`-`4252`.
+Gum `4058`, Balché `4059`, Limestone `4060`, Beans `4061`, Squash `4062`. Three
+fertilities `2001204250`-`4252`.
 Per-tier consumer and unlock lists `2001204220`-`2001204225`, wired through
 `KeywordFilter 501962` to the tier levels.
 
 ## 6. Buildings and chains
 
-- Public clones `2001204100`-`2001204115`: Marketplace, Trade Union, Fire, Police,
+- Public clones `2001204100`-`2001204116`: Marketplace, Trade Union, Fire, Police,
   Chapel, Warehouse, Quay, Depot, Harbourmaster, Pier, Town Hall, Hospital, Ballcourt,
-  Big Quay, Big Depot, Commuter Pier.
-- Production `2001204120`-`2001204132`: Henequén Plantation, Rope Walk, Hammock
+  Big Quay, Big Depot, Commuter Pier, Teatro.
+- Production `2001204120`-`2001204134`: Henequén Plantation, Rope Walk, Hammock
   Workshop, Sisal Loom, Tortillería, Manta Loom, Limestone Quarry, Lime Kiln, Copal
-  Grove, Sapadilla Grove, Balché Brewery, Maize Farm, Cotton Farm.
-- Chains `2001204140`-`2001204150`; every factory carries `IsMainFactory 0`.
+  Grove, Sapadilla Grove, Balché Brewery, Maize Farm, Cotton Farm, Bean Farm,
+  Squash Farm.
+- Chains `2001204140`-`2001204152`; every factory carries `IsMainFactory 0`.
 - Forked field modules `2001204160`-`2001204162`; vanilla field text is no longer
   redefined.
 - Menus `2001204180`-`2001204189`: three tier tabs, five sorted tabs, Small and Big
@@ -105,10 +112,10 @@ Three market phases, each about eight minutes: Rope Boom, Hammock Boom, Cloth Bo
 ## 9. SBR registration
 
 - Fragment `Projects/Session Based Regions/Source/configs/sessions/iximil.json`:
-  10 categories, 30 menu items, 94 content items, 14 progression items, 14 thresholds,
-  35 entry items, 2 keep-unlocked streets.
+  10 categories, 33 menu items, 101 content items, 15 progression items, 15 thresholds,
+  37 entry items, 2 keep-unlocked streets.
 - Emitted triggers: apply `2001204900`, hide `2001204901`, entry apply `2001204902`.
-- Hide sets: Marudia 278, Iximil 290; each contains the other session's content.
+- Hide sets: Marudia 285, Iximil 290; each contains the other session's content.
 - Registry records the three allocations; no SBR core logic changed.
 - SBR suite: 156 tests, all pass.
 - Streets Unified is a dependency; `101308` and `101309` stay unlocked.
@@ -127,12 +134,12 @@ Three market phases, each about eight minutes: Rope Boom, Hammock Boom, Cloth Bo
 | `test_loh.py` | 0 | 11/11 |
 | `Bin/gate` on Land of Harvests | 0 | all checks |
 
-Test-suite evidence: 144 GUID definitions, 176 text GUIDs, 98,343 vanilla references
-scanned, 0 collisions; 11 products x 11 languages; 58 assets fully text-covered; every
-menu entry resolves; no in-tab duplicate; upgrade-only residences in no list; 13/13
-factories `IsMainFactory 0`; field modules defined; fragment and reward chain consistent;
-20 map elements with 0 positions off the /8 grid; 8 component manifests load after
-`iximil`.
+Test-suite evidence: 151 GUID definitions, 186 text GUIDs, 98,343 vanilla references
+scanned, 0 collisions; 11 products across 11 languages in the checked range; 61 assets
+fully text-covered; every menu entry resolves; no in-tab duplicate; upgrade-only
+residences in no list; 15/15 factories `IsMainFactory 0`; field modules defined; the
+fragment and reward chain are consistent; 20 map elements with 0 positions off the /8
+grid; 8 component manifests load after `iximil`.
 
 ## 11. Not verified in game
 
