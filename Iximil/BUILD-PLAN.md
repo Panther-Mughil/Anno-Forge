@@ -68,8 +68,9 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 ## Phase 5 — progression, expedition, specialists, unique system
 
 - [ ] Tier 2 and tier 3 progression triggers with catch-up thresholds.
-- [ ] Discovery `Expedition` + `SouthAmerica` `ExpeditionSlot`, gated at Old World
-  Artisans, with a creative twin and the Beaufort Bay reveal trigger.
+- [x] Discovery `Expedition` + `SouthAmerica` `ExpeditionSlot`, gated at Old World
+  Artisans, with a creative twin. The engine unlocks the session on success; no reveal
+  trigger ships.
 - [x] 14 specialists with real chain effects, in `[Component] Items`, delivered by the
   Iximil Discovery reward instead of a vanilla pool.
 - [x] Green Gold Cycle: three phases, buff pools, newspaper articles, timed state machine

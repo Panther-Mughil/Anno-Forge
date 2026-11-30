@@ -6,7 +6,6 @@
              2001204271  ExpeditionSlot  Iximil_Unlock (SouthAmerica special slot)
              2001204272  Trigger         Old World Artisan 1 unlocks the expedition
              2001204273  Trigger         creative twin: expedition and session
-             2001204274  Trigger         reveal: unlock and unhide the session
              2001204400  Text            expedition name
              2001204401  Text            expedition description
 
@@ -21,6 +20,13 @@
          The slot copies Return to the Orient ExpeditionSlot Orient_Unlock
          (1404001015) and is added as a sibling of vanilla SouthAmerica_Unlock
          slot 800390, inside the vanilla SouthAmerica slot group.
+
+         No reveal trigger is shipped. ExpeditionTargetSession 2001204000 is the
+         vanilla discovery mechanism: when the expedition succeeds the engine
+         unlocks the target session. Vanilla ships no success-side reveal
+         trigger for New World 180025, Cape 110934, Arctic 180045 or Enbesa
+         112132; the only unlock actions on those sessions are the creative-mode
+         init triggers. This session stays DefaultLockedState 1 until then.
 
          The reward is the Iximil Discovery reward decision 2001204522 (from
          [Component] Items), which points at RewardPool 2001204521 carrying the 14
@@ -211,8 +217,9 @@
     <!-- 2001204273 - Creative twin for the expedition.
          Progression triggers are disabled in creative mode, so this unlocks the
          discovery expedition and also unlocks and unhides the Iximil session so
-         a creative player can reach it. The reveal trigger 2001204274 cannot do
-         this in creative because it too is a progression trigger. -->
+         a creative player can reach it. In normal play the engine unlocks the
+         session from ExpeditionTargetSession when the expedition succeeds, so
+         no separate reveal trigger is shipped. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -279,78 +286,8 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204274 - Reveal, after the Beaufort Bay trigger (2030000001).
-         When the Iximil Discovery expedition (2001204270) is unlocked, unhide
-         and unlock the Iximil session 2001204000 so it appears on the world map.
-         The world-map release entry and the session-scene entry are added
-         unconditionally by [Map] Iximil and the session lock hides the result;
-         this is the Beaufort Bay reveal pattern. The condition fires when the
-         expedition becomes available (1 Artisan), not strictly on expedition
-         success; the engine also unlocks the ExpeditionTargetSession when the
-         expedition succeeds. Which path opens the session first is UNVERIFIED
-         until a game launch. -->
-    <ModOp Type="addNextSibling" GUID="130248">
-        <Asset>
-            <Template>Trigger</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001204274</GUID>
-                    <Name>Iximil reveal on world map</Name>
-                </Standard>
-                <Trigger>
-                    <TriggerCondition>
-                        <Template>ConditionUnlocked</Template>
-                        <Values>
-                            <Condition />
-                            <ConditionUnlocked>
-                                <UnlockNeeded>2001204270</UnlockNeeded>
-                            </ConditionUnlocked>
-                            <ConditionPropsNegatable />
-                        </Values>
-                    </TriggerCondition>
-                    <TriggerActions>
-                        <Item>
-                            <TriggerAction>
-                                <Template>ActionUnlockAsset</Template>
-                                <Values>
-                                    <Action />
-                                    <ActionUnlockAsset>
-                                        <UnlockAssets>
-                                            <Item>
-                                                <Asset>2001204000</Asset>
-                                            </Item>
-                                        </UnlockAssets>
-                                        <UnhideAssets>
-                                            <Item>
-                                                <Asset>2001204000</Asset>
-                                            </Item>
-                                        </UnhideAssets>
-                                    </ActionUnlockAsset>
-                                </Values>
-                            </TriggerAction>
-                        </Item>
-                    </TriggerActions>
-                    <ResetTrigger>
-                        <Template>AutoCreateTrigger</Template>
-                        <Values>
-                            <Trigger>
-                                <TriggerCondition>
-                                    <Template>ConditionTimer</Template>
-                                    <Values>
-                                        <Condition />
-                                        <ConditionTimer>
-                                            <TimeLimit>2000</TimeLimit>
-                                        </ConditionTimer>
-                                    </Values>
-                                </TriggerCondition>
-                            </Trigger>
-                        </Values>
-                    </ResetTrigger>
-                </Trigger>
-                <TriggerSetup>
-                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
-                </TriggerSetup>
-            </Values>
-        </Asset>
-    </ModOp>
+    <!-- No reveal trigger. See the header note: ExpeditionTargetSession
+         2001204000 is the vanilla discovery mechanism, and the engine unlocks
+         the target session when the expedition succeeds. The session asset in
+         [Map] Iximil keeps DefaultLockedState 1 and is not edited here. -->
 </ModOps>

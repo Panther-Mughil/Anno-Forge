@@ -195,8 +195,9 @@ for LoH. The two Colony01 streets `101308` and `101309` stay in `keep_unlocked`.
   `PopulationByLevel 15000002` (Artisan) at 1 unlocks the expedition, with a creative-mode
   twin. That gate is a mod invention with no vanilla precedent, so it is UNVERIFIED until
   the first game launch.
-- **Reveal:** the world-map lists are added unconditionally and the session lock hides it,
-  the Beaufort Bay pattern; expedition success unhides and unlocks the session.
+- **Reveal:** no reveal trigger ships. The engine unlocks the target session through
+  `ExpeditionTargetSession` on success, the vanilla discovery shape. The world-map lists
+  are added unconditionally and the session lock hides it until then.
 - **Specialists:** 12–16 specialist items, each with a real effect on one Iximil chain
   (productivity, input replacement or extra goods), acquired through the expedition, the
   specialist pool and trade. Placeholder icons until the art pass.

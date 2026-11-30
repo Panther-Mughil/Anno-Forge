@@ -96,8 +96,9 @@ Per-tier consumer and unlock lists `2001204220`-`2001204225`, wired through
   Comerciante Manor.
 - Creative twin `2001204282` unlocks everything, including all chains.
 - Discovery expedition `2001204270` with `ExpeditionTargetSession 2001204000`, slot
-  `2001204271`, Artisan gate `2001204272` (`PopulationByLevel 15000002 >= 1`), creative
-  twin `2001204273` and reveal `2001204274`.
+  `2001204271`, Artisan gate `2001204272` (`PopulationByLevel 15000002 >= 1`) and creative
+  twin `2001204273`. No reveal trigger ships: the engine unlocks the target session on
+  expedition success, the vanilla discovery shape.
 - Fourteen specialists `2001204480`-`2001204493`: ten productivity items, one input
   replacement, one workforce reduction, one extra output, one town-hall farm bonus.
   Delivered by the expedition reward chain `2001204270` → decision `2001204522` → pool
@@ -139,7 +140,7 @@ Three market phases, each about eight minutes: Rope Boom, Hammock Boom, Cloth Bo
 | `test_loh.py` | 0 | 11/11 |
 | `Bin/gate` on Land of Harvests | 0 | all checks |
 
-Test-suite evidence: 165 GUID definitions, 207 text GUIDs, 98,343 vanilla references
+Test-suite evidence: 164 GUID definitions, 207 text GUIDs, 98,343 vanilla references
 scanned, 0 collisions; 11 products across 11 languages in the checked range; 68 assets
 fully text-covered; every menu entry resolves; no in-tab duplicate; upgrade-only
 residences in no list; 22/22 factories `IsMainFactory 0`; field modules defined; the

@@ -15,9 +15,9 @@
          (4530-4538 names, 4410-4418 descriptions, 4420-4425 headline/subline) is in
          this component's texts_*.xml.
 
-         The discovery set (Expedition, ExpeditionSlot, the three discovery
+         The discovery set (Expedition, ExpeditionSlot, the two discovery
          triggers and the two expedition texts) lives in [Component] Expeditions
-         at 2001204270-2001204274 and 2001204400-2001204401, so the progression
+         at 2001204270-2001204273 and 2001204400-2001204401, so the progression
          triggers start at 4280 to leave that space clear. The SBR trigger slice
          2001204900-2001204929 is declared to SBR separately and is not used here.
 
