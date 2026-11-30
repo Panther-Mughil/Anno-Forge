@@ -1,10 +1,12 @@
 <ModOps>
     <!-- START - POPULATION - MILPERO -->
-    <!-- Tier 1 of 3. Clone of vanilla Colony01 Population 1 (15000005, Jornalero).
-         Basic supply from market (5) + Tortillas (3) + Manta (2) + Hammock (4) = 14,
-         above the 10 ResidentMax of Milpero Hut, so the hut fills and upgrades.
+    <!-- Tier 1 of 3. Clone of vanilla Colony01 Population 1 (15000005, Jornalero):
+         17 need rows - basic 6, luxury 1, service 1, lifestyle 9 - the same counts
+         and category split as vanilla. Basic SupplyWeight sums to 10, the Milpero Hut
+         ResidentMax: market 2 + Tortillas 2 + Manta 2 + Hammock 2 + Beans 1 + Squash 1.
          Each need row names the vanilla row its Amount / weight / money / happiness
-         was copied from. -->
+         was copied from. Market is the basic building row; Chapel is the service
+         building row; luxury is consumed goods only; lifestyle is eight imports plus Lime. -->
 
     <!-- START MILPERO - PopulationLevel7 (anchor 15000006, Colony01 Population 2) -->
     <ModOp Type="addNextSibling" GUID="15000006">
@@ -19,12 +21,13 @@
                 <Text />
                 <PopulationLevel7>
                     <PopulationInputs>
-                        <!-- market (120020) - base 5 supply, source Jornalero 15000005 first row -->
+                        <!-- 17 need rows, matching vanilla Colony01 Population 1 (15000005):
+                             basic 6, luxury 1, service 1, lifestyle 9. Basic SupplyWeight
+                             2 + 2 + 2 + 2 + 1 + 1 = 10, the Milpero Hut ResidentMax. -->
+                        <!-- market (120020) basic - vanilla Jornalero market row; no MoneyValue, as vanilla -->
                         <Item>
                             <Product>120020</Product>
-                            <SupplyWeight>5</SupplyWeight>
-                            <FullWeightPopulationCount>0</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <SupplyWeight>2</SupplyWeight>
                             <RequiredBuildings>
                                 <Item>
                                     <RequiredBuilding>2001204020</RequiredBuilding>
@@ -32,17 +35,17 @@
                             </RequiredBuildings>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Tortillas (2001204054) basic - source Jornalero fried bananas (120033) -->
+                        <!-- Tortillas (2001204054) basic - clone Jornalero fried bananas (120033) -->
                         <Item>
                             <Product>2001204054</Product>
                             <Amount>0.00047619</Amount>
-                            <SupplyWeight>3</SupplyWeight>
+                            <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>100</FullWeightPopulationCount>
                             <NoWeightPopulationCount>49</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Manta (2001204055) basic - source Jornalero ponchos (120043) -->
+                        <!-- Manta (2001204055) basic - clone Jornalero ponchos (120043) -->
                         <Item>
                             <Product>2001204055</Product>
                             <Amount>0.000416667</Amount>
@@ -52,18 +55,40 @@
                             <NoWeightPopulationCount>199</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Hammock (2001204052) basic - source Jornalero schnapps (1010216);
+                        <!-- Hammock (2001204052) basic - clone Jornalero schnapps (1010216);
                              RequiredBuildings dropped so it needs no hacienda module -->
                         <Item>
                             <Product>2001204052</Product>
                             <Amount>0.000555556</Amount>
-                            <SupplyWeight>4</SupplyWeight>
+                            <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
                             <NoWeightPopulationCount>299</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Beans (2001204061) basic - clone Jornalero Tabasco (25506);
+                             IsOptionalHappinessValue and RequiredBuildings dropped -->
+                        <Item>
+                            <Product>2001204061</Product>
+                            <Amount>0.00041667</Amount>
+                            <SupplyWeight>1</SupplyWeight>
+                            <MoneyValue>10</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Squash (2001204062) basic - reuses Jornalero fried bananas (120033).
+                             Jornalero has only four consumer-goods basic rows, so the fifth
+                             Iximil good shares that row; its third basic row is the Hacienda
+                             residence supply (25546), not a consumable. -->
+                        <Item>
+                            <Product>2001204062</Product>
+                            <Amount>0.00047619</Amount>
+                            <SupplyWeight>1</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>100</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>49</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Copal Incense (2001204057) luxury - source Jornalero rum (1010257) -->
+                        <!-- Copal Incense (2001204057) luxury - clone Jornalero rum (1010257) -->
                         <Item>
                             <Product>2001204057</Product>
                             <Amount>0.000238095</Amount>
@@ -73,8 +98,16 @@
                             <NoWeightPopulationCount>99</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Lime (2001204056) lifestyle - source Jornalero felt (120044);
-                             unlock population moved from vanilla Obrero to Henequenero 2001204011 -->
+                        <!-- chapel (120050) service - clone Jornalero chapel, no Amount -->
+                        <Item>
+                            <Product>120050</Product>
+                            <HappinessValue>14</HappinessValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Lime (2001204056) lifestyle - the one local good; clone Jornalero felt (120044);
+                             unlock at Henequenero 2001204011 -->
                         <Item>
                             <Product>2001204056</Product>
                             <Amount>0.000375</Amount>
@@ -87,13 +120,106 @@
                             <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
                             <IsBonusNeed>1</IsBonusNeed>
                         </Item>
-                        <!-- chapel (120050) service - source Jornalero chapel, no Amount -->
+                        <!-- Coffee (120032) lifestyle - clone Jornalero Teff (114367) -->
                         <Item>
-                            <Product>120050</Product>
-                            <HappinessValue>14</HappinessValue>
-                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <Product>120032</Product>
+                            <Amount>0.0002833333</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204011</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Rum (1010257) lifestyle - clone Jornalero InterSession Mail (2524) -->
+                        <Item>
+                            <Product>1010257</Product>
+                            <Amount>0.00005</Amount>
+                            <SupplyWeight>5</SupplyWeight>
+                            <MoneyValue>50</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204011</Population>
+                                <MinPopulationAmount>1000</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Beer (1010214) lifestyle - clone Jornalero Region Mail (536) -->
+                        <Item>
+                            <Product>1010214</Product>
+                            <Amount>0.00005833333</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204011</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Champagne (120016) lifestyle - clone Jornalero basic clothes (1010237);
+                             that vanilla row carries no unlock, so Henequenero 1 -->
+                        <Item>
+                            <Product>120016</Product>
+                            <Amount>0.00025</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>11</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204011</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Perfume (5388) lifestyle - clone Jornalero Local Mail (535) -->
+                        <Item>
+                            <Product>5388</Product>
+                            <Amount>0.000266667</Amount>
+                            <SupplyWeight>1</SupplyWeight>
+                            <MoneyValue>20</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204011</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Jewelry (1010250) lifestyle - clone Jornalero soccer balls (5803) -->
+                        <Item>
+                            <Product>1010250</Product>
+                            <Amount>0.0003333333</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>12</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204011</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Glasses (120030) lifestyle - clone Jornalero Beach (6265), no Amount -->
+                        <Item>
+                            <Product>120030</Product>
+                            <SupplyWeight>2</SupplyWeight>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204011</Population>
+                                <MinPopulationAmount>1800</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Scriptures (117698) lifestyle - clone Jornalero Cinema (5830) -->
+                        <Item>
+                            <Product>117698</Product>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>16</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204011</Population>
+                                <MinPopulationAmount>4000</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
                         </Item>
                     </PopulationInputs>
                     <DefaultResidence>2001204020</DefaultResidence>

@@ -1,12 +1,12 @@
 <ModOps>
     <!-- START - POPULATION - HENEQUENERO -->
-    <!-- Tier 2 of 3. Clone of vanilla Colony01 Population 2 (15000006, Obrero).
-         Basic supply from market (5) + Tortillas (4) + Manta (4) + Hammock (4) +
-         Sisal Cloth (3) = 20, matching the 20 ResidentMax of Henequenero House so the
-         house fills and upgrades. Amount / money / happiness are copied from the
-         Obrero rows named per row; the four SupplyWeights are raised from Obrero's
-         3 / 2 / 4 / 2 to 4 / 4 / 4 / 3 because this tier has four basic goods instead
-         of Obrero's seven, and the 20 capacity must still be reachable. -->
+    <!-- Tier 2 of 3. Clone of vanilla Colony01 Population 2 (15000006, Obrero):
+         24 need rows - basic 10, luxury 3, service 2, lifestyle 9 - the same counts
+         and category split as vanilla. Basic SupplyWeight is 2 on every one of the ten
+         basic rows, 2 x 10 = 20, the Henequenero House ResidentMax. Amount / money /
+         happiness are copied from the Obrero rows named per row. Market is the basic
+         building row; Chapel and Boxing Arena are the service rows; luxury is consumed
+         goods only; lifestyle is eight imports plus Lime. -->
 
     <!-- START HENEQUENERO - PopulationLevel7 (anchor 15000006, Colony01 Population 2) -->
     <ModOp Type="addNextSibling" GUID="15000006">
@@ -21,12 +21,13 @@
                 <Text />
                 <PopulationLevel7>
                     <PopulationInputs>
-                        <!-- market (120020) - base 5 supply -->
+                        <!-- 24 need rows, matching vanilla Colony01 Population 2 (15000006):
+                             basic 10, luxury 3, service 2, lifestyle 9. Basic SupplyWeight
+                             is 2 on every row, 2 x 10 = 20, the Henequenero House ResidentMax. -->
+                        <!-- market (120020) basic - vanilla Obrero market row; no MoneyValue, as vanilla -->
                         <Item>
                             <Product>120020</Product>
-                            <SupplyWeight>5</SupplyWeight>
-                            <FullWeightPopulationCount>0</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <SupplyWeight>2</SupplyWeight>
                             <RequiredBuildings>
                                 <Item>
                                     <RequiredBuilding>2001204021</RequiredBuilding>
@@ -34,42 +35,88 @@
                             </RequiredBuildings>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Tortillas (2001204054) basic - source Obrero fried bananas (120033) -->
+                        <!-- Tortillas (2001204054) basic - clone Obrero fried bananas (120033) -->
                         <Item>
                             <Product>2001204054</Product>
                             <Amount>0.000952381</Amount>
-                            <SupplyWeight>4</SupplyWeight>
+                            <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Manta (2001204055) basic - source Obrero ponchos (120043) -->
+                        <!-- Manta (2001204055) basic - clone Obrero ponchos (120043) -->
                         <Item>
                             <Product>2001204055</Product>
                             <Amount>0.000833333</Amount>
-                            <SupplyWeight>4</SupplyWeight>
+                            <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Hammock (2001204052) basic - source Obrero burrito (120035) -->
+                        <!-- Hammock (2001204052) basic - clone Obrero burrito (120035) -->
                         <Item>
                             <Product>2001204052</Product>
                             <Amount>0.00047619</Amount>
-                            <SupplyWeight>4</SupplyWeight>
+                            <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>10</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Sisal Cloth (2001204053) basic - source Obrero coffee (120032) -->
+                        <!-- Beans (2001204061) basic - clone Obrero Tabasco (25506);
+                             RequiredBuildings dropped -->
+                        <Item>
+                            <Product>2001204061</Product>
+                            <Amount>0.000476191</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>10</MoneyValue>
+                        </Item>
+                        <!-- Squash (2001204062) basic - clone Obrero Atole (25131);
+                             RequiredBuildings dropped -->
+                        <Item>
+                            <Product>2001204062</Product>
+                            <Amount>0.000952381</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>40</MoneyValue>
+                        </Item>
+                        <!-- Sisal Cloth (2001204053) basic - clone Obrero coffee (120032) -->
                         <Item>
                             <Product>2001204053</Product>
                             <Amount>0.000196079</Amount>
-                            <SupplyWeight>3</SupplyWeight>
+                            <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>10</MoneyValue>
                             <FullWeightPopulationCount>600</FullWeightPopulationCount>
                             <NoWeightPopulationCount>299</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Copal Incense (2001204057) luxury - source Obrero rum (1010257) -->
+                        <!-- Burrito (120035) basic - clone Obrero bombin (120037) -->
+                        <Item>
+                            <Product>120035</Product>
+                            <Amount>0.000444444</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>10</MoneyValue>
+                            <FullWeightPopulationCount>1000</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>599</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Atole (25131) basic - clone Obrero sewing machines (1010206) -->
+                        <Item>
+                            <Product>25131</Product>
+                            <Amount>0.000416667</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>1500</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Ponchos (120043) basic - reuses Obrero fried bananas (120033);
+                             Obrero has only nine consumer-goods basic rows for ten Iximil goods,
+                             its tenth being the Hacienda residence supply (25546), not a consumable. -->
+                        <Item>
+                            <Product>120043</Product>
+                            <Amount>0.000952381</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Copal Incense (2001204057) luxury - clone Obrero rum (1010257) -->
                         <Item>
                             <Product>2001204057</Product>
                             <Amount>0.000476191</Amount>
@@ -77,9 +124,19 @@
                             <MoneyValue>25</MoneyValue>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Chicle Gum (2001204058) luxury - source Obrero beer (1010214) -->
+                        <!-- Chicle Gum (2001204058) luxury - clone Obrero cigars (1010259) -->
                         <Item>
                             <Product>2001204058</Product>
+                            <Amount>0.000185185</Amount>
+                            <HappinessValue>2</HappinessValue>
+                            <MoneyValue>35</MoneyValue>
+                            <FullWeightPopulationCount>1500</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Chocolate (1010258) luxury - clone Obrero beer (1010214) -->
+                        <Item>
+                            <Product>1010258</Product>
                             <Amount>0.000444444</Amount>
                             <HappinessValue>4</HappinessValue>
                             <MoneyValue>30</MoneyValue>
@@ -87,8 +144,23 @@
                             <NoWeightPopulationCount>599</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Lime (2001204056) lifestyle - source Obrero glasses (120030);
-                             unlock population moved to Comerciante 2001204012 -->
+                        <!-- chapel (120050) service - clone Obrero chapel, no Amount -->
+                        <Item>
+                            <Product>120050</Product>
+                            <HappinessValue>7</HappinessValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Boxing Arena (1010348) service - clone Obrero Boxing Arena, no Amount -->
+                        <Item>
+                            <Product>1010348</Product>
+                            <HappinessValue>4</HappinessValue>
+                            <MoneyValue>10</MoneyValue>
+                            <FullWeightPopulationCount>600</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Lime (2001204056) lifestyle - the one local good; clone Obrero glasses (120030);
+                             unlock at Comerciante 2001204012 -->
                         <Item>
                             <Product>2001204056</Product>
                             <Amount>0.0001333333</Amount>
@@ -101,10 +173,98 @@
                             <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
                             <IsBonusNeed>1</IsBonusNeed>
                         </Item>
-                        <!-- Balche (2001204059) lifestyle - source Obrero Scriptures (117698);
-                             unlock population moved to Comerciante 2001204012 -->
+                        <!-- Coffee (120032) lifestyle - clone Obrero Local Mail (535) -->
                         <Item>
-                            <Product>2001204059</Product>
+                            <Product>120032</Product>
+                            <Amount>0.000766667</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>10</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Rum (1010257) lifestyle - clone Obrero InterSession Mail (2524) -->
+                        <Item>
+                            <Product>1010257</Product>
+                            <Amount>0.000166667</Amount>
+                            <SupplyWeight>7</SupplyWeight>
+                            <MoneyValue>40</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Beer (1010214) lifestyle - clone Obrero 135230 -->
+                        <Item>
+                            <Product>1010214</Product>
+                            <Amount>0.0001333333</Amount>
+                            <SupplyWeight>5</SupplyWeight>
+                            <MoneyValue>35</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>10000</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Champagne (120016) lifestyle - clone Obrero Region Mail (536) -->
+                        <Item>
+                            <Product>120016</Product>
+                            <Amount>0.000183333</Amount>
+                            <SupplyWeight>5</SupplyWeight>
+                            <MoneyValue>20</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Perfume (5388) lifestyle - clone Obrero 5391 -->
+                        <Item>
+                            <Product>5388</Product>
+                            <Amount>0.00008333333</Amount>
+                            <SupplyWeight>6</SupplyWeight>
+                            <MoneyValue>58</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>6000</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Jewelry (1010250) lifestyle - clone Obrero Beach (6265), no Amount -->
+                        <Item>
+                            <Product>1010250</Product>
+                            <SupplyWeight>2</SupplyWeight>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1800</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Glasses (120030) lifestyle - clone Obrero 5831 -->
+                        <Item>
+                            <Product>120030</Product>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>14</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>2700</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Scriptures (117698) lifestyle - clone Obrero Scriptures (117698) -->
+                        <Item>
+                            <Product>117698</Product>
+                            <Amount>0.000125</Amount>
                             <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>26</MoneyValue>
                             <AdditionalGlobalUnlockRequirement>
@@ -113,21 +273,6 @@
                             </AdditionalGlobalUnlockRequirement>
                             <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
                             <IsBonusNeed>1</IsBonusNeed>
-                        </Item>
-                        <!-- chapel (120050) service - source Obrero chapel, no Amount -->
-                        <Item>
-                            <Product>120050</Product>
-                            <HappinessValue>7</HappinessValue>
-                            <IsConsideredByAI>1</IsConsideredByAI>
-                        </Item>
-                        <!-- Boxing Arena (1010348) service - source Obrero Boxing Arena, no Amount -->
-                        <Item>
-                            <Product>1010348</Product>
-                            <HappinessValue>4</HappinessValue>
-                            <MoneyValue>10</MoneyValue>
-                            <FullWeightPopulationCount>600</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                     </PopulationInputs>
                     <DefaultResidence>2001204021</DefaultResidence>

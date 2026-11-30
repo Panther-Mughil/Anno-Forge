@@ -1,13 +1,12 @@
 <ModOps>
     <!-- START - POPULATION - COMERCIANTE -->
-    <!-- Tier 3 of 3, terminal. Structural clone of the Artista pattern (40 residents,
-         terminal) but built only from base-game assets: residence cloned from Obrero
-         tier 2 (101255), never the DLC-gated Artista residence 5405 or level 5403.
-         Basic supply from market (5) + Tortillas (9) + Manta (9) + Hammock (9) +
-         Sisal Cloth (8) = 40, matching the 40 ResidentMax of Comerciante Manor.
-         Amount / money / happiness are copied from the Artista rows named per row; the
-         four SupplyWeights are raised to 9 / 9 / 9 / 8 because four basic goods must
-         reach a 40-resident capacity. -->
+    <!-- Tier 3 of 3, terminal. Need scaffolding matches vanilla Colony01 Population 3
+         (5403, Artista): 28 rows - basic 13, luxury 3, service 3, lifestyle 9.
+         Basic SupplyWeight is market 4 + 12 x 3 = 40, the Comerciante Manor ResidentMax.
+         Residence is still cloned from Obrero tier 2 (101255), never the DLC-gated
+         Artista residence 5405. Luxury is consumed goods only; the three service rows
+         are the building needs (Chapel, Boxing Arena, Teatro = variety theatre 1010352);
+         lifestyle is eight imports plus Lime. -->
 
     <!-- START COMERCIANTE - PopulationLevel7 (anchor 15000006, Colony01 Population 2) -->
     <ModOp Type="addNextSibling" GUID="15000006">
@@ -22,12 +21,13 @@
                 <Text />
                 <PopulationLevel7>
                     <PopulationInputs>
-                        <!-- market (120020) - base 5 supply -->
+                        <!-- 28 need rows, matching vanilla Colony01 Population 3 (5403):
+                             basic 13, luxury 3, service 3, lifestyle 9. Basic SupplyWeight
+                             is market 4 + 12 x 3 = 40, the Comerciante Manor ResidentMax. -->
+                        <!-- market (120020) basic - vanilla market row; no MoneyValue, as vanilla -->
                         <Item>
                             <Product>120020</Product>
-                            <SupplyWeight>5</SupplyWeight>
-                            <FullWeightPopulationCount>0</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <SupplyWeight>4</SupplyWeight>
                             <RequiredBuildings>
                                 <Item>
                                     <RequiredBuilding>2001204022</RequiredBuilding>
@@ -35,74 +35,153 @@
                             </RequiredBuildings>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Tortillas (2001204054) basic - source Artista burrito (120035) -->
+                        <!-- Tortillas (2001204054) basic - clone Artista burrito (120035) -->
                         <Item>
                             <Product>2001204054</Product>
                             <Amount>0.00047619</Amount>
-                            <SupplyWeight>9</SupplyWeight>
+                            <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>20</MoneyValue>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Manta (2001204055) basic - source Artista sewing machines (1010206) -->
+                        <!-- Manta (2001204055) basic - clone Artista sewing machines (1010206) -->
                         <Item>
                             <Product>2001204055</Product>
                             <Amount>0.000416667</Amount>
-                            <SupplyWeight>9</SupplyWeight>
+                            <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>40</MoneyValue>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Hammock (2001204052) basic - source Artista bombin (120037) -->
+                        <!-- Hammock (2001204052) basic - clone Artista bombin (120037) -->
                         <Item>
                             <Product>2001204052</Product>
                             <Amount>0.000444444</Amount>
-                            <SupplyWeight>9</SupplyWeight>
+                            <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>10</MoneyValue>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Sisal Cloth (2001204053) basic - source Artista coffee (120032) -->
+                        <!-- Beans (2001204061) basic - clone Artista soccer balls (5803) -->
+                        <Item>
+                            <Product>2001204061</Product>
+                            <Amount>0.000416667</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>20</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>1</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Squash (2001204062) basic - clone Artista Mezcal (6600) -->
+                        <Item>
+                            <Product>2001204062</Product>
+                            <Amount>0.000952381</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>30</MoneyValue>
+                        </Item>
+                        <!-- Sisal Cloth (2001204053) basic - clone Artista coffee (120032) -->
                         <Item>
                             <Product>2001204053</Product>
                             <Amount>0.000196079</Amount>
-                            <SupplyWeight>8</SupplyWeight>
+                            <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>20</MoneyValue>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Copal Incense (2001204057) luxury - source Artista beer (1010214) -->
+                        <!-- Burrito (120035) basic - clone Artista Jalea (5381) -->
                         <Item>
-                            <Product>2001204057</Product>
+                            <Product>120035</Product>
+                            <Amount>0.00055</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>30</MoneyValue>
+                            <FullWeightPopulationCount>1800</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>899</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Atole (25131) basic - clone Artista Beach (6265), no Amount -->
+                        <Item>
+                            <Product>25131</Product>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>40</MoneyValue>
+                            <FullWeightPopulationCount>2700</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>1799</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Ponchos (120043) basic - clone Artista Perfume (5388) -->
+                        <Item>
+                            <Product>120043</Product>
+                            <Amount>0.000833333</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>70</MoneyValue>
+                            <FullWeightPopulationCount>4000</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>2699</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Mezcal (6600) basic - clone Artista 5395 -->
+                        <Item>
+                            <Product>6600</Product>
+                            <Amount>0.000052</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>80</MoneyValue>
+                            <FullWeightPopulationCount>5000</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>3999</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Jalea (5381) basic - clone Artista glasses (120030);
+                             RequiredBuildings dropped -->
+                        <Item>
+                            <Product>5381</Product>
+                            <Amount>0.000296296</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>100</MoneyValue>
+                        </Item>
+                        <!-- Perfume (5388) basic - clone Artista electric works (1010354);
+                             RequiredBuildings dropped -->
+                        <Item>
+                            <Product>5388</Product>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>60</MoneyValue>
+                        </Item>
+                        <!-- Balche (2001204059) luxury - clone Artista beer (1010214) -->
+                        <Item>
+                            <Product>2001204059</Product>
                             <Amount>0.000888888</Amount>
                             <HappinessValue>3</HappinessValue>
                             <MoneyValue>60</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
                         </Item>
-                        <!-- Chicle Gum (2001204058) luxury - source Artista cigars (1010259) -->
+                        <!-- Chocolate (1010258) luxury - clone Artista Ice Cream (5382) -->
                         <Item>
-                            <Product>2001204058</Product>
-                            <Amount>0.000185185</Amount>
-                            <HappinessValue>3</HappinessValue>
-                            <MoneyValue>35</MoneyValue>
-                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
-                        </Item>
-                        <!-- Balche (2001204059) luxury - source Artista 5382 -->
-                        <Item>
-                            <Product>2001204059</Product>
+                            <Product>1010258</Product>
                             <Amount>0.0000899</Amount>
                             <HappinessValue>4</HappinessValue>
                             <MoneyValue>60</MoneyValue>
                             <FullWeightPopulationCount>2700</FullWeightPopulationCount>
                             <NoWeightPopulationCount>1799</NoWeightPopulationCount>
                         </Item>
-                        <!-- chocolate (1010258) luxury - source Artista Samba School (5831), no Amount -->
+                        <!-- Cigars (1010259) luxury - clone Artista cigars (1010259) -->
                         <Item>
-                            <Product>1010258</Product>
-                            <HappinessValue>4</HappinessValue>
-                            <MoneyValue>30</MoneyValue>
-                            <FullWeightPopulationCount>4000</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>2699</NoWeightPopulationCount>
+                            <Product>1010259</Product>
+                            <Amount>0.000185185</Amount>
+                            <HappinessValue>3</HappinessValue>
+                            <MoneyValue>35</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Lime (2001204056) lifestyle - source Artista glasses (120030);
-                             unlock population moved from vanilla Engineers to Comerciante 2001204012 -->
+                        <!-- chapel (120050) service - clone Obrero chapel (Artista has no chapel) -->
+                        <Item>
+                            <Product>120050</Product>
+                            <HappinessValue>7</HappinessValue>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Boxing Arena (1010348) service - clone Artista Boxing Arena, no Amount -->
+                        <Item>
+                            <Product>1010348</Product>
+                            <HappinessValue>4</HappinessValue>
+                            <MoneyValue>20</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                        </Item>
+                        <!-- Teatro (variety theatre 1010352) service - clone Artista Cinema (5830), no Amount -->
+                        <Item>
+                            <Product>1010352</Product>
+                            <HappinessValue>6</HappinessValue>
+                            <MoneyValue>40</MoneyValue>
+                            <FullWeightPopulationCount>5000</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>3999</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Lime (2001204056) lifestyle - the one local good; clone Artista 1010208;
+                             unlock at Comerciante 2001204012 -->
                         <Item>
                             <Product>2001204056</Product>
                             <Amount>0.0003333333</Amount>
@@ -115,9 +194,60 @@
                             <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
                             <IsBonusNeed>1</IsBonusNeed>
                         </Item>
-                        <!-- Honey (114370) lifestyle - source Artista 1010250 -->
+                        <!-- Coffee (120032) lifestyle - clone Artista Champagne (120016) -->
                         <Item>
-                            <Product>114370</Product>
+                            <Product>120032</Product>
+                            <Amount>0.0003</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>27</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Rum (1010257) lifestyle - clone Artista 117699 -->
+                        <Item>
+                            <Product>1010257</Product>
+                            <Amount>0.0003</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1000</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Beer (1010214) lifestyle - clone Artista InterSession Mail (2524) -->
+                        <Item>
+                            <Product>1010214</Product>
+                            <Amount>0.00025</Amount>
+                            <SupplyWeight>12</SupplyWeight>
+                            <MoneyValue>55</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Champagne (120016) lifestyle - clone Artista Region Mail (536) -->
+                        <Item>
+                            <Product>120016</Product>
+                            <Amount>0.000316667</Amount>
+                            <SupplyWeight>7</SupplyWeight>
+                            <MoneyValue>30</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Jewelry (1010250) lifestyle - clone Artista Jewelry (1010250) -->
+                        <Item>
+                            <Product>1010250</Product>
                             <Amount>0.0003333333</Amount>
                             <SupplyWeight>6</SupplyWeight>
                             <MoneyValue>45</MoneyValue>
@@ -128,18 +258,44 @@
                             <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
                             <IsBonusNeed>1</IsBonusNeed>
                         </Item>
-                        <!-- chapel (120050) service - source Obrero chapel (Artista has no chapel) -->
+                        <!-- Glasses (120030) lifestyle - clone Artista Local Mail (535) -->
                         <Item>
-                            <Product>120050</Product>
-                            <HappinessValue>7</HappinessValue>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <Product>120030</Product>
+                            <Amount>0.00125</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>15</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
                         </Item>
-                        <!-- Boxing Arena (1010348) service - source Artista Boxing Arena, no Amount -->
+                        <!-- Scriptures (117698) lifestyle - clone Artista 135232 -->
                         <Item>
-                            <Product>1010348</Product>
-                            <HappinessValue>4</HappinessValue>
-                            <MoneyValue>20</MoneyValue>
-                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <Product>117698</Product>
+                            <Amount>0.000125</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>32</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>9500</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Cinnamon (133093) lifestyle - clone Artista 133532 -->
+                        <Item>
+                            <Product>133093</Product>
+                            <Amount>0.0003333333</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>24</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>2000</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
                         </Item>
                     </PopulationInputs>
                     <DefaultResidence>2001204022</DefaultResidence>
