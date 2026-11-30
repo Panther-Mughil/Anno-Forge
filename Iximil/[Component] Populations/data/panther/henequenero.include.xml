@@ -1,7 +1,7 @@
 <ModOps>
     <!-- START - POPULATION - HENEQUENERO -->
     <!-- Tier 2 of 3. Clone of vanilla Colony01 Population 2 (15000006, Obrero):
-         24 need rows - basic 10, luxury 3, service 2, lifestyle 9 - the same counts
+         25 need rows - basic 10, luxury 4, service 2, lifestyle 9 - the same counts
          and category split as vanilla. Basic SupplyWeight is 2 on every one of the ten
          basic rows, 2 x 10 = 20, the Henequenero House ResidentMax. Amount / money /
          happiness are copied from the Obrero rows named per row. Market is the basic
@@ -142,6 +142,15 @@
                             <MoneyValue>30</MoneyValue>
                             <FullWeightPopulationCount>1000</FullWeightPopulationCount>
                             <NoWeightPopulationCount>599</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Honey (114370) luxury - clone Obrero rum (1010257);
+                             Obrero has three luxury rows, so one shape is reused -->
+                        <Item>
+                            <Product>114370</Product>
+                            <Amount>0.000476191</Amount>
+                            <HappinessValue>3</HappinessValue>
+                            <MoneyValue>25</MoneyValue>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <!-- chapel (120050) service - clone Obrero chapel, no Amount -->

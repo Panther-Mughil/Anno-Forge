@@ -1,7 +1,7 @@
 <ModOps>
     <!-- START - POPULATION - MILPERO -->
     <!-- Tier 1 of 3. Clone of vanilla Colony01 Population 1 (15000005, Jornalero):
-         17 need rows - basic 6, luxury 1, service 1, lifestyle 9 - the same counts
+         18 need rows - basic 6, luxury 2, service 1, lifestyle 9 - the same counts
          and category split as vanilla. Basic SupplyWeight sums to 10, the Milpero Hut
          ResidentMax: market 2 + Tortillas 2 + Manta 2 + Hammock 2 + Beans 1 + Squash 1.
          Each need row names the vanilla row its Amount / weight / money / happiness
@@ -91,6 +91,17 @@
                         <!-- Copal Incense (2001204057) luxury - clone Jornalero rum (1010257) -->
                         <Item>
                             <Product>2001204057</Product>
+                            <Amount>0.000238095</Amount>
+                            <HappinessValue>6</HappinessValue>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>200</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>99</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Chocolate (1010258) luxury - clone Jornalero rum (1010257);
+                             Jornalero has one luxury row, so its shape is reused -->
+                        <Item>
+                            <Product>1010258</Product>
                             <Amount>0.000238095</Amount>
                             <HappinessValue>6</HappinessValue>
                             <MoneyValue>25</MoneyValue>

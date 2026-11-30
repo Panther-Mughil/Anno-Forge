@@ -1,7 +1,7 @@
 <ModOps>
     <!-- START - POPULATION - COMERCIANTE -->
     <!-- Tier 3 of 3, terminal. Need scaffolding matches vanilla Colony01 Population 3
-         (5403, Artista): 28 rows - basic 13, luxury 3, service 3, lifestyle 9.
+         (5403, Artista): 31 rows - basic 13, luxury 6, service 3, lifestyle 9.
          Basic SupplyWeight is market 4 + 12 x 3 = 40, the Comerciante Manor ResidentMax.
          Residence is still cloned from Obrero tier 2 (101255), never the DLC-gated
          Artista residence 5405. Luxury is consumed goods only; the three service rows
@@ -133,13 +133,22 @@
                             <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>60</MoneyValue>
                         </Item>
-                        <!-- Balche (2001204059) luxury - clone Artista beer (1010214) -->
+                        <!-- Copal Incense (2001204057) luxury - clone Artista beer (1010214) -->
                         <Item>
-                            <Product>2001204059</Product>
+                            <Product>2001204057</Product>
                             <Amount>0.000888888</Amount>
                             <HappinessValue>3</HappinessValue>
                             <MoneyValue>60</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                        </Item>
+                        <!-- Chicle Gum (2001204058) luxury - clone Artista cigars (1010259) -->
+                        <Item>
+                            <Product>2001204058</Product>
+                            <Amount>0.000185185</Amount>
+                            <HappinessValue>3</HappinessValue>
+                            <MoneyValue>35</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <!-- Chocolate (1010258) luxury - clone Artista Ice Cream (5382) -->
                         <Item>
@@ -149,6 +158,24 @@
                             <MoneyValue>60</MoneyValue>
                             <FullWeightPopulationCount>2700</FullWeightPopulationCount>
                             <NoWeightPopulationCount>1799</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Honey (114370) luxury - clone Artista Ice Cream (5382);
+                             Artista has three luxury rows, so one shape is reused -->
+                        <Item>
+                            <Product>114370</Product>
+                            <Amount>0.0000899</Amount>
+                            <HappinessValue>4</HappinessValue>
+                            <MoneyValue>60</MoneyValue>
+                            <FullWeightPopulationCount>2700</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>1799</NoWeightPopulationCount>
+                        </Item>
+                        <!-- Balche (2001204059) luxury - clone Artista beer (1010214) -->
+                        <Item>
+                            <Product>2001204059</Product>
+                            <Amount>0.000888888</Amount>
+                            <HappinessValue>3</HappinessValue>
+                            <MoneyValue>60</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
                         </Item>
                         <!-- Cigars (1010259) luxury - clone Artista cigars (1010259) -->
                         <Item>
