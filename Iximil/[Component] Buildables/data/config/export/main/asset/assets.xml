@@ -20,9 +20,9 @@
          Entry point. The content phases are wired as includes; every asset and
          menu entry is hand-written in the include named here.
            public_buildings    the 17 public building clones (2001204100-2001204116)
-           production_buildings the 15 production buildings and the BoostableFactories
-                               patch (2001204120-2001204134)
-           production_chains   the 13 production-chain assets (2001204140-2001204152)
+           production_buildings the 22 production buildings and the BoostableFactories
+                               patch (2001204120-2001204139, 2001204163-2001204164)
+           production_chains   the 20 production-chain assets (2001204140-2001204159)
            construction_menus  the tier/sorted tabs and the RegionMenu patches
                                (2001204180-2001204189) -->
     <Include File="../../../../panther/public_buildings.include.xml" />

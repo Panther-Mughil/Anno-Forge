@@ -1,6 +1,6 @@
 <ModOps>
     <!-- Iximil - [Component] Buildables - production chains.
-         GUIDs 2001204140-2001204152 (DESIGN.md section 3, buildables slice). One asset
+         GUIDs 2001204140-2001204159 (DESIGN.md section 3, buildables slice). One asset
          per new product, cloned from vanilla ProductionChain 500091 "timber chain";
          ProductionChain is an <xs:all> block with Building (the finishing building) and
          an optional Tier1 of upstream buildings, so a single-stage product carries
@@ -392,6 +392,209 @@
                     <LocaText>
                         <English>
                             <Text>Squash</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ===================== IMPORTED-GOODS CHAINS ===================== -->
+    <!-- Seven chains 2001204153-2001204159, cloned from the same vanilla ProductionChain
+         500091 shape. Their unlock is owned by [Component] Triggers (Tier 2 and Tier 3
+         and the session-entry set already list these GUIDs). -->
+
+    <!-- 2001204153 Honey - single stage. Apiary 2001204135. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204153</GUID>
+                    <Name>Honey chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_beeswax.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204135</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Honey</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204154 Chocolate - single stage (cocoa is imported). Chocolate Workshop
+         2001204136. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204154</GUID>
+                    <Name>Chocolate chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_chocolate.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204136</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Chocolate</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204155 Atole - Atole Kitchen 2001204137 from the local Maize Farm
+         2001204131 (corn 120034 is grown in Iximil, not imported). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204155</GUID>
+                    <Name>Atole chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/scenario/goods/icon_atole.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204137</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204131</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Atole</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204156 Coffee - single stage (coffee beans are imported). Coffee Roastery
+         2001204138. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204156</GUID>
+                    <Name>Coffee chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_coffe_cup.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204138</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Coffee</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204157 Rum - single stage (sugar is imported). Rum Distillery 2001204139. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204157</GUID>
+                    <Name>Rum chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_rum_barrel.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204139</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Rum</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204158 Cigars - single stage (tobacco is imported). Cigar Factory
+         2001204163. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204158</GUID>
+                    <Name>Cigars chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cigars.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204163</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Cigars</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204159 Beer - single stage (grain is imported). Brewery 2001204164. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204159</GUID>
+                    <Name>Beer chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_beer.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204164</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Beer</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

@@ -386,5 +386,89 @@
             <GUID>2001204152</GUID>
             <Text>Squash</Text>
         </Text>
+        <Text>
+            <GUID>2001204135</GUID>
+            <Text>Apiary</Text>
+        </Text>
+        <Text>
+            <GUID>2001204366</GUID>
+            <Text>Keeps bees in the Iximil hills to produce honey.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204136</GUID>
+            <Text>Chocolate Workshop</Text>
+        </Text>
+        <Text>
+            <GUID>2001204367</GUID>
+            <Text>Cocoa imported from the Old World is ground and sweetened into chocolate.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204137</GUID>
+            <Text>Atole Kitchen</Text>
+        </Text>
+        <Text>
+            <GUID>2001204368</GUID>
+            <Text>Maize is simmered into the warm, sweet atole of Iximil.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204138</GUID>
+            <Text>Coffee Roastery</Text>
+        </Text>
+        <Text>
+            <GUID>2001204369</GUID>
+            <Text>Imported coffee beans are roasted into coffee for the merchants.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204139</GUID>
+            <Text>Rum Distillery</Text>
+        </Text>
+        <Text>
+            <GUID>2001204370</GUID>
+            <Text>Imported sugar is distilled into rum for the tables of Iximil.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204163</GUID>
+            <Text>Cigar Factory</Text>
+        </Text>
+        <Text>
+            <GUID>2001204371</GUID>
+            <Text>Imported tobacco is rolled into cigars for the trade of Iximil.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204164</GUID>
+            <Text>Brewery</Text>
+        </Text>
+        <Text>
+            <GUID>2001204372</GUID>
+            <Text>Imported hops and malt are brewed into beer for the people of Iximil.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204153</GUID>
+            <Text>Honey</Text>
+        </Text>
+        <Text>
+            <GUID>2001204154</GUID>
+            <Text>Chocolate</Text>
+        </Text>
+        <Text>
+            <GUID>2001204155</GUID>
+            <Text>Atole</Text>
+        </Text>
+        <Text>
+            <GUID>2001204156</GUID>
+            <Text>Coffee</Text>
+        </Text>
+        <Text>
+            <GUID>2001204157</GUID>
+            <Text>Rum</Text>
+        </Text>
+        <Text>
+            <GUID>2001204158</GUID>
+            <Text>Cigars</Text>
+        </Text>
+        <Text>
+            <GUID>2001204159</GUID>
+            <Text>Beer</Text>
+        </Text>
     </ModOp>
 </ModOps>
