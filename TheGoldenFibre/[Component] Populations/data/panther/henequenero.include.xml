@@ -247,9 +247,12 @@
                             <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
                             <IsBonusNeed>1</IsBonusNeed>
                         </Item>
-                        <!-- Jewelry (1010250) lifestyle - clone Obrero Beach (6265), no Amount -->
+                        <!-- Jewelry (1010250) lifestyle - clone Obrero Beach (6265); Amount
+                             from the vanilla jewelry bonus need (Colony01 Population 3,
+                             5403): 0.0003333333. -->
                         <Item>
                             <Product>1010250</Product>
+                            <Amount>0.0003333333</Amount>
                             <SupplyWeight>2</SupplyWeight>
                             <AdditionalGlobalUnlockRequirement>
                                 <Population>2001204012</Population>
@@ -258,9 +261,12 @@
                             <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
                             <IsBonusNeed>1</IsBonusNeed>
                         </Item>
-                        <!-- Glasses (120030) lifestyle - clone Obrero 5831 -->
+                        <!-- Glasses (120030) lifestyle - clone Obrero 5831; Amount from the
+                             vanilla glasses bonus need (Colony01 Population 2, 15000006):
+                             0.0001333333. -->
                         <Item>
                             <Product>120030</Product>
+                            <Amount>0.0001333333</Amount>
                             <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>14</MoneyValue>
                             <AdditionalGlobalUnlockRequirement>

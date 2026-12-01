@@ -92,9 +92,11 @@
                             <FullWeightPopulationCount>1800</FullWeightPopulationCount>
                             <NoWeightPopulationCount>899</NoWeightPopulationCount>
                         </Item>
-                        <!-- Atole (25131) basic - clone Artista Beach (6265), no Amount -->
+                        <!-- Atole (25131) basic - clone Artista Beach (6265); Amount matches
+                             the lower-tier Atole row in henequenero.include.xml (0.000416667). -->
                         <Item>
                             <Product>25131</Product>
+                            <Amount>0.000416667</Amount>
                             <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>40</MoneyValue>
                             <FullWeightPopulationCount>2700</FullWeightPopulationCount>
@@ -127,9 +129,11 @@
                             <MoneyValue>100</MoneyValue>
                         </Item>
                         <!-- Perfume (5388) basic - clone Artista electric works (1010354);
-                             RequiredBuildings dropped -->
+                             RequiredBuildings dropped. Amount from vanilla Artista
+                             (Colony01 Population 3, 5403): 0.000833333. -->
                         <Item>
                             <Product>5388</Product>
+                            <Amount>0.000833333</Amount>
                             <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>60</MoneyValue>
                         </Item>

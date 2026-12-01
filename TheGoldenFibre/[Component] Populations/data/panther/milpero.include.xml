@@ -209,9 +209,12 @@
                             <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
                             <IsBonusNeed>1</IsBonusNeed>
                         </Item>
-                        <!-- Glasses (120030) lifestyle - clone Jornalero Beach (6265), no Amount -->
+                        <!-- Glasses (120030) lifestyle - clone Jornalero Beach (6265); Amount
+                             from the vanilla glasses bonus need (Colony01 Population 2,
+                             15000006): 0.0001333333. -->
                         <Item>
                             <Product>120030</Product>
+                            <Amount>0.0001333333</Amount>
                             <SupplyWeight>2</SupplyWeight>
                             <AdditionalGlobalUnlockRequirement>
                                 <Population>2001204011</Population>
@@ -220,9 +223,12 @@
                             <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
                             <IsBonusNeed>1</IsBonusNeed>
                         </Item>
-                        <!-- Scriptures (117698) lifestyle - clone Jornalero Cinema (5830) -->
+                        <!-- Scriptures (117698) lifestyle - clone Jornalero Cinema (5830);
+                             Amount from the vanilla Scriptures bonus need (Colony01
+                             Population 2, 15000006): 0.000125. -->
                         <Item>
                             <Product>117698</Product>
+                            <Amount>0.000125</Amount>
                             <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>16</MoneyValue>
                             <AdditionalGlobalUnlockRequirement>
