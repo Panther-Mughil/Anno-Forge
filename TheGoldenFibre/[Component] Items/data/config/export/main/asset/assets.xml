@@ -1285,6 +1285,7 @@
                             <ItemLink>2001204493</ItemLink>
                         </Item>
                     </ItemsPool>
+                    <IgnoreUnlocks>1</IgnoreUnlocks>
                     <RewardDescription>2001204523</RewardDescription>
                 </RewardPool>
                 <Locked />
