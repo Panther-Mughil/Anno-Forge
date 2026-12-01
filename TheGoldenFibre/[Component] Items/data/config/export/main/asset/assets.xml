@@ -20,7 +20,7 @@
              4126 Limestone Quarry      4127 Lime Kiln        4128 Copal Grove
              4129 Sapadilla Grove       4130 Balche Brewery   4131 Maize Farm
              4132 Cotton Farm
-         Acquisition: Allocation GuildHouse/TownHall, and the 14 specialists are the
+         Acquisition: Allocation GuildHouse, and the 14 specialists are the
          reward of the Iximil Discovery expedition. The new RewardPool 2001204521 sits
          behind the new ExpeditionDecision 2001204522, which the expedition's <Reward>
          points at (vanilla shape: Discovery South America Sandbox 800777 ->
@@ -869,10 +869,12 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204493 Mayan Agronomist - TownhallItem, +20% on every Iximil farm through
-         the ItemEffectTargetPool 2001204520 (Henequen Plantation, Maize Farm, Cotton
-         Farm). Clone base: vanilla TownhallItem Countryside Excursions Advertizement
-         (132847), which carries FactoryUpgrade/ProductivityUpgrade and a pool target.
+    <!-- 2001204493 Mayan Agronomist - TownhallItem, +20% on all seven Iximil farms through
+         the ItemEffectTargetPool 2001204520 (Henequen Plantation, Copal Grove, Sapadilla
+         Grove, Maize Farm, Cotton Farm, Bean Farm, Squash Farm). Allocation is GuildHouse,
+         matching every shipped vanilla TownhallItem with a FactoryUpgrade: Countryside
+         Excursions Advertizement (132847), Wine Tasting Advertizement (132840) and
+         Breweries & Caves Visits Advertizement (132844) all use GuildHouse, not TownHall.
          Desc text 2001204513. -->
     <ModOp Type="addNextSibling" GUID="112574">
         <Asset>
@@ -893,7 +895,7 @@
                     </LocaText>
                 </Text>
                 <Item>
-                    <Allocation>TownHall</Allocation>
+                    <Allocation>GuildHouse</Allocation>
                     <MaxStackSize>1</MaxStackSize>
                     <Rarity>Rare</Rarity>
                     <ItemType>Specialist</ItemType>
@@ -932,8 +934,8 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204520 ItemEffectTargetPool "Iximil Farms" - the three Iximil farms, so the
-         TownhallItem above can buff all of them, mirroring vanilla "all EU farms except
+    <!-- 2001204520 ItemEffectTargetPool "Iximil Farms" - all seven Iximil farms, so the
+         item above can buff all of them, mirroring vanilla "all EU farms except
          vineyards" (194006). Clone base: ItemEffectTargetPool (194006). -->
     <ModOp Type="addNextSibling" GUID="119">
         <Asset>
@@ -958,10 +960,22 @@
                             <GUID>2001204120</GUID>
                         </Item>
                         <Item>
+                            <GUID>2001204128</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001204129</GUID>
+                        </Item>
+                        <Item>
                             <GUID>2001204131</GUID>
                         </Item>
                         <Item>
                             <GUID>2001204132</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001204133</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001204134</GUID>
                         </Item>
                     </EffectTargetGUIDs>
                 </ItemEffectTargetPool>
