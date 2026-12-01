@@ -43,10 +43,13 @@
          Unlocks the Henequenero tab (2001204181); the six Tier 2 public buildings
          (Town Hall 2001204110, Hospital 2001204111, Trade Union 2001204101,
          Fire Station 2001204102, Police Station 2001204103, Ballcourt 2001204112);
-         the Big Harbour subcategory (2001204189); the six Tier 2 product chains
-         (Sisal Cloth 2001204143, Chicle Gum 2001204149, Atole 2001204155, Coffee
-         2001204156, Rum 2001204157, Beer 2001204159); and the upgrade-only
-         Henequenero House (2001204021), whose own upgrade gate this keeps. -->
+         the Big Harbour subcategory (2001204189) and its three leaves, Big Quay
+         (2001204113), Big Depot (2001204114) and Commuter Pier (2001204115), which
+         the sorted Harbour tab renders directly and so cannot inherit the
+         subcategory lock; the six Tier 2 product chains (Sisal Cloth 2001204143,
+         Chicle Gum 2001204149, Atole 2001204155, Coffee 2001204156, Rum
+         2001204157, Beer 2001204159); and the upgrade-only Henequenero House
+         (2001204021), whose own upgrade gate this keeps. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -96,6 +99,15 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001204189</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204113</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204114</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204115</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001204143</Asset>
