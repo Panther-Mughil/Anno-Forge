@@ -1679,7 +1679,9 @@
     </ModOp>
 
     <!-- 2001204106 Quay - vanilla Street Quay System (1010567), the Colony01 quay cfg,
-         a free InternalID 33, PickingAsset at the new GUID. Street has no Maintenance. -->
+         a free InternalID 15, PickingAsset at the new GUID. Street has no Maintenance.
+         InternalID 15 is unused by every vanilla asset (vanilla Street IDs run 1-14,
+         17-47, 51-63, 68, 70-78, 80-83) and by LandofHarvests (32). -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>Street</Template>
@@ -1756,7 +1758,7 @@
                 </Cost>
                 <Street>
                     <CfgFileName>data/graphics/buildings/special/quay_system_colony01_01/props/quay_system_colony01_01.cfg</CfgFileName>
-                    <InternalID>33</InternalID>
+                    <InternalID>15</InternalID>
                     <DecalMapping>data/config/street/quay_new.txt.bin</DecalMapping>
                     <DecalVariation>data/config/street/quay_new_var.txt</DecalVariation>
                     <StyleRows>8</StyleRows>
@@ -1823,8 +1825,9 @@
     </ModOp>
 
     <!-- 2001204113 Big Quay - the vanilla Quay System Street again with a second free
-         InternalID 34 and its own GUID/name. A distinct "big harbour" landing quay for
-         the Henequenero tier; no separate big-quay Street exists in vanilla. -->
+         InternalID 16 and its own GUID/name. A distinct "big harbour" landing quay for
+         the Henequenero tier; no separate big-quay Street exists in vanilla.
+         InternalID 16 is unused by every vanilla asset and by LandofHarvests (32). -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>Street</Template>
@@ -1901,7 +1904,7 @@
                 </Cost>
                 <Street>
                     <CfgFileName>data/graphics/buildings/special/quay_system_colony01_01/props/quay_system_colony01_01.cfg</CfgFileName>
-                    <InternalID>34</InternalID>
+                    <InternalID>16</InternalID>
                     <DecalMapping>data/config/street/quay_new.txt.bin</DecalMapping>
                     <DecalVariation>data/config/street/quay_new_var.txt</DecalVariation>
                     <StyleRows>8</StyleRows>
