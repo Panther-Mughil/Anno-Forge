@@ -24,8 +24,9 @@
          reward of the Iximil Discovery expedition. The new RewardPool 2001204521 sits
          behind the new ExpeditionDecision 2001204522, which the expedition's <Reward>
          points at (vanilla shape: Discovery South America Sandbox 800777 ->
-         ExpeditionDecision 801585 -> RewardPool 191048). No vanilla pool is touched,
-         so the items appear only through the Iximil discovery. -->
+         ExpeditionDecision 801585 -> RewardPool 191048). A second, repeatable source
+         is La Fortune's trader pools, patched at the end of this file. No pool other
+         than La Fortune's own four is touched. -->
 
     <!-- 2001204480 Henequen Overseer - GuildhouseItem, +30% on Henequen Plantation (4120).
          Clone base: GuildhouseItem Illustrious Gemologist (190625). Desc text 2001204500. -->
@@ -1341,5 +1342,382 @@
                 </Text>
             </Values>
         </Asset>
+    </ModOp>
+
+    <!-- ============================================================
+         Repeatable La Fortune source for the 14 specialists.
+
+         La Fortune is Third_party_04 (La Fortune) (76), template
+         Profile_3rdParty_Pirate, region Colony01. Its Trader/Progression holds an
+         item offer from MidGame onward. The four tiers and their OfferingItems:
+             MidGame      192065  MaxItemsToOffer 5
+             LateMidGame  192066  MaxItemsToOffer 6
+             LateGame     192067  MaxItemsToOffer 8
+             EndGame      192071  MaxItemsToOffer 12
+         EarlyGame and EarlyMidGame declare no OfferingItems, so no lower pool exists.
+
+         Each of the four pools is La Fortune's alone. A scan of every file under
+         Extracted/vanilla finds each GUID exactly twice: its own RewardItemPool
+         definition and 76's <OfferingItems>. No other trader references any of them,
+         and no other mod in Projects/Anno-Forge references them either. No shared
+         vanilla pool is patched.
+
+         Owner's accepted consequence: because these are La Fortune's own pools, the
+         14 specialists can appear on any New World map from MidGame when pirates are
+         enabled, not only in Iximil.
+
+         Entry shape copied from the pools themselves:
+             <Item><ItemLink>GUID</ItemLink><Weight>10</Weight></Item>
+         Weight 10 each: the MidGame pool then totals 535 weight, so one 5-item offer
+         draw yields about one Iximil specialist on average. Enough to be repeatable,
+         not enough to crowd out the goods. Tune this single number if the owner wants
+         them rarer or more common.
+
+         One ModOp per item per pool, each guarded by its own missing-entry condition,
+         so a reload cannot double an entry.
+         ============================================================ -->
+
+    <!-- La Fortune MidGame -> RewardItemPool 192065 -->
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204480']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204480</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204481']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204481</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204482']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204482</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204483']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204483</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204484']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204484</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204485']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204485</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204486']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204486</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204487']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204487</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204488']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204488</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204489']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204489</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204490']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204490</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204491']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204491</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204492']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204492</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192065" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204493']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204493</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+
+    <!-- La Fortune LateMidGame -> RewardItemPool 192066 -->
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204480']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204480</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204481']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204481</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204482']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204482</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204483']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204483</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204484']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204484</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204485']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204485</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204486']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204486</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204487']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204487</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204488']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204488</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204489']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204489</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204490']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204490</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204491']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204491</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204492']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204492</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192066" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204493']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204493</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+
+    <!-- La Fortune LateGame -> RewardItemPool 192067 -->
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204480']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204480</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204481']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204481</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204482']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204482</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204483']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204483</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204484']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204484</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204485']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204485</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204486']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204486</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204487']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204487</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204488']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204488</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204489']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204489</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204490']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204490</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204491']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204491</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204492']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204492</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192067" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204493']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204493</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+
+    <!-- La Fortune EndGame -> RewardItemPool 192071 -->
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204480']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204480</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204481']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204481</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204482']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204482</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204483']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204483</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204484']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204484</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204485']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204485</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204486']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204486</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204487']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204487</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204488']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204488</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204489']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204489</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204490']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204490</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204491']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204491</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204492']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204492</ItemLink>
+            <Weight>10</Weight>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="192071" Condition="!~/Values/RewardPool/ItemsPool/Item[ItemLink='2001204493']" Path="/Values/RewardPool/ItemsPool">
+        <Item>
+            <ItemLink>2001204493</ItemLink>
+            <Weight>10</Weight>
+        </Item>
     </ModOp>
 </ModOps>
