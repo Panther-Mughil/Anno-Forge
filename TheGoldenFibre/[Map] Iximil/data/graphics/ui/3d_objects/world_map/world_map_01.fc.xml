@@ -1,7 +1,7 @@
 <ModOps>
   <!-- Iximil world map: session marker and trade-route splines.
-       Marker pivot: x 22.966, y -0.128386, z 0.267 on the marked Kingsgrove
-       south shore. The colony harbor's seaward side faces the world-map camera.
+       Marker pivot: x 22.520, y 0.337, z -1.883, verified by the harbor
+       footing on the marked shoreline. The seaward side faces the world-map camera.
        Spline pairs are added in both directions for 180025 (New World),
        180023 (Old World) and 2001202000 (Marudia). Shape follows the
        colony01_expanded / Colossus world map. -->
@@ -16,9 +16,9 @@
           <hasValue>1</hasValue>
           <Name>2001204000_0</Name>
           <Position>
-            <x>22.966</x>
-            <y>-0.128386</y>
-            <z>0.267</z>
+            <x>22.520</x>
+            <y>0.337</y>
+            <z>-1.883</z>
           </Position>
           <Orientation>
             <w>0.278703</w>
@@ -51,9 +51,9 @@
       <SegmentLength>0.250000</SegmentLength>
       <ApproximationPoints>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
         <i>
           <x>21.216283</x>
@@ -78,9 +78,9 @@
       </ApproximationPoints>
       <ControlPoints>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
         <i>
           <x>21.216283</x>
@@ -134,9 +134,9 @@
           <z>2.949776</z>
         </i>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
       </ApproximationPoints>
       <ControlPoints>
@@ -161,9 +161,9 @@
           <z>2.949776</z>
         </i>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
       </ControlPoints>
     </v>
@@ -177,9 +177,9 @@
       <SegmentLength>0.250000</SegmentLength>
       <ApproximationPoints>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
         <i>
           <x>17.742208</x>
@@ -204,9 +204,9 @@
       </ApproximationPoints>
       <ControlPoints>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
         <i>
           <x>17.742208</x>
@@ -260,9 +260,9 @@
           <z>0.102374</z>
         </i>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
       </ApproximationPoints>
       <ControlPoints>
@@ -287,9 +287,9 @@
           <z>0.102374</z>
         </i>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
       </ControlPoints>
     </v>
@@ -303,9 +303,9 @@
       <SegmentLength>0.250000</SegmentLength>
       <ApproximationPoints>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
         <i>
           <x>21.382059</x>
@@ -330,9 +330,9 @@
       </ApproximationPoints>
       <ControlPoints>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
         <i>
           <x>21.382059</x>
@@ -386,9 +386,9 @@
           <z>2.111224</z>
         </i>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
       </ApproximationPoints>
       <ControlPoints>
@@ -413,9 +413,9 @@
           <z>2.111224</z>
         </i>
         <i>
-          <x>22.386000</x>
+          <x>22.340000</x>
           <y>-0.181640</y>
-          <z>1.287000</z>
+          <z>-0.350000</z>
         </i>
       </ControlPoints>
     </v>
