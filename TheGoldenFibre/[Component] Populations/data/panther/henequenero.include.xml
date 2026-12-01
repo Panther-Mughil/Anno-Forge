@@ -96,10 +96,12 @@
                             <NoWeightPopulationCount>599</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
-                        <!-- Atole (25131) basic - clone Obrero sewing machines (1010206) -->
+                        <!-- Atole (25131) basic - clone Obrero sewing machines (1010206);
+                             Amount is the vanilla Atole rate at Colony01 Population 2
+                             (15000006), 0.000952381, not the sewing-machine clone. -->
                         <Item>
                             <Product>25131</Product>
-                            <Amount>0.000416667</Amount>
+                            <Amount>0.000952381</Amount>
                             <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>1500</FullWeightPopulationCount>
