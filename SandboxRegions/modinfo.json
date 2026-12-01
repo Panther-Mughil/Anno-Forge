@@ -7,13 +7,15 @@
     "NewHorizons",
     "new_horizons_session",
     "natoncy_return_to_the_orient",
-    "Taludas_NewWorldExpanded_Mayabeque"
+    "Taludas_NewWorldExpanded_Mayabeque",
+    "iximil"
   ],
   "LoadAfterIds": [
     "NewHorizons",
     "new_horizons_session",
     "natoncy_return_to_the_orient",
-    "Taludas_NewWorldExpanded_Mayabeque"
+    "Taludas_NewWorldExpanded_Mayabeque",
+    "iximil"
   ],
   "Category": {
     "Chinese": "Gameplay",

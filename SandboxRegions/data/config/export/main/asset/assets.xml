@@ -91,6 +91,17 @@
     </Locked>
   </ModOp>
 
+  <!-- Iximil — Iximil Session (2001204000), owned by The Golden Fibre.
+       Provider: [Map] Iximil/data/config/export/main/asset/assets.xml:168-170 —
+       <Locked><DefaultLockedState>1</DefaultLockedState></Locked>. The mod already adds
+       the session to WorldMap release (180036) and SessionScene (501680), so only the
+       locked state is changed here. -->
+  <ModOp Type="merge" Path="@2001204000/Locked">
+    <Locked>
+      <DefaultLockedState>0</DefaultLockedState>
+    </Locked>
+  </ModOp>
+
   <!-- Sessions that need no ModOp in this version:
          Old World — Europe_Session (180023): the starting session, open by default.
          Marudia (2001202000): its own session asset already ships

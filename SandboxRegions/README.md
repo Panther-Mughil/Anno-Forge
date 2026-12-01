@@ -8,7 +8,7 @@ It sets `Locked/DefaultLockedState` to `0` on the session assets of every region
 normal (non-creative) save gates behind an expedition, so all of them are reachable from the
 start of a new game. It exists so regions can be checked without switching to creative mode.
 
-It adds no assets, no text and no triggers. It only changes seven flags, with `merge` so each
+It adds no assets, no text and no triggers. It only changes eight flags, with `merge` so each
 session keeps its `DLCDependency`.
 
 ## Sessions
@@ -23,6 +23,7 @@ session keeps its `DLCDependency`.
 | Horai / Asia | 133700000 | yes | New Horizons |
 | Orient | 1404000000 | yes | Return to the Orient |
 | Mayabeque | 1999003005 | yes | Colossus of the New World |
+| Iximil | 2001204000 | yes | The Golden Fibre |
 | Marudia | 2001202000 | no — already ships `DefaultLockedState` 0 | Land of Harvests |
 | Kingsgrove | 2121100 | no — already ships `DefaultLockedState` 0 | Kingsgrove |
 
@@ -34,11 +35,11 @@ that is expected and harmless.
 
 `ModDependencies` and `LoadAfterIds` list the providers whose session assets this mod
 patches: `NewHorizons` and its session component `new_horizons_session`,
-`natoncy_return_to_the_orient`, and `Taludas_NewWorldExpanded_Mayabeque`. Land of Harvests
-and Kingsgrove are not listed because no ModOp targets their sessions — they are already
-unlocked in their own files.
+`natoncy_return_to_the_orient`, `Taludas_NewWorldExpanded_Mayabeque`, and `iximil` (The
+Golden Fibre). Land of Harvests and Kingsgrove are not listed because no ModOp targets their
+sessions — they are already unlocked in their own files.
 
-Because those four are hard dependencies, this mod will not load if one of them is disabled
+Because those five are hard dependencies, this mod will not load if one of them is disabled
 in the mod browser. That is intentional: half the table would otherwise be silently missing.
 
 ## Retired mod.io mod
