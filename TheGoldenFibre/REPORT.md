@@ -136,10 +136,10 @@ Three market phases, each about eight minutes: Rope Boom, Hammock Boom, Cloth Bo
 | Command | Exit | Result |
 |---|---|---|
 | `python3 -I Scratch/test_iximil.py` | 0 | 11/11 checks |
-| `python3 -I Scratch/anno_lint.py "Projects/Anno-Forge/Iximil"` | 0 | 10/10 |
-| `python3 -I Scratch/validate_mod.py "Projects/Anno-Forge/Iximil"` | 0 | no errors |
+| `python3 -I Scratch/anno_lint.py "Projects/Anno-Forge/TheGoldenFibre"` | 0 | 10/10 |
+| `python3 -I Scratch/validate_mod.py "Projects/Anno-Forge/TheGoldenFibre"` | 0 | no errors |
 | XSD gate on Iximil | 0 | 94 files conform |
-| `Bin/gate "Projects/Anno-Forge/Iximil"` | 0 | all checks |
+| `Bin/gate "Projects/Anno-Forge/TheGoldenFibre"` | 0 | all checks |
 | SBR `unittest discover` | 0 | 156 tests |
 | `anno_lint` on Land of Harvests | 0 | 10/10 |
 | `test_loh.py` | 0 | 11/11 |
@@ -197,9 +197,9 @@ grid; 8 component manifests load after `iximil`.
 
 ## 14. Records
 
-- `Iximil/DESIGN.md` — the design spec.
-- `Iximil/BUILD-PLAN.md` — the build ledger.
-- `Iximil/REPORT.md` — this report.
+- `TheGoldenFibre/DESIGN.md` — the design spec.
+- `TheGoldenFibre/BUILD-PLAN.md` — the build ledger.
+- `TheGoldenFibre/REPORT.md` — this report.
 - `Scratch/test_iximil.py` — the independent suite.
 - `Logs/iximil-tests-2026-11-30.log` — the run log.
 - `PROJECT.md` section 16 — the project record.
