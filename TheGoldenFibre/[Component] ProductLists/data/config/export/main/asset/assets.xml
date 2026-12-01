@@ -21,17 +21,29 @@
          second load adds nothing. The vanilla lists patched are:
             120055  StandardProductStorageList (general warehouse/depot storage)
             502067  AllGoodsUnlock_SouthAmericaSort_WithoutOil (Colony01 good picker)
-            502034  AllConsumerGoods_SouthAmericaSort (supply + happiness goods sort)
+            502016  AllGoodsUnlock_EuropeSort (Statistics "unlock" tab)
+            502034  AllConsumerGoods_SouthAmericaSort (Colony01 consumer sort)
+            502031  AllConsumerGoods_EuropeSort (Statistics "consumer" tab)
             502038  AgriculturalGoods_SouthAmerica (resource/agricultural sort)
             502044  IntermediateGoods_SouthAmerica (intermediate goods sort)
+         The EuropeSort aggregates are lists-of-lists, so the per-tier sub-lists are
+         added to them (never raw products), exactly as vanilla does; the South
+         America counterparts keep their entries too, so the Colony01 picker and the
+         global Statistics filter both reach the Iximil goods.
 
          This file also owns:
-            501962  KeywordFilter (each tier keyword -> its UnlockGoods list)
-            2001204220-2001204222  per-tier ConsumerGoods ProductLists (in 502034)
-            2001204223-2001204225  per-tier UnlockGoods ProductLists (in 502067)
-         and the Limestone 2001204060 membership (task 1). -->
+            501962  KeywordFilter (tier -> UnlockGoods, workforce -> WorkforceGoods,
+                    session -> SessionGoods)
+            2001204220-2001204222  per-tier ConsumerGoods ProductLists (in 502031,
+                    502034) - built from each tier's need rows (goods with Amount)
+            2001204223-2001204225  per-tier UnlockGoods ProductLists (in 502016,
+                    502067) - built from chain menu placement and the 200/1000 gates
+            2001204226-2001204228  per-tier WorkforceGoods ProductLists
+            2001204229  IximilSessionGoods (aggregate of the three workforce lists)
+            2001204230  IximilMarketplaceStorageList (Iximil Marketplace storage)
+         and the thirteen-product 120055 membership (4050-4062). -->
 
-    <!-- StandardProductStorageList (120055): all ten Iximil products -->
+    <!-- StandardProductStorageList (120055): the ten products 4050-4059 -->
     <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204050']" Path="/Values/ProductStorageList/ProductList">
         <Item>
             <Product>2001204050</Product>
@@ -122,6 +134,47 @@
         </Item>
     </ModOp>
 
+    <!-- AllGoodsUnlock_EuropeSort (502016): the three per-tier UnlockGoods
+         sub-lists. The Statistics filter (501856) reads this aggregate for its
+         "unlock" tab. List-of-lists shape: vanilla holds 502022, 502023 and 7397
+         here, never their raw contents. -->
+    <ModOp Type="add" GUID="502016" Condition="!~/Values/ProductList/List/Item[Product='2001204223']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204223</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502016" Condition="!~/Values/ProductList/List/Item[Product='2001204224']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204224</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502016" Condition="!~/Values/ProductList/List/Item[Product='2001204225']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204225</Product>
+        </Item>
+    </ModOp>
+
+    <!-- AllConsumerGoods_EuropeSort (502031): the three per-tier ConsumerGoods
+         sub-lists. The Statistics filter reads this aggregate for its "consumer
+         goods" tab; vanilla holds 502000, 502001 and 7398 here. Overlap across
+         the three sub-lists is the vanilla behaviour (each tier keeps the needs
+         below it). -->
+    <ModOp Type="add" GUID="502031" Condition="!~/Values/ProductList/List/Item[Product='2001204220']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204220</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502031" Condition="!~/Values/ProductList/List/Item[Product='2001204221']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204221</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502031" Condition="!~/Values/ProductList/List/Item[Product='2001204222']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204222</Product>
+        </Item>
+    </ModOp>
+
     <!-- AgriculturalGoods_SouthAmerica (502038): Henequen Fibre, the agricultural resource -->
     <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001204050']" Path="/Values/ProductList/List">
         <Item>
@@ -185,9 +238,13 @@
 
     <!-- ====================================================================
          Per-tier ConsumerGoods ProductLists (the consumption side). Each is a
-         hand-written clone of the matching vanilla New World list, holding that
-         tier's own goods. The three lists are disjoint, so 502034 shows no Iximil
-         product twice.
+         hand-written clone of the matching vanilla New World list and holds every
+         good that tier CONSUMES - each need row that carries an <Amount>, in need
+         order. Service products with no Amount (market 120020, chapel 120050,
+         boxing arena 1010348, teatro 1010352) are excluded. The three lists
+         OVERLAP by design: each tier keeps the needs below it, so 502031 repeats
+         a shared good once per tier, exactly as vanilla 502031 repeats 120033 in
+         502000 and 502001.
          ==================================================================== -->
 
     <!-- MilperoConsumerGoods 2001204220 - clone of JornaleroConsumerGoods (502000) -->
@@ -212,16 +269,43 @@
                             <Product>2001204052</Product>
                         </Item>
                         <Item>
+                            <Product>2001204061</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204062</Product>
+                        </Item>
+                        <Item>
                             <Product>2001204057</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010258</Product>
                         </Item>
                         <Item>
                             <Product>2001204056</Product>
                         </Item>
                         <Item>
-                            <Product>2001204061</Product>
+                            <Product>120032</Product>
                         </Item>
                         <Item>
-                            <Product>2001204062</Product>
+                            <Product>1010257</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010214</Product>
+                        </Item>
+                        <Item>
+                            <Product>120016</Product>
+                        </Item>
+                        <Item>
+                            <Product>5388</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010250</Product>
+                        </Item>
+                        <Item>
+                            <Product>120030</Product>
+                        </Item>
+                        <Item>
+                            <Product>117698</Product>
                         </Item>
                     </List>
                 </ProductList>
@@ -242,13 +326,70 @@
                 <ProductList>
                     <List>
                         <Item>
+                            <Product>2001204054</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204055</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204052</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204061</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204062</Product>
+                        </Item>
+                        <Item>
                             <Product>2001204053</Product>
+                        </Item>
+                        <Item>
+                            <Product>120035</Product>
+                        </Item>
+                        <Item>
+                            <Product>25131</Product>
+                        </Item>
+                        <Item>
+                            <Product>120043</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204057</Product>
                         </Item>
                         <Item>
                             <Product>2001204058</Product>
                         </Item>
                         <Item>
-                            <Product>2001204059</Product>
+                            <Product>1010258</Product>
+                        </Item>
+                        <Item>
+                            <Product>114370</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204056</Product>
+                        </Item>
+                        <Item>
+                            <Product>120032</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010257</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010214</Product>
+                        </Item>
+                        <Item>
+                            <Product>120016</Product>
+                        </Item>
+                        <Item>
+                            <Product>5388</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010250</Product>
+                        </Item>
+                        <Item>
+                            <Product>120030</Product>
+                        </Item>
+                        <Item>
+                            <Product>117698</Product>
                         </Item>
                     </List>
                 </ProductList>
@@ -269,10 +410,85 @@
                 <ProductList>
                     <List>
                         <Item>
+                            <Product>2001204054</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204055</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204052</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204061</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204062</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204053</Product>
+                        </Item>
+                        <Item>
+                            <Product>120035</Product>
+                        </Item>
+                        <Item>
+                            <Product>25131</Product>
+                        </Item>
+                        <Item>
+                            <Product>120043</Product>
+                        </Item>
+                        <Item>
+                            <Product>6600</Product>
+                        </Item>
+                        <Item>
+                            <Product>5381</Product>
+                        </Item>
+                        <Item>
+                            <Product>5388</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204057</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204058</Product>
+                        </Item>
+                        <Item>
                             <Product>1010258</Product>
                         </Item>
                         <Item>
                             <Product>114370</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204059</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010259</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204056</Product>
+                        </Item>
+                        <Item>
+                            <Product>120032</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010257</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010214</Product>
+                        </Item>
+                        <Item>
+                            <Product>120016</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010250</Product>
+                        </Item>
+                        <Item>
+                            <Product>120030</Product>
+                        </Item>
+                        <Item>
+                            <Product>117698</Product>
+                        </Item>
+                        <Item>
+                            <Product>133093</Product>
                         </Item>
                     </List>
                 </ProductList>
@@ -281,10 +497,18 @@
     </ModOp>
 
     <!-- ====================================================================
-         Per-tier UnlockGoods ProductLists, the production/unlock side. The three
-         lists are disjoint among themselves (each Iximil product appears once), so
-         502067 shows no Iximil product twice. Vanilla inputs are the real vanilla
-         GUIDs (wood, planks, bricks, corn, cotton, honey, chocolate).
+         Per-tier UnlockGoods ProductLists, the production/unlock side, built from
+         the chain menu placement and the two gates:
+           Tier 1  entry baseline: the Milpero-tab chains 4167,4144,4145,4142,
+                   4148,4147,4151,4152,4153,4154 -> their goods plus the raw
+                   inputs those chains grow (wood, timber, corn, cotton).
+           Tier 2  200 Milpero (trigger 2001204280): chains 4143,4149,4155,4156,
+                   4157,4159 -> Sisal Cloth, Chicle Gum, Atole, Coffee, Rum, Beer.
+           Tier 3  1000 Henequenero (trigger 2001204281): chains 4150,4158 ->
+                   Balche, Cigars.
+         The three lists are disjoint: each good is listed in the tier that first
+         unlocks it, so neither 502016 nor 502067 shows an Iximil product twice
+         from the written lists.
          ==================================================================== -->
 
     <!-- IximilMilperoUnlockGoods 2001204223 - clone of JornaleroUnlockGoods (502022) -->
@@ -309,13 +533,7 @@
                             <Product>120034</Product>
                         </Item>
                         <Item>
-                            <Product>2001204054</Product>
-                        </Item>
-                        <Item>
                             <Product>1010253</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001204055</Product>
                         </Item>
                         <Item>
                             <Product>2001204050</Product>
@@ -327,19 +545,31 @@
                             <Product>2001204052</Product>
                         </Item>
                         <Item>
+                            <Product>2001204054</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204055</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204056</Product>
+                        </Item>
+                        <Item>
                             <Product>2001204057</Product>
                         </Item>
                         <Item>
                             <Product>2001204060</Product>
                         </Item>
                         <Item>
-                            <Product>2001204056</Product>
-                        </Item>
-                        <Item>
                             <Product>2001204061</Product>
                         </Item>
                         <Item>
                             <Product>2001204062</Product>
+                        </Item>
+                        <Item>
+                            <Product>114370</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010258</Product>
                         </Item>
                     </List>
                 </ProductList>
@@ -360,19 +590,22 @@
                 <ProductList>
                     <List>
                         <Item>
-                            <Product>1010205</Product>
-                        </Item>
-                        <Item>
                             <Product>2001204053</Product>
                         </Item>
                         <Item>
                             <Product>2001204058</Product>
                         </Item>
                         <Item>
-                            <Product>2001204059</Product>
+                            <Product>25131</Product>
                         </Item>
                         <Item>
-                            <Product>114370</Product>
+                            <Product>120032</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010257</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010214</Product>
                         </Item>
                     </List>
                 </ProductList>
@@ -393,7 +626,10 @@
                 <ProductList>
                     <List>
                         <Item>
-                            <Product>1010258</Product>
+                            <Product>2001204059</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010259</Product>
                         </Item>
                     </List>
                 </ProductList>
@@ -423,5 +659,336 @@
             <Keyword>2001204012</Keyword>
             <ProductList>2001204225</ProductList>
         </Item>
+    </ModOp>
+
+    <!-- Workforce and session keyword rows. Vanilla maps each workforce Product to
+         its goods list (1010366 -> 502008, 1010367 -> 502009, 5406 -> 5402) and the
+         New World session (180025 SouthAmerica_Session) to the aggregate 502013.
+         The Iximil workforce Products 2001204025/26/27 and the Iximil session
+         2001204000 take the same slots. -->
+    <ModOp Type="add" GUID="501962" Condition="!~/Values/KeywordFilter/Keywords/Item[Keyword='2001204025']" Path="/Values/KeywordFilter/Keywords">
+        <Item>
+            <Keyword>2001204025</Keyword>
+            <ProductList>2001204226</ProductList>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="501962" Condition="!~/Values/KeywordFilter/Keywords/Item[Keyword='2001204026']" Path="/Values/KeywordFilter/Keywords">
+        <Item>
+            <Keyword>2001204026</Keyword>
+            <ProductList>2001204227</ProductList>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="501962" Condition="!~/Values/KeywordFilter/Keywords/Item[Keyword='2001204027']" Path="/Values/KeywordFilter/Keywords">
+        <Item>
+            <Keyword>2001204027</Keyword>
+            <ProductList>2001204228</ProductList>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="501962" Condition="!~/Values/KeywordFilter/Keywords/Item[Keyword='2001204000']" Path="/Values/KeywordFilter/Keywords">
+        <Item>
+            <Keyword>2001204000</Keyword>
+            <ProductList>2001204229</ProductList>
+        </Item>
+    </ModOp>
+
+    <!-- ====================================================================
+         Workforce product lists (the trade/warehouse filter side) and the session
+         aggregate. Each workforce list holds the goods PRODUCED by the buildings
+         staffed by that workforce, read from each building's Maintenance workforce
+         product in production_buildings.include.xml, so the contents are derivable
+         from the factory data and not chosen by hand.
+         ==================================================================== -->
+
+    <!-- 2001204226 IximilMilperoWorkforceGoods - clone of JornaleroWorkforceGoods
+         (502008). Outputs of the 15 Milpero-workforce buildings 4120,4121,4122,
+         4124,4125,4126,4128,4129,4131,4132,4133,4134,4135,4165,4166. -->
+    <ModOp Type="addNextSibling" GUID="502008">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204226</GUID>
+                    <Name>IximilMilperoWorkforceGoods</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_jornalero.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>2001204050</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204051</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204052</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204054</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204055</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204060</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204057</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204058</Product>
+                        </Item>
+                        <Item>
+                            <Product>120034</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010253</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204061</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204062</Product>
+                        </Item>
+                        <Item>
+                            <Product>114370</Product>
+                        </Item>
+                        <Item>
+                            <Product>120008</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010196</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204227 IximilHenequeneroWorkforceGoods - clone of ObreroWorkforceGoods
+         (502009). Outputs of the seven Henequenero-workforce buildings 4123,4127,
+         4136,4137,4138,4139,4164. -->
+    <ModOp Type="addNextSibling" GUID="502009">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204227</GUID>
+                    <Name>IximilHenequeneroWorkforceGoods</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_obrera.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>2001204053</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204056</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010258</Product>
+                        </Item>
+                        <Item>
+                            <Product>25131</Product>
+                        </Item>
+                        <Item>
+                            <Product>120032</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010257</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010214</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204228 IximilComercianteWorkforceGoods - clone of ArtistaWorkforceList
+         (5402). Outputs of the two Comerciante-workforce buildings 4130,4163. -->
+    <ModOp Type="addNextSibling" GUID="5402">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204228</GUID>
+                    <Name>IximilComercianteWorkforceGoods</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_artista.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>2001204059</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010259</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204229 IximilSessionGoods - clone of SouthAmericaSessionGoods (502013).
+         Aggregates the three workforce lists, matching the vanilla 502013 nesting
+         of 502008, 502009 and 5402. -->
+    <ModOp Type="addNextSibling" GUID="502013">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204229</GUID>
+                    <Name>IximilSessionGoods</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_session_southamerica.png</IconFilename>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>2001204226</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204227</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204228</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ====================================================================
+         Iximil Marketplace storage. A clone of StandardMarketplaceColonyStorageList
+         (120058) so the vanilla list (still used by the New World buildings and the
+         kontor/warehouse storage chain) is left untouched. The 26 vanilla entries
+         are kept verbatim, and the ten Iximil consumer goods the Market supplies are
+         appended. ProductStorageList shape: ProductStorageList/ProductList/Item/
+         Product, with NO <List> wrapper (a <List> here reads as empty). Pointed at
+         by Iximil Marketplace 2001204100 (public_buildings.include.xml).
+         ==================================================================== -->
+    <ModOp Type="addNextSibling" GUID="120058">
+        <Asset>
+            <Template>ProductStorageList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204230</GUID>
+                    <Name>IximilMarketplaceStorageList</Name>
+                </Standard>
+                <ProductStorageList>
+                    <ProductList>
+                        <Item>
+                            <Product>120033</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010257</Product>
+                        </Item>
+                        <Item>
+                            <Product>120043</Product>
+                        </Item>
+                        <Item>
+                            <Product>120035</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010259</Product>
+                        </Item>
+                        <Item>
+                            <Product>120037</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010214</Product>
+                        </Item>
+                        <Item>
+                            <Product>120032</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010206</Product>
+                        </Item>
+                        <Item>
+                            <Product>6600</Product>
+                        </Item>
+                        <Item>
+                            <Product>5803</Product>
+                        </Item>
+                        <Item>
+                            <Product>5381</Product>
+                        </Item>
+                        <Item>
+                            <Product>5382</Product>
+                        </Item>
+                        <Item>
+                            <Product>5388</Product>
+                        </Item>
+                        <Item>
+                            <Product>5395</Product>
+                        </Item>
+                        <Item>
+                            <Product>5391</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010237</Product>
+                        </Item>
+                        <Item>
+                            <Product>120044</Product>
+                        </Item>
+                        <Item>
+                            <Product>114367</Product>
+                        </Item>
+                        <Item>
+                            <Product>120030</Product>
+                        </Item>
+                        <Item>
+                            <Product>135149</Product>
+                        </Item>
+                        <Item>
+                            <Product>117698</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010208</Product>
+                        </Item>
+                        <Item>
+                            <Product>117699</Product>
+                        </Item>
+                        <Item>
+                            <Product>120016</Product>
+                        </Item>
+                        <Item>
+                            <Product>135232</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204052</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204053</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204054</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204055</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204056</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204057</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204058</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204059</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204061</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204062</Product>
+                        </Item>
+                    </ProductList>
+                </ProductStorageList>
+            </Values>
+        </Asset>
     </ModOp>
 </ModOps>

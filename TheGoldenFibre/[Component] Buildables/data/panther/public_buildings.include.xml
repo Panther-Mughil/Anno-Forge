@@ -201,7 +201,7 @@
                     <NoSupplyDistance>70</NoSupplyDistance>
                 </Market>
                 <StorageBase>
-                    <ProductStorageList>120058</ProductStorageList>
+                    <ProductStorageList>2001204230</ProductStorageList>
                 </StorageBase>
                 <Attackable>
                     <AttackableType>IslandBuilding</AttackableType>
