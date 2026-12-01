@@ -261,10 +261,12 @@
         </Asset>
     </ModOp>
 
-    <!-- Add Keybinding -->
+    <!-- Add Keybinding - Numpad8 is the dataset key (datasets.xml: Numpad8 = id 69,
+         Numpad9 = id 70). "Keypad 9" was a display label, not a dataset key. Mayabeque
+         already uses Numpad9, so Iximil takes Numpad8. -->
     <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[Identifier='2001204000']" Path="/Values/GUIConfig/KeyBindings">
         <Item>
-            <KeyTypes>Keypad 9</KeyTypes>
+            <KeyTypes>Numpad8</KeyTypes>
             <Command>TextSources.TextSourceRoots.Interface.JumpToSession(2001204000)</Command>
             <Text>2001204001</Text>
             <Active>Session;WorldMap</Active>
