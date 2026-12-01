@@ -129,23 +129,30 @@ New products (all in the Iximil band):
 
 Vanilla goods are used as inputs only. No vanilla good is redefined.
 
+**DLC requirement (owner decision, 2026-12-01).** Six consumed goods are vanilla products
+that ship only with paid DLCs: Atole (Seeds of Change), Mezcal, Jalea and Perfume (New World
+Rising), Honey and Scriptures (Land of Lions). The mod requires those three packs. They are
+not replaced with custom goods, so the economy cannot run on the base game alone.
+
 ## 6. Buildings and tier placement
 
 Cloned from vanilla, with new GUIDs. Nothing is shared with the New World menu.
 
-**Tier 1 (Milpero):** Milpero Hut, Marketplace, Trade Union, Fire Station, Police Station,
-Chapel, Warehouse, Small Harbour set (Quay, Depot, Harbourmaster, Pier), Maize Farm,
-Tortillería, Cotton Farm, Manta Loom, Henequén Plantation, Rope Walk, Hammock Workshop,
-Copal Grove, Copal Workshop, Limestone Quarry, Lime Kiln, Lumberjack, Timber Yard.
+**Tier 1 (Milpero):** Milpero Hut, Marketplace, Chapel, Warehouse, the Small Harbour set
+(Quay, Depot, Harbourmaster, Pier), the Timber chain, Maize Farm, Cotton Farm, Henequén
+Plantation, Rope Walk, Hammock Workshop, Tortillería, Manta Loom, Copal Grove, Sapadilla
+Grove, Limestone Quarry, Lime Kiln, and the Beans, Squash, Honey and Chocolate chains.
 
-**Tier 2 (Henequenero):** Henequenero House, Town Hall, Hospital, Ballcourt, Big Harbour
-set, Sisal Loom, Sapodilla Grove, Chicle Works, Balché Brewery.
+**Tier 2 (Henequenero):** Henequenero House, Trade Union, Fire Station, Police Station,
+Town Hall, Hospital, Ballcourt, the Big Harbour set (Big Quay, Big Depot, Commuter Pier),
+Sisal Loom, and the Sisal Cloth, Chicle Gum, Atole, Coffee, Rum and Beer chains.
 
-**Tier 3 (Comerciante):** Comerciante Manor, plus the unique estate building of the Green
-Gold Cycle.
+**Tier 3 (Comerciante):** Comerciante Manor, Teatro, Balché Brewery and the Cigar Factory.
 
-Vanilla unlock placement to mirror: Marketplace, Trade Union, Police, Fire and Chapel are
-tier 1; Town Hall and Hospital are tier 2.
+The build deliberately unlocks Trade Union, Fire Station and Police Station at 200
+Milpero rather than at entry, and Balché at 1000 Henequenero. The owner confirmed this
+order on 2026-12-01. The unique estate building of the Green Gold Cycle is not built; it
+is deferred and outside the current progression.
 
 ## 7. Menus and tabs
 
