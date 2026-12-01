@@ -13,7 +13,7 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 - [x] Mod skeleton and six components built; gates exit 0.
 - [x] Restore points: Anno-Forge `2077d6e`, root `5913224d`.
 - [x] Completeness pass against New Horizons and Return to the Orient.
-- [ ] Add `[Component] Items` and `[Component] Expeditions`; declare Streets Unified and
+- [x] Add `[Component] Items` and `[Component] Expeditions`; declare Streets Unified and
   `LoadAfterIds` on LoH in the root manifest.
 - [x] Offline map-authoring recipe confirmed: copy the 2560 shell, author `.a7tinfo`,
   pack with `Bin/fdb` and `Bin/rda-console`. No GUI.
@@ -34,12 +34,13 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 
 - [x] Ten products: Henequén Fibre, Sisal Rope, Hammock, Sisal Cloth, Tortillas, Manta,
   Lime, Copal Incense, Chicle Gum, Balché.
-- [ ] Eleventh product: Limestone `2001204060` as the quarry intermediate, added with
-  the buildables batch.
-- [ ] Product descriptions in all 11 languages (English placeholder text).
-- [ ] Three fertilities: Henequén, Copal, Sapodilla.
-- [ ] Product lists and trade/storage membership.
-- [ ] Placeholder icons pointing at vanilla icon paths.
+- [x] Thirteen products: the ten above plus Limestone `2001204060`, Beans `2001204061`
+  and Squash `2001204062`.
+- [x] Product descriptions in all 11 languages (English placeholder text).
+- [x] Three fertilities: Henequén, Copal, Sapadilla, carried in the map slots like Marudia.
+- [x] Product lists and trade/storage membership, rebuilt 2026-12-01 from the needs and
+  thresholds.
+- [x] Placeholder icons pointing at vanilla icon paths.
 
 ## Phase 3 — populations, needs, residences
 
@@ -68,7 +69,7 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 
 ## Phase 5 — progression, expedition, specialists, unique system
 
-- [ ] Tier 2 and tier 3 progression triggers with catch-up thresholds.
+- [x] Tier 2 and tier 3 progression triggers with catch-up thresholds.
 - [x] Discovery `Expedition` + `SouthAmerica` `ExpeditionSlot`, gated at Old World
   Artisans, with a creative twin. The engine unlocks the session on success; no reveal
   trigger ships.
@@ -101,10 +102,40 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
   One map load-order warning found and fixed; the travel link needs the next launch.
 - [x] Full report in `TheGoldenFibre/REPORT.md` and the session reply.
 
+## Phase 8 — audit fixes (2026-12-01)
+
+Full status per finding: `AUDIT-RESOLUTION-2026-12-01.md`.
+
+- [x] Bootstrap workforce: the four Milpero basic-need processors staff from Milpero.
+- [x] Big Quay, Big Depot and Commuter Pier gated at 200 Milpero in XML and SBR.
+- [x] Quay `InternalID` 33/34 → 15/16.
+- [x] Six stock needs gained an `Amount`; Atole uses its real vanilla rate.
+- [x] Mayan Agronomist covers all seven farms, GuildHouse allocation.
+- [x] Hotkey `Numpad8`.
+- [x] Discovery pool carries `IgnoreUnlocks`; item assets out of SBR gating.
+- [x] La Fortune stocks all 14 specialists from MidGame.
+- [x] Six trade splines rebuilt to the new harbor.
+- [x] Consumer, unlock, workforce and session lists rebuilt; Statistics filters wired;
+  Market storage list 41 entries.
+- [x] Test suite extended to 17 checks, including Beans and Squash.
+- [x] DLC requirement, shipped unlock order and the deferred estate recorded in `DESIGN.md`.
+- [ ] Green Gold news dispatch and buff expiry — waits on a game observation.
+- [ ] Art pass — deferred.
+
+### Fresh-save checklist
+
+1. Start a sandbox save with Land of Harvests, Streets Unified, SBR and The Golden Fibre.
+2. Reach Old World Artisans, run the Iximil discovery, and enter Iximil.
+3. Build to 10 Milpero and confirm the first Milpero Hut upgrades (workforce fix).
+4. Check the Harbour tab: Big Quay, Big Depot and Commuter Pier are locked until 200.
+5. Check the world map: the three Iximil routes reach the pier, and `Numpad8` jumps.
+6. Check a claimed island's fertility table and that the three new crops show.
+7. Watch the Statistics page and the dock picker for the 13 Iximil goods.
+8. Check La Fortune's offer from MidGame with pirates enabled.
+
 ## Open risks
 
-1. Map authoring is GUI-shaped until the tooling research returns.
-2. Two sessions in one region is unproven in game.
-3. The Green Gold Cycle is unproven in a custom session.
-4. Third-tier rendering is unproven.
-5. Offline gates cannot prove game behaviour.
+1. Two sessions in one region is unproven in game.
+2. The Green Gold Cycle is unproven in a custom session.
+3. Third-tier rendering is unproven.
+4. Offline gates cannot prove game behaviour.

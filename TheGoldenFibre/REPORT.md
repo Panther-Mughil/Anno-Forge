@@ -107,7 +107,9 @@ Per-tier consumer and unlock lists `2001204220`-`2001204225`, wired through
 - Fourteen specialists `2001204480`-`2001204493`: ten productivity items, one input
   replacement, one workforce reduction, one extra output, one town-hall farm bonus.
   Delivered by the expedition reward chain `2001204270` → decision `2001204522` → pool
-  `2001204521`. No vanilla pool is modified.
+  `2001204521`, which carries `IgnoreUnlocks`. Since 2026-12-01 La Fortune also stocks all
+  14 in its four offering pools (192065, 192066, 192067, 192071) from MidGame, as the
+  repeatable source. No vanilla pool is replaced; those four are La Fortune's alone.
 
 ## 8. The Green Gold Cycle
 
@@ -195,7 +197,30 @@ grid; 8 component manifests load after `iximil`.
 6. Watch the newspaper for the three boom phases.
 7. Round-trip to Marudia and back, and confirm neither session leaks the other's tabs.
 
-## 14. Records
+## 14. Audit fixes — 2026-12-01
+
+`AUDIT-2026-12-01.md` raised 6 must-fix and 8 should-fix findings. Every finding is now
+fixed, resolved by an owner decision, rejected on evidence, or deferred on purpose; the
+per-finding record is `AUDIT-RESOLUTION-2026-12-01.md`.
+
+The player-visible changes:
+
+- The first Milpero Hut can reach its upgrade: the four Milpero basic-need processors staff
+  from Milpero Workforce.
+- Big Quay, Big Depot and Commuter Pier stay locked until 200 Milpero.
+- Six needs now have a real consumption amount; Atole uses its vanilla rate.
+- Mayan Agronomist buffs all seven farms.
+- The world-map hotkey is `Numpad8`, and the six trade splines reach the new harbor.
+- The 13 goods now appear in the consumer, unlock, workforce, session and Statistics
+  lists, and the Market stores everything a residence consumes.
+- La Fortune sells the 14 specialists from MidGame; the discovery payout is reliable.
+- The three required DLCs and the shipped unlock order are recorded in the design.
+
+Offline verification after the fixes: `anno_lint` exit 0, `validate_mod` exit 0, XSD on
+every file exit 0, `Bin/gate` exit 0, `test_iximil.py` 17/17 checks, SBR suite 156 tests.
+None of it is game-verified; the fresh-save checklist is in `BUILD-PLAN.md` phase 8.
+
+## 15. Records
 
 - `TheGoldenFibre/DESIGN.md` — the design spec.
 - `TheGoldenFibre/BUILD-PLAN.md` — the build ledger.
