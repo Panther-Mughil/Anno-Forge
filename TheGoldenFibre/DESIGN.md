@@ -1,7 +1,7 @@
 # Iximil — design spec
 
-Status: draft for build. Owner decisions are fixed and are not open for debate.
-Source of truth for the mod until `PROJECT.md` gains an Iximil section.
+Status: design detail for the build. Owner decisions are fixed and are not open for debate.
+`PROJECT.md` §16 is authoritative for status and decisions; this file carries the design.
 
 ## 1. Identity
 
