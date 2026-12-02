@@ -16,14 +16,14 @@
           <hasValue>1</hasValue>
           <Name>2001204000_0</Name>
           <Position>
-            <x>22.520</x>
+            <x>24</x>
             <y>0.337</y>
-            <z>-1.883</z>
+            <z>-0.98</z>
           </Position>
           <Orientation>
-            <w>0.278703</w>
+            <w>0.237380</w>
             <x>0.000000</x>
-            <y>0.960377</y>
+            <y>0.971404</y>
             <z>0.000000</z>
           </Orientation>
           <Extents>
@@ -31,7 +31,7 @@
             <y>0.100000</y>
             <z>0.100000</z>
           </Extents>
-          <RotationY>3.706479</RotationY>
+          <RotationY>3.619213</RotationY>
           <Id>$auto</Id>
           <HeightAdaptationMode>1</HeightAdaptationMode>
         </i>
