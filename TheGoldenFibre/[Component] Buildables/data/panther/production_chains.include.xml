@@ -1,17 +1,20 @@
 <ModOps>
     <!-- Iximil - [Component] Buildables - production chains.
-         GUIDs 2001204140-2001204159 and 2001204167 (DESIGN.md section 3, buildables
-         slice). One asset per new product, cloned from vanilla ProductionChain 500091
-         "timber chain"; 2001204167 is the timber chain itself, cloned from vanilla
-         colony01 timber chain (500904).
+         GUIDs 2001204140-2001204159, 2001204167 and the batch-3 additions
+         2001204117, 2001204118 and 2001204174-2001204178 (CONTENT-PLAN-2026-12-03.md
+         section 4). One asset per product, cloned from the vanilla ProductionChain
+         shape (500091 "timber chain", 500004 "bread chain", 500008 "canned food
+         chain"); 2001204167 is the timber chain itself, cloned from vanilla colony01
+         timber chain (500904).
          ProductionChain is an <xs:all> block with Building (the finishing building) and
-         an optional Tier1 of upstream buildings, so a single-stage product carries
-         Building only. The build menu lists these chain GUIDs, not the root building
-         (the Land of Harvests chains.include.xml pattern). Each chain also carries an
-         inline Text for vanilla parity, and every chain GUID has a name in the 11
-         texts_<lang>.xml files (anno_lint check 8 requires it). -->
+         an optional Tier1 of upstream buildings; each Item may carry a nested Tier2
+         and Tier3 for a deeper chain. The build menu lists these chain GUIDs, not the
+         root building (the Land of Harvests chains.include.xml pattern). Each chain
+         also carries an inline Text for vanilla parity, and every chain GUID has a name
+         in the 11 texts_<lang>.xml files (anno_lint check 8 requires it). -->
 
-    <!-- 2001204140 Henequen Fibre - single stage. Henequen Plantation 2001204120. -->
+    <!-- 2001204140 Henequen Fibre - Rasping Mill 2001204600 from Henequen
+         Plantation 2001204120. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
@@ -22,7 +25,12 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_cotton.png</IconFilename>
                 </Standard>
                 <ProductionChain>
-                    <Building>2001204120</Building>
+                    <Building>2001204600</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204120</Building>
+                        </Item>
+                    </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
                 </ProductionChain>
                 <Locked />
@@ -38,7 +46,8 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204141 Sisal Rope - Rope Walk 2001204121 from Henequen Plantation. -->
+    <!-- 2001204141 Sisal Rope - Rope Walk 2001204121 from Rasping Mill 2001204600,
+         itself from Henequen Plantation 2001204120. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
@@ -52,7 +61,12 @@
                     <Building>2001204121</Building>
                     <Tier1>
                         <Item>
-                            <Building>2001204120</Building>
+                            <Building>2001204600</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001204120</Building>
+                                </Item>
+                            </Tier2>
                         </Item>
                     </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
@@ -70,8 +84,10 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204142 Hammock - Hammock Workshop 2001204122 from Rope Walk 2001204121 and
-         Cotton Farm 2001204132 (two parallel inputs). -->
+    <!-- 2001204142 Hammock - Hammock Workshop 2001204122 from Sisal Rope (Rope Walk
+         2001204121) and Cotton Thread (Spinning Mill 2001204602). Rope Walk draws
+         Rasping Mill 2001204600, which draws Henequen Plantation 2001204120; the
+         Spinning Mill draws Cotton Farm 2001204132 (two-input chain, vanilla nesting). -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
@@ -88,12 +104,22 @@
                             <Building>2001204121</Building>
                             <Tier2>
                                 <Item>
-                                    <Building>2001204120</Building>
+                                    <Building>2001204600</Building>
+                                    <Tier3>
+                                        <Item>
+                                            <Building>2001204120</Building>
+                                        </Item>
+                                    </Tier3>
                                 </Item>
                             </Tier2>
                         </Item>
                         <Item>
-                            <Building>2001204132</Building>
+                            <Building>2001204602</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001204132</Building>
+                                </Item>
+                            </Tier2>
                         </Item>
                     </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
@@ -111,7 +137,8 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204143 Sisal Cloth - Sisal Loom 2001204123 from Henequen Plantation. -->
+    <!-- 2001204143 Sisal Cloth - Sisal Loom 2001204123 from Rasping Mill 2001204600,
+         itself from Henequen Plantation 2001204120. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
@@ -125,7 +152,12 @@
                     <Building>2001204123</Building>
                     <Tier1>
                         <Item>
-                            <Building>2001204120</Building>
+                            <Building>2001204600</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001204120</Building>
+                                </Item>
+                            </Tier2>
                         </Item>
                     </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
@@ -143,7 +175,8 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204144 Tortillas - Tortilleria 2001204124 from Maize Farm 2001204131. -->
+    <!-- 2001204144 Tortillas - Tortilleria 2001204124 from Nixtamal Mill 2001204601,
+         which draws Maize Farm 2001204131 and Lime Kiln 2001204127. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
@@ -157,7 +190,15 @@
                     <Building>2001204124</Building>
                     <Tier1>
                         <Item>
-                            <Building>2001204131</Building>
+                            <Building>2001204601</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001204131</Building>
+                                </Item>
+                                <Item>
+                                    <Building>2001204127</Building>
+                                </Item>
+                            </Tier2>
                         </Item>
                     </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
@@ -175,7 +216,8 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204145 Manta - Manta Loom 2001204125 from Cotton Farm 2001204132. -->
+    <!-- 2001204145 Manta - Manta Loom 2001204125 from Spinning Mill 2001204602,
+         itself from Cotton Farm 2001204132. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
@@ -189,7 +231,12 @@
                     <Building>2001204125</Building>
                     <Tier1>
                         <Item>
-                            <Building>2001204132</Building>
+                            <Building>2001204602</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001204132</Building>
+                                </Item>
+                            </Tier2>
                         </Item>
                     </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
@@ -266,7 +313,8 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204148 Copal Incense - single stage. Copal Grove 2001204128. -->
+    <!-- 2001204148 Copal Incense - Copal Workshop 2001204170 from Copal Grove
+         2001204128. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
@@ -277,7 +325,12 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_tobacco.png</IconFilename>
                 </Standard>
                 <ProductionChain>
-                    <Building>2001204128</Building>
+                    <Building>2001204170</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204128</Building>
+                        </Item>
+                    </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
                 </ProductionChain>
                 <Locked />
@@ -293,7 +346,8 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204149 Chicle Gum - single stage. Sapadilla Grove 2001204129. -->
+    <!-- 2001204149 Chicle Gum - Chicle Works 2001204171 from Sapadilla Grove
+         2001204129. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
@@ -304,7 +358,12 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/goods_highlife/icon_bubble_gum.png</IconFilename>
                 </Standard>
                 <ProductionChain>
-                    <Building>2001204129</Building>
+                    <Building>2001204171</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204129</Building>
+                        </Item>
+                    </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
                 </ProductionChain>
                 <Locked />
@@ -320,8 +379,7 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204150 Balche - single stage (Honey is a vanilla input with no Iximil
-         building). Balche Brewery 2001204130. -->
+    <!-- 2001204150 Balche - Balche Brewery 2001204130 from the Apiary 2001204135. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
@@ -333,6 +391,11 @@
                 </Standard>
                 <ProductionChain>
                     <Building>2001204130</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204135</Building>
+                        </Item>
+                    </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
                 </ProductionChain>
                 <Locked />
@@ -462,8 +525,8 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204155 Atole - Atole Kitchen 2001204137 from the local Maize Farm
-         2001204131 (corn 120034 is grown in Iximil, not imported). -->
+    <!-- 2001204155 Atole - Atole Kitchen 2001204137 from Nixtamal Mill 2001204601
+         (Masa) and the Apiary 2001204135 (Honey). -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
@@ -477,7 +540,10 @@
                     <Building>2001204137</Building>
                     <Tier1>
                         <Item>
-                            <Building>2001204131</Building>
+                            <Building>2001204601</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204135</Building>
                         </Item>
                     </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
@@ -634,6 +700,261 @@
                     <LocaText>
                         <English>
                             <Text>Timber</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ===================== BATCH 3 CHAINS ===================== -->
+    <!-- Seven chains added with the batch-3 content (CONTENT-PLAN-2026-12-03.md
+         section 4). Same vanilla ProductionChain shape as the chains above. -->
+
+    <!-- 2001204174 Masa - Nixtamal Mill 2001204601 from Maize Farm 2001204131 and
+         Lime Kiln 2001204127. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204174</GUID>
+                    <Name>Masa chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_corn.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204601</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204131</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204127</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Masa</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204175 Cotton Thread - Spinning Mill 2001204602 from Cotton Farm
+         2001204132. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204175</GUID>
+                    <Name>Cotton Thread chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cotton_fur.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204602</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204132</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Cotton Thread</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204176 Burrito - Burrito Maker 2001204603 from Nixtamal Mill
+         2001204601 (Masa) and Bean Farm 2001204133 (Beans). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204176</GUID>
+                    <Name>Burrito chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_burrito.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204603</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204601</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204133</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Burrito</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204177 Ponchos - Poncho Maker 2001204604 from Spinning Mill
+         2001204602, itself from Cotton Farm 2001204132. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204177</GUID>
+                    <Name>Ponchos chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_poncho.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204604</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204602</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001204132</Building>
+                                </Item>
+                            </Tier2>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Ponchos</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204178 Cane Juice - Trapiche 2001204606 from Sugar Cane Farm
+         2001204605. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204178</GUID>
+                    <Name>Cane Juice chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cane_sugar_1.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204606</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204605</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Cane Juice</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204117 Mezcal - Mezcal Distillery 2001204168 from Trapiche 2001204606
+         (Cane Juice) and Lime Kiln 2001204127 (Lime). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204117</GUID>
+                    <Name>Mezcal chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/production_goods/icon_mezcal.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204168</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204606</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204127</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Mezcal</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204118 Jalea - Jalea Kitchen 2001204169 from Squash Farm 2001204134
+         (Squash), Apiary 2001204135 (Honey) and Lime Kiln 2001204127 (Lime). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204118</GUID>
+                    <Name>Jalea chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/production_goods/icon_jalea.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204169</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204134</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204135</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204127</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Jalea</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
