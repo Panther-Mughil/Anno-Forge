@@ -66,5 +66,29 @@
             <GUID>2001204062</GUID>
             <Text>Squash</Text>
         </Text>
+        <Text>
+            <GUID>2001204063</GUID>
+            <Text>Henequén Leaf</Text>
+        </Text>
+        <Text>
+            <GUID>2001204064</GUID>
+            <Text>Masa</Text>
+        </Text>
+        <Text>
+            <GUID>2001204065</GUID>
+            <Text>Cotton Thread</Text>
+        </Text>
+        <Text>
+            <GUID>2001204066</GUID>
+            <Text>Copal Resin</Text>
+        </Text>
+        <Text>
+            <GUID>2001204067</GUID>
+            <Text>Chicle Latex</Text>
+        </Text>
+        <Text>
+            <GUID>2001204068</GUID>
+            <Text>Cane Juice</Text>
+        </Text>
     </ModOp>
 </ModOps>

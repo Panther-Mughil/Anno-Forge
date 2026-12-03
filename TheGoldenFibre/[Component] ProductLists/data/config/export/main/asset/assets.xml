@@ -237,6 +237,79 @@
     </ModOp>
 
     <!-- ====================================================================
+         Batch 1 intermediate-stage goods (CONTENT-PLAN-2026-12-03.md section 3.1):
+             Henequen Leaf 2001204063  Resource 11702
+             Masa          2001204064  Intermediate 11703
+             Cotton Thread 2001204065  Intermediate 11703
+             Copal Resin   2001204066  Resource 11702
+             Chicle Latex  2001204067  Resource 11702
+             Cane Juice    2001204068  Intermediate 11703
+         All six join general warehouse storage (120055). The three resources also
+         join the agricultural sort (502038); the three intermediates join the
+         intermediate sort (502044). Each add is guarded on its own entry.
+         ==================================================================== -->
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204063']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204063</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204064']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204064</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204065']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204065</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204066']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204066</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204067']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204067</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204068']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204068</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001204063']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204063</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001204066']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204066</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001204067']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204067</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001204064']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204064</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001204065']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204065</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001204068']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204068</Product>
+        </Item>
+    </ModOp>
+
+    <!-- ====================================================================
          Per-tier ConsumerGoods ProductLists (the consumption side). Each is a
          hand-written clone of the matching vanilla New World list and holds every
          good that tier CONSUMES - each need row that carries an <Amount>, in need
