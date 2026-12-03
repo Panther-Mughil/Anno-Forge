@@ -61,16 +61,13 @@
                             <Building>2001204147</Building>
                         </Item>
                         <Item>
-                            <Building>2001204151</Building>
+                            <Building>2001204133</Building>
                         </Item>
                         <Item>
-                            <Building>2001204152</Building>
+                            <Building>2001204134</Building>
                         </Item>
                         <Item>
-                            <Building>2001204153</Building>
-                        </Item>
-                        <Item>
-                            <Building>2001204154</Building>
+                            <Building>2001204135</Building>
                         </Item>
                         <Item>
                             <Building>2001204104</Building>
@@ -139,13 +136,10 @@
                             <Building>2001204155</Building>
                         </Item>
                         <Item>
-                            <Building>2001204156</Building>
+                            <Building>2001204176</Building>
                         </Item>
                         <Item>
-                            <Building>2001204157</Building>
-                        </Item>
-                        <Item>
-                            <Building>2001204159</Building>
+                            <Building>2001204177</Building>
                         </Item>
                     </BuildingList>
                 </ConstructionCategory>
@@ -162,8 +156,8 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204182 Comerciante - tier 3. The Teatro (2001204116), then the two
-         tier-3 product chains: Balché (2001204150) and Cigars (2001204158). -->
+    <!-- 2001204182 Comerciante - tier 3. The Teatro (2001204116), Balché
+         (2001204150), Mezcal (2001204117) and Jalea (2001204118). -->
     <ModOp Type="addNextSibling" GUID="2001204181">
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -182,7 +176,10 @@
                             <Building>2001204150</Building>
                         </Item>
                         <Item>
-                            <Building>2001204158</Building>
+                            <Building>2001204117</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204118</Building>
                         </Item>
                     </BuildingList>
                 </ConstructionCategory>
@@ -201,9 +198,10 @@
 
     <!-- ============================== SORTED TABS ============================== -->
 
-    <!-- 2001204183 Materials - the raw/material chains, plus the two farms that have
-         no chain asset of their own because they feed another chain: Maize Farm
-         (2001204131) and Cotton Farm (2001204132). -->
+    <!-- 2001204183 Materials - the raw/material chains and raw farm buildings:
+         Timber, the Henequén Fibre chain, Maize Farm (2001204131), Cotton Farm
+         (2001204132), Sugar Cane Farm (2001204605), Bean Farm (2001204133), Squash Farm
+         (2001204134), Apiary (2001204135) and the Limestone Quarry (2001204126). -->
     <ModOp Type="addNextSibling" GUID="2001204182">
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -222,28 +220,25 @@
                             <Building>2001204140</Building>
                         </Item>
                         <Item>
-                            <Building>2001204148</Building>
-                        </Item>
-                        <Item>
-                            <Building>2001204149</Building>
-                        </Item>
-                        <Item>
-                            <Building>2001204146</Building>
-                        </Item>
-                        <Item>
-                            <Building>2001204151</Building>
-                        </Item>
-                        <Item>
-                            <Building>2001204152</Building>
-                        </Item>
-                        <Item>
-                            <Building>2001204153</Building>
-                        </Item>
-                        <Item>
                             <Building>2001204131</Building>
                         </Item>
                         <Item>
                             <Building>2001204132</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204605</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204133</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204134</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204135</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204126</Building>
                         </Item>
                     </BuildingList>
                 </ConstructionCategory>
@@ -351,9 +346,9 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204186 Needs - the processing/finished-product chains: Sisal Rope,
-         Hammock, Sisal Cloth, Tortillas, Manta, Lime, Chocolate, Atole, Coffee, Rum,
-         Cigars, Beer and Balché. -->
+    <!-- 2001204186 Needs - the processing and finished-product chains: Sisal Rope,
+         Hammock, Sisal Cloth, Tortillas, Manta, Lime, Copal, Chicle, Balché, Atole,
+         Masa, Cotton Thread, Burrito, Ponchos, Cane Juice, Mezcal and Jalea. -->
     <ModOp Type="addNextSibling" GUID="2001204185">
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -384,25 +379,37 @@
                             <Building>2001204147</Building>
                         </Item>
                         <Item>
-                            <Building>2001204154</Building>
+                            <Building>2001204148</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204149</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204150</Building>
                         </Item>
                         <Item>
                             <Building>2001204155</Building>
                         </Item>
                         <Item>
-                            <Building>2001204156</Building>
+                            <Building>2001204174</Building>
                         </Item>
                         <Item>
-                            <Building>2001204157</Building>
+                            <Building>2001204175</Building>
                         </Item>
                         <Item>
-                            <Building>2001204158</Building>
+                            <Building>2001204176</Building>
                         </Item>
                         <Item>
-                            <Building>2001204159</Building>
+                            <Building>2001204177</Building>
                         </Item>
                         <Item>
-                            <Building>2001204150</Building>
+                            <Building>2001204178</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204117</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204118</Building>
                         </Item>
                     </BuildingList>
                 </ConstructionCategory>

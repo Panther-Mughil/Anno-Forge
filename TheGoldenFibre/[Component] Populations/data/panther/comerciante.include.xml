@@ -1,12 +1,12 @@
 <ModOps>
     <!-- START - POPULATION - COMERCIANTE -->
     <!-- Tier 3 of 3, terminal. Need scaffolding matches vanilla Colony01 Population 3
-         (5403, Artista): 31 rows - basic 13, luxury 6, service 3, lifestyle 9.
+         (5403, Artista): 31 rows - basic 12, luxury 6, service 3, lifestyle 10.
          Basic SupplyWeight is market 4 + 12 x 3 = 40, the Comerciante Manor ResidentMax.
          Residence is still cloned from Obrero tier 2 (101255), never the DLC-gated
          Artista residence 5405. Luxury is consumed goods only; the three service rows
          are the building needs (Chapel, Boxing Arena, Teatro = variety theatre 1010352);
-         lifestyle is eight imports plus Lime. -->
+         lifestyle is nine imports plus Lime. -->
 
     <!-- START COMERCIANTE - PopulationLevel7 (anchor 15000006, Colony01 Population 2) -->
     <ModOp Type="addNextSibling" GUID="15000006">
@@ -21,8 +21,8 @@
                 <Text />
                 <PopulationLevel7>
                     <PopulationInputs>
-                        <!-- 28 need rows, matching vanilla Colony01 Population 3 (5403):
-                             basic 13, luxury 3, service 3, lifestyle 9. Basic SupplyWeight
+                        <!-- 31 need rows, matching vanilla Colony01 Population 3 (5403):
+                             basic 12, luxury 6, service 3, lifestyle 10. Basic SupplyWeight
                              is market 4 + 12 x 3 = 40, the Comerciante Manor ResidentMax. -->
                         <!-- market (120020) basic - vanilla market row; no MoneyValue, as vanilla -->
                         <Item>
@@ -128,15 +128,6 @@
                             <Amount>0.000296296</Amount>
                             <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>100</MoneyValue>
-                        </Item>
-                        <!-- Perfume (5388) basic - clone Artista electric works (1010354);
-                             RequiredBuildings dropped. Amount from vanilla Artista
-                             (Colony01 Population 3, 5403): 0.000833333. -->
-                        <Item>
-                            <Product>5388</Product>
-                            <Amount>0.000833333</Amount>
-                            <SupplyWeight>3</SupplyWeight>
-                            <MoneyValue>60</MoneyValue>
                         </Item>
                         <!-- Copal Incense (2001204057) luxury - clone Artista beer (1010214) -->
                         <Item>
@@ -325,6 +316,20 @@
                             <AdditionalGlobalUnlockRequirement>
                                 <Population>2001204012</Population>
                                 <MinPopulationAmount>2000</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- Perfume (5388) lifestyle - import-only; clone the vanilla
+                             Artista (5403) perfume row, tier-3 unlock 2700. -->
+                        <Item>
+                            <Product>5388</Product>
+                            <Amount>0.000125</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>32</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001204012</Population>
+                                <MinPopulationAmount>2700</MinPopulationAmount>
                             </AdditionalGlobalUnlockRequirement>
                             <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
                             <IsBonusNeed>1</IsBonusNeed>
