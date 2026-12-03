@@ -287,6 +287,94 @@
             <Text>Grows cotton for cloth and hammocks.</Text>
         </Text>
         <Text>
+            <GUID>2001204600</GUID>
+            <Text>Rasping Mill</Text>
+        </Text>
+        <Text>
+            <GUID>2001204601</GUID>
+            <Text>Nixtamal Mill</Text>
+        </Text>
+        <Text>
+            <GUID>2001204602</GUID>
+            <Text>Spinning Mill</Text>
+        </Text>
+        <Text>
+            <GUID>2001204603</GUID>
+            <Text>Burrito Maker</Text>
+        </Text>
+        <Text>
+            <GUID>2001204604</GUID>
+            <Text>Poncho Maker</Text>
+        </Text>
+        <Text>
+            <GUID>2001204605</GUID>
+            <Text>Sugar Cane Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001204606</GUID>
+            <Text>Trapiche</Text>
+        </Text>
+        <Text>
+            <GUID>2001204168</GUID>
+            <Text>Mezcal Distillery</Text>
+        </Text>
+        <Text>
+            <GUID>2001204169</GUID>
+            <Text>Jalea Kitchen</Text>
+        </Text>
+        <Text>
+            <GUID>2001204170</GUID>
+            <Text>Copal Workshop</Text>
+        </Text>
+        <Text>
+            <GUID>2001204171</GUID>
+            <Text>Chicle Works</Text>
+        </Text>
+        <Text>
+            <GUID>2001204373</GUID>
+            <Text>Rasps henequén leaves into fibre.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204374</GUID>
+            <Text>Steeps maize in limewater and grinds it into masa.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204375</GUID>
+            <Text>Spins cotton into thread for cloth and ponchos.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204376</GUID>
+            <Text>Rolls masa and beans into burritos.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204377</GUID>
+            <Text>Weaves cotton thread into ponchos.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204378</GUID>
+            <Text>Grows sugar cane for juice and mezcal.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204379</GUID>
+            <Text>Crushes sugar cane into cane juice.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204380</GUID>
+            <Text>Distils cane juice and lime into mezcal.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204381</GUID>
+            <Text>Cooks squash, honey and lime into jalea.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204382</GUID>
+            <Text>Hardens copal resin into incense.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204383</GUID>
+            <Text>Boils chicle latex into gum.</Text>
+        </Text>
+        <Text>
             <GUID>2001204140</GUID>
             <Text>Henequén Fibre</Text>
         </Text>
