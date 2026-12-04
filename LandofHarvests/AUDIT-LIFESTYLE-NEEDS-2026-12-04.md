@@ -1,6 +1,7 @@
 # Lifestyle needs — audit for Marudia (2026-12-04)
 
-**Status:** research only. No game or mod file was changed, and the game was not launched.
+**Status:** research, and batch one is built. The audit itself changed no game or mod file.
+Batch one was built on 2026-12-04 in Anno-Forge `daaf85f`. The game was not launched.
 **Question:** how does Anno 1800 set up lifestyle needs in every region, how do New Horizons
 and Return to the Orient copy it, and which of those patterns fit Land of Harvests?
 
