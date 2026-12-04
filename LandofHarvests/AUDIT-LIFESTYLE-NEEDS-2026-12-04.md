@@ -1,7 +1,9 @@
 # Lifestyle needs — audit for Marudia (2026-12-04)
 
 **Status:** research, and batch one is built. The audit itself changed no game or mod file.
-Batch one was built on 2026-12-04 in Anno-Forge `daaf85f`. The game was not launched.
+Batch one was built on 2026-12-04 in Anno-Forge `daaf85f`. A first game look showed blank
+goods icons, so the eight goods were also added to the population keyword lists in
+`18fe777`. The icon fix is UNVERIFIED until the save is reloaded.
 **Question:** how does Anno 1800 set up lifestyle needs in every region, how do New Horizons
 and Return to the Orient copy it, and which of those patterns fit Land of Harvests?
 
@@ -274,6 +276,13 @@ All eight are base-game products, already in `StandardProductStorageList (120055
 is produced by a LoH chain, so every one is an import for Marudia. Add each to
 `StandardMarketplaceMarudiaStorageList (2001202200)` so the Marudia market shows it.
 
+**UI lists (added 2026-12-04 after the first game look).** The population panel resolves a
+good's icon through its population's keyword-filter lists, not through the need row alone.
+The eight goods also had to go into `UzhavarConsumerGoods (2001202028)`,
+`UzhavarUnlockGoods (2001202029)`, `VanigarConsumerGoods (2001202038)` and
+`VanigarUnlockGoods (2001202039)`. Vanilla's Obrero lists carry their lifestyle goods the
+same way. Without this, the need rows render but the goods' icons are blank.
+
 **Suggested staging.** Give each row an `AdditionalGlobalUnlockRequirement` on its own tier
 level, mirroring the existing schedule. A starting proposal is Uzhavar at 50, 100, 200 and
 300, and Vanigar at 1, 300, 600 and 1000. The exact counts are a balance decision.
@@ -299,9 +308,10 @@ Vetrilai Pakku is already a Vanigar basic need. It is local production, not an i
 it as a basic need, or add a second, higher-grade betel lifestyle row at Uzhavar if the owner
 wants the habit represented twice. It does not belong in an imported-lifestyle story.
 
-**What this batch costs.** Eight need rows on two population assets, eight list entries, and
-no new art or text. The first game check must confirm the lifestyle panel renders in Marudia
-and that the resident formula does not shift an existing save.
+**What this batch costs.** Eight need rows on two population assets, eight market-list
+entries, sixteen UI-list entries (consumer and unlock on each tier), and no new art or text.
+The first game check must confirm the lifestyle panel renders in Marudia with every icon and
+that the resident formula does not shift an existing save.
 
 ---
 
