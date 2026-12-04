@@ -124,6 +124,55 @@
                             <NoWeightPopulationCount>199</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
+                        <!-- LIFESTYLE NEEDS (IsBonusNeed) -->
+                        <Item>
+                            <Product>120032</Product>
+                            <Amount>0.000784314</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>40</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001202031</Population>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <Item>
+                            <Product>1010217</Product>
+                            <Amount>0.0001666667</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>10</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001202031</Population>
+                                <MinPopulationAmount>300</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <Item>
+                            <Product>1010214</Product>
+                            <Amount>0.000512821</Amount>
+                            <SupplyWeight>1</SupplyWeight>
+                            <MoneyValue>100</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001202031</Population>
+                                <MinPopulationAmount>600</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <Item>
+                            <Product>1010257</Product>
+                            <Amount>0.0003333333</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>12</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001202031</Population>
+                                <MinPopulationAmount>1000</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+                            <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
                     </PopulationInputs>
                     <DefaultResidence>2001202106</DefaultResidence>
                     <PopulationOutputs>
