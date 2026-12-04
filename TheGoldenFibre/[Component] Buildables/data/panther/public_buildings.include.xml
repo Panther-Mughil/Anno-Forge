@@ -3149,11 +3149,16 @@
     </ModOp>
 
     <!-- 2001204612 Post Office - vanilla PostBoxBuildingWithDepot post office
-         standalone Colony01 (3761), produces Local Mail (535). The vanilla base is
-         gated on DLCDependency 24962 (Empire of the Skies) because its model lives in
-         data/dlc11; the lock is kept verbatim. The vanilla colony-workforce upkeep row
-         (1010367) is removed so the building has no workforce, per the civic rule; the
-         money row is kept. -->
+         standalone Colony01 (3761), produces Local Mail (535) with the same 45 s cycle
+         and 24-tile postbox radius. No DLC-free post-office mesh exists: every vanilla
+         post-office/post-box cfg is under data/dlc11 (Empire of the Skies), and vanilla
+         3761 itself carries DLCDependency 24962. The owner approved only Seeds of
+         Change, New World Rising and Land of Lions, so the mandatory DLC is dropped and
+         the model is the closest DLC-free Colony01 civic building, the Police Station
+         (institution_colony01_01). That duplicates the Police Station model in this
+         session and is a visual compromise to replace with a custom mesh. The
+         colony-workforce upkeep row (1010367) is removed per the civic rule; the money
+         row is kept. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>PostBoxBuildingWithDepot</Template>
@@ -3161,7 +3166,7 @@
                 <Standard>
                     <GUID>2001204612</GUID>
                     <Name>Post Office</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/mail/icon_post_office_dlc11.png</IconFilename>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_post_office.png</IconFilename>
                     <InfoDescription>2001204386</InfoDescription>
                 </Standard>
                 <Building>
@@ -3247,7 +3252,7 @@
                 <Object>
                     <Variations>
                         <Item>
-                            <Filename>data/dlc11/graphics/buildings/public/postoffice/postoffice_colony_01.cfg</Filename>
+                            <Filename>data/graphics/buildings/public/institution_colony01_01/institution_colony01_01.cfg</Filename>
                         </Item>
                     </Variations>
                     <Skins>
@@ -3269,9 +3274,7 @@
                 </Selection>
                 <Text />
                 <Constructable />
-                <Locked>
-                    <DLCDependency>24962</DLCDependency>
-                </Locked>
+                <Locked />
                 <SoundEmitter />
                 <Infolayer />
                 <Factory7 />
