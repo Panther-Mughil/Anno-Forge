@@ -90,5 +90,37 @@
             <GUID>2001204068</GUID>
             <Text>Cane Juice</Text>
         </Text>
+        <Text>
+            <GUID>2001204069</GUID>
+            <Text>Hides</Text>
+        </Text>
+        <Text>
+            <GUID>2001204070</GUID>
+            <Text>Leather</Text>
+        </Text>
+        <Text>
+            <GUID>2001204071</GUID>
+            <Text>Huaraches</Text>
+        </Text>
+        <Text>
+            <GUID>2001204072</GUID>
+            <Text>Achiote Seed</Text>
+        </Text>
+        <Text>
+            <GUID>2001204073</GUID>
+            <Text>Recado</Text>
+        </Text>
+        <Text>
+            <GUID>2001204074</GUID>
+            <Text>Piloncillo</Text>
+        </Text>
+        <Text>
+            <GUID>2001204075</GUID>
+            <Text>Sombrero</Text>
+        </Text>
+        <Text>
+            <GUID>2001204259</GUID>
+            <Text>Achiote</Text>
+        </Text>
     </ModOp>
 </ModOps>

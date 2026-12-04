@@ -1082,4 +1082,70 @@
             </Values>
         </Asset>
     </ModOp>
+
+    <!-- ====================================================================
+         Batch 5a products (CONTENT-PLAN-2026-12-03.md section 10):
+             Hides         2001204069  Resource 11702
+             Leather       2001204070  Intermediate 11703
+             Huaraches     2001204071  Supply 11704
+             Achiote Seed  2001204072  Resource 11702
+             Recado        2001204073  Supply 11704
+             Piloncillo    2001204074  Supply 11704
+             Sombrero      2001204075  Supply 11704
+         All seven join general warehouse storage (120055). Hides and Achiote
+         Seed also join the agricultural sort (502038); Leather joins the
+         intermediate sort (502044). The four supply goods join no category list
+         yet - their consumer lists come in the menu batch. Each add is guarded
+         on its own entry.
+         ==================================================================== -->
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204069']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204069</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204070']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204070</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204071']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204071</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204072']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204072</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204073']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204073</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204074']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204074</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001204075']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001204075</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001204069']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204069</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001204072']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204072</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001204070']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001204070</Product>
+        </Item>
+    </ModOp>
 </ModOps>
