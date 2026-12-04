@@ -156,8 +156,14 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001204182 Comerciante - tier 3. The Teatro (2001204116), Balché
-         (2001204150), Mezcal (2001204117) and Jalea (2001204118). -->
+    <!-- 2001204182 Comerciante - tier 3, 16 leaves. Five civic first (Bank
+         2001204610, School 2001204611, Post Office 2001204612, Sanatorium
+         2001204613, Market Hall 2001204614), then the seven production leaves
+         (Leather chain 2001204231, Huarache Workshop 2001204617, Candles chain
+         2001204232, Achiote Grove 2001204619, Recado Mill 2001204620, Piloncillo
+         Works 2001204621, Sombrero Weaver 2001204622), then the existing Balché
+         (2001204150), Mezcal (2001204117), Jalea (2001204118) and the Teatro
+         (2001204116). -->
     <ModOp Type="addNextSibling" GUID="2001204181">
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -170,7 +176,40 @@
                 <ConstructionCategory>
                     <BuildingList>
                         <Item>
-                            <Building>2001204116</Building>
+                            <Building>2001204610</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204611</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204612</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204613</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204614</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204231</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204617</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204232</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204619</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204620</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204621</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204622</Building>
                         </Item>
                         <Item>
                             <Building>2001204150</Building>
@@ -180,6 +219,9 @@
                         </Item>
                         <Item>
                             <Building>2001204118</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204116</Building>
                         </Item>
                     </BuildingList>
                 </ConstructionCategory>
@@ -201,7 +243,8 @@
     <!-- 2001204183 Materials - the raw/material chains and raw farm buildings:
          Timber, the Henequén Fibre chain, Maize Farm (2001204131), Cotton Farm
          (2001204132), Sugar Cane Farm (2001204605), Bean Farm (2001204133), Squash Farm
-         (2001204134), Apiary (2001204135) and the Limestone Quarry (2001204126). -->
+         (2001204134), Apiary (2001204135), the Limestone Quarry (2001204126), the
+         Leather chain (2001204231) and the Achiote Grove (2001204619). -->
     <ModOp Type="addNextSibling" GUID="2001204182">
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -240,6 +283,12 @@
                         <Item>
                             <Building>2001204126</Building>
                         </Item>
+                        <Item>
+                            <Building>2001204231</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204619</Building>
+                        </Item>
                     </BuildingList>
                 </ConstructionCategory>
                 <Text>
@@ -256,8 +305,9 @@
     </ModOp>
 
     <!-- 2001204184 City - the residence (2001204020), Marketplace (2001204100),
-         Warehouse (2001204105), Trade Union (2001204101) and Town Hall
-         (2001204110). -->
+         Warehouse (2001204105), Trade Union (2001204101), Town Hall
+         (2001204110), Bank (2001204610), School (2001204611), Post Office
+         (2001204612) and Market Hall (2001204614). -->
     <ModOp Type="addNextSibling" GUID="2001204183">
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -284,6 +334,18 @@
                         <Item>
                             <Building>2001204110</Building>
                         </Item>
+                        <Item>
+                            <Building>2001204610</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204611</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204612</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204614</Building>
+                        </Item>
                     </BuildingList>
                 </ConstructionCategory>
                 <Text>
@@ -300,8 +362,8 @@
     </ModOp>
 
     <!-- 2001204185 Public Services - Fire (2001204102), Police (2001204103),
-         Chapel (2001204104), Hospital (2001204111), Ballcourt (2001204112)
-         and the Teatro (2001204116). -->
+         Chapel (2001204104), Hospital (2001204111), Ballcourt (2001204112),
+         the Teatro (2001204116) and the Sanatorium (2001204613). -->
     <ModOp Type="addNextSibling" GUID="2001204184">
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -331,6 +393,9 @@
                         <Item>
                             <Building>2001204116</Building>
                         </Item>
+                        <Item>
+                            <Building>2001204613</Building>
+                        </Item>
                     </BuildingList>
                 </ConstructionCategory>
                 <Text>
@@ -348,7 +413,10 @@
 
     <!-- 2001204186 Needs - the processing and finished-product chains: Sisal Rope,
          Hammock, Sisal Cloth, Tortillas, Manta, Lime, Copal, Chicle, Balché, Atole,
-         Masa, Cotton Thread, Burrito, Ponchos, Cane Juice, Mezcal and Jalea. -->
+         Masa, Cotton Thread, Burrito, Ponchos, Cane Juice, Mezcal, Jalea, the Leather
+         chain (2001204231), the Candles chain (2001204232), Huarache Workshop
+         (2001204617), Achiote Grove (2001204619), Recado Mill (2001204620), Piloncillo
+         Works (2001204621) and Sombrero Weaver (2001204622). -->
     <ModOp Type="addNextSibling" GUID="2001204185">
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -410,6 +478,27 @@
                         </Item>
                         <Item>
                             <Building>2001204118</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204231</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204232</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204617</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204619</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204620</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204621</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204622</Building>
                         </Item>
                     </BuildingList>
                 </ConstructionCategory>

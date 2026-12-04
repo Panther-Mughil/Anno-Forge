@@ -183,8 +183,15 @@
          Unlocks the Comerciante tab (2001204182), the Teatro (2001204116), the
          Balché (2001204150), Mezcal (2001204117), Jalea (2001204118) and Cane
          Juice (2001204178) chains, and the upgrade-only Comerciante Manor
-         (2001204022), whose own upgrade gate this keeps. The trigger owns the
-         unlock; the Buildables component owns the menu membership. -->
+         (2001204022), whose own upgrade gate this keeps. The batch-5c twelve
+         Comerciante leaves are here too (Bank 2001204610, School 2001204611,
+         Post Office 2001204612, Sanatorium 2001204613, Market Hall 2001204614,
+         Leather chain 2001204231, Huarache Workshop 2001204617, Candles chain
+         2001204232, Achiote Grove 2001204619, Recado Mill 2001204620,
+         Piloncillo Works 2001204621, Sombrero Weaver 2001204622), with the
+         chain-only buildings Cattle Ranch 2001204615, Tannery 2001204616 and
+         Chandler 2001204618. The trigger owns the unlock; the Buildables
+         component owns the menu membership. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -231,6 +238,51 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001204022</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204610</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204611</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204612</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204613</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204614</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204231</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204617</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204232</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204619</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204620</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204621</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204622</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204615</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204616</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204618</Asset>
                                             </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
@@ -290,11 +342,12 @@
          categories 2001204180-2001204189, the three residences
          2001204020/2001204021/2001204022, the seventeen public and harbour
          buildings 2001204100-2001204116, every production building
-         2001204120-2001204137, 2001204165/2001204166, 2001204168-2001204171 and
-         2001204600-2001204606, and every product chain 2001204140-2001204155,
-         2001204167, 2001204117/2001204118 and 2001204174-2001204178 (the menu
-         shows the chains, so creative must unlock them as well as the buildings
-         they expand to). It is
+         2001204120-2001204137, 2001204165/2001204166, 2001204168-2001204171,
+         2001204600-2001204606 and the batch-5c buildings 2001204610-2001204622,
+         and every product chain 2001204140-2001204155, 2001204167,
+         2001204117/2001204118, 2001204174-2001204178 and the batch-5c chains
+         2001204231/2001204232 (the menu shows the chains, so creative must unlock
+         them as well as the buildings they expand to). It is
          gated on ConditionActiveSession 2001204000 with ConditionIsCreativeMode
          as a SubTrigger, so it fires only in creative AND inside Iximil; without
          the session gate it leaked the Iximil tabs into the host New World menu.
@@ -575,6 +628,51 @@
                                             <Item>
                                                 <Asset>2001204167</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001204610</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204611</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204612</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204613</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204614</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204231</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204617</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204232</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204619</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204620</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204621</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204622</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204615</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204616</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204618</Asset>
+                                            </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
@@ -825,6 +923,51 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001204167</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204610</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204611</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204612</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204613</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204614</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204231</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204617</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204232</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204619</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204620</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204621</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204622</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204615</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204616</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001204618</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>

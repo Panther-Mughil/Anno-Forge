@@ -1,8 +1,8 @@
 <ModOps>
     <!-- START - POPULATION - COMERCIANTE -->
     <!-- Tier 3 of 3, terminal. Need scaffolding matches vanilla Colony01 Population 3
-         (5403, Artista): 31 rows - basic 12, luxury 6, service 3, lifestyle 10.
-         Basic SupplyWeight is market 4 + 12 x 3 = 40, the Comerciante Manor ResidentMax.
+         (5403, Artista): 39 rows - basic 18, luxury 6, service 5, lifestyle 10.
+         Each batch-5c row copies the Amount/SupplyWeight/MoneyValue of a vanilla row.
          Residence is still cloned from Obrero tier 2 (101255), never the DLC-gated
          Artista residence 5405. Luxury is consumed goods only; the three service rows
          are the building needs (Chapel, Boxing Arena, Teatro = variety theatre 1010352);
@@ -21,9 +21,8 @@
                 <Text />
                 <PopulationLevel7>
                     <PopulationInputs>
-                        <!-- 31 need rows, matching vanilla Colony01 Population 3 (5403):
-                             basic 12, luxury 6, service 3, lifestyle 10. Basic SupplyWeight
-                             is market 4 + 12 x 3 = 40, the Comerciante Manor ResidentMax. -->
+                        <!-- 39 need rows: basic 18, luxury 6, service 5, lifestyle 10.
+                             The batch-5c eight are below the existing thirty-one. -->
                         <!-- market (120020) basic - vanilla market row; no MoneyValue, as vanilla -->
                         <Item>
                             <Product>120020</Product>
@@ -333,6 +332,84 @@
                             </AdditionalGlobalUnlockRequirement>
                             <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
                             <IsBonusNeed>1</IsBonusNeed>
+                        </Item>
+                        <!-- ================= BATCH 5c NEED ROWS =================
+                             Bank, School, Local Mail, Candles, Huaraches, Recado,
+                             Piloncillo and Sombrero. The two civic service rows and
+                             the Local Mail row copy their vanilla service rows; the
+                             five craft rows copy the closest vanilla supply good. -->
+
+                        <!-- Bank (1010356) service - vanilla service row of Moderate
+                             Population 4 (15000003): no Amount. -->
+                        <Item>
+                            <Product>1010356</Product>
+                            <HappinessValue>2</HappinessValue>
+                            <MoneyValue>100</MoneyValue>
+                            <FullWeightPopulationCount>3000</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>2999</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- School (1010351) service - vanilla service row of Moderate
+                             Population 3 (15000002): no Amount. -->
+                        <Item>
+                            <Product>1010351</Product>
+                            <SupplyWeight>4</SupplyWeight>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <!-- Local Mail (535) service-like good - the Post Office is a
+                             FactoryBase producer, so the good is consumed. Values copy
+                             the vanilla Artista (5403) Local Mail row, with the
+                             lifestyle unlock removed. -->
+                        <Item>
+                            <Product>535</Product>
+                            <Amount>0.00125</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>15</MoneyValue>
+                        </Item>
+                        <!-- Candles (117701) basic - closest vanilla supply good is
+                             vanilla light bulbs (1010208), the other lighting good;
+                             values copy its Artista (5403) row. -->
+                        <Item>
+                            <Product>117701</Product>
+                            <Amount>0.0003333333</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>12</MoneyValue>
+                        </Item>
+                        <!-- Huaraches (2001204071) basic - closest vanilla supply good
+                             is ponchos (120043), the same clothing role and BasePrice
+                             25; values copy the Obrero (15000006) row. -->
+                        <Item>
+                            <Product>2001204071</Product>
+                            <Amount>0.000833333</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                        </Item>
+                        <!-- Recado (2001204073) basic - closest vanilla supply good is
+                             jalea (5381), the other New World preserved food; values
+                             copy its Artista (5403) row. -->
+                        <Item>
+                            <Product>2001204073</Product>
+                            <Amount>0.00055</Amount>
+                            <SupplyWeight>2</SupplyWeight>
+                            <MoneyValue>30</MoneyValue>
+                        </Item>
+                        <!-- Piloncillo (2001204074) basic - closest vanilla supply good
+                             is sugar (1010239), the same BasePrice 8; values copy its
+                             Moderate Population 1 (15000000) row. -->
+                        <Item>
+                            <Product>2001204074</Product>
+                            <Amount>0.0002</Amount>
+                            <SupplyWeight>1</SupplyWeight>
+                            <MoneyValue>19</MoneyValue>
+                        </Item>
+                        <!-- Sombrero (2001204075) basic - closest vanilla supply good
+                             is bombin (120037), the same hat role; values copy its
+                             Artista (5403) row. -->
+                        <Item>
+                            <Product>2001204075</Product>
+                            <Amount>0.000444444</Amount>
+                            <SupplyWeight>5</SupplyWeight>
+                            <MoneyValue>10</MoneyValue>
                         </Item>
                     </PopulationInputs>
                     <DefaultResidence>2001204022</DefaultResidence>

@@ -6,6 +6,8 @@
          shape (500091 "timber chain", 500004 "bread chain", 500008 "canned food
          chain"); 2001204167 is the timber chain itself, cloned from vanilla colony01
          timber chain (500904).
+         Batch-5c chains 2001204231 (Leather) and 2001204232 (Candles) follow the same
+         shape at the end of this file.
          ProductionChain is an <xs:all> block with Building (the finishing building) and
          an optional Tier1 of upstream buildings; each Item may carry a nested Tier2
          and Tier3 for a deeper chain. The build menu lists these chain GUIDs, not the
@@ -817,6 +819,79 @@
                     <LocaText>
                         <English>
                             <Text>Jalea</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- ===================== BATCH 5c CHAINS ===================== -->
+    <!-- Two Comerciante chains (CONTENT-PLAN-2026-12-03.md section 10.4-10.5).
+         Same vanilla ProductionChain shape as the chains above. -->
+
+    <!-- 2001204231 Leather - Tannery 2001204616 from Cattle Ranch 2001204615
+         (Hides 2001204069 -> Leather 2001204070). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204231</GUID>
+                    <Name>Leather chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_wool.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204616</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204615</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Leather</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001204232 Candles - Chandler 2001204618 from Apiary 2001204135 (Honey
+         114370) and Cotton Farm 2001204132 (Cotton 1010253). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001204232</GUID>
+                    <Name>Candles chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_candles.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001204618</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001204135</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001204132</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Candles</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
