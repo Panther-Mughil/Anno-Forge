@@ -199,6 +199,19 @@
                         <Item>
                             <Product>2001202063</Product>
                         </Item>
+                        <!-- LIFESTYLE NEEDS (IsBonusNeed) -->
+                        <Item>
+                            <Product>1010240</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010239</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010259</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010200</Product>
+                        </Item>
                     </List>
                 </ProductList>
             </Values>
@@ -244,6 +257,19 @@
                         </Item>
                         <Item>
                             <Product>2001202073</Product>
+                        </Item>
+                        <!-- LIFESTYLE NEEDS (IsBonusNeed) -->
+                        <Item>
+                            <Product>1010240</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010239</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010259</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010200</Product>
                         </Item>
                     </List>
                 </ProductList>
