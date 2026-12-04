@@ -563,6 +563,24 @@
                         <Item>
                             <Product>133093</Product>
                         </Item>
+                        <Item>
+                            <Product>535</Product>
+                        </Item>
+                        <Item>
+                            <Product>117701</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204071</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204073</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204074</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204075</Product>
+                        </Item>
                     </List>
                 </ProductList>
             </Values>
@@ -578,7 +596,10 @@
            Tier 2  200 Milpero (trigger 2001204280): chains 4143,4149,4155,4156,
                    4157,4159 -> Sisal Cloth, Chicle Gum, Atole, Coffee, Rum, Beer.
            Tier 3  1000 Henequenero (trigger 2001204281): chains 4150,4158 ->
-                   Balche, Cigars.
+                   Balche, Cigars, plus the batch-5d Comerciante craft goods
+                   Candles (117701, vanilla product), Huaraches (2001204071),
+                   Recado (2001204073), Piloncillo (2001204074) and Sombrero
+                   (2001204075), produced by the new factories.
          The three lists are disjoint: each good is listed in the tier that first
          unlocks it, so neither 502016 nor 502067 shows an Iximil product twice
          from the written lists.
@@ -703,6 +724,21 @@
                         </Item>
                         <Item>
                             <Product>1010259</Product>
+                        </Item>
+                        <Item>
+                            <Product>117701</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204071</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204073</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204074</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204075</Product>
                         </Item>
                     </List>
                 </ProductList>
@@ -939,7 +975,11 @@
          are kept verbatim; the ten Iximil consumer goods, plus the five consumed
          vanilla goods the Market must also stock (chocolate 1010258, jewelry
          1010250, Atole 25131, Honey 114370, Cinnamon 133093), are appended so every
-         good an Iximil residence consumes can be stocked. ProductStorageList shape:
+         good an Iximil residence consumes can be stocked. The five batch-5d goods
+         (Candles 117701, Huaraches 2001204071, Recado 2001204073, Piloncillo
+         2001204074, Sombrero 2001204075) follow, for 46 entries. Local Mail (535)
+         is a produced good and is not stocked here, matching vanilla market
+         practice. ProductStorageList shape:
          ProductStorageList/ProductList/Item/Product, with NO <List> wrapper (a <List>
          here reads as empty). Pointed at by Iximil Marketplace 2001204100
          (public_buildings.include.xml).
@@ -1076,6 +1116,21 @@
                         </Item>
                         <Item>
                             <Product>133093</Product>
+                        </Item>
+                        <Item>
+                            <Product>117701</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204071</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204073</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204074</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001204075</Product>
                         </Item>
                     </ProductList>
                 </ProductStorageList>
