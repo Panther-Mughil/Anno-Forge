@@ -434,3 +434,286 @@ optional breadth are settled in **Decisions applied 2026-12-03** above.
 `modinfo.json`. It does not allocate GUIDs outside `2001204000`–`2001204999`, and it adds no
 shared-mod dependency. It does not change the luxury ladder or any existing lifestyle unlock
 number.
+
+---
+
+## 10. Comerciante expansion 2026-12-04
+
+**Status:** design only. No game XML, no population file, no construction menu and no SBR file
+was edited. This section answers one question: **what did a wealthy henequén-era Yucatán town
+actually gain at the top tier, and which of it can Iximil ship without inventing art or a new
+system?**
+
+**Inputs:** `HISTORICAL-RESEARCH-2026-12-03.md` and this file's sections 1–9. Civic history is
+not in the research brief, so every civic date below carries its own label.
+
+**Current state:** the Comerciante tab `2001204182` holds four leaves — the Teatro
+`2001204116`, the Balché chain `2001204150`, the Mezcal chain `2001204117` and the Jalea chain
+`2001204118`. Vanilla's Artista tab `5466` holds 24 leaves. The target is 12–16 total; this
+section adds 12, for 16. **CONFIRMED** — `[Component] Buildables/data/panther/
+construction_menus/assets.include.xml:159-197`; audit §6.2.
+
+### 10.1 What the top tier gains
+
+The henequén boom did not enrich the whole peninsula. It enriched a Mérida merchant-hacendado
+class, and that class spent its money on the civic furniture of a late-19th-century city: a
+bank that discounted the coming harvest, a school, a post office and telegraph, a covered
+market, a theatre (already shipped), a hospital, gas and then electric light, mule trams, and
+the railway to Progreso. Underneath that, the town still bought local craft goods — huaraches,
+sombreros, candles, pottery, saddlery — and ate a Yucatecan cuisine built on achiote and
+piloncillo. The imported luxuries (furniture, pianos, European clothes, perfume, jewelry,
+cigars, coffee, chocolate) stayed imported, which is the owner's rule and the research's
+finding.
+
+The design criterion is therefore narrow: **a leaf must either be a civic service the
+henequén elite actually paid for, or a local craft whose raw material Iximil already has or
+can grow.** Anything that needs a new art pipeline, a new game system, or a mythologised
+pre-Columbian past is out.
+
+### 10.2 Civic candidate verification
+
+Every building suggested in the brief was checked against the vanilla corpus for a template
+and a model, and against the period. `service_03 (Bank) (1010365)` and
+`service_02 (School) (1010360)` are Old World models; the New World has only Marketplace,
+Chapel and Boxing Arena public-service models (`service_colony01_01/02/03`).
+
+| Candidate | Historical fit | Vanilla precedent | Verdict |
+|---|---|---|---|
+| Bank | Banco de Yucatán, Mérida, 1869, discounted the harvest; **LIKELY** | `service_03 (Bank) (1010365)`, product `bank (1010356)` | **Include.** OW model in the New World; render check. |
+| School | Public instruction expanded in Yucatán from the 1870s; **LIKELY** | `service_02 (School) (1010360)`, product `school (1010351)` | **Include.** Reverses decision 3. |
+| University | The modern Universidad de Yucatán is 1922, outside the window; **LIKELY** | `service_07 (University) (1010362)`, product `university (1010353)` | **Reject.** School covers the civic need; the university is anachronistic. |
+| Post Office | Correos tied to Progreso (customs 1844) and the Mérida–Progreso rail (1879); **LIKELY** | `post office standalone Colony01 (3761)`, product `Local Mail (535)` | **Include.** Reverses decision 3; Colony01 model exists. |
+| Railway station | Mérida–Progreso line opened 1879; **CONFIRMED** in the research brief | No buildable station or train building in Anno 1800 | **Reject for now.** Needs new art and a system; not an XML-only leaf. |
+| Market hall | Mérida's covered market (Mercado Grande / Lucas de Gálvez); **LIKELY** | `Market (1010372)`, product `market (120020)` | **Include** as a larger-radius market; no new service row. |
+| Museum | A cabinet of antiquities existed, but no mass civic museum; **UNVERIFIED** | `culture_colony01_02 (Museum) (102283)` | **Reject.** Culture tab is excluded and museum modules are a separate build risk. |
+| Botanical garden | No period civic botanical garden in Mérida; **UNVERIFIED** | `colony01_culture_03 (Botanical Garden) (114141)` | **Reject.** Same reasons. |
+| Fountain / monument | Paseo de Montejo (1888) had monuments; **LIKELY** | Ornaments only | **Reject.** Owner's rule: no ornaments. |
+| Newspaper | Mérida had period newspapers; **LIKELY** | No newspaper building; the newspaper is an article system | **Reject.** No building precedent, no product. |
+| Telephone exchange | Telephone arrival in Mérida is **UNVERIFIED** | None | **Reject.** No precedent and no verified history. |
+| Electricity plant | Electric lighting reached Mérida in the 1890s; **LIKELY** | `Colony01 electricity_02 (Oil Power Plant) (5164)` | **Reject for now.** No Iximil factory is electrifiable, so the plant has no function. |
+| Tram depot | Mule trams ran from the 1880s; **LIKELY** | None | **Reject.** No vehicle or track system in 1800. |
+| Hospital / sanatorium | Henequén wealth paid for hospital care; Hospital O'Horán opened 1906, just past the window; **LIKELY** | `institution_colony01_03 (Hospital) (101276)`, `CityInstitutionBuilding` | **Include** as a Sanatorium; no new need row. |
+
+The four civic leaves that survive are therefore **Bank, School, Post Office and Sanatorium**,
+with **Market Hall** as the fifth civic leaf and the twelfth new leaf. School and Post Office
+are the two that reverse decision 3; the owner must say yes to both or the design falls back to
+the optional pottery and saddlery leaves in §10.3.
+
+### 10.3 Craft and luxury candidate verification
+
+The research brief supplies the chain, the local/import call and the period for most of these.
+No matching product was found in New Horizons, Return to the Orient, the Satanoy/Liyandra repo
+or the Mod-Library shared-product folders for achiote, huarache, sombrero, tannery, saddle or
+pottery. **CONFIRMED** — grep of `Mod-Library/**/*.xml` and
+`Projects/Team/New-Venture-to-Liyandra/data/config/export/main/asset/assets.xml`.
+
+| Candidate | Historical fit | Chain shape | Reuse | Verdict |
+|---|---|---|---|---|
+| Leather and huaraches | Cattle, hides (exported), tallow, leather and huaraches are all in the brief; **CONFIRMED** | Cattle Ranch → Hides → Tannery → Leather → Huarache Workshop → Huaraches | No generic vanilla leather; LoH has `Leather (2001202082)` but it is not a dependency | **Include.** 4 stages, 3 new products. |
+| Sombreros | Local palm-straw or felt hats; fine felt imported; **CONFIRMED** | Sisal Fibre + Cotton Thread → Sombrero Weaver → Sombrero | `Bombin (120037)` is a different hat; no match | **Include.** Coarse henequén/cotton hat is the game compromise for palm straw. |
+| Candles | Beeswax and candles local; **CONFIRMED** | Honey + Cotton → Chandler → Candles | Vanilla `Candles (117701)` and `Candle Maker (114461)`; recipe is Honey `114370` + Cotton `1010253` | **Include.** Reuses the vanilla product and recipe exactly. |
+| Pottery | Local pottery is marked (inference) in the brief | Clay Pit → Ceramics Workshop → Ceramics | Vanilla `Ceramics (118724)`, `Ceramics Workshop (118725)`, `clay (1010201)` | **Optional.** The New World has no free-standing clay source; a clay deposit must be painted on the map. The New World Clay Pit `factory_colony01_04 (Clay Pit) (101267)` declares `<BaseAssetGUID>1010283</BaseAssetGUID>` (the Brick Factory, clay → bricks) and overrides neither input nor output, so it does **not** output raw clay. **CONFIRMED** — vanilla `assets.xml:551142`, `:551316`, base at `:488678`. The real clay pit is the OW slot building `factory_11 (Clay Pit) (100416)`. |
+| Furniture | Furniture was an **import** in the research brief; **CONFIRMED** | — | — | **Reject.** A local furniture chain contradicts the brief. |
+| Achiote / recado | Achiote and recado rojo are Yucatecan; **CONFIRMED** | Achiote Grove → Achiote Seed → Achiote Mill → Recado | No match; vanilla `Spice (114369)` is Enbesa | **Include.** 2 stages, 2 new products, new fertility. |
+| Piloncillo | Cane sugar and piloncillo local in the east and south; **CONFIRMED** | Sugar Cane Farm → Trapiche → Cane Juice → Piloncillo Works → Piloncillo | Vanilla `sugar (1010239)` is refined sugar, not piloncillo; keep separate | **Include.** Reuses the existing Cane Juice chain. |
+| Sisal sacks / matting | Local, but the owner cut Baled Fibre and Sacks; decision 3 | — | `Sisal Cloth (2001204053)` already exists | **Reject.** Decision 3 stands. |
+| Xtabentún | Commercial xtabentún is a 20th-century liqueur; **LIKELY** | — | — | **Reject.** Balché `2001204059` already carries the Maya honey drink; local vanilla was rejected in §1. |
+| Vanilla | Vanilla was imported from Papantla; **CONFIRMED** | — | — | **Reject.** The audit's Phase 3 local vanilla contradicts the research. |
+| Soap | Tallow soap is plausible but mundane and needs a pig chain Iximil does not have | — | Vanilla soap chain exists | **Reject** for this tier. |
+| Saddlery | Saddlery fits the cattle economy but is not in the brief; **LIKELY** | Leather → Saddles | No match | **Optional 13th.** No population need row; it would be content without a consumer unless the owner adds one. |
+
+The seven production leaves that survive are **Leather chain, Huarache Workshop, Candles
+chain, Achiote Grove, Recado Mill, Piloncillo Works and Sombrero Weaver**. Pottery, saddlery
+and xtabentún are rejected or deferred.
+
+### 10.4 Recommended twelve leaves
+
+All twelve are tier 3 and join the Comerciante tab `2001204182`. A leaf is one entry in that
+`BuildingList`: a `ProductionChain` asset is one leaf, a building is one leaf. The raw farms
+that sit inside a chain are not counted twice in the tab.
+
+| # | Leaf | Type | Clone / chain | New GUIDs | Also in | Unlock |
+|---|---|---|---|---|---|---|
+| 1 | Bank | Civic | `service_03 (Bank) (1010365)`; product `bank (1010356)` | `2001204610` | City | T3 |
+| 2 | School | Civic | `service_02 (School) (1010360)`; product `school (1010351)` | `2001204611` | City | T3 |
+| 3 | Post Office | Civic | `post office standalone Colony01 (3761)`; product `Local Mail (535)` | `2001204612` | City | T3 |
+| 4 | Sanatorium | Civic | `institution_colony01_03 (Hospital) (101276)`, `CityInstitutionBuilding` | `2001204613` | Public Services | T3 |
+| 5 | Market Hall | Civic | `Market (1010372)` with a larger radius | `2001204614` | City | T3 |
+| 6 | Leather chain | Chain | Cattle Ranch `2001204615` → Hides `2001204069` → Tannery `2001204616` → Leather `2001204070` | `2001204231` | Needs, Materials | T3 |
+| 7 | Huarache Workshop | Chain end | Leather `2001204070` → Huaraches `2001204071` | `2001204617` | Needs | T3 |
+| 8 | Candles chain | Chain | Apiary `2001204135` + Cotton Farm `2001204132` → Chandler `2001204618` → `Candles (117701)` | `2001204232` | Needs | T3 |
+| 9 | Achiote Grove | Raw farm | Copal Grove `2001204128` pattern; output Achiote Seed `2001204072`; fertility `2001204259` | `2001204619` | Materials | T3 |
+| 10 | Recado Mill | Chain end | Achiote Seed `2001204072` → Recado `2001204073` | `2001204620` | Needs | T3 |
+| 11 | Piloncillo Works | Chain end | Cane Juice `2001204068` → Piloncillo `2001204074` | `2001204621` | Needs | T3 |
+| 12 | Sombrero Weaver | Chain end | Sisal Fibre `2001204050` + Cotton Thread `2001204065` → Sombrero `2001204075` | `2001204622` | Needs | T3 |
+
+The tab order should follow the tier's own pattern: the five civic buildings first (Bank,
+School, Post Office, Sanatorium, Market Hall), then the seven production leaves in need order
+(Leather, Huarache, Candles, Achiote, Recado, Piloncillo, Sombrero), then the existing Balché,
+Mezcal and Jalea chains. Every entry stays `<Locked />`. The existing tier 3 trigger
+`2001204281` (`Iximil Tier 3 at 1000 Henequenero`) lists every current Comerciante GUID in its
+`UnlockAssets`; the twelve new GUIDs must be appended there, and to the creative-mode trigger
+`2001204282`, which unlocks all menu content on a separate code path. **CONFIRMED** —
+`[Component] Triggers/data/config/export/main/asset/assets.xml:182-235` and `:287-308`.
+
+### 10.5 Chains in detail
+
+**Leather chain `2001204231`.** Four stages, three new products. Cattle Ranch
+`2001204615` clones `agriculture_colony01_09 (Cattle Farm) (101269)` and outputs Hides
+`2001204069`; it reuses the vanilla `Cattle Pasture (101281)` field rather than copying it.
+Tannery `2001204616` clones `processing_01 (Tallow Processing) (1010312)` with Hides in and
+Leather `2001204070` out. Huarache Workshop `2001204617` clones `factory_colony01_07 (Bombin
+Maker) (101273)` with Leather in and Huaraches `2001204071` out. Historically the hides were
+also an export; the game route keeps them local, which is the right simplification. **CONFIRMED
+for the goods** — research brief, animal and craft goods table.
+
+**Candles chain `2001204232`.** The vanilla `Candle Maker (114461)` recipe is Honey `114370` +
+Cotton `1010253` → `Candles (117701)`. Iximil already has both inputs: the Apiary
+`2001204135` and the Cotton Farm `2001204132`. Clone the Candle Maker as Chandler
+`2001204618`, change `AssociatedRegions` to `Colony01`, disable `Electrifiable`, and set
+`<IsMainFactory>0</IsMainFactory>` because the Enbesa Candle Maker is the main factory for
+Candles. **CONFIRMED** — vanilla `assets.xml:3266542-3266562`. Candles is an intermediate for
+the Enbesa Lanternsmith and has no direct vanilla population consumer, so the need row is new.
+
+**Achiote and recado.** Achiote Grove `2001204619` clones the Iximil Copal Grove
+`2001204128` (itself a Cotton Farm clone with `NeededFertility`), swaps the fertility to
+Achiote `2001204259`, and outputs Achiote Seed `2001204072`. Recado Mill `2001204620` clones
+`processing_colony01_01 (Sugar Processing) (1010317)` and turns Achiote Seed into Recado
+`2001204073`. The research says the paste was ground with spices; the design keeps the spice
+out so the chain is self-contained, and notes `Spice (114369)` as an optional second input if
+the owner wants the exact recipe. **CONFIRMED for the history** — research brief, cash and
+plantation crops.
+
+**Piloncillo.** Piloncillo Works `2001204621` clones `Sugar Processing (1010317)` and consumes
+the existing Cane Juice `2001204068`, which is already made by the Trapiche `2001204606`. This
+is a one-building extension of an existing tier 3 chain, the cheapest new leaf in the set.
+**CONFIRMED** — research brief, cash and plantation crops; the Cane Juice chain is already in
+§4.
+
+**Sombrero.** Sombrero Weaver `2001204622` clones the Bombin Maker `101273` and consumes Sisal
+Fibre `2001204050` + Cotton Thread `2001204065`, both existing Iximil goods. The historical
+hat was palm straw or wool felt; henequén fibre is the game's local coarse-fibre substitute,
+and the fine felt sombrero stays imported. This is the one leaf where the material is a
+compromise, and it is labelled as one. **CONFIRMED for the history** — research brief, animal
+and craft goods.
+
+### 10.6 Reuse decisions
+
+| Good | Decision | Why |
+|---|---|---|
+| `Candles (117701)` | Reuse vanilla product and recipe | The Candle Maker `114461` already consumes Honey + Cotton; no new product, no new icon. |
+| `Local Mail (535)` | Reuse vanilla product | The Colony01 post office `3761` produces it; consumers already include Artista. |
+| `bank (1010356)`, `school (1010351)` | Reuse vanilla products | The service rows already exist for other tiers; copy the row shape. |
+| `market (120020)` | Reuse vanilla product | The Market Hall is a second Market, not a new service. |
+| `Ceramics (118724)`, `clay (1010201)`, `Spice (114369)` | Reuse only if the optional pottery leaf ships | Vanilla products; no new GUID. |
+| `Leather (2001202082)` in Land of Harvests | **Do not reuse** | Identical concept, but LoH is not a declared dependency and owner rule 4 allows shared reuse only where the owner has said so. Iximil gets its own Leather `2001204070`. The duplicate is recorded here so a future audit does not "discover" it. |
+| New Horizons, Return to the Orient, Liyandra, Mod-Library | No match, no dependency | Achiote, huarache, sombrero, tannery, saddle and pottery products were searched; none exists. |
+| `Bombin (120037)` | Do not reuse | A bowler, not a sombrero; different silhouette and different tier. |
+
+No shared-mod dependency is added. The root `modinfo.json` stays as it is.
+
+### 10.7 Needs impact
+
+The plan's 31 Comerciante rows become 39. The new rows are eight: Bank (service), School
+(service), Local Mail (service-like good), Candles, Huaraches, Recado, Piloncillo and Sombrero
+(all basic). The Market Hall and the Sanatorium add no row. The luxury count stays 6 and the
+lifestyle count stays 10, so the owner's 2 / 4 / 6 ladder and every existing lifestyle unlock
+number are untouched. The top tier's 39 rows sit inside vanilla's 28–48 band. **CONFIRMED** —
+audit §4 and §12.6.
+
+If the owner wants the row count frozen at 31, the four craft goods can be consumed at
+Henequenero instead (candles, huaraches and sombreros are everyday goods, not status goods),
+but then the Comerciante tab holds production the tier does not consume, which is the failure
+this expansion exists to fix.
+
+### 10.8 GUID allocation and collision scan
+
+A scan of every `2001204xxx` in `Projects/Anno-Forge/` (all files, not only XML) leaves the
+following blocks free. The new block `2001204610`–`2001204622` sits after the owner-approved
+`2001204600`–`2001204606` block; the next `200120464x` number appears only in a design note, not
+in a live asset. **CONFIRMED** — grep, 2026-12-04; no hit for any GUID in the table below.
+
+| Asset | GUID | Type | Slice |
+|---|---|---|---|
+| Hides | `2001204069` | Product | products 4069–4075 |
+| Leather | `2001204070` | Product | products |
+| Huaraches | `2001204071` | Product | products |
+| Achiote Seed | `2001204072` | Product | products |
+| Recado | `2001204073` | Product | products |
+| Piloncillo | `2001204074` | Product | products |
+| Sombrero | `2001204075` | Product | products |
+| Bank | `2001204610` | `PublicServiceBuilding` | buildings 4610–4622 |
+| School | `2001204611` | `PublicServiceBuilding` | buildings |
+| Post Office | `2001204612` | `PostBoxBuildingWithDepot` | buildings |
+| Sanatorium | `2001204613` | `CityInstitutionBuilding` | buildings |
+| Market Hall | `2001204614` | `Market` | buildings |
+| Cattle Ranch | `2001204615` | `FarmBuilding` | buildings |
+| Tannery | `2001204616` | `FactoryBuilding7` | buildings |
+| Huarache Workshop | `2001204617` | `FactoryBuilding7` | buildings |
+| Chandler | `2001204618` | `FactoryBuilding7` | buildings |
+| Achiote Grove | `2001204619` | `FarmBuilding` | buildings |
+| Achiote Mill | `2001204620` | `FactoryBuilding7` | buildings |
+| Piloncillo Works | `2001204621` | `FactoryBuilding7` | buildings |
+| Sombrero Weaver | `2001204622` | `FactoryBuilding7` | buildings |
+| Leather chain | `2001204231` | `ProductionChain` | chains 4231–4232 |
+| Candles chain | `2001204232` | `ProductionChain` | chains |
+| 13 descriptions | `2001204384`–`2001204396` | `InfoDescription` | descriptions 4384–4399 |
+| Achiote Fertility | `2001204259` | `Fertility` | fertilities 4253–4269 |
+
+**Demand vs free space.** Products: 7 used of 31 free in 4069–4099. Buildings: 13 used of 40
+free in 4610–4649. Chains: 2 used of 19 free in 4231–4249. Descriptions: 13 used of 16 free in
+4384–4399. Fertility: 1 used of 17 free in 4253–4269. The allocation needs **no recycled
+GUID**: every slot was never assigned, so there is no stale identity to confuse a later audit.
+
+The optional pottery leaf would need Ceramics Workshop `2001204623`, a Clay Pit clone and a
+Clay Pit chain; the optional saddlery would need Saddlery `2001204624`, Saddles `2001204076`
+and a description `2001204397`. Both fit.
+
+### 10.9 Build risk
+
+| Class | Assets | Risk |
+|---|---|---|
+| Simple civic clone | Bank, School, Post Office, Sanatorium, Market Hall | Medium. Two use Old World models in a Colony01 session; Post Office brings mail logic; Market Hall duplicates the Market service. Render check required. |
+| Clone with a vanilla product | Chandler (Candles), optional Ceramics Workshop | Medium. `IsMainFactory` must be 0; no gate reads it. |
+| New product, one factory | Tannery, Huarache Workshop, Achiote Mill, Piloncillo Works, Sombrero Weaver | Low. Each is a copied `FactoryBuilding7` with new inputs and outputs. |
+| New raw farm | Cattle Ranch, Achiote Grove | Medium. FarmBuilding + field + fertility; the achiote fertility must be painted on the map. |
+| New chain assets | Leather chain, Candles chain | Low; standard `ProductionChain`. |
+
+Hard checks that no gate will do for you, because every new product is above
+`2001202082`: `<IconFilename>`, inline `<Text><LocaText>`, a GUID in the Iximil band, and
+membership of `120055` (`StandardProductStorageList`). **CONFIRMED blind spot** — HARD-RULES
+§6b. Also by hand: every factory disables `Electrifiable`; the Chandler and the optional
+Ceramics Workshop carry `<IsMainFactory>0</IsMainFactory>`; every building, product and chain
+has text in all 11 languages.
+
+### 10.10 Open decisions for the owner
+
+1. **School and Post Office reverse decision 3.** Approve both, or replace them with the
+   optional pottery and saddlery leaves so the count stays at 12.
+2. **The Comerciante need list grows from 31 to 39 rows.** The 2 / 4 / 6 luxury ladder and the
+   lifestyle unlock numbers do not move. Confirm the eight new rows.
+3. **The Market Hall is a second Market.** Confirm the duplicate service is acceptable, or
+   swap it for pottery (needs a clay deposit) or saddlery (needs a consumer row).
+4. **GUID block `2001204610`–`2001204622`.** This extends beyond the approved
+   `2001204600`–`2001204606`; confirm the allocation.
+5. **Achiote Fertility `2001204259`.** It must be painted on the Iximil map in the map editor,
+   which is GUI-only.
+6. **Models.** The Bank and School are Old World models. A render is the only way to judge
+   whether they read as Mérida; the owner should look before the text is written.
+
+### 10.11 What is not verified
+
+| Item | Label | What settles it |
+|---|---|---|
+| Banco de Yucatán 1869, school expansion 1870s, O'Horán 1906 | **LIKELY** | Not in the research brief; a period source or the owner's own reading. |
+| Post Office mail logic survives the clone | **UNVERIFIED** | A game launch and a mail delivery. |
+| Bank and School service rows fit Comerciante | **UNVERIFIED** | Copy the vanilla Engineer/Artisan row values, then launch. |
+| Market Hall's larger radius does not conflict with the Market | **UNVERIFIED** | A game launch. |
+| Achiote field and fertility behave like the Copal Grove | **LIKELY** | The Copal Grove is the live precedent; not launched. |
+| Old World bank/school models render in the New World | **UNVERIFIED** | A render; the owner must see it. |
+| The twelve leaves read as a full tab | **GUESS** | Aesthetic judgement; only a render settles it. |
+| No game launch was performed | **UNVERIFIED** | All checks are offline reads. |
+
+**What this section does not do:** it does not edit any game XML, population, menu, SBR file or
+`modinfo.json`. It allocates only inside `2001204000`–`2001204999`, adds no shared-mod
+dependency, and changes no luxury or lifestyle unlock number.
