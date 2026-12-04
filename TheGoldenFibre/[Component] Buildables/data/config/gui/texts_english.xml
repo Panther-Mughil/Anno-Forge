@@ -538,5 +538,117 @@
             <GUID>2001204167</GUID>
             <Text>Timber</Text>
         </Text>
+        <Text>
+            <GUID>2001204610</GUID>
+            <Text>Bank</Text>
+        </Text>
+        <Text>
+            <GUID>2001204384</GUID>
+            <Text>A bank where the merchants of Iximil discount the coming harvest.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204611</GUID>
+            <Text>School</Text>
+        </Text>
+        <Text>
+            <GUID>2001204385</GUID>
+            <Text>A school where the children of Iximil learn to read and reckon.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204612</GUID>
+            <Text>Post Office</Text>
+        </Text>
+        <Text>
+            <GUID>2001204386</GUID>
+            <Text>A post office that gathers and delivers the mail of Iximil.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204613</GUID>
+            <Text>Sanatorium</Text>
+        </Text>
+        <Text>
+            <GUID>2001204387</GUID>
+            <Text>A sanatorium where the sick of Iximil are cared for.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204614</GUID>
+            <Text>Market Hall</Text>
+        </Text>
+        <Text>
+            <GUID>2001204388</GUID>
+            <Text>A covered market hall that supplies a wider district than the marketplace.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204615</GUID>
+            <Text>Cattle Ranch</Text>
+        </Text>
+        <Text>
+            <GUID>2001204389</GUID>
+            <Text>A cattle ranch that raises cattle for their hides.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204616</GUID>
+            <Text>Tannery</Text>
+        </Text>
+        <Text>
+            <GUID>2001204390</GUID>
+            <Text>A tannery that turns hides into leather.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204617</GUID>
+            <Text>Huarache Workshop</Text>
+        </Text>
+        <Text>
+            <GUID>2001204391</GUID>
+            <Text>A workshop that stitches leather into huaraches.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204618</GUID>
+            <Text>Chandler</Text>
+        </Text>
+        <Text>
+            <GUID>2001204392</GUID>
+            <Text>A chandler who pours candles from honey and cotton.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204619</GUID>
+            <Text>Achiote Grove</Text>
+        </Text>
+        <Text>
+            <GUID>2001204393</GUID>
+            <Text>A grove of achiote trees, grown for their red seed.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204620</GUID>
+            <Text>Recado Mill</Text>
+        </Text>
+        <Text>
+            <GUID>2001204394</GUID>
+            <Text>A mill that grinds achiote seed into recado.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204621</GUID>
+            <Text>Piloncillo Works</Text>
+        </Text>
+        <Text>
+            <GUID>2001204395</GUID>
+            <Text>A works that boils cane juice down into piloncillo.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204622</GUID>
+            <Text>Sombrero Weaver</Text>
+        </Text>
+        <Text>
+            <GUID>2001204396</GUID>
+            <Text>A weaver who plaits sisal fibre and cotton thread into sombreros.</Text>
+        </Text>
+        <Text>
+            <GUID>2001204163</GUID>
+            <Text>Cattle Pasture</Text>
+        </Text>
+        <Text>
+            <GUID>2001204397</GUID>
+            <Text>Pasture for the cattle of the Iximil ranch.</Text>
+        </Text>
     </ModOp>
 </ModOps>
