@@ -25,6 +25,10 @@
             <Text>Marudia Needs</Text>
         </Text>
         <Text>
+            <GUID>2001202156</GUID>
+            <Text>Marudia Harbour</Text>
+        </Text>
+        <Text>
             <GUID>2001202177</GUID>
             <Text>Small Harbour</Text>
         </Text>
@@ -32,8 +36,7 @@
             <GUID>2001202178</GUID>
             <Text>Big Harbour</Text>
         </Text>
-        <!-- Fertilities (defined in data/panther/fertilities/fertilities.include.xml).
-             2238-2240 are defined in [Component] Buildables' texts file. -->
+        <!-- Fertilities (defined in data/panther/fertilities/fertilities.include.xml). -->
         <Text>
             <GUID>2001202230</GUID>
             <Text>Kambu</Text>
@@ -53,6 +56,18 @@
         <Text>
             <GUID>2001202237</GUID>
             <Text>Jasmine</Text>
+        </Text>
+        <Text>
+            <GUID>2001202238</GUID>
+            <Text>Wheat</Text>
+        </Text>
+        <Text>
+            <GUID>2001202239</GUID>
+            <Text>Flax</Text>
+        </Text>
+        <Text>
+            <GUID>2001202240</GUID>
+            <Text>Cotton</Text>
         </Text>
         <Text>
             <GUID>2001202241</GUID>

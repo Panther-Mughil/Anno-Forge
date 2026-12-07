@@ -2,7 +2,7 @@
     <ModOp Type="add" Path="/TextExport/Texts">
         <Text>
             <GUID>2001202102</GUID>
-            <Text>Sandhai (Marketplace)</Text>
+            <Text>Marketplace</Text>
         </Text>
         <Text>
             <GUID>2001202103</GUID>
@@ -250,7 +250,7 @@
         </Text>
         <Text>
             <GUID>2001202136</GUID>
-            <Text>Small Godown</Text>
+            <Text>Small Warehouse</Text>
         </Text>
         <Text>
             <GUID>2001202451</GUID>
@@ -258,7 +258,7 @@
         </Text>
         <Text>
             <GUID>2001202137</GUID>
-            <Text>Medium Godown</Text>
+            <Text>Medium Warehouse</Text>
         </Text>
         <Text>
             <GUID>2001202452</GUID>
@@ -266,7 +266,7 @@
         </Text>
         <Text>
             <GUID>2001202138</GUID>
-            <Text>Large Godown</Text>
+            <Text>Large Warehouse</Text>
         </Text>
         <Text>
             <GUID>2001202453</GUID>
@@ -327,18 +327,6 @@
         <Text>
             <GUID>2001202472</GUID>
             <Text>Fertiliser Silo</Text>
-        </Text>
-        <Text>
-            <GUID>2001202238</GUID>
-            <Text>Wheat</Text>
-        </Text>
-        <Text>
-            <GUID>2001202239</GUID>
-            <Text>Flax</Text>
-        </Text>
-        <Text>
-            <GUID>2001202240</GUID>
-            <Text>Cotton</Text>
         </Text>
         <!-- Field (cultivation area) modules. The title in the module tooltip is
              this string; the grey sub-line "Cultivation Area" comes from
@@ -518,10 +506,6 @@
         <Text>
             <GUID>2001202480</GUID>
             <Text>Connects the island's workforce pools across the harbour.</Text>
-        </Text>
-        <Text>
-            <GUID>2001202156</GUID>
-            <Text>Marudia Harbour</Text>
         </Text>
     </ModOp>
 </ModOps>

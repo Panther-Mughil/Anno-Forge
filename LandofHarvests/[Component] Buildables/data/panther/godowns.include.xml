@@ -10,7 +10,13 @@
                               <InfoDescription>2001202451</InfoDescription>
                             </Standard>
                             <Text>
-                              <LineID>11034</LineID>
+                              <LocaText>
+                                <English>
+                                  <Text>Small Warehouse</Text>
+                                  <Status>Exported</Status>
+                                </English>
+                              </LocaText>
+                              <LineID>6986</LineID>
                             </Text>
                             <Blocking />
                             <Building>
@@ -87,7 +93,13 @@
                               <InfoDescription>2001202452</InfoDescription>
                             </Standard>
                             <Text>
-                              <LineID>11035</LineID>
+                              <LocaText>
+                                <English>
+                                  <Text>Medium Warehouse</Text>
+                                  <Status>Exported</Status>
+                                </English>
+                              </LocaText>
+                              <LineID>6987</LineID>
                             </Text>
                             <Blocking />
                             <Building>
@@ -235,7 +247,13 @@
                               <InfoDescription>2001202453</InfoDescription>
                             </Standard>
                             <Text>
-                              <LineID>11036</LineID>
+                              <LocaText>
+                                <English>
+                                  <Text>Large Warehouse</Text>
+                                  <Status>Exported</Status>
+                                </English>
+                              </LocaText>
+                              <LineID>6988</LineID>
                             </Text>
                             <Blocking />
                             <Building>
