@@ -1538,7 +1538,6 @@
                                 </Item>
                               </FactoryOutputs>
                               <CycleTime>60</CycleTime>
-                              <IsMainFactory>0</IsMainFactory>
                             </FactoryBase>
                             <LogisticNode />
                             <ModuleOwner>
@@ -1714,7 +1713,6 @@
                                 </Item>
                               </FactoryOutputs>
                               <CycleTime>120</CycleTime>
-                              <IsMainFactory>0</IsMainFactory>
                             </FactoryBase>
                             <LogisticNode />
                             <ModuleOwner>
@@ -2687,7 +2685,6 @@
                                 </Item>
                               </FactoryOutputs>
                               <CycleTime>60</CycleTime>
-                              <IsMainFactory>0</IsMainFactory>
                             </FactoryBase>
                             <LogisticNode />
                             <ModuleOwner>
