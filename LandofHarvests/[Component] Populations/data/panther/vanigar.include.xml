@@ -76,7 +76,7 @@
                             <SupplyWeight>5</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>149</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -85,7 +85,7 @@
                             <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>149</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>599</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -94,7 +94,7 @@
                             <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>199</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>599</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -103,7 +103,7 @@
                             <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>199</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -112,7 +112,7 @@
                             <HappinessValue>6</HappinessValue>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>199</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -121,7 +121,7 @@
                             <HappinessValue>8</HappinessValue>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>199</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <!-- LIFESTYLE NEEDS (IsBonusNeed) -->
