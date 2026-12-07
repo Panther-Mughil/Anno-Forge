@@ -167,6 +167,18 @@
         </Item>
     </ModOp>
 
+    <!-- AllGoodsUnlock_EuropeSort_WithoutOil 502065: the Old World dock's all-goods tab -->
+    <ModOp Type="add" GUID="502065" Condition="!~/Values/ProductList/List/Item[Product='2001202029']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202029</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="502065" Condition="!~/Values/ProductList/List/Item[Product='2001202039']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202039</Product>
+        </Item>
+    </ModOp>
+
     <!-- AgriculturalGoods_SouthAmerica 502038: the nine Resource goods -->
     <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001202071']" Path="/Values/ProductList/List">
         <Item>
