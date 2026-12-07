@@ -1,3 +1,6 @@
 .DS_Store
 .vscode/
 *sandhai_bazaar_backup_*/
+
+# Release archives are build output, not source
+LandofHarvests/dist/
