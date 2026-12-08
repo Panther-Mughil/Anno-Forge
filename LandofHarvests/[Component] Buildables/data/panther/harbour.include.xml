@@ -13,7 +13,8 @@
          AssociatedRegions -> Colony01, the Blocking ground decals -> the Colony01 quay
          base 102460/102459, and the Object variation filename -> the Colony01 model.
          Radius, capacity, coverage, hit points, attack values and cost are kept exactly
-         as the vanilla base, including the bricks 1010205 cost line. Placing a base
+         as the vanilla base, including the bricks 1010205 cost line, except the Commuter
+         Pier, whose cost the owner set to timber and bricks on 2026-12-09. Placing a base
          asset's Old World model in Marudia would look wrong, so the Colony01 model from
          vanilla's own colony01 overlay is used; the mechanism (a complete asset, no
          BaseAssetGUID) is the mod's proven clone pattern.
