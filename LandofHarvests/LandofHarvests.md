@@ -196,7 +196,7 @@ Luxury: **Vetrilai Pakku** (betel farm + areca grove → preparation house) ·
 
 > **(2.001.202.230 - 2.001.202.249) (20 GUIDs)**
 
-1. 1414007001 - Rice Fertility (provided by the `[Shared] Rice` sub-mod)
+1. 2001202241 - Rice Fertility (Land of Harvests' own; used by Paddy Farm (2001202114). New Horizons' Rice Fertility 1414007001 is not used — only the Rice product 1440200 is shared)
 2. 2001202230 - Kambu Fertility
 3. 2001202231 - Korai Fertility
 4. 2001202232 - (archived: Coconut Fertility — FreeArea building needs none)
