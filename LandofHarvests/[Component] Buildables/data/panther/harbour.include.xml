@@ -256,15 +256,6 @@
                             <Ingredient>1010205</Ingredient>
                             <Amount>10</Amount>
                         </Item>
-                        <Item>
-                            <Ingredient>1010218</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010207</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010202</Ingredient>
-                        </Item>
                     </Costs>
                 </Cost>
                 <Attackable>
@@ -394,15 +385,6 @@
                         <Item>
                             <Ingredient>1010205</Ingredient>
                             <Amount>10</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010218</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010207</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010202</Ingredient>
                         </Item>
                     </Costs>
                 </Cost>
@@ -592,19 +574,6 @@
                         <Item>
                             <Ingredient>1010205</Ingredient>
                             <Amount>10</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010218</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010207</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010202</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010221</Ingredient>
-                            <Amount>5</Amount>
                         </Item>
                     </Costs>
                     <InfluenceCostType>DefenseBuilding</InfluenceCostType>
@@ -831,20 +800,6 @@
                             <Ingredient>1010205</Ingredient>
                             <Amount>10</Amount>
                         </Item>
-                        <Item>
-                            <Ingredient>1010218</Ingredient>
-                            <Amount>8</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010207</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010202</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010221</Ingredient>
-                            <Amount>10</Amount>
-                        </Item>
                     </Costs>
                     <InfluenceCostType>DefenseBuilding</InfluenceCostType>
                     <InfluenceCostPoints>7</InfluenceCostPoints>
@@ -1032,17 +987,6 @@
                             <Ingredient>1010205</Ingredient>
                             <Amount>50</Amount>
                         </Item>
-                        <Item>
-                            <Ingredient>1010218</Ingredient>
-                            <Amount>40</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010207</Ingredient>
-                            <Amount>40</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010202</Ingredient>
-                        </Item>
                     </Costs>
                 </Cost>
                 <Selection>
@@ -1225,16 +1169,6 @@
                         <Item>
                             <Ingredient>1010205</Ingredient>
                             <Amount>15</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010218</Ingredient>
-                            <Amount>25</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010207</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010202</Ingredient>
                         </Item>
                     </Costs>
                     <InfluenceCostType>DefenseBuilding</InfluenceCostType>
