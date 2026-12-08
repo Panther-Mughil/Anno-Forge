@@ -82,7 +82,7 @@ Legend: `[ ]` not started, `[~]` in progress, `[x]` done and gate-checked.
 
 ## Phase 6 — SBR and Streets Unified
 
-- [x] Root dependency on `Streets_Unified`, `LoadAfterIds` on it.
+- [x] Root dependency on `Streets_Unified`, `LoadAfterIds` on it; now shipped as the `[Component] Streets Unified` submod inside SBR.
 - [x] Streets `101308` / `101309` in `keep_unlocked`.
 - [x] SBR fragment `configs/sessions/iximil.json`, `guid_range` 4900-4929.
 - [x] Emit SBR; registry updated; 156 SBR tests pass.

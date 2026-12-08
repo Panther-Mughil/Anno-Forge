@@ -131,7 +131,7 @@ Three market phases, each about eight minutes: Rope Boom, Hammock Boom, Cloth Bo
 - Hide sets: Marudia 302, Iximil 290; each contains the other session's content.
 - Registry records the three allocations; no SBR core logic changed.
 - SBR suite: 156 tests, all pass.
-- Streets Unified is a dependency; `101308` and `101309` stay unlocked.
+- Streets Unified is a dependency (now shipped as the `[Component] Streets Unified` submod inside SBR); `101308` and `101309` stay unlocked.
 
 ## 10. Verification matrix
 

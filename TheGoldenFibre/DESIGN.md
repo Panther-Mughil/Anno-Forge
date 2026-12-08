@@ -191,7 +191,8 @@ One fragment at `Projects/Session Based Regions/Source/configs/sessions/iximil.j
 baseline, the progression items and thresholds. No SBR source change.
 
 Streets Unified (`Streets_Unified`) is a dependency and a `LoadAfterIds` entry, as it is
-for LoH. The two Colony01 streets `101308` and `101309` stay in `keep_unlocked`.
+for LoH, and now ships as the `[Component] Streets Unified` submod inside Session Based
+Regions. The two Colony01 streets `101308` and `101309` stay in `keep_unlocked`.
 
 ## 9.1 Expedition, discovery and specialists
 

@@ -13,7 +13,7 @@
 - **Core concept:** a farming land for the Uzhavar and Vanigar tiers, with no
   mines, rich (but uneven) fertilities, and a Tamil Nadu identity carried by
   Pongal and festival culture.
-- **Dependencies:** `Streets_Unified` (shared streets), `rice-newhorizons`
+- **Dependencies:** `Streets_Unified` (streets library, now shipped as the `[Component] Streets Unified` submod of Session Based Regions), `rice-newhorizons`
   (`[Shared] Rice` sub-mod, copied from New Horizons and credited), DLC06
   (Land of Lions) for the Bazaar-based model.
 
