@@ -227,7 +227,10 @@
     </ModOp>
 
     <!-- 2001202291 - Uzhavar 100.
-         Unlocks the Veshti chain and unhides the Korai Paai chain. -->
+         Unlocks the Veshti chain and the Marudia Commuter Pier, and unhides the
+         Korai Paai chain. The Commuter Pier is the Veshti phase's harbour
+         building: its menu entry moved here from the Vanigar tab so tab and
+         phase agree. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -256,6 +259,9 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>2001202161</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202176</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
@@ -406,11 +412,22 @@
     </ModOp>
 
     <!-- 2001202285 - Uzhavar 300.
-         Unlocks the Therukoothu Theatre, the Vanigar Residence, the Marudia
-         Hospital and Town Hall, and the three upper-tier harbour buildings
-         (Pier 2001202174, Cannon Tower 2001202173, Commuter Pier 2001202176).
-         The five Uzhavar-tier harbour buildings moved to 0 Uzhavar (SBR
-         always_on_entry) and are no longer in this list. -->
+         Unlocks the Therukoothu Theatre and the Vanigar Residence only.
+         Both are kept here by owner direction (AGENTS.md ruling 4/5 and the
+         2026-12-08 brief), not by vanilla order: vanilla unlocks its second-tier
+         residence residence_colony01_tier02 (101255) at the 200 count of the
+         lower tier (trigger 130291), while Marudia's ladder runs 50/100/200/300.
+         The Hospital, Town Hall, Pier, Cannon Tower and Commuter Pier that used
+         to sit here moved out, because every one of them is a Vanigar-tab
+         entry: a tab renders when any leaf under it is unlocked, so unlocking
+         them at 300 Uzhavar lit the Vanigar tab with no Vanigar house. Their
+         new phases are Hospital at Vanigar 600 (2001202288), Town Hall, Pier
+         and Cannon Tower at Vanigar 300 (2001202287), and Commuter Pier at
+         Uzhavar 100 (2001202291).
+         The five Uzhavar-tier harbour buildings (Quay 2001202149, Depot
+         2001202157, Harbourmaster's Office 2001202158, Mounted Guns 2001202159,
+         Repair Crane 2001202175) are not here: the Quay is SBR always_on_entry
+         and the other four unlock at Vanigar entry (2001202286). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -442,21 +459,6 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001202106</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202147</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202148</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202174</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202173</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202176</Asset>
                                             </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
@@ -511,8 +513,16 @@
     </ModOp>
 
     <!-- 2001202286 - Vanigar entry.
-         Unlocks the Vanigar category and the Rice chain, and unhides the
-         Godhumai Rotti chain as a grey preview. -->
+         Unlocks the Vanigar category, the Rice chain and the four Vanigar-entry
+         harbour buildings (Depot 2001202157, Harbourmaster's Office 2001202158,
+         Mounted Guns 2001202159, Repair Crane 2001202175), and unhides the
+         Godhumai Rotti chain, the Pier (2001202174) and the Cannon Tower
+         (2001202173) as grey previews.
+         Vanilla shape being copied: Jornalero 1 (130241) unhides the pier and
+         cannon tower while unlocking the depot and harbour office, and Obrero
+         300 (130242) then unlocks them. The four harbour buildings sit in the
+         Vanigar tier's Big Harbour submenu (2001202178), so their tab matches
+         this phase. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -592,6 +602,12 @@
                                             <Item>
                                                 <Asset>2001202165</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001202174</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202173</Asset>
+                                            </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>
@@ -645,8 +661,17 @@
     </ModOp>
 
     <!-- 2001202287 - Vanigar 300.
-         Unlocks the Godhumai Rotti chain and unhides the Angavastram and
-         Olai Suvadi chains. -->
+         Unlocks the Godhumai Rotti chain and the Marudia Town Hall, and unhides
+         the Angavastram and Olai Suvadi chains.
+         The Town Hall is placed here by owner direction, as the service
+         building of the first Vanigar threshold need, not by vanilla order:
+         vanilla unlocks town hall_colony01 (101285) already at Obrero 1
+         (trigger 130241). Recorded as a deliberate divergence.
+         The Pier and Cannon Tower are here because vanilla unlocks its New
+         World pier harbor_colony01_08 (101344) and cannon tower
+         harbor_colony01_05 (101570) at Obrero 300 (trigger 130242); before that
+         they are grey previews under 130241, which is what the Vanigar entry
+         trigger 2001202286's unhide list is for. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -675,6 +700,15 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>2001202165</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202148</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202174</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202173</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
@@ -737,8 +771,12 @@
     </ModOp>
 
     <!-- 2001202288 - Vanigar 600.
-         Unlocks the Angavastram and Olai Suvadi chains and unhides the three
-         closing chains. -->
+         Unlocks the Angavastram and Olai Suvadi chains and the Marudia Hospital,
+         and unhides the three closing chains. The Hospital comes here because
+         vanilla puts its New World hospital institution_colony01_03 (101276) at
+         Obrero 600 (trigger 130243), one step above the first service set. It
+         also carries Vanigar workforce 2001202037, a tier only reachable after
+         the Vanigar residence exists. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -770,6 +808,9 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001202167</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202147</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
