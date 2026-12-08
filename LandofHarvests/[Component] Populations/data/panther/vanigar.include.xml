@@ -76,7 +76,11 @@
                             <SupplyWeight>5</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001202031</Population>
+                                <MinPopulationAmount>300</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -84,8 +88,12 @@
                             <Amount>0.000416667</Amount>
                             <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
-                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>599</NoWeightPopulationCount>
+                            <FullWeightPopulationCount>1000</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001202031</Population>
+                                <MinPopulationAmount>600</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -93,8 +101,12 @@
                             <Amount>0.0002</Amount>
                             <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
-                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>599</NoWeightPopulationCount>
+                            <FullWeightPopulationCount>1000</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001202031</Population>
+                                <MinPopulationAmount>600</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -102,8 +114,12 @@
                             <Amount>0.0002</Amount>
                             <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
-                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
+                            <FullWeightPopulationCount>1500</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001202031</Population>
+                                <MinPopulationAmount>1000</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -111,8 +127,12 @@
                             <Amount>0.0002</Amount>
                             <HappinessValue>6</HappinessValue>
                             <MoneyValue>25</MoneyValue>
-                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
+                            <FullWeightPopulationCount>1500</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001202031</Population>
+                                <MinPopulationAmount>1000</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -120,8 +140,12 @@
                             <Amount>0.0002</Amount>
                             <HappinessValue>8</HappinessValue>
                             <MoneyValue>25</MoneyValue>
-                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
+                            <FullWeightPopulationCount>1500</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>0</NoWeightPopulationCount>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001202031</Population>
+                                <MinPopulationAmount>1000</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <!-- LIFESTYLE NEEDS (IsBonusNeed) -->
