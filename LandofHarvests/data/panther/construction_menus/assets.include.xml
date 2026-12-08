@@ -333,12 +333,12 @@
     <!-- The eight harbour buildings in the sorted view (the flat Harbour tab is
          kept beside the two tier subcategories). Every entry is listed here
          regardless of phase, so the tab itself is stable. Phases: Quay
-         (2001202149) at entry (SBR always_on_entry); Commuter Pier (2001202176)
-         at Uzhavar 100 (trigger 2001202291); Depot (2001202157), Harbourmaster's
-         Office (2001202158), Mounted Guns (2001202159) and Repair Crane
-         (2001202175) at Vanigar entry (trigger 2001202286); Pier (2001202174)
-         and Cannon Tower (2001202173) greyed from Vanigar entry and unlocked at
-         Vanigar 300 (trigger 2001202287). -->
+         (2001202149) at entry (SBR always_on_entry); Depot (2001202157),
+         Harbourmaster's Office (2001202158), Mounted Guns (2001202159) and
+         Repair Crane (2001202175) at Vanigar entry (trigger 2001202286); Pier
+         (2001202174) and Cannon Tower (2001202173) greyed from Vanigar entry and
+         unlocked at Vanigar 300 (trigger 2001202287); Commuter Pier (2001202176)
+         at Vanigar 300 (trigger 2001202287). -->
     <ModOp Type="addNextSibling" GUID='2001202155'>
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -400,11 +400,11 @@
          <Locked /> and renders under the unlocked Uzhavar tier; it is added
          to the creative-mode trigger 2001202290 so the whole menu unlocks in
          creative too.
-         Membership is phase-matched: Quay 2001202149 (SBR always_on_entry)
-         and Commuter Pier 2001202176 (unlock trigger 2001202291, Uzhavar
-         100). The Commuter Pier sits here, not in the Vanigar Big Harbour
-         submenu, because its phase is an Uzhavar count and it carries
-         Uzhavar workforce 2001202027. Vanilla has no New World commuter pier:
+         Membership is phase-matched: only the Quay 2001202149 (SBR
+         always_on_entry) is left. The Commuter Pier (2001202176) moved to the
+         Vanigar Big Harbour submenu (2001202178) by owner decision 2026-12-09:
+         its tab and its unlock phase must agree, and it now unlocks at Vanigar
+         300 (trigger 2001202287). Vanilla has no New World commuter pier:
          harbor_16 (Commuter Pier) 101642 lives in the Old World Large Harbour
          submenu 500954 (Engineer tier, pool 130120), and the Colony01 tier
          lists never reference it. That is a content gap, not a wiring bug. -->
@@ -421,9 +421,6 @@
                     <BuildingList>
                             <Item>
                                 <Building>2001202149</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202176</Building>
                             </Item>
                         </BuildingList>
                 </ConstructionCategory>
@@ -450,11 +447,13 @@
          Membership is phase-matched to the Vanigar triggers: Depot
          2001202157, Harbourmaster's Office 2001202158, Mounted Guns 2001202159
          and Repair Crane 2001202175 (all unlocked at Vanigar entry 2001202286),
-         then Pier 2001202174 and Cannon Tower 2001202173 (unlocked at Vanigar
-         300, trigger 2001202287). The Depot, Harbourmaster's Office, Mounted
-         Guns and Repair Crane used to sit in the Uzhavar Small Harbour submenu
-         while unlocking at Vanigar entry; they are moved here so the submenu
-         matches the unlock phase. Vanilla nests the same way: 501007 ("Small
+         then Pier 2001202174, Cannon Tower 2001202173 and Commuter Pier
+         2001202176 (all unlocked at Vanigar 300, trigger 2001202287). The
+         Depot, Harbourmaster's Office, Mounted Guns and Repair Crane used to
+         sit in the Uzhavar Small Harbour submenu while unlocking at Vanigar
+         entry; they are moved here so the submenu matches the unlock phase, and
+         the Commuter Pier joined them by owner decision 2026-12-09. Vanilla
+         nests the same way: 501007 ("Small
          Harbour", under the Jornalero tier 25000193) holds Depot 101278 and
          Harbourmaster's Office 101286, both unlocked at Jornalero 100 by
          trigger 130238; 501008 ("Big Harbour", under the Obrero tier 25000194)
@@ -488,6 +487,9 @@
                             </Item>
                             <Item>
                                 <Building>2001202173</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202176</Building>
                             </Item>
                         </BuildingList>
                 </ConstructionCategory>

@@ -1266,8 +1266,12 @@
          Marudia Commuter Pier (2001202176)
          Vanilla source: harbor_16 (Commuter Pier) (101642), Template WorkforceConnector.
          Vanilla has no Colony01 variant, so the region is added to the Building block
-         and the region-agnostic workforce_transfer_building.cfg model is kept. Cost and
-         the WorkforceConnector/Area unique flag verbatim. Workforce Vanigar 2001202037.
+         and the region-agnostic workforce_transfer_building.cfg model is kept. The
+         WorkforceConnector/Area unique flag is verbatim. Priced by owner decision
+         (2026-12-09) as 10000 coins, 50 timber (1010196) and 50 bricks (1010205),
+         the Marudia Pier (2001202174) entry shape, replacing vanilla's
+         25000/steel beams 50/windows 40/reinforced concrete 30. Workforce Vanigar
+         2001202037.
          ===================================================================== -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
@@ -1319,55 +1323,16 @@
                 <Cost>
                     <Costs>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>0</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>WorkforceConnector</TemplateName>
-                                        <Index>0</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                            <Amount>25000</Amount>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>10000</Amount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>1</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>WorkforceConnector</TemplateName>
-                                        <Index>1</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                            <Ingredient>1010218</Ingredient>
+                            <Ingredient>1010196</Ingredient>
                             <Amount>50</Amount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>2</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>WorkforceConnector</TemplateName>
-                                        <Index>2</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                            <Ingredient>1010207</Ingredient>
-                            <Amount>40</Amount>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>3</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>WorkforceConnector</TemplateName>
-                                        <Index>3</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                            <Ingredient>1010202</Ingredient>
-                            <Amount>30</Amount>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>50</Amount>
                         </Item>
                     </Costs>
                     <InfluenceCostType>WorkforceTransfer</InfluenceCostType>

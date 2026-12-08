@@ -227,10 +227,10 @@
     </ModOp>
 
     <!-- 2001202291 - Uzhavar 100.
-         Unlocks the Veshti chain and the Marudia Commuter Pier, and unhides the
-         Korai Paai chain. The Commuter Pier is the Veshti phase's harbour
-         building: its menu entry moved here from the Vanigar tab so tab and
-         phase agree. -->
+         Unlocks the Veshti chain and unhides the Korai Paai chain. The
+         Commuter Pier (2001202176) used to sit here; it moved to the Vanigar
+         tab at Vanigar 300 (2001202287) by owner decision 2026-12-09, because
+         its tab and its phase must agree. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -259,9 +259,6 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>2001202161</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202176</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
@@ -421,9 +418,8 @@
          to sit here moved out, because every one of them is a Vanigar-tab
          entry: a tab renders when any leaf under it is unlocked, so unlocking
          them at 300 Uzhavar lit the Vanigar tab with no Vanigar house. Their
-         new phases are Hospital at Vanigar 600 (2001202288), Town Hall, Pier
-         and Cannon Tower at Vanigar 300 (2001202287), and Commuter Pier at
-         Uzhavar 100 (2001202291).
+         new phases are Hospital at Vanigar 600 (2001202288), and Town Hall,
+         Pier, Cannon Tower and Commuter Pier at Vanigar 300 (2001202287).
          The five Uzhavar-tier harbour buildings (Quay 2001202149, Depot
          2001202157, Harbourmaster's Office 2001202158, Mounted Guns 2001202159,
          Repair Crane 2001202175) are not here: the Quay is SBR always_on_entry
@@ -661,8 +657,8 @@
     </ModOp>
 
     <!-- 2001202287 - Vanigar 300.
-         Unlocks the Godhumai Rotti chain and the Marudia Town Hall, and unhides
-         the Angavastram and Olai Suvadi chains.
+         Unlocks the Godhumai Rotti chain, the Marudia Town Hall and the
+         Commuter Pier, and unhides the Angavastram and Olai Suvadi chains.
          The Town Hall is placed here by owner direction, as the service
          building of the first Vanigar threshold need, not by vanilla order:
          vanilla unlocks town hall_colony01 (101285) already at Obrero 1
@@ -671,7 +667,10 @@
          World pier harbor_colony01_08 (101344) and cannon tower
          harbor_colony01_05 (101570) at Obrero 300 (trigger 130242); before that
          they are grey previews under 130241, which is what the Vanigar entry
-         trigger 2001202286's unhide list is for. -->
+         trigger 2001202286's unhide list is for.
+         The Commuter Pier (2001202176) joins them by owner decision
+         2026-12-09: it sits in the Vanigar Big Harbour submenu (2001202178),
+         so it unlocks with the tab's own phase instead of at Uzhavar 100. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -709,6 +708,9 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001202173</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202176</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
