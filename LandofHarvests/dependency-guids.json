@@ -6,5 +6,21 @@
       "1888999915": "Product Palm Leaves",
       "1888999916": "FreeAreaBuilding Palms Plantation"
     }
+  },
+  "Shared_Charpai": {
+    "version": "1.0",
+    "source": "Mod-Library/india-prods/[Product] Shared_Charpai (ModID Shared_Charpai)",
+    "guids": {
+      "1900100307": "Product Charpai",
+      "1900100308": "InfoDescription Charpai",
+      "19001002308": "Text Charpai description"
+    }
+  },
+  "Shared_Arrak": {
+    "version": "1.0",
+    "source": "Mod-Library/india-prods/[Product] Shared_Arrak (ModID Shared_Arrak)",
+    "guids": {
+      "1900100246": "Product Arrak"
+    }
   }
 }
