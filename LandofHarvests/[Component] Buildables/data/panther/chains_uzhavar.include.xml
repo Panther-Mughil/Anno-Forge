@@ -537,7 +537,7 @@
                 <Standard>
                     <GUID>2001202179</GUID>
                     <Name>Koodai Workshop</Name>
-                    <IconFilename>data/graphics/icons/icon_paai.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_koodai.png</IconFilename>
                     <InfoDescription>2001202484</InfoDescription>
                 </Standard>
                 <Building>
@@ -671,7 +671,7 @@
                 <Standard>
                     <GUID>2001202181</GUID>
                     <Name>Ellu Oil Press</Name>
-                    <IconFilename>data/graphics/icons/icon_coconutoil.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_sesameoil.png</IconFilename>
                     <InfoDescription>2001202485</InfoDescription>
                 </Standard>
                 <Building>

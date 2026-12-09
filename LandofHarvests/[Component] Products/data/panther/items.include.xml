@@ -896,7 +896,7 @@
             </Values>
         </Asset>
     </ModOp>
-    <!-- Koodai (placeholder icon: icon_paai.png) -->
+    <!-- Koodai -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>Product</Template>
@@ -904,7 +904,7 @@
                 <Standard>
                     <GUID>2001202083</GUID>
                     <Name>Koodai</Name>
-                    <IconFilename>data/graphics/icons/icon_paai.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_koodai.png</IconFilename>
                     <InfoDescription>2001202481</InfoDescription>
                 </Standard>
                 <Text>
@@ -935,7 +935,7 @@
             </Values>
         </Asset>
     </ModOp>
-    <!-- Ellu (placeholder icon: icon_kambu.png) -->
+    <!-- Ellu -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>Product</Template>
@@ -943,7 +943,7 @@
                 <Standard>
                     <GUID>2001202084</GUID>
                     <Name>Ellu</Name>
-                    <IconFilename>data/graphics/icons/icon_kambu.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_ellu.png</IconFilename>
                     <InfoDescription>2001202482</InfoDescription>
                 </Standard>
                 <Text>
@@ -974,7 +974,7 @@
             </Values>
         </Asset>
     </ModOp>
-    <!-- Sesame Oil (placeholder icon: icon_coconutoil.png) -->
+    <!-- Sesame Oil -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>Product</Template>
@@ -982,7 +982,7 @@
                 <Standard>
                     <GUID>2001202085</GUID>
                     <Name>Sesame Oil</Name>
-                    <IconFilename>data/graphics/icons/icon_coconutoil.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_sesameoil.png</IconFilename>
                     <InfoDescription>2001202483</InfoDescription>
                 </Standard>
                 <Text>

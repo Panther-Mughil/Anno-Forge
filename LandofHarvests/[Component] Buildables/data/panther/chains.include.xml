@@ -395,7 +395,7 @@
                 <Standard>
                     <GUID>2001202182</GUID>
                     <Name>Koodai chain</Name>
-                    <IconFilename>data/graphics/icons/icon_paai.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_koodai.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202179</Building>
@@ -432,7 +432,7 @@
                 <Standard>
                     <GUID>2001202183</GUID>
                     <Name>Sesame Oil chain</Name>
-                    <IconFilename>data/graphics/icons/icon_coconutoil.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_sesameoil.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202181</Building>
