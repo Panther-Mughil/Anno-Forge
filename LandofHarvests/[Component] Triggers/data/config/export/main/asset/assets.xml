@@ -823,9 +823,6 @@
                                                 <Asset>2001202168</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001202169</Asset>
-                                            </Item>
-                                            <Item>
                                                 <Asset>2001202170</Asset>
                                             </Item>
                                         </UnhideAssets>
@@ -910,9 +907,6 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>2001202168</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202169</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202170</Asset>
@@ -1339,7 +1333,7 @@
     </ModOp>
 
     <!-- 2001202294 - Uzhavar 250.
-         Unlocks the Ellu Farm and the Ellu chain. -->
+         Unlocks the Ellu Farm, the Ellu chain and the Vetrilai Pakku chain. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -1371,6 +1365,9 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001202183</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202169</Asset>
                                             </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>

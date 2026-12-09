@@ -102,8 +102,6 @@
                             <Amount>0.0002</Amount>
                             <HappinessValue>6</HappinessValue>
                             <MoneyValue>25</MoneyValue>
-                            <FullWeightPopulationCount>1500</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>

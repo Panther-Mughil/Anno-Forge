@@ -2121,18 +2121,6 @@
                                   <Ingredient>1010196</Ingredient>
                                   <Amount>5</Amount>
                                 </Item>
-                                <Item>
-                                  <Ingredient>1010205</Ingredient>
-                                </Item>
-                                <Item>
-                                  <Ingredient>1010218</Ingredient>
-                                </Item>
-                                <Item>
-                                  <Ingredient>1010207</Ingredient>
-                                </Item>
-                                <Item>
-                                  <Ingredient>1010202</Ingredient>
-                                </Item>
                               </Costs>
                             </Cost>
                             <Object>
@@ -2285,18 +2273,6 @@
                                 <Item>
                                   <Ingredient>1010196</Ingredient>
                                   <Amount>10</Amount>
-                                </Item>
-                                <Item>
-                                  <Ingredient>1010205</Ingredient>
-                                </Item>
-                                <Item>
-                                  <Ingredient>1010218</Ingredient>
-                                </Item>
-                                <Item>
-                                  <Ingredient>1010207</Ingredient>
-                                </Item>
-                                <Item>
-                                  <Ingredient>1010202</Ingredient>
                                 </Item>
                               </Costs>
                             </Cost>

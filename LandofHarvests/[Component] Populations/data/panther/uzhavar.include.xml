@@ -87,6 +87,15 @@
                             <NoWeightPopulationCount>299</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
+                        <Item>
+                            <Product>2001202069</Product>
+                            <Amount>0.0002</Amount>
+                            <HappinessValue>6</HappinessValue>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>250</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>249</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
                         <!-- LIFESTYLE NEEDS (IsBonusNeed) -->
                         <Item>
                             <Product>1010240</Product>
