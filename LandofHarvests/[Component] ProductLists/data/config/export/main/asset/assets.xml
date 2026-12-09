@@ -82,6 +82,15 @@
                         <Item>
                             <Product>2001202082</Product>
                         </Item>
+                        <Item>
+                            <Product>2001202083</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202084</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202085</Product>
+                        </Item>
                         <!-- LIFESTYLE NEEDS (IsBonusNeed) -->
                         <Item>
                             <Product>1010240</Product>
@@ -246,6 +255,20 @@
     <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001202064']" Path="/Values/ProductList/List">
         <Item>
             <Product>2001202064</Product>
+        </Item>
+    </ModOp>
+
+    <!-- AgriculturalGoods_SouthAmerica 502038: Ellu 2001202084 (Resource good) -->
+    <ModOp Type="add" GUID="502038" Condition="!~/Values/ProductList/List/Item[Product='2001202084']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202084</Product>
+        </Item>
+    </ModOp>
+
+    <!-- IntermediateGoods_SouthAmerica 502044: Sesame Oil 2001202085 (ProductCategory 11703) -->
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001202085']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202085</Product>
         </Item>
     </ModOp>
 </ModOps>

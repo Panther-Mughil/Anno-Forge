@@ -356,6 +356,9 @@
                                             <Item>
                                                 <Asset>2001202135</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001202182</Asset>
+                                            </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>
@@ -1088,6 +1091,15 @@
                                             <Item>
                                                 <Asset>2001202170</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001202182</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202180</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202183</Asset>
+                                            </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
@@ -1177,6 +1189,15 @@
                                             <Item>
                                                 <Asset>2001202170</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001202182</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202180</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202183</Asset>
+                                            </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>
@@ -1195,6 +1216,183 @@
                                                 <ConditionPropsNegatable />
                                                 <Condition />
                                                 <ConditionIsCreativeMode />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202293 - Uzhavar 150.
+         Unlocks the Koodai chain and unhides the Ellu Farm and the Ellu chain. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202293</GUID>
+                    <Name>Marudia Uzhavar population 150</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202182</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202180</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202183</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionPlayerCounter</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionPlayerCounter>
+                                                    <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                                    <Context>2001202021</Context>
+                                                    <CounterAmount>150</CounterAmount>
+                                                </ConditionPlayerCounter>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202294 - Uzhavar 250.
+         Unlocks the Ellu Farm and the Ellu chain. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202294</GUID>
+                    <Name>Marudia Uzhavar population 250</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202180</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202183</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionPlayerCounter</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionPlayerCounter>
+                                                    <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                                    <Context>2001202021</Context>
+                                                    <CounterAmount>250</CounterAmount>
+                                                </ConditionPlayerCounter>
                                             </Values>
                                         </TriggerCondition>
                                     </Trigger>

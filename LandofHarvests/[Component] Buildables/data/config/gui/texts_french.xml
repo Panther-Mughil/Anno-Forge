@@ -507,5 +507,41 @@
             <GUID>2001202480</GUID>
             <Text>Connects the island's workforce pools across the harbour.</Text>
         </Text>
+        <Text>
+            <GUID>2001202179</GUID>
+            <Text>Koodai Workshop</Text>
+        </Text>
+        <Text>
+            <GUID>2001202484</GUID>
+            <Text>Weaves palm leaves into koodai baskets.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202181</GUID>
+            <Text>Ellu Oil Press</Text>
+        </Text>
+        <Text>
+            <GUID>2001202485</GUID>
+            <Text>Presses sesame seeds into golden oil.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202180</GUID>
+            <Text>Ellu Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202486</GUID>
+            <Text>Fields of sesame, grown for its oil-rich seeds.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202473</GUID>
+            <Text>Ellu Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202182</GUID>
+            <Text>Koodai</Text>
+        </Text>
+        <Text>
+            <GUID>2001202183</GUID>
+            <Text>Sesame Oil</Text>
+        </Text>
     </ModOp>
 </ModOps>

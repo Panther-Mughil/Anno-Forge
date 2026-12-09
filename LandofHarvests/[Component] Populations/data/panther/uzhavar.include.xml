@@ -28,7 +28,7 @@
                         <Item>
                             <Product>2001202060</Product>
                             <Amount>0.00047619</Amount>
-                            <SupplyWeight>5</SupplyWeight>
+                            <SupplyWeight>8</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>100</FullWeightPopulationCount>
                             <NoWeightPopulationCount>49</NoWeightPopulationCount>
@@ -37,7 +37,7 @@
                         <Item>
                             <Product>2001202061</Product>
                             <Amount>0.000416667</Amount>
-                            <SupplyWeight>3</SupplyWeight>
+                            <SupplyWeight>6</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>200</FullWeightPopulationCount>
                             <NoWeightPopulationCount>99</NoWeightPopulationCount>
@@ -46,10 +46,28 @@
                         <Item>
                             <Product>2001202062</Product>
                             <Amount>0.0002</Amount>
-                            <SupplyWeight>2</SupplyWeight>
+                            <SupplyWeight>4</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>200</FullWeightPopulationCount>
                             <NoWeightPopulationCount>199</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202083</Product>
+                            <Amount>0.0002</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>149</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202085</Product>
+                            <Amount>0.0002</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>500</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>249</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -197,6 +215,12 @@
                             <Product>2001202062</Product>
                         </Item>
                         <Item>
+                            <Product>2001202083</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202085</Product>
+                        </Item>
+                        <Item>
                             <Product>2001202063</Product>
                         </Item>
                         <!-- LIFESTYLE NEEDS (IsBonusNeed) -->
@@ -257,6 +281,15 @@
                         </Item>
                         <Item>
                             <Product>2001202073</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202083</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202084</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202085</Product>
                         </Item>
                         <!-- LIFESTYLE NEEDS (IsBonusNeed) -->
                         <Item>

@@ -184,5 +184,29 @@
             <GUID>2001202422</GUID>
             <Text>Leather tanned from cattle hides.</Text>
         </Text>
+        <Text>
+            <GUID>2001202083</GUID>
+            <Text>Koodai</Text>
+        </Text>
+        <Text>
+            <GUID>2001202481</GUID>
+            <Text>Woven palm baskets for carrying and storing grain and goods.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202084</GUID>
+            <Text>Ellu</Text>
+        </Text>
+        <Text>
+            <GUID>2001202482</GUID>
+            <Text>Sesame seeds, pressed for oil and ground into food.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202085</GUID>
+            <Text>Sesame Oil</Text>
+        </Text>
+        <Text>
+            <GUID>2001202483</GUID>
+            <Text>Golden oil pressed from sesame seeds, used for cooking and lamps.</Text>
+        </Text>
     </ModOp>
 </ModOps>

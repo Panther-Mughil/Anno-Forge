@@ -73,5 +73,9 @@
             <GUID>2001202241</GUID>
             <Text>Rice</Text>
         </Text>
+        <Text>
+            <GUID>2001202242</GUID>
+            <Text>Ellu</Text>
+        </Text>
     </ModOp>
 </ModOps>

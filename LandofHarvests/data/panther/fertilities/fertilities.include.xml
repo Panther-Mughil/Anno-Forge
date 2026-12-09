@@ -238,4 +238,31 @@
             <GUID>2001202241</GUID>
         </Item>
     </ModOp>
+    <ModOp Type="addNextSibling" GUID="1010571">
+        <Asset>
+            <Template>Fertility</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202242</GUID>
+                    <Name>Ellu Fertility</Name>
+                    <IconFilename>data/graphics/icons/icon_kambu.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Ellu (Sesame)</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Fertility />
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202242']">
+        <Item>
+            <GUID>2001202242</GUID>
+        </Item>
+    </ModOp>
+
 </ModOps>

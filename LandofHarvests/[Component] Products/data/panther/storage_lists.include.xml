@@ -114,4 +114,19 @@
             <Product>2001202082</Product>
         </Item>
     </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001202083']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001202083</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001202084']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001202084</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001202085']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001202085</Product>
+        </Item>
+    </ModOp>
 </ModOps>
