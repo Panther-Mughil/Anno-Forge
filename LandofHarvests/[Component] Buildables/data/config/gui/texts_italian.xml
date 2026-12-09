@@ -85,18 +85,6 @@
             <Text>Cooking House</Text>
         </Text>
         <Text>
-            <GUID>2001202117</GUID>
-            <Text>Wheat Farm</Text>
-        </Text>
-        <Text>
-            <GUID>2001202118</GUID>
-            <Text>Flour Mill</Text>
-        </Text>
-        <Text>
-            <GUID>2001202119</GUID>
-            <Text>Rotti Kitchen</Text>
-        </Text>
-        <Text>
             <GUID>2001202120</GUID>
             <Text>Flax Farm</Text>
         </Text>
@@ -163,18 +151,6 @@
         <Text>
             <GUID>2001202431</GUID>
             <Text>Boils rice grains into rice, the meal of the Vanigar.</Text>
-        </Text>
-        <Text>
-            <GUID>2001202432</GUID>
-            <Text>Fields of wheat for flour and rotti.</Text>
-        </Text>
-        <Text>
-            <GUID>2001202433</GUID>
-            <Text>Grinds wheat into flour.</Text>
-        </Text>
-        <Text>
-            <GUID>2001202434</GUID>
-            <Text>Bakes godhumai rotti on a clay griddle.</Text>
         </Text>
         <Text>
             <GUID>2001202435</GUID>
@@ -301,10 +277,6 @@
             <Text>Rice chain</Text>
         </Text>
         <Text>
-            <GUID>2001202165</GUID>
-            <Text>Godhumai Rotti</Text>
-        </Text>
-        <Text>
             <GUID>2001202166</GUID>
             <Text>Angavastram</Text>
         </Text>
@@ -338,10 +310,6 @@
         <Text>
             <GUID>2001202462</GUID>
             <Text>Paddy Field</Text>
-        </Text>
-        <Text>
-            <GUID>2001202463</GUID>
-            <Text>Wheat Field</Text>
         </Text>
         <Text>
             <GUID>2001202464</GUID>

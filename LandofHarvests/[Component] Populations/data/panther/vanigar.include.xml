@@ -62,15 +62,6 @@
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
-                            <Product>2001202065</Product>
-                            <Amount>0.00047619</Amount>
-                            <SupplyWeight>5</SupplyWeight>
-                            <MoneyValue>25</MoneyValue>
-                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
-                        </Item>
-                        <Item>
                             <Product>2001202066</Product>
                             <Amount>0.000416667</Amount>
                             <SupplyWeight>3</SupplyWeight>
@@ -248,9 +239,6 @@
                             <Product>1440200</Product>
                         </Item>
                         <Item>
-                            <Product>2001202065</Product>
-                        </Item>
-                        <Item>
                             <Product>2001202066</Product>
                         </Item>
                         <Item>
@@ -308,9 +296,6 @@
                         </Item>
                         <Item>
                             <Product>2001202064</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202065</Product>
                         </Item>
                         <Item>
                             <Product>2001202066</Product>

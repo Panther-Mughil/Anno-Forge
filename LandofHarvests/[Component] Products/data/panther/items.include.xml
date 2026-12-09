@@ -194,45 +194,6 @@
             </Values>
         </Asset>
     </ModOp>
-    <!-- Godhumai Rotti -->
-    <ModOp Type="addNextSibling" GUID="1010217">
-        <Asset>
-            <Template>Product</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001202065</GUID>
-                    <Name>Godhumai Rotti</Name>
-                    <IconFilename>data/graphics/icons/icon_godhumairotti.png</IconFilename>
-                    <InfoDescription>2001202405</InfoDescription>
-                </Standard>
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Godhumai Rotti</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-                <Locked />
-                <Product>
-                    <StorageLevel>Building</StorageLevel>
-                    <ProductCategory>11704</ProductCategory>
-                    <BasePrice>80</BasePrice>
-                    <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
-                    <ProductionRegions>
-                        <Item>
-                            <RegionType>Colony01</RegionType>
-                        </Item>
-                    </ProductionRegions>
-                </Product>
-                <ExpeditionAttribute>
-                    <BaseMorale>0</BaseMorale>
-                    <ExpeditionAttributes />
-                </ExpeditionAttribute>
-            </Values>
-        </Asset>
-    </ModOp>
     <!-- Angavastram -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
