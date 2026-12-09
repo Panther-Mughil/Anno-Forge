@@ -2790,7 +2790,7 @@
                             <Standard>
                               <GUID>2001202123</GUID>
                               <Name>Palm Farm</Name>
-                              <IconFilename>data/graphics/icons/icon_palm.png</IconFilename>
+                              <IconFilename>data/ui/Icons/PalmL.png</IconFilename>
                               <InfoDescription>2001202438</InfoDescription>
                             </Standard>
                             <Building>
