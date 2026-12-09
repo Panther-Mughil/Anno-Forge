@@ -506,45 +506,6 @@
             </Values>
         </Asset>
     </ModOp>
-    <!-- Palm Leaf -->
-    <ModOp Type="addNextSibling" GUID="1010217">
-        <Asset>
-            <Template>Product</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001202074</GUID>
-                    <Name>Palm Leaf</Name>
-                    <IconFilename>data/graphics/icons/icon_palm.png</IconFilename>
-                    <InfoDescription>2001202414</InfoDescription>
-                </Standard>
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Palm Leaf</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-                <Locked />
-                <Product>
-                    <StorageLevel>Building</StorageLevel>
-                    <ProductCategory>11702</ProductCategory>
-                    <BasePrice>5</BasePrice>
-                    <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
-                    <ProductionRegions>
-                        <Item>
-                            <RegionType>Colony01</RegionType>
-                        </Item>
-                    </ProductionRegions>
-                </Product>
-                <ExpeditionAttribute>
-                    <BaseMorale>0</BaseMorale>
-                    <ExpeditionAttributes />
-                </ExpeditionAttribute>
-            </Values>
-        </Asset>
-    </ModOp>
     <!-- Cattle -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>

@@ -5,12 +5,14 @@
   "ModDependencies": [
     "Streets_Unified",
     "rice-newhorizons",
-    "session_based_regions"
+    "session_based_regions",
+    "Palm_Leaves"
   ],
   "LoadAfterIds": [
     "Streets_Unified",
     "rice-newhorizons",
-    "session_based_regions"
+    "session_based_regions",
+    "Palm_Leaves"
   ],
   "Category": {
     "Chinese": "Gameplay",

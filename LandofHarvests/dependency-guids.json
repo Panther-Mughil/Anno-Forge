@@ -1,0 +1,10 @@
+{
+  "Palm_Leaves": {
+    "version": "1.0",
+    "source": "Mod-Library/return-to-the-orient/shared_products/[Product] PalmLeaf_Satanoy (ModID Palm_Leaves)",
+    "guids": {
+      "1888999915": "Product Palm Leaves",
+      "1888999916": "FreeAreaBuilding Palms Plantation"
+    }
+  }
+}

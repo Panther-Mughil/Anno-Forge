@@ -64,11 +64,6 @@
             <Product>2001202073</Product>
         </Item>
     </ModOp>
-    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001202074']" Path="/Values/ProductStorageList/ProductList">
-        <Item>
-            <Product>2001202074</Product>
-        </Item>
-    </ModOp>
     <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001202075']" Path="/Values/ProductStorageList/ProductList">
         <Item>
             <Product>2001202075</Product>
