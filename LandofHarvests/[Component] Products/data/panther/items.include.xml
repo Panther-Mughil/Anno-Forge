@@ -965,4 +965,43 @@
             </Values>
         </Asset>
     </ModOp>
+    <!-- Jaggery -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202087</GUID>
+                    <Name>Jaggery</Name>
+                    <IconFilename>data/graphics/icons/icon_jaggery.png</IconFilename>
+                    <InfoDescription>2001202308</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Jaggery</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>40</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>

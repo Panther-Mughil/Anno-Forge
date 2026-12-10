@@ -511,5 +511,25 @@
             <GUID>2001202183</GUID>
             <Text>Sesame Oil</Text>
         </Text>
+        <Text>
+            <GUID>2001202090</GUID>
+            <Text>Jaggery Mill</Text>
+        </Text>
+        <Text>
+            <GUID>2001202091</GUID>
+            <Text>Arrack Distillery</Text>
+        </Text>
+        <Text>
+            <GUID>2001202300</GUID>
+            <Text>Squeezes sugar cane into jaggery, the raw sugar of Marudia.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202301</GUID>
+            <Text>Distils jaggery into arrack, the drink of the Vanigar.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202184</GUID>
+            <Text>Arrack</Text>
+        </Text>
     </ModOp>
 </ModOps>
