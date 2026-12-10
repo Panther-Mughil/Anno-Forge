@@ -212,5 +212,13 @@
             <GUID>2001202309</GUID>
             <Text>A dense sweet of flour and jaggery, cooked in ghee and cut into squares.</Text>
         </Text>
+        <Text>
+            <GUID>2001202089</GUID>
+            <Text>Brass Plates</Text>
+        </Text>
+        <Text>
+            <GUID>2001202310</GUID>
+            <Text>Rolled sheets of brass, worked for fittings and vessels.</Text>
+        </Text>
     </ModOp>
 </ModOps>

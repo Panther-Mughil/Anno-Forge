@@ -587,5 +587,17 @@
             <GUID>2001202186</GUID>
             <Text>Coffee</Text>
         </Text>
+        <Text>
+            <GUID>2001202097</GUID>
+            <Text>Brass Smith</Text>
+        </Text>
+        <Text>
+            <GUID>2001202307</GUID>
+            <Text>Hammers imported brass into brass plates.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202187</GUID>
+            <Text>Brass Plates</Text>
+        </Text>
     </ModOp>
 </ModOps>

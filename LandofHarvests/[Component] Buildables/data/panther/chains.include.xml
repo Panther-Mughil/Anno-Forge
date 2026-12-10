@@ -518,4 +518,31 @@
             </Values>
         </Asset>
     </ModOp>
+
+    <!-- Brass Plates chain -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202187</GUID>
+                    <Name>Brass Plates chain</Name>
+                    <IconFilename>data/graphics/icons/icon_brass_plates.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202097</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Brass Plates</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>
