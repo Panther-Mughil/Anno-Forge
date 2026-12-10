@@ -1660,8 +1660,10 @@
          2001202000) reveals the locked Marudia session. It is NOT gated on
          ConditionActiveSession: it must fire from any session, cold, which is
          the opposite of the in-Marudia progression triggers above.
-         The 2 s ResetTrigger re-arms after a host round trip, as everywhere
-         else in this file. -->
+         The ResetTrigger is the vanilla one-shot form used by the session-unlock
+         trigger 4317 (IsBaseAutoCreateAsset + EmptyAutoCreateValue), so the
+         expedition is offered once only and is not re-offered after the voyage
+         completes; a region unlock is never re-locked, so it needs no re-arm. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -1725,19 +1727,9 @@
                         </Item>
                     </SubTriggers>
                     <ResetTrigger>
-                        <Template>AutoCreateTrigger</Template>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                         <Values>
-                            <Trigger>
-                                <TriggerCondition>
-                                    <Template>ConditionTimer</Template>
-                                    <Values>
-                                        <Condition />
-                                        <ConditionTimer>
-                                            <TimeLimit>2000</TimeLimit>
-                                        </ConditionTimer>
-                                    </Values>
-                                </TriggerCondition>
-                            </Trigger>
+                            <EmptyAutoCreateValue />
                         </Values>
                     </ResetTrigger>
                 </Trigger>
