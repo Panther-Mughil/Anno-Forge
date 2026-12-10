@@ -44,55 +44,13 @@
                             <Product>2001202070</Product>
                         </Item>
                         <Item>
-                            <Product>2001202071</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202072</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202073</Product>
-                        </Item>
-                        <Item>
-                            <Product>1888999915</Product>
-                        </Item>
-                        <Item>
                             <Product>1900100246</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202075</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202076</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202077</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202078</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202079</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202080</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202081</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202082</Product>
                         </Item>
                         <Item>
                             <Product>2001202083</Product>
                         </Item>
                         <Item>
-                            <Product>2001202084</Product>
-                        </Item>
-                        <Item>
                             <Product>2001202085</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001202086</Product>
                         </Item>
                         <Item>
                             <Product>2001202088</Product>
@@ -278,6 +236,44 @@
     <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001202085']" Path="/Values/ProductList/List">
         <Item>
             <Product>2001202085</Product>
+        </Item>
+    </ModOp>
+
+    <!-- IntermediateGoods_SouthAmerica 502044: Jaggery 2001202087 (ProductCategory 11703) -->
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001202087']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202087</Product>
+        </Item>
+    </ModOp>
+
+    <!-- ============================================================
+         Tier list top-ups. These three lists are defined by the
+         Populations component, so this component loads after it
+         (LoadAfterIds in modinfo.json). Each add is guarded on
+         itself, the same idempotent shape as the ops above.
+         Vanilla keeps service products out of consumer and unlock
+         lists (no Obrero/Jornalero consumer list holds one), so
+         Therukoothu Theatre 2001202086 is not added here.
+         ============================================================ -->
+
+    <!-- UzhavarConsumerGoods 2001202028: Vetrilai Pakku 2001202069, a live Uzhavar need -->
+    <ModOp Type="add" GUID="2001202028" Condition="!~/Values/ProductList/List/Item[Product='2001202069']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202069</Product>
+        </Item>
+    </ModOp>
+
+    <!-- UzhavarUnlockGoods 2001202029: Vetrilai Pakku 2001202069 -->
+    <ModOp Type="add" GUID="2001202029" Condition="!~/Values/ProductList/List/Item[Product='2001202069']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202069</Product>
+        </Item>
+    </ModOp>
+
+    <!-- VanigarUnlockGoods 2001202039: Jaggery 2001202087, the Wheat Halwa chain input -->
+    <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='2001202087']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202087</Product>
         </Item>
     </ModOp>
 </ModOps>

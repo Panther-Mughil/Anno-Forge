@@ -2,7 +2,8 @@
   "Version": "0.1.0",
   "ModID": "LoH_productlists",
   "LoadAfterIds": [
-    "land_of_harvests"
+    "land_of_harvests",
+    "LoH_populations"
   ],
   "Category": {
     "Chinese": "Component",
