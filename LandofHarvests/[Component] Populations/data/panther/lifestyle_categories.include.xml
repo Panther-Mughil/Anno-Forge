@@ -1,0 +1,38 @@
+<ModOps>
+    <!-- BUG 1 (LoH-22): the residence's Lifestyle Needs panel groups each bonus good
+         under a category from the global ObjectmenuResidenceScene (25000118) at
+         /Values/ObjectmenuResidenceScene/BonusNeeds/BonusNeeds/Item[Category='<text>']/Needs.
+         Each Item's Category is a vanilla Text asset that carries the group's title and
+         icon: 2289 "Food and Drink", 2290 "Health", 4837 "Crafts", 6364 "Delight", etc.
+         A lifestyle good that is in NO category renders under a blank header (grey square,
+         no title). Fish (1010200), Beer (1010214) and Cigars (1010259) are not in any
+         vanilla category list, so they fell into that blank group.
+         Fix: add each to the vanilla category vanilla uses for it. No new category, no new
+         text or icon: the vanilla Text assets already carry both in all 11 languages.
+          - Fish 1010200 and Beer 1010214 -> 2289 Food and Drink (Rum 1010257 is there).
+          - Cigars 1010259 -> 6364 Delight (Clay Pipes 114414, the other tobacco good, is there).
+         These only affect the panel for a residence that actually has the good as a
+         lifestyle need, so vanilla tiers (which use these goods as basic/luxury needs) are
+         unchanged. -->
+    <ModOp Type="add" GUID="25000118"
+        Path="/Values/ObjectmenuResidenceScene/BonusNeeds/BonusNeeds/Item[Category='2289']/Needs"
+        Condition="!~/Values/ObjectmenuResidenceScene/BonusNeeds/BonusNeeds/Item[Category='2289']/Needs/Item[BonusNeed='1010200']">
+        <Item>
+            <BonusNeed>1010200</BonusNeed>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="25000118"
+        Path="/Values/ObjectmenuResidenceScene/BonusNeeds/BonusNeeds/Item[Category='2289']/Needs"
+        Condition="!~/Values/ObjectmenuResidenceScene/BonusNeeds/BonusNeeds/Item[Category='2289']/Needs/Item[BonusNeed='1010214']">
+        <Item>
+            <BonusNeed>1010214</BonusNeed>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="25000118"
+        Path="/Values/ObjectmenuResidenceScene/BonusNeeds/BonusNeeds/Item[Category='6364']/Needs"
+        Condition="!~/Values/ObjectmenuResidenceScene/BonusNeeds/BonusNeeds/Item[Category='6364']/Needs/Item[BonusNeed='1010259']">
+        <Item>
+            <BonusNeed>1010259</BonusNeed>
+        </Item>
+    </ModOp>
+</ModOps>

@@ -2,4 +2,5 @@
     <Include File="../../../../panther/marudia.include.xml" />
     <Include File="../../../../panther/uzhavar.include.xml" />
     <Include File="../../../../panther/vanigar.include.xml" />
+    <Include File="../../../../panther/lifestyle_categories.include.xml" />
 </ModOps>
