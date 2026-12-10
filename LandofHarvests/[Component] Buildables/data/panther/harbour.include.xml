@@ -1405,4 +1405,420 @@
             </Values>
         </Asset>
     </ModOp>
+
+    <!-- =====================================================================
+         Flame Tower (2001202494)
+         Clone of the vanilla New World Flame Tower (632), name kept, no Marudia
+         prefix. Body uses the base-game harbor_05_colony01 model (the same one
+         the Cannon Tower uses). The turret is a copy of the base-game
+         harbor_05 turret shipped under data/graphics/buildings/special/
+         loh_flame_tower; no DLC-only model path is used. Cost follows the Marudia
+         big-harbour pattern (coins + timber + bricks).
+         ===================================================================== -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>HarborBuildingAttacker</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202494</GUID>
+                    <Name>Flame_Tower</Name>
+                    <IconFilename>data/graphics/icons/icon_flame_tower.png</IconFilename>
+                    <InfoDescription>2001202311</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildingCategoryName>11150</BuildingCategoryName>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                    <RemoveGrass>0</RemoveGrass>
+                </Blocking>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/harbor_05_colony01/harbor_05_colony01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202494</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <AmbientMoodProvider />
+                <Constructable />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>4000</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Costs>
+                    <InfluenceCostType>DefenseBuilding</InfluenceCostType>
+                    <InfluenceCostPoints>7</InfluenceCostPoints>
+                </Cost>
+                <Attackable>
+                    <AttackableType>HarbourBuilding</AttackableType>
+                    <MaximumHitPoints>1701</MaximumHitPoints>
+                    <DefenseByAIFactor>301</DefenseByAIFactor>
+                    <MilitaryDefensePoints>3.5</MilitaryDefensePoints>
+                    <MoralePower>45</MoralePower>
+                    <IslandWarFlag>102307</IslandWarFlag>
+                    <ExplosionEffects>
+                        <Item>
+                            <ExplosionEffectFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_02.cfg</ExplosionEffectFilePath>
+                        </Item>
+                    </ExplosionEffects>
+                    <ExplosionEffectsMin>1</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>1</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>5</SelfHealPerHealTick>
+                </Attackable>
+                <Attacker>
+                    <BasicAttackType>HarbourTower</BasicAttackType>
+                    <BaseDamage>19</BaseDamage>
+                    <ReloadTime>3</ReloadTime>
+                    <AttackRange>70</AttackRange>
+                    <LineOfSightRange>100</LineOfSightRange>
+                    <Turrets>
+                        <Item>
+                            <TurnSpan>360</TurnSpan>
+                            <TurretCfg>data/graphics/buildings/special/loh_flame_tower/loh_flame_tower_turret.cfg</TurretCfg>
+                        </Item>
+                    </Turrets>
+                    <ProjectileAsset>628</ProjectileAsset>
+                    <MuzzleEffectAssets>
+                        <Item />
+                    </MuzzleEffectAssets>
+                    <EmitProjectileTimeAfterStartAnimation>0.3</EmitProjectileTimeAfterStartAnimation>
+                    <AccuracyBase>1</AccuracyBase>
+                    <AccuracyIncreaseOverDistance>100</AccuracyIncreaseOverDistance>
+                    <AccuracyByDistance>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborBuildingAttacker</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>1</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborBuildingAttacker</TemplateName>
+                                        <Index>1</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <AccuracyByDistancePair>
+                                <CorrespondingAccuracy>100</CorrespondingAccuracy>
+                            </AccuracyByDistancePair>
+                        </Item>
+                    </AccuracyByDistance>
+                </Attacker>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>30</Amount>
+                            <InactiveAmount>15</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                    <ConsumerPriority>1</ConsumerPriority>
+                </Maintenance>
+                <Locked />
+                <DelayedConstruction />
+                <Pausable />
+                <Infolayer />
+                <SoundEmitter>
+                    <DestroySounds>
+                        <Item>
+                            <Sound>9818756</Sound>
+                        </Item>
+                    </DestroySounds>
+                    <ConstructionSounds>
+                        <BuildSuccessful>
+                            <Item>
+                                <Sound>206544</Sound>
+                            </Item>
+                        </BuildSuccessful>
+                        <BuildFailed>
+                            <Item>
+                                <Sound>9818387</Sound>
+                            </Item>
+                        </BuildFailed>
+                        <BuildMoveStart>
+                            <Item>
+                                <Sound>9818755</Sound>
+                            </Item>
+                        </BuildMoveStart>
+                        <BuildMoveEnd>
+                            <Item>
+                                <Sound>200141</Sound>
+                            </Item>
+                        </BuildMoveEnd>
+                    </ConstructionSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <CommandQueue />
+                <Culture>
+                    <Attractiveness>0</Attractiveness>
+                </Culture>
+                <UpgradeList />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- =====================================================================
+         Anti-Armour Gun (2001202495)
+         Clone of the vanilla New World Anti-Armour Gun (4797), name kept, no
+         Marudia prefix. Same base-game body model. The turret is a copy of the
+         base-game harbor_05 turret shipped under data/graphics/buildings/
+         special/loh_anti_armour_gun; no DLC-only model path is used. Cost follows
+         the Marudia big-harbour pattern (coins + timber + bricks).
+         ===================================================================== -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>HarborBuildingAttacker</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202495</GUID>
+                    <Name>Anti_Armour_Gun</Name>
+                    <IconFilename>data/graphics/icons/icon_anti_armour_gun.png</IconFilename>
+                    <InfoDescription>2001202312</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildingCategoryName>11150</BuildingCategoryName>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                    <RemoveGrass>0</RemoveGrass>
+                </Blocking>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/harbor_05_colony01/harbor_05_colony01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001202495</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <AmbientMoodProvider />
+                <Constructable />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>4000</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Costs>
+                    <InfluenceCostType>DefenseBuilding</InfluenceCostType>
+                    <InfluenceCostPoints>7</InfluenceCostPoints>
+                </Cost>
+                <Attackable>
+                    <AttackableType>HarbourBuilding</AttackableType>
+                    <MaximumHitPoints>3750</MaximumHitPoints>
+                    <DefenseByAIFactor>190</DefenseByAIFactor>
+                    <MilitaryDefensePoints>4</MilitaryDefensePoints>
+                    <MoralePower>60</MoralePower>
+                    <IslandWarFlag>102307</IslandWarFlag>
+                    <ExplosionEffects>
+                        <Item>
+                            <ExplosionEffectFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_02.cfg</ExplosionEffectFilePath>
+                        </Item>
+                    </ExplosionEffects>
+                    <ExplosionEffectsMin>1</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>1</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>5</SelfHealPerHealTick>
+                </Attackable>
+                <Attacker>
+                    <BasicAttackType>HarbourTower</BasicAttackType>
+                    <BaseDamage>500</BaseDamage>
+                    <ReloadTime>93</ReloadTime>
+                    <AttackRange>65</AttackRange>
+                    <LineOfSightRange>108</LineOfSightRange>
+                    <Turrets>
+                        <Item>
+                            <TurnSpan>360</TurnSpan>
+                            <TurretCfg>data/graphics/buildings/special/loh_anti_armour_gun/loh_anti_armour_gun_turret.cfg</TurretCfg>
+                        </Item>
+                    </Turrets>
+                    <ProjectileAsset>3702</ProjectileAsset>
+                    <TurretExplosionEffectAsset>102183</TurretExplosionEffectAsset>
+                    <MuzzleEffectAssets>
+                        <Item>
+                            <MuzzleEffectAsset>102183</MuzzleEffectAsset>
+                        </Item>
+                    </MuzzleEffectAssets>
+                    <EmitProjectileTimeAfterStartAnimation>0.3</EmitProjectileTimeAfterStartAnimation>
+                    <AccuracyBase>1</AccuracyBase>
+                    <AccuracyIncreaseOverDistance>100</AccuracyIncreaseOverDistance>
+                    <AccuracyByDistance>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborBuildingAttacker</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>1</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborBuildingAttacker</TemplateName>
+                                        <Index>1</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <AccuracyByDistancePair>
+                                <CorrespondingAccuracy>100</CorrespondingAccuracy>
+                            </AccuracyByDistancePair>
+                        </Item>
+                    </AccuracyByDistance>
+                </Attacker>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>30</Amount>
+                            <InactiveAmount>15</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                    <ConsumerPriority>1</ConsumerPriority>
+                </Maintenance>
+                <Locked />
+                <DelayedConstruction />
+                <Pausable />
+                <Infolayer />
+                <SoundEmitter>
+                    <DestroySounds>
+                        <Item>
+                            <Sound>9818756</Sound>
+                        </Item>
+                    </DestroySounds>
+                    <ConstructionSounds>
+                        <BuildSuccessful>
+                            <Item>
+                                <Sound>206544</Sound>
+                            </Item>
+                        </BuildSuccessful>
+                        <BuildFailed>
+                            <Item>
+                                <Sound>9818387</Sound>
+                            </Item>
+                        </BuildFailed>
+                        <BuildMoveStart>
+                            <Item>
+                                <Sound>9818755</Sound>
+                            </Item>
+                        </BuildMoveStart>
+                        <BuildMoveEnd>
+                            <Item>
+                                <Sound>200141</Sound>
+                            </Item>
+                        </BuildMoveEnd>
+                    </ConstructionSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <CommandQueue />
+                <Culture>
+                    <Attractiveness>0</Attractiveness>
+                </Culture>
+                <UpgradeList />
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>

@@ -599,5 +599,21 @@
             <GUID>2001202187</GUID>
             <Text>Brass Plates</Text>
         </Text>
+        <Text>
+            <GUID>2001202494</GUID>
+            <Text>Flame Tower</Text>
+        </Text>
+        <Text>
+            <GUID>2001202495</GUID>
+            <Text>Anti-Armour Gun</Text>
+        </Text>
+        <Text>
+            <GUID>2001202311</GUID>
+            <Text>A short-range tower that pours fire on approaching ships.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202312</GUID>
+            <Text>A heavy tower that punches through armoured hulls.</Text>
+        </Text>
     </ModOp>
 </ModOps>
