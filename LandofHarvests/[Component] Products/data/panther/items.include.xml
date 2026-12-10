@@ -935,4 +935,34 @@
             </Values>
         </Asset>
     </ModOp>
+    <!-- Therukoothu Theatre (need product; copy of the vanilla Variety Theatre service 1010352) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202086</GUID>
+                    <Name>Therukoothu Theatre</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cabaret.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Therukoothu Theatre</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <ProductColor>-11415604</ProductColor>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11709</ProductCategory>
+                    <IsAbstract>1</IsAbstract>
+                    <AssociatedRegion>Moderate</AssociatedRegion>
+                </Product>
+                <ExpeditionAttribute />
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>

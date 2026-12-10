@@ -26,10 +26,11 @@
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
-                            <Product>2001202060</Product>
+                            <Product>1440200</Product>
                             <Amount>0.00047619</Amount>
                             <SupplyWeight>5</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -40,25 +41,17 @@
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
-                            <Product>2001202062</Product>
+                            <Product>1900100307</Product>
                             <Amount>0.0002</Amount>
                             <SupplyWeight>2</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
-                            <Product>2001202063</Product>
+                            <Product>1900100246</Product>
                             <Amount>0.000238095</Amount>
                             <HappinessValue>6</HappinessValue>
                             <MoneyValue>25</MoneyValue>
-                            <IsConsideredByAI>1</IsConsideredByAI>
-                        </Item>
-                        <Item>
-                            <Product>1440200</Product>
-                            <Amount>0.00047619</Amount>
-                            <SupplyWeight>5</SupplyWeight>
-                            <MoneyValue>25</MoneyValue>
-                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -102,6 +95,14 @@
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>1500</FullWeightPopulationCount>
                             <NoWeightPopulationCount>999</NoWeightPopulationCount>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001202086</Product>
+                            <HappinessValue>4</HappinessValue>
+                            <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>600</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <!-- LIFESTYLE NEEDS (IsBonusNeed) -->
@@ -224,16 +225,13 @@
                 <ProductList>
                     <List>
                         <Item>
-                            <Product>2001202060</Product>
-                        </Item>
-                        <Item>
                             <Product>2001202061</Product>
                         </Item>
                         <Item>
-                            <Product>2001202062</Product>
+                            <Product>1900100307</Product>
                         </Item>
                         <Item>
-                            <Product>2001202063</Product>
+                            <Product>1900100246</Product>
                         </Item>
                         <Item>
                             <Product>1440200</Product>
@@ -317,6 +315,12 @@
                         </Item>
                         <Item>
                             <Product>1888999915</Product>
+                        </Item>
+                        <Item>
+                            <Product>1900100307</Product>
+                        </Item>
+                        <Item>
+                            <Product>1900100246</Product>
                         </Item>
                         <Item>
                             <Product>2001202075</Product>

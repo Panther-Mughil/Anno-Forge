@@ -6,13 +6,17 @@
     "Streets_Unified",
     "rice-newhorizons",
     "session_based_regions",
-    "Palm_Leaves"
+    "Palm_Leaves",
+    "Shared_Charpai",
+    "Shared_Arrak"
   ],
   "LoadAfterIds": [
     "Streets_Unified",
     "rice-newhorizons",
     "session_based_regions",
-    "Palm_Leaves"
+    "Palm_Leaves",
+    "Shared_Charpai",
+    "Shared_Arrak"
   ],
   "Category": {
     "Chinese": "Gameplay",
