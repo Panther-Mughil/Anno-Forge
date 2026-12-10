@@ -43,7 +43,7 @@
                 <Standard>
                     <GUID>2001202149</GUID>
                     <Name>Quay</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_quay.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_quay.png</IconFilename>
                     <ID>QuaySystemMarudia</ID>
                     <InfoDescription>2001202473</InfoDescription>
                 </Standard>
@@ -198,7 +198,7 @@
                 <Standard>
                     <GUID>2001202157</GUID>
                     <Name>Depot</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_depot.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_depot.png</IconFilename>
                     <InfoDescription>2001202474</InfoDescription>
                 </Standard>
                 <Building>
@@ -251,10 +251,6 @@
                         </Item>
                         <Item>
                             <Ingredient>1010196</Ingredient>
-                            <Amount>10</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010205</Ingredient>
                             <Amount>10</Amount>
                         </Item>
                     </Costs>
@@ -360,7 +356,7 @@
                 <Standard>
                     <GUID>2001202158</GUID>
                     <Name>Harbourmasters_Office</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_kontor.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_harbour_masters_office.png</IconFilename>
                     <InfoDescription>2001202475</InfoDescription>
                 </Standard>
                 <Building>
@@ -382,10 +378,6 @@
                         <Item>
                             <Ingredient>1010196</Ingredient>
                             <Amount>20</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010205</Ingredient>
-                            <Amount>10</Amount>
                         </Item>
                     </Costs>
                 </Cost>
@@ -525,7 +517,7 @@
                 <Standard>
                     <GUID>2001202159</GUID>
                     <Name>Mounted_Guns</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_defense_tower_pucklegun.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_mounted_guns.png</IconFilename>
                     <InfoDescription>2001202476</InfoDescription>
                 </Standard>
                 <Building>
@@ -570,10 +562,6 @@
                         </Item>
                         <Item>
                             <Ingredient>1010196</Ingredient>
-                            <Amount>10</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010205</Ingredient>
                             <Amount>10</Amount>
                         </Item>
                     </Costs>
@@ -750,7 +738,7 @@
                 <Standard>
                     <GUID>2001202173</GUID>
                     <Name>Cannon_Tower</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_defense_tower_cannon.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_cannon_tower.png</IconFilename>
                     <InfoDescription>2001202477</InfoDescription>
                 </Standard>
                 <Building>
@@ -957,7 +945,7 @@
                 <Standard>
                     <GUID>2001202174</GUID>
                     <Name>Pier</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_pier.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_pier.png</IconFilename>
                     <InfoDescription>2001202478</InfoDescription>
                 </Standard>
                 <Text />
@@ -1121,7 +1109,7 @@
                 <Standard>
                     <GUID>2001202175</GUID>
                     <Name>Repair_Crane</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_repair_crane.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_repair_crane.png</IconFilename>
                     <InfoDescription>2001202479</InfoDescription>
                 </Standard>
                 <Building>
@@ -1165,10 +1153,6 @@
                         </Item>
                         <Item>
                             <Ingredient>1010196</Ingredient>
-                            <Amount>15</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010205</Ingredient>
                             <Amount>15</Amount>
                         </Item>
                     </Costs>
@@ -1281,7 +1265,7 @@
                 <Standard>
                     <GUID>2001202176</GUID>
                     <Name>Commuter_Pier</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_commuter_pier.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_commuter_pier.png</IconFilename>
                     <InfoDescription>2001202480</InfoDescription>
                 </Standard>
                 <Building>

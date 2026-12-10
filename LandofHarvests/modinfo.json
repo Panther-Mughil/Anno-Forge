@@ -7,7 +7,6 @@
     "rice-newhorizons",
     "session_based_regions",
     "Palm_Leaves",
-    "Shared_Charpai",
     "Shared_Arrak"
   ],
   "LoadAfterIds": [
@@ -15,7 +14,6 @@
     "rice-newhorizons",
     "session_based_regions",
     "Palm_Leaves",
-    "Shared_Charpai",
     "Shared_Arrak"
   ],
   "Category": {

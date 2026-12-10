@@ -41,13 +41,6 @@
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
-                            <Product>1900100307</Product>
-                            <Amount>0.0002</Amount>
-                            <SupplyWeight>2</SupplyWeight>
-                            <MoneyValue>25</MoneyValue>
-                            <IsConsideredByAI>1</IsConsideredByAI>
-                        </Item>
-                        <Item>
                             <Product>1900100246</Product>
                             <Amount>0.000238095</Amount>
                             <HappinessValue>6</HappinessValue>
@@ -228,9 +221,6 @@
                             <Product>2001202061</Product>
                         </Item>
                         <Item>
-                            <Product>1900100307</Product>
-                        </Item>
-                        <Item>
                             <Product>1900100246</Product>
                         </Item>
                         <Item>
@@ -315,9 +305,6 @@
                         </Item>
                         <Item>
                             <Product>1888999915</Product>
-                        </Item>
-                        <Item>
-                            <Product>1900100307</Product>
                         </Item>
                         <Item>
                             <Product>1900100246</Product>

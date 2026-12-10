@@ -35,7 +35,7 @@
                 <Standard>
                     <GUID>2001202145</GUID>
                     <Name>Clay_Pit</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_clay.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_clay_pit.png</IconFilename>
                     <InfoDescription>2001202458</InfoDescription>
                 </Standard>
                 <Building>
@@ -218,7 +218,7 @@
                 <Standard>
                     <GUID>2001202146</GUID>
                     <Name>Brick_Factory</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_bricks.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_brick_factory.png</IconFilename>
                     <InfoDescription>2001202459</InfoDescription>
                 </Standard>
                 <Building>
@@ -391,7 +391,7 @@
                 <Standard>
                     <GUID>2001202172</GUID>
                     <Name>Bricks</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_bricks.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_bricks.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202146</Building>
