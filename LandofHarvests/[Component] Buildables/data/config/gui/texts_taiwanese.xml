@@ -531,5 +531,37 @@
             <GUID>2001202184</GUID>
             <Text>Arrack</Text>
         </Text>
+        <Text>
+            <GUID>2001202092</GUID>
+            <Text>Wheat Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001202093</GUID>
+            <Text>Flour Mill</Text>
+        </Text>
+        <Text>
+            <GUID>2001202094</GUID>
+            <Text>Halwa Kitchen</Text>
+        </Text>
+        <Text>
+            <GUID>2001202302</GUID>
+            <Text>Fields of wheat, the grain of the Vanigar.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202303</GUID>
+            <Text>Grinds wheat grain into flour.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202304</GUID>
+            <Text>Cooks flour and jaggery into wheat halwa, a rich sweet.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202185</GUID>
+            <Text>Wheat Halwa</Text>
+        </Text>
+        <Text>
+            <GUID>2001202098</GUID>
+            <Text>Wheat Field</Text>
+        </Text>
     </ModOp>
 </ModOps>

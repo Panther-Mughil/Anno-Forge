@@ -204,5 +204,13 @@
             <GUID>2001202308</GUID>
             <Text>Unrefined cane sugar, boiled down into dark blocks. The base for arrack and sweets.</Text>
         </Text>
+        <Text>
+            <GUID>2001202088</GUID>
+            <Text>Wheat Halwa</Text>
+        </Text>
+        <Text>
+            <GUID>2001202309</GUID>
+            <Text>A dense sweet of flour and jaggery, cooked in ghee and cut into squares.</Text>
+        </Text>
     </ModOp>
 </ModOps>

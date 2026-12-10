@@ -451,4 +451,39 @@
             </Values>
         </Asset>
     </ModOp>
+
+    <!-- Wheat Halwa chain -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202185</GUID>
+                    <Name>Wheat Halwa chain</Name>
+                    <IconFilename>data/graphics/icons/icon_wheat_halwa.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001202094</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001202093</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001202092</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Wheat Halwa</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>
