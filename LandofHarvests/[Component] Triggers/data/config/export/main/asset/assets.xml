@@ -676,7 +676,11 @@
          trigger 2001202286's unhide list is for.
          The Commuter Pier (2001202176) joins them by owner decision
          2026-12-09: it sits in the Vanigar Big Harbour submenu (2001202178),
-         so it unlocks with the tab's own phase instead of at Uzhavar 100. -->
+         so it unlocks with the tab's own phase instead of at Uzhavar 100.
+         The Marudia Brick Chain (2001202172), Clay Pit (2001202145) and Brick
+         Factory (2001202146) join them in LoH-33 (2026-12-10): bricks are a
+         Vanigar-tier material, so the chain unlocks here and the chain's menu
+         entry moved from Uzhavar (2001202150) to Vanigar (2001202151). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -705,6 +709,15 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>2001202148</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202145</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202146</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202172</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202174</Asset>

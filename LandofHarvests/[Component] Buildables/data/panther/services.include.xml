@@ -38,10 +38,6 @@
                             <Amount>25</Amount>
                         </Item>
                         <Item>
-                            <Ingredient>1010205</Ingredient>
-                            <Amount>5</Amount>
-                        </Item>
-                        <Item>
                             <Ingredient>1010218</Ingredient>
                         </Item>
                         <Item>
@@ -176,9 +172,6 @@
                         <Item>
                             <Ingredient>1010196</Ingredient>
                             <Amount>4</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010205</Ingredient>
                         </Item>
                         <Item>
                             <Ingredient>1010218</Ingredient>
