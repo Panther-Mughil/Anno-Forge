@@ -2895,7 +2895,10 @@
                                 </Item>
                               </FactoryOutputs>
                               <CycleTime>15</CycleTime>
-                              <IsMainFactory>1</IsMainFactory>
+                              <!-- Palm Leaves is a shared product: the shared Palms
+                                   Plantation (1888999916) owns its main-factory slot.
+                                   Never claim it here. -->
+                              <IsMainFactory>0</IsMainFactory>
                             </FactoryBase>
                             <LogisticNode />
                             <AmbientMoodProvider>
