@@ -20,6 +20,10 @@
              2001202295  Vanigar 1500, ConditionPlayerCounter 2001202031
              2001202290  Creative mode in Marudia, ConditionActiveSession 2001202000
                          (AND ConditionIsCreativeMode as a SubTrigger)
+             2001202490  Marudia region unlock, 1 Engineer 15000003 AND 1 Obrero
+                         15000006, unlocks the expedition 2001202488/2001202489
+             2001202491  Creative-mode Marudia region unlock, ConditionIsCreativeMode,
+                         unlocks the session 2001202000 and the expedition
 
          Each progression trigger UNLOCKS its own step's items and UNHIDES the
          next step's items as grey previews (the vanilla pattern). The count-0
@@ -815,7 +819,8 @@
     <!-- 2001202288 - Vanigar 600.
          Unlocks the Hospital (2001202147), the Attar chain (2001202170) and
          the Chappals chain (2001202168), and unhides the 1000-count items
-         (Olai Suvadi chain 2001202167 and Coffee chain 2001202186). The
+         (Olai Suvadi chain 2001202167, Coffee chain 2001202186 and the Marudia
+         Post Office 2001202496). The
          Hospital follows vanilla's New World hospital institution_colony01_03
          (101276) at Obrero 600 (trigger 130243), one step above the first
          service set. It carries Vanigar workforce 2001202037. -->
@@ -861,6 +866,9 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001202186</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202496</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -915,10 +923,12 @@
     </ModOp>
 
     <!-- 2001202289 - Vanigar 1000.
-         Unlocks the Olai Suvadi chain (2001202167) and the Coffee chain
-         (2001202186), and unhides the Brass Plates chain (2001202187) as a
-         grey preview for the new Vanigar 1500 step. The Post Office slot (11)
-         is reserved but not built yet (LoH-53), so nothing unlocks for it. -->
+         Unlocks the Olai Suvadi chain (2001202167), the Coffee chain
+         (2001202186) and the Marudia Post Office (2001202496, LoH-53, wave 4G),
+         and unhides the Brass Plates chain (2001202187) as a grey preview for
+         the new Vanigar 1500 step. The Post Office keeps the vanilla
+         DLCDependency lock, so a player without Empire of the Skies sees no
+         entry even though this trigger unlocks it. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -950,6 +960,9 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001202186</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202496</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
@@ -1256,6 +1269,9 @@
                                             <Item>
                                                 <Asset>2001202495</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001202496</Asset>
+                                            </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
@@ -1383,6 +1399,9 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001202495</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202496</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -1605,6 +1624,178 @@
                             </SubTrigger>
                         </Item>
                     </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202490 - Marudia region unlock (LoH-61), wave 4G.
+         The owner's gate: at least 1 Engineer (Old World, PopulationLevel
+         15000003) AND at least 1 Obrero (New World, PopulationLevel 15000006,
+         never the PopulationGroup 15000083). The AND is the vanilla shape:
+         the first counter is the primary trigger condition, the second sits in
+         a SubTriggers/AutoCreateTrigger, and the action on the outer trigger
+         fires only when both hold - the same shape as vanilla 4317.
+         The action unlocks the expedition slot 2001202488 and the expedition
+         2001202489; completing the expedition (Reward 801585, target session
+         2001202000) reveals the locked Marudia session. It is NOT gated on
+         ConditionActiveSession: it must fire from any session, cold, which is
+         the opposite of the in-Marudia progression triggers above.
+         The 2 s ResetTrigger re-arms after a host round trip, as everywhere
+         else in this file. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202490</GUID>
+                    <Name>Marudia unlock: 1 Engineer and 1 Obrero</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>15000003</Context>
+                                <CounterAmount>1</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202488</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202489</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionPlayerCounter</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionPlayerCounter>
+                                                    <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                                    <Context>15000006</Context>
+                                                    <CounterAmount>1</CounterAmount>
+                                                </ConditionPlayerCounter>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202491 - Creative-mode Marudia unlock (LoH-61), wave 4G.
+         Progression triggers are disabled in creative mode, so the gate
+         trigger 2001202490 never fires there. Vanilla creative mode unlocks
+         every session outright (InitCreativeMode), so this trigger does the
+         same for Marudia: ConditionIsCreativeMode, with no session gate,
+         unlocks the session 2001202000 and the expedition/slot, exactly as the
+         vanilla InitCreativeMode-DLC triggers unlock their sessions. Re-firing
+         is idempotent; the 2 s reset matches 2001202290. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202491</GUID>
+                    <Name>Marudia creative mode region unlock</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <ConditionPropsNegatable />
+                            <Condition />
+                            <ConditionIsCreativeMode />
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202000</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202488</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202489</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
                     <ResetTrigger>
                         <Template>AutoCreateTrigger</Template>
                         <Values>

@@ -615,5 +615,13 @@
             <GUID>2001202312</GUID>
             <Text>A heavy tower that punches through armoured hulls.</Text>
         </Text>
+        <Text>
+            <GUID>2001202496</GUID>
+            <Text>Post Office</Text>
+        </Text>
+        <Text>
+            <GUID>2001202497</GUID>
+            <Text>Gathers and delivers the mail of the island.</Text>
+        </Text>
     </ModOp>
 </ModOps>

@@ -9,6 +9,7 @@
     <Include File="../../../../panther/modules.include.xml" />
     <Include File="../../../../panther/therukoothu.include.xml" />
     <Include File="../../../../panther/services.include.xml" />
+    <Include File="../../../../panther/post_office.include.xml" />
     <Include File="../../../../panther/timber.include.xml" />
     <Include File="../../../../panther/bricks.include.xml" />
     <Include File="../../../../panther/harbour.include.xml" />
