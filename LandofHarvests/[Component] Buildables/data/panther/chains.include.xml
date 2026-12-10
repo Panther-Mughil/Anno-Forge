@@ -75,7 +75,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202162</GUID>
-                    <Name>Korai Paai chain</Name>
+                    <Name>Paai</Name>
                     <IconFilename>data/graphics/icons/icon_paai.png</IconFilename>
                 </Standard>
                 <ProductionChain>
@@ -91,7 +91,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Korai Paai</Text>
+                            <Text>Paai</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -358,8 +358,8 @@
             <Values>
                 <Standard>
                     <GUID>2001202182</GUID>
-                    <Name>Koodai chain</Name>
-                    <IconFilename>data/graphics/icons/icon_koodai.png</IconFilename>
+                    <Name>Baskets</Name>
+                    <IconFilename>data/graphics/icons/icon_baskets.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202179</Building>
@@ -379,7 +379,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Koodai</Text>
+                            <Text>Baskets</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

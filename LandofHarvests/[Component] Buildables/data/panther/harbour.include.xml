@@ -42,7 +42,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202149</GUID>
-                    <Name>Marudia Quay</Name>
+                    <Name>Quay</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_quay.png</IconFilename>
                     <ID>QuaySystemMarudia</ID>
                     <InfoDescription>2001202473</InfoDescription>
@@ -169,7 +169,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Marudia Quay</Text>
+                            <Text>Quay</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -197,7 +197,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202157</GUID>
-                    <Name>Marudia Depot</Name>
+                    <Name>Depot</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_depot.png</IconFilename>
                     <InfoDescription>2001202474</InfoDescription>
                 </Standard>
@@ -359,7 +359,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202158</GUID>
-                    <Name>Marudia Harbourmaster's Office</Name>
+                    <Name>Harbourmasters_Office</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_kontor.png</IconFilename>
                     <InfoDescription>2001202475</InfoDescription>
                 </Standard>
@@ -524,7 +524,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202159</GUID>
-                    <Name>Marudia Mounted Guns</Name>
+                    <Name>Mounted_Guns</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_defense_tower_pucklegun.png</IconFilename>
                     <InfoDescription>2001202476</InfoDescription>
                 </Standard>
@@ -749,7 +749,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202173</GUID>
-                    <Name>Marudia Cannon Tower</Name>
+                    <Name>Cannon_Tower</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_defense_tower_cannon.png</IconFilename>
                     <InfoDescription>2001202477</InfoDescription>
                 </Standard>
@@ -956,7 +956,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202174</GUID>
-                    <Name>Marudia Pier</Name>
+                    <Name>Pier</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_pier.png</IconFilename>
                     <InfoDescription>2001202478</InfoDescription>
                 </Standard>
@@ -1120,7 +1120,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202175</GUID>
-                    <Name>Marudia Repair Crane</Name>
+                    <Name>Repair_Crane</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_repair_crane.png</IconFilename>
                     <InfoDescription>2001202479</InfoDescription>
                 </Standard>
@@ -1280,7 +1280,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202176</GUID>
-                    <Name>Marudia Commuter Pier</Name>
+                    <Name>Commuter_Pier</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_commuter_pier.png</IconFilename>
                     <InfoDescription>2001202480</InfoDescription>
                 </Standard>

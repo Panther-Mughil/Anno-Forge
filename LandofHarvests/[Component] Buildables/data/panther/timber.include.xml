@@ -27,7 +27,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202140</GUID>
-                    <Name>Marudia Timber Yard</Name>
+                    <Name>Timber_Yard</Name>
                 </Standard>
                 <Building>
                     <SkipUnlockMessage>1</SkipUnlockMessage>
@@ -83,7 +83,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Marudia Timber Yard</Text>
+                            <Text>Timber Yard</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -198,7 +198,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202141</GUID>
-                    <Name>Marudia Lumberjack</Name>
+                    <Name>Lumberjack</Name>
                 </Standard>
                 <Building>
                     <AssociatedRegions>Colony01</AssociatedRegions>
@@ -295,7 +295,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Marudia Lumberjack</Text>
+                            <Text>Lumberjack</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -400,7 +400,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202171</GUID>
-                    <Name>Marudia Timber Chain</Name>
+                    <Name>Timber</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_wooden_planks.png</IconFilename>
                 </Standard>
                 <ProductionChain>
@@ -415,7 +415,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Marudia Timber Chain</Text>
+                            <Text>Timber</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

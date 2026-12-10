@@ -140,7 +140,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202110</GUID>
-                    <Name>Weaving House</Name>
+                    <Name>Pit_Loom_Workshop</Name>
                     <IconFilename>data/graphics/icons/icon_veshti.png</IconFilename>
                     <InfoDescription>2001202425</InfoDescription>
                 </Standard>
@@ -273,7 +273,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202111</GUID>
-                    <Name>Mat Weaving House</Name>
+                    <Name>Paai_Weaver</Name>
                     <IconFilename>data/graphics/icons/icon_paai.png</IconFilename>
                     <InfoDescription>2001202426</InfoDescription>
                 </Standard>
@@ -407,7 +407,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202113</GUID>
-                    <Name>Toddy Hut</Name>
+                    <Name>Toddy_Tavern</Name>
                     <IconFilename>data/graphics/icons/icon_kallu.png</IconFilename>
                     <InfoDescription>2001202428</InfoDescription>
                 </Standard>
@@ -536,8 +536,8 @@
             <Values>
                 <Standard>
                     <GUID>2001202179</GUID>
-                    <Name>Koodai Workshop</Name>
-                    <IconFilename>data/graphics/icons/icon_koodai.png</IconFilename>
+                    <Name>Baskets_Workshop</Name>
+                    <IconFilename>data/graphics/icons/icon_baskets.png</IconFilename>
                     <InfoDescription>2001202484</InfoDescription>
                 </Standard>
                 <Building>
@@ -670,7 +670,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202181</GUID>
-                    <Name>Ellu Oil Press</Name>
+                    <Name>Sesame_Oil_Press</Name>
                     <IconFilename>data/graphics/icons/icon_sesameoil.png</IconFilename>
                     <InfoDescription>2001202485</InfoDescription>
                 </Standard>

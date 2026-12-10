@@ -39,11 +39,11 @@
         <!-- Fertilities (defined in data/panther/fertilities/fertilities.include.xml). -->
         <Text>
             <GUID>2001202230</GUID>
-            <Text>Kambu</Text>
+            <Text>Pearl Millet</Text>
         </Text>
         <Text>
             <GUID>2001202231</GUID>
-            <Text>Korai</Text>
+            <Text>Reed</Text>
         </Text>
         <Text>
             <GUID>2001202235</GUID>
@@ -75,7 +75,7 @@
         </Text>
         <Text>
             <GUID>2001202242</GUID>
-            <Text>Ellu</Text>
+            <Text>Sesame</Text>
         </Text>
     </ModOp>
 </ModOps>

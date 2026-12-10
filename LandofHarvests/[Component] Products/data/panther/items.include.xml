@@ -396,14 +396,14 @@
             <Values>
                 <Standard>
                     <GUID>2001202071</GUID>
-                    <Name>Kambu</Name>
-                    <IconFilename>data/graphics/icons/icon_kambu.png</IconFilename>
+                    <Name>Pearl_Millet</Name>
+                    <IconFilename>data/graphics/icons/icon_pearl_millet.png</IconFilename>
                     <InfoDescription>2001202411</InfoDescription>
                 </Standard>
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Kambu</Text>
+                            <Text>Pearl Millet</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -435,14 +435,14 @@
             <Values>
                 <Standard>
                     <GUID>2001202072</GUID>
-                    <Name>Korai</Name>
-                    <IconFilename>data/graphics/icons/icon_korai.png</IconFilename>
+                    <Name>Reed</Name>
+                    <IconFilename>data/graphics/icons/icon_reed.png</IconFilename>
                     <InfoDescription>2001202412</InfoDescription>
                 </Standard>
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Korai</Text>
+                            <Text>Reed</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -825,14 +825,14 @@
             <Values>
                 <Standard>
                     <GUID>2001202083</GUID>
-                    <Name>Koodai</Name>
-                    <IconFilename>data/graphics/icons/icon_koodai.png</IconFilename>
+                    <Name>Baskets</Name>
+                    <IconFilename>data/graphics/icons/icon_baskets.png</IconFilename>
                     <InfoDescription>2001202481</InfoDescription>
                 </Standard>
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Koodai</Text>
+                            <Text>Baskets</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -864,14 +864,14 @@
             <Values>
                 <Standard>
                     <GUID>2001202084</GUID>
-                    <Name>Ellu</Name>
-                    <IconFilename>data/graphics/icons/icon_ellu.png</IconFilename>
+                    <Name>Sesame</Name>
+                    <IconFilename>data/graphics/icons/icon_sesame.png</IconFilename>
                     <InfoDescription>2001202482</InfoDescription>
                 </Standard>
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Ellu</Text>
+                            <Text>Sesame</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

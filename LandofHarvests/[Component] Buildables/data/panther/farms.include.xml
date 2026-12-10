@@ -6,7 +6,7 @@
                           <Values>
                             <Standard>
                               <GUID>2001202460</GUID>
-                              <Name>Kambu Farm Field</Name>
+                              <Name>Pearl_Millet_Farm_Field</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
@@ -86,7 +86,7 @@
                                                         <Text>
                                 <LocaText>
                                     <English>
-                                        <Text>Kambu Field</Text>
+                                        <Text>Pearl Millet Field</Text>
                                         <Status>Exported</Status>
                                     </English>
                                 </LocaText>
@@ -762,7 +762,7 @@
                           <Values>
                             <Standard>
                               <GUID>2001202471</GUID>
-                              <Name>Korai Farm Field</Name>
+                              <Name>Reed_Farm_Field</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
@@ -863,7 +863,7 @@
                                                         <Text>
                                 <LocaText>
                                     <English>
-                                        <Text>Korai Field</Text>
+                                        <Text>Reed Field</Text>
                                         <Status>Exported</Status>
                                     </English>
                                 </LocaText>
@@ -888,8 +888,8 @@
                           <Values>
                             <Standard>
                               <GUID>2001202108</GUID>
-                              <Name>Kambu Farm</Name>
-                              <IconFilename>data/graphics/icons/icon_kambu.png</IconFilename>
+                              <Name>Pearl_Millet_Farm</Name>
+                              <IconFilename>data/graphics/icons/icon_pearl_millet.png</IconFilename>
                               <InfoDescription>2001202423</InfoDescription>
                             </Standard>
                             <Building>
@@ -2425,8 +2425,8 @@
                           <Values>
                             <Standard>
                               <GUID>2001202139</GUID>
-                              <Name>Korai Farm</Name>
-                              <IconFilename>data/graphics/icons/icon_korai.png</IconFilename>
+                              <Name>Reed_Farm</Name>
+                              <IconFilename>data/graphics/icons/icon_reed.png</IconFilename>
                               <InfoDescription>2001202454</InfoDescription>
                             </Standard>
                             <Building>
@@ -2953,7 +2953,7 @@
                           <Values>
                             <Standard>
                               <GUID>2001202487</GUID>
-                              <Name>Ellu Farm Field</Name>
+                              <Name>Sesame_Farm_Field</Name>
                               <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
@@ -3033,7 +3033,7 @@
                                                         <Text>
                                 <LocaText>
                                     <English>
-                                        <Text>Ellu Field</Text>
+                                        <Text>Sesame Field</Text>
                                         <Status>Exported</Status>
                                     </English>
                                 </LocaText>
@@ -3057,8 +3057,8 @@
                           <Values>
                             <Standard>
                               <GUID>2001202180</GUID>
-                              <Name>Ellu Farm</Name>
-                              <IconFilename>data/graphics/icons/icon_ellu.png</IconFilename>
+                              <Name>Sesame_Farm</Name>
+                              <IconFilename>data/graphics/icons/icon_sesame.png</IconFilename>
                               <InfoDescription>2001202486</InfoDescription>
                             </Standard>
                             <Building>

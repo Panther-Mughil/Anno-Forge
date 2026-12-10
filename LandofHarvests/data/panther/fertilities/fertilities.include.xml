@@ -6,13 +6,13 @@
             <Values>
                 <Standard>
                     <GUID>2001202230</GUID>
-                    <Name>Kambu Fertility</Name>
-                    <IconFilename>data/graphics/icons/icon_kambu.png</IconFilename>
+                    <Name>Pearl_Millet_Fertility</Name>
+                    <IconFilename>data/graphics/icons/icon_pearl_millet.png</IconFilename>
                 </Standard>
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Kambu (Pearl Millet)</Text>
+                            <Text>Pearl Millet</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -27,13 +27,13 @@
             <Values>
                 <Standard>
                     <GUID>2001202231</GUID>
-                    <Name>Korai Fertility</Name>
-                    <IconFilename>data/graphics/icons/icon_korai.png</IconFilename>
+                    <Name>Reed_Fertility</Name>
+                    <IconFilename>data/graphics/icons/icon_reed.png</IconFilename>
                 </Standard>
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Korai (Mat Grass)</Text>
+                            <Text>Reed</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -244,13 +244,13 @@
             <Values>
                 <Standard>
                     <GUID>2001202242</GUID>
-                    <Name>Ellu Fertility</Name>
-                    <IconFilename>data/graphics/icons/icon_ellu.png</IconFilename>
+                    <Name>Sesame_Fertility</Name>
+                    <IconFilename>data/graphics/icons/icon_sesame.png</IconFilename>
                 </Standard>
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Ellu (Sesame)</Text>
+                            <Text>Sesame</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

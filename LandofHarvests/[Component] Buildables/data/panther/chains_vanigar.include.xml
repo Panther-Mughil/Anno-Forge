@@ -159,7 +159,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202116</GUID>
-                    <Name>Cooking House</Name>
+                    <Name>Rice_Kitchen</Name>
                     <IconFilename>data/graphics/ui/icons/goods/icon_rice.png</IconFilename>
                     <InfoDescription>2001202431</InfoDescription>
                 </Standard>
@@ -313,7 +313,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202121</GUID>
-                    <Name>Flax Workshop</Name>
+                    <Name>Linen_Mill</Name>
                     <IconFilename>data/graphics/icons/icon_linenfibres.png</IconFilename>
                     <InfoDescription>2001202436</InfoDescription>
                 </Standard>
@@ -446,7 +446,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202122</GUID>
-                    <Name>Weaving House II</Name>
+                    <Name>Angavastram_Loom</Name>
                     <IconFilename>data/graphics/icons/icon_angavastram.png</IconFilename>
                     <InfoDescription>2001202437</InfoDescription>
                 </Standard>
@@ -580,7 +580,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202124</GUID>
-                    <Name>Palm Processing</Name>
+                    <Name>Manuscript_Maker</Name>
                     <IconFilename>data/graphics/icons/icon_olaisuvadi.png</IconFilename>
                     <InfoDescription>2001202439</InfoDescription>
                 </Standard>
@@ -832,7 +832,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202127</GUID>
-                    <Name>Chappal Workshop</Name>
+                    <Name>Chappal_Cobbler</Name>
                     <IconFilename>data/graphics/icons/icon_chappal.png</IconFilename>
                     <InfoDescription>2001202442</InfoDescription>
                 </Standard>
@@ -962,7 +962,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202130</GUID>
-                    <Name>Betel Preparation House</Name>
+                    <Name>Betel_Stall</Name>
                     <IconFilename>data/graphics/icons/icon_vetrilaipakku.png</IconFilename>
                     <InfoDescription>2001202445</InfoDescription>
                 </Standard>
@@ -1096,7 +1096,7 @@
             <Values>
                 <Standard>
                     <GUID>2001202132</GUID>
-                    <Name>Perfume Shop</Name>
+                    <Name>Attar_Still</Name>
                     <IconFilename>data/graphics/icons/icon_attar.png</IconFilename>
                     <InfoDescription>2001202447</InfoDescription>
                 </Standard>

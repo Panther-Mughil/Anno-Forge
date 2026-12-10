@@ -26,7 +26,7 @@
         </Text>
         <Text>
             <GUID>2001202108</GUID>
-            <Text>Kambu Farm</Text>
+            <Text>Pearl Millet Farm</Text>
         </Text>
         <Text>
             <GUID>2001202109</GUID>
@@ -34,11 +34,11 @@
         </Text>
         <Text>
             <GUID>2001202110</GUID>
-            <Text>Weaving House</Text>
+            <Text>Pit Loom Workshop</Text>
         </Text>
         <Text>
             <GUID>2001202111</GUID>
-            <Text>Mat Weaving House</Text>
+            <Text>Paai Weaver</Text>
         </Text>
         <Text>
             <GUID>2001202112</GUID>
@@ -46,7 +46,7 @@
         </Text>
         <Text>
             <GUID>2001202113</GUID>
-            <Text>Toddy Hut</Text>
+            <Text>Toddy Tavern</Text>
         </Text>
         <Text>
             <GUID>2001202423</GUID>
@@ -54,7 +54,7 @@
         </Text>
         <Text>
             <GUID>2001202424</GUID>
-            <Text>Hulls, grinds and ferments kambu into koozh.</Text>
+            <Text>Hulls, grinds and ferments pearl millet into koozh.</Text>
         </Text>
         <Text>
             <GUID>2001202425</GUID>
@@ -62,7 +62,7 @@
         </Text>
         <Text>
             <GUID>2001202426</GUID>
-            <Text>Weaves korai grass into paai mats.</Text>
+            <Text>Weaves reed grass into paai mats.</Text>
         </Text>
         <Text>
             <GUID>2001202427</GUID>
@@ -82,7 +82,7 @@
         </Text>
         <Text>
             <GUID>2001202116</GUID>
-            <Text>Cooking House</Text>
+            <Text>Rice Kitchen</Text>
         </Text>
         <Text>
             <GUID>2001202120</GUID>
@@ -90,11 +90,11 @@
         </Text>
         <Text>
             <GUID>2001202121</GUID>
-            <Text>Flax Workshop</Text>
+            <Text>Linen Mill</Text>
         </Text>
         <Text>
             <GUID>2001202122</GUID>
-            <Text>Weaving House II</Text>
+            <Text>Angavastram Loom</Text>
         </Text>
         <Text>
             <GUID>2001202123</GUID>
@@ -102,7 +102,7 @@
         </Text>
         <Text>
             <GUID>2001202124</GUID>
-            <Text>Palm Processing</Text>
+            <Text>Manuscript Maker</Text>
         </Text>
         <Text>
             <GUID>2001202125</GUID>
@@ -114,7 +114,7 @@
         </Text>
         <Text>
             <GUID>2001202127</GUID>
-            <Text>Chappal Workshop</Text>
+            <Text>Chappal Cobbler</Text>
         </Text>
         <Text>
             <GUID>2001202128</GUID>
@@ -126,7 +126,7 @@
         </Text>
         <Text>
             <GUID>2001202130</GUID>
-            <Text>Betel Preparation House</Text>
+            <Text>Betel Stall</Text>
         </Text>
         <Text>
             <GUID>2001202131</GUID>
@@ -134,7 +134,7 @@
         </Text>
         <Text>
             <GUID>2001202132</GUID>
-            <Text>Perfume Shop</Text>
+            <Text>Attar Still</Text>
         </Text>
         <Text>
             <GUID>2001202133</GUID>
@@ -250,11 +250,11 @@
         </Text>
         <Text>
             <GUID>2001202139</GUID>
-            <Text>Korai Farm</Text>
+            <Text>Reed Farm</Text>
         </Text>
         <Text>
             <GUID>2001202454</GUID>
-            <Text>Fields of korai grass, cut for weaving paai mats.</Text>
+            <Text>Fields of reed grass, cut for weaving paai mats.</Text>
         </Text>
         <Text>
             <GUID>2001202160</GUID>
@@ -266,7 +266,7 @@
         </Text>
         <Text>
             <GUID>2001202162</GUID>
-            <Text>Korai Paai</Text>
+            <Text>Paai</Text>
         </Text>
         <Text>
             <GUID>2001202163</GUID>
@@ -305,7 +305,7 @@
              Building/BuildingCategoryName and is vanilla text 11082. -->
         <Text>
             <GUID>2001202460</GUID>
-            <Text>Kambu Field</Text>
+            <Text>Pearl Millet Field</Text>
         </Text>
         <Text>
             <GUID>2001202462</GUID>
@@ -337,19 +337,19 @@
         </Text>
         <Text>
             <GUID>2001202471</GUID>
-            <Text>Korai Field</Text>
+            <Text>Reed Field</Text>
         </Text>
         <Text>
             <GUID>2001202140</GUID>
-            <Text>Marudia Timber Yard</Text>
+            <Text>Timber Yard</Text>
         </Text>
         <Text>
             <GUID>2001202141</GUID>
-            <Text>Marudia Lumberjack</Text>
+            <Text>Lumberjack</Text>
         </Text>
         <Text>
             <GUID>2001202171</GUID>
-            <Text>Marudia Timber Chain</Text>
+            <Text>Timber</Text>
         </Text>
         <Text>
             <GUID>2001202142</GUID>
@@ -377,7 +377,7 @@
         </Text>
         <Text>
             <GUID>2001202145</GUID>
-            <Text>Marudia Clay Pit</Text>
+            <Text>Clay Pit</Text>
         </Text>
         <Text>
             <GUID>2001202458</GUID>
@@ -385,7 +385,7 @@
         </Text>
         <Text>
             <GUID>2001202146</GUID>
-            <Text>Marudia Brick Factory</Text>
+            <Text>Brick Factory</Text>
         </Text>
         <Text>
             <GUID>2001202459</GUID>
@@ -393,7 +393,7 @@
         </Text>
         <Text>
             <GUID>2001202172</GUID>
-            <Text>Marudia Brick Chain</Text>
+            <Text>Bricks</Text>
         </Text>
         <Text>
             <GUID>2001202147</GUID>
@@ -413,7 +413,7 @@
         </Text>
         <Text>
             <GUID>2001202149</GUID>
-            <Text>Marudia Quay</Text>
+            <Text>Quay</Text>
         </Text>
         <Text>
             <GUID>2001202473</GUID>
@@ -421,7 +421,7 @@
         </Text>
         <Text>
             <GUID>2001202157</GUID>
-            <Text>Marudia Depot</Text>
+            <Text>Depot</Text>
         </Text>
         <Text>
             <GUID>2001202474</GUID>
@@ -429,7 +429,7 @@
         </Text>
         <Text>
             <GUID>2001202158</GUID>
-            <Text>Marudia Harbourmaster's Office</Text>
+            <Text>Harbourmaster's Office</Text>
         </Text>
         <Text>
             <GUID>2001202475</GUID>
@@ -437,7 +437,7 @@
         </Text>
         <Text>
             <GUID>2001202159</GUID>
-            <Text>Marudia Mounted Guns</Text>
+            <Text>Mounted Guns</Text>
         </Text>
         <Text>
             <GUID>2001202476</GUID>
@@ -445,7 +445,7 @@
         </Text>
         <Text>
             <GUID>2001202173</GUID>
-            <Text>Marudia Cannon Tower</Text>
+            <Text>Cannon Tower</Text>
         </Text>
         <Text>
             <GUID>2001202477</GUID>
@@ -453,7 +453,7 @@
         </Text>
         <Text>
             <GUID>2001202174</GUID>
-            <Text>Marudia Pier</Text>
+            <Text>Pier</Text>
         </Text>
         <Text>
             <GUID>2001202478</GUID>
@@ -461,7 +461,7 @@
         </Text>
         <Text>
             <GUID>2001202175</GUID>
-            <Text>Marudia Repair Crane</Text>
+            <Text>Repair Crane</Text>
         </Text>
         <Text>
             <GUID>2001202479</GUID>
@@ -469,7 +469,7 @@
         </Text>
         <Text>
             <GUID>2001202176</GUID>
-            <Text>Marudia Commuter Pier</Text>
+            <Text>Commuter Pier</Text>
         </Text>
         <Text>
             <GUID>2001202480</GUID>
@@ -477,15 +477,15 @@
         </Text>
         <Text>
             <GUID>2001202179</GUID>
-            <Text>Koodai Workshop</Text>
+            <Text>Baskets Workshop</Text>
         </Text>
         <Text>
             <GUID>2001202484</GUID>
-            <Text>Weaves palm leaves into koodai baskets.</Text>
+            <Text>Weaves palm leaves into baskets.</Text>
         </Text>
         <Text>
             <GUID>2001202181</GUID>
-            <Text>Ellu Oil Press</Text>
+            <Text>Sesame Oil Press</Text>
         </Text>
         <Text>
             <GUID>2001202485</GUID>
@@ -493,7 +493,7 @@
         </Text>
         <Text>
             <GUID>2001202180</GUID>
-            <Text>Ellu Farm</Text>
+            <Text>Sesame Farm</Text>
         </Text>
         <Text>
             <GUID>2001202486</GUID>
@@ -501,11 +501,11 @@
         </Text>
         <Text>
             <GUID>2001202487</GUID>
-            <Text>Ellu Field</Text>
+            <Text>Sesame Field</Text>
         </Text>
         <Text>
             <GUID>2001202182</GUID>
-            <Text>Koodai</Text>
+            <Text>Baskets</Text>
         </Text>
         <Text>
             <GUID>2001202183</GUID>
