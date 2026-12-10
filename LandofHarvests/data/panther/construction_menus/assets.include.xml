@@ -120,6 +120,9 @@
                             <Item>
                                 <Building>2001202185</Building>
                             </Item>
+                            <Item>
+                                <Building>2001202186</Building>
+                            </Item>
                         </BuildingList>
                 </ConstructionCategory>
                 <Text>
@@ -330,6 +333,9 @@
                             </Item>
                             <Item>
                                 <Building>2001202185</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202186</Building>
                             </Item>
                         </BuildingList>
                 </ConstructionCategory>

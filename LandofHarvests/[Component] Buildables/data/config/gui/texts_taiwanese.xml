@@ -563,5 +563,29 @@
             <GUID>2001202098</GUID>
             <Text>Wheat Field</Text>
         </Text>
+        <Text>
+            <GUID>2001202095</GUID>
+            <Text>Coffee Plantation</Text>
+        </Text>
+        <Text>
+            <GUID>2001202096</GUID>
+            <Text>Coffee Roaster</Text>
+        </Text>
+        <Text>
+            <GUID>2001202099</GUID>
+            <Text>Coffee Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202305</GUID>
+            <Text>Rows of coffee bushes on the shaded slopes of Marudia.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202306</GUID>
+            <Text>Roasts coffee beans into coffee, the drink of the Vanigar.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202186</GUID>
+            <Text>Coffee</Text>
+        </Text>
     </ModOp>
 </ModOps>
