@@ -254,10 +254,14 @@
                 </SoundEmitter>
                 <Infolayer />
                 <FeedbackController />
+                <!-- The Vanigar basic needs attract 60 residents in total (SupplyWeight
+                     5+8+6+4+4+3+6+5+5+5+5+4 in vanigar.include.xml), so the house's real
+                     full count is 60. Vanilla keeps ResidentMax and ResidentsRequiredForUpgrade
+                     equal, so both are 60 here. -->
                 <Residence7>
                     <PopulationLevel7>2001202031</PopulationLevel7>
-                    <ResidentMax>40</ResidentMax>
-                    <ResidentsRequiredForUpgrade>40</ResidentsRequiredForUpgrade>
+                    <ResidentMax>60</ResidentMax>
+                    <ResidentsRequiredForUpgrade>60</ResidentsRequiredForUpgrade>
                     <IsBaseResidence>1</IsBaseResidence>
                 </Residence7>
                 <LogisticNode />
