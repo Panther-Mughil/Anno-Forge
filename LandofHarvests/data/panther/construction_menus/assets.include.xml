@@ -30,19 +30,16 @@
                                 <Building>2001202161</Building>
                             </Item>
                             <Item>
+                                <Building>2001202163</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202177</Building>
+                            </Item>
+                            <Item>
                                 <Building>2001202162</Building>
                             </Item>
                             <Item>
                                 <Building>2001202182</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202183</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202169</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202163</Building>
                             </Item>
                             <Item>
                                 <Building>2001202135</Building>
@@ -51,13 +48,16 @@
                                 <Building>2001202142</Building>
                             </Item>
                             <Item>
+                                <Building>2001202183</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202169</Building>
+                            </Item>
+                            <Item>
                                 <Building>2001202143</Building>
                             </Item>
                             <Item>
                                 <Building>2001202144</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202177</Building>
                             </Item>
                         </BuildingList>
                 </ConstructionCategory>
@@ -88,37 +88,37 @@
                 <ConstructionCategory>
                     <BuildingList>
                             <Item>
-                                <Building>2001202164</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202166</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202167</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202168</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202170</Building>
-                            </Item>
-                            <Item>
                                 <Building>2001202172</Building>
                             </Item>
                             <Item>
-                                <Building>2001202147</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202148</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202178</Building>
+                                <Building>2001202164</Building>
                             </Item>
                             <Item>
                                 <Building>2001202184</Building>
                             </Item>
                             <Item>
+                                <Building>2001202148</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202166</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202178</Building>
+                            </Item>
+                            <Item>
                                 <Building>2001202185</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202147</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202170</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202168</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202167</Building>
                             </Item>
                             <Item>
                                 <Building>2001202186</Building>
@@ -360,15 +360,14 @@
     <!-- END SORTED CATEGORY MARUDIA NEEDS -->
 
     <!-- START SORTED CATEGORY MARUDIA HARBOUR -->
-    <!-- The eight harbour buildings in the sorted view (the flat Harbour tab is
+    <!-- The ten harbour buildings in the sorted view (the flat Harbour tab is
          kept beside the two tier subcategories). Every entry is listed here
          regardless of phase, so the tab itself is stable. Phases: Quay
-         (2001202149) at entry (SBR always_on_entry); Depot (2001202157),
-         Harbourmaster's Office (2001202158), Mounted Guns (2001202159) and
-         Repair Crane (2001202175) at Vanigar entry (trigger 2001202286); Pier
-         (2001202174) and Cannon Tower (2001202173) greyed from Vanigar entry and
-         unlocked at Vanigar 300 (trigger 2001202287); Commuter Pier (2001202176)
-         at Vanigar 300 (trigger 2001202287). -->
+         (2001202149), Depot (2001202157), Harbourmaster's Office (2001202158),
+         Repair Crane (2001202175) and Mounted Guns (2001202159) at Uzhavar 100
+         (trigger 2001202291); Pier (2001202174), Commuter Pier (2001202176),
+         Cannon Tower (2001202173), Flame Tower (2001202494) and Anti-Armour Gun
+         (2001202495) at Vanigar 300 (trigger 2001202287). -->
     <ModOp Type="addNextSibling" GUID='2001202155'>
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -436,14 +435,13 @@
          <Locked /> and renders under the unlocked Uzhavar tier; it is added
          to the creative-mode trigger 2001202290 so the whole menu unlocks in
          creative too.
-         Membership is phase-matched: only the Quay 2001202149 (SBR
-         always_on_entry) is left. The Commuter Pier (2001202176) moved to the
-         Vanigar Big Harbour submenu (2001202178) by owner decision 2026-12-09:
-         its tab and its unlock phase must agree, and it now unlocks at Vanigar
-         300 (trigger 2001202287). Vanilla has no New World commuter pier:
-         harbor_16 (Commuter Pier) 101642 lives in the Old World Large Harbour
-         submenu 500954 (Engineer tier, pool 130120), and the Colony01 tier
-         lists never reference it. That is a content gap, not a wiring bug. -->
+         Membership is phase-matched to the Uzhavar 100 step: Quay 2001202149,
+         Depot 2001202157, Harbourmaster's Office 2001202158, Repair Crane
+         2001202175 and Mounted Guns 2001202159 all unlock together at Uzhavar
+         100 (trigger 2001202291). The Commuter Pier (2001202176) is not here;
+         it sits in the Vanigar Big Harbour submenu (2001202178) because its
+         tab and its unlock phase must agree (it unlocks at Vanigar 300, trigger
+         2001202287). -->
     <ModOp Type="addNextSibling" GUID='2001202156'>
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -457,6 +455,18 @@
                     <BuildingList>
                             <Item>
                                 <Building>2001202149</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202157</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202158</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202175</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001202159</Building>
                             </Item>
                         </BuildingList>
                 </ConstructionCategory>
@@ -480,21 +490,15 @@
          "Medium Harbour"); "Big Harbour" is vanilla's Colony01 harbour label
          (501008). This module names it "Big Harbour" for the top Marudia tier,
          as the owner asked. Same child-category structure as 2001202177.
-         Membership is phase-matched to the Vanigar triggers: Depot
-         2001202157, Harbourmaster's Office 2001202158, Mounted Guns 2001202159
-         and Repair Crane 2001202175 (all unlocked at Vanigar entry 2001202286),
-         then Pier 2001202174, Cannon Tower 2001202173 and Commuter Pier
-         2001202176 (all unlocked at Vanigar 300, trigger 2001202287). The
-         Depot, Harbourmaster's Office, Mounted Guns and Repair Crane used to
-         sit in the Uzhavar Small Harbour submenu while unlocking at Vanigar
-         entry; they are moved here so the submenu matches the unlock phase, and
-         the Commuter Pier joined them by owner decision 2026-12-09. Vanilla
-         nests the same way: 501007 ("Small
-         Harbour", under the Jornalero tier 25000193) holds Depot 101278 and
-         Harbourmaster's Office 101286, both unlocked at Jornalero 100 by
-         trigger 130238; 501008 ("Big Harbour", under the Obrero tier 25000194)
-         holds Pier 101344 and Cannon Tower 101570, both unlocked at Obrero 300
-         by trigger 130242 via pool 130123. -->
+         Membership is phase-matched to the Vanigar 300 step: Pier 2001202174,
+         Commuter Pier 2001202176, Cannon Tower 2001202173, Flame Tower
+         2001202494 and Anti-Armour Gun 2001202495 all unlock together at
+         Vanigar 300 (trigger 2001202287). Vanilla nests the same way: 501007
+         ("Small Harbour", under the Jornalero tier 25000193) holds Depot
+         101278 and Harbourmaster's Office 101286, both unlocked at Jornalero
+         100 by trigger 130238; 501008 ("Big Harbour", under the Obrero tier
+         25000194) holds Pier 101344 and Cannon Tower 101570, both unlocked at
+         Obrero 300 by trigger 130242 via pool 130123. -->
     <ModOp Type="addNextSibling" GUID='2001202177'>
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -507,25 +511,13 @@
                 <ConstructionCategory>
                     <BuildingList>
                             <Item>
-                                <Building>2001202157</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202158</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202159</Building>
-                            </Item>
-                            <Item>
                                 <Building>2001202174</Building>
                             </Item>
                             <Item>
-                                <Building>2001202175</Building>
+                                <Building>2001202176</Building>
                             </Item>
                             <Item>
                                 <Building>2001202173</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001202176</Building>
                             </Item>
                             <Item>
                                 <Building>2001202494</Building>

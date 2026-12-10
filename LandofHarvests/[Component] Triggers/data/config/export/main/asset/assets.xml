@@ -1,22 +1,32 @@
 <ModOps>
     <!-- Land of Harvests - [Component] Triggers (ModID LoH_triggers)
-         Marudia two-tier progression, mirroring Enbesa's Shepherds (114329)
-         and Elders (114330) schedule.
+         Marudia two-tier progression. FINAL schedule owner-approved
+         2026-12-10 (PROJECT.md §4.8, LoH-49); wave 3E.
 
-         GUID allocation: 2001202283-2001202292 (inside the Land of Harvests
+         GUID allocation: 2001202283-2001202295 (inside the Land of Harvests
          Triggers band 2001202250-2001202299, above the retired MenuGate
          block 2001202260-2001202281). This file defines, in order:
-             2001202292  Koozh preview at 1 Uzhavar, ConditionPlayerCounter 2001202021
+             2001202292  Uzhavar 1 preview, ConditionPlayerCounter 2001202021
              2001202283  Uzhavar 50,  ConditionPlayerCounter 2001202021
              2001202291  Uzhavar 100, ConditionPlayerCounter 2001202021
+             2001202293  Uzhavar 150, ConditionPlayerCounter 2001202021
              2001202284  Uzhavar 200, ConditionPlayerCounter 2001202021
+             2001202294  Uzhavar 250, ConditionPlayerCounter 2001202021
              2001202285  Uzhavar 300, ConditionPlayerCounter 2001202021
-             2001202286  Vanigar entry, ConditionPlayerCounter 2001202031
+             2001202286  Vanigar 1,   ConditionPlayerCounter 2001202031
              2001202287  Vanigar 300, ConditionPlayerCounter 2001202031
              2001202288  Vanigar 600, ConditionPlayerCounter 2001202031
              2001202289  Vanigar 1000, ConditionPlayerCounter 2001202031
+             2001202295  Vanigar 1500, ConditionPlayerCounter 2001202031
              2001202290  Creative mode in Marudia, ConditionActiveSession 2001202000
                          (AND ConditionIsCreativeMode as a SubTrigger)
+
+         Each progression trigger UNLOCKS its own step's items and UNHIDES the
+         next step's items as grey previews (the vanilla pattern). The count-0
+         entry baseline (Sandhai, Uzhavar Residence, Warehouse, Timber chain)
+         is SBR always_on_entry, not a trigger (ruling 7). The Vanigar
+         Residence (2001202106) is upgrade-only and unlocked here at Uzhavar
+         300 (ruling 5).
 
          Copied structurally from vanilla Trigger 114331-114334 (Africa 1.x)
          and 114336-114339 (Africa 2.x): ActionUnlockAsset with UnlockAssets
@@ -32,12 +42,12 @@
          instance is keyed by GUID and never updates from edited XML, so the
          old 2001202250-2001202258 identities must not be reused.
 
-         The Koozh preview (2001202292) unhides the Koozh chain only and
-         unlocks nothing, because the entry baseline (Uzhavar category,
-         Sandhai, residence, Small Godown, Marudia Timber chain) is SBR's
-         always_on_entry list. It fires in-session at 1 Uzhavar rather than at
-         load, so it runs after SBR's session-entry restore and its unhide is
-         not relocked. 2001202283 still unlocks Koozh at 50.
+         The Uzhavar 1 preview (2001202292) unhides the 50 items (Koozh and
+         Veshti) only and unlocks nothing, because the entry baseline
+         (Uzhavar category, Sandhai, residence, Warehouse, Marudia Timber
+         chain) is SBR's always_on_entry list. It fires in-session at 1 Uzhavar
+         rather than at load, so it runs after SBR's session-entry restore and
+         its unhide is not relocked.
 
          Every progression trigger (and the creative trigger 2001202290) is
          gated on ConditionActiveSession 2001202000 (Marudia) with its old
@@ -48,15 +58,13 @@
          Vanigar tabs back into the host menu. The gate makes the trigger fire
          only inside Marudia; the old condition stays as the SubTrigger AND. -->
 
-    <!-- 2001202292 - Koozh preview at 1 Uzhavar.
-         Shows the Koozh chain greyed out in the Uzhavar menu without unlocking
-         it, firing after SBR's session-entry restore. Replaces the retired
-         2001202282 (ConditionAlwaysTrue), which fired at load before entry and
-         whose unhide SBR's restore then relocked. A fresh GUID is used because
-         2001202282 existed in saves; a new trigger GUID works in an existing
-         save, while the old 2001202282 instance stays retired. The
-         entry-baseline buildings come from SBR's always_on_entry list, not from
-         this trigger. -->
+    <!-- 2001202292 - Uzhavar 1 preview.
+         Unhides the 50-count items (Koozh 2001202160 and Veshti 2001202161)
+         greyed in the Uzhavar menu without unlocking them, firing after SBR's
+         session-entry restore. Unlocks nothing; the entry baseline comes from
+         SBR's always_on_entry list. Replaces the retired 2001202282
+         (ConditionAlwaysTrue), which fired at load before entry and whose
+         unhide SBR's restore then relocked. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -85,6 +93,9 @@
                                         <UnhideAssets>
                                             <Item>
                                                 <Asset>2001202160</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202161</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -139,7 +150,11 @@
     </ModOp>
 
     <!-- 2001202283 - Uzhavar 50.
-         Unlocks the Koozh chain and unhides the Veshti chain. -->
+         Unlocks the Koozh chain (2001202160) and the Veshti chain
+         (2001202161), and unhides the 100-count items (Kallu chain 2001202163
+         and the Small Harbour set: Quay 2001202149, Depot 2001202157,
+         Harbourmaster's Office 2001202158, Repair Crane 2001202175, Mounted
+         Guns 2001202159) as grey previews. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -169,10 +184,28 @@
                                             <Item>
                                                 <Asset>2001202160</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001202161</Asset>
+                                            </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
-                                                <Asset>2001202161</Asset>
+                                                <Asset>2001202163</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202149</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202157</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202158</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202175</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202159</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -227,10 +260,12 @@
     </ModOp>
 
     <!-- 2001202291 - Uzhavar 100.
-         Unlocks the Veshti chain and unhides the Korai Paai chain. The
-         Commuter Pier (2001202176) used to sit here; it moved to the Vanigar
-         tab at Vanigar 300 (2001202287) by owner decision 2026-12-09, because
-         its tab and its phase must agree. -->
+         Unlocks the Kallu chain (2001202163) and the whole Small Harbour set
+         (Quay 2001202149, Depot 2001202157, Harbourmaster's Office
+         2001202158, Repair Crane 2001202175, Mounted Guns 2001202159), and
+         unhides the 150-count items (Paai chain 2001202162 and Baskets chain
+         2001202182). The Commuter Pier (2001202176) is not here; it sits in
+         the Vanigar Big Harbour submenu and unlocks at Vanigar 300. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -258,12 +293,30 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001202161</Asset>
+                                                <Asset>2001202163</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202149</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202157</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202158</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202175</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202159</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
                                                 <Asset>2001202162</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202182</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -318,7 +371,10 @@
     </ModOp>
 
     <!-- 2001202284 - Uzhavar 200.
-         Unlocks the Korai Paai and Kallu chains and unhides the Therukoothu Theatre. -->
+         Unlocks the Therukoothu Theatre (2001202135), the Trade Union
+         (2001202142) and the Sesame Oil chain (2001202183, including the
+         Sesame Farm 2001202180), and unhides the 250-count items (Vetrilai
+         Pakku chain 2001202169 and Fire Station 2001202143). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -346,18 +402,24 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001202162</Asset>
+                                                <Asset>2001202135</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001202163</Asset>
+                                                <Asset>2001202142</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202183</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202180</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
-                                                <Asset>2001202135</Asset>
+                                                <Asset>2001202169</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001202182</Asset>
+                                                <Asset>2001202143</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -412,21 +474,12 @@
     </ModOp>
 
     <!-- 2001202285 - Uzhavar 300.
-         Unlocks the Therukoothu Theatre and the Vanigar Residence only.
-         Both are kept here by owner direction (AGENTS.md ruling 4/5 and the
-         2026-12-08 brief), not by vanilla order: vanilla unlocks its second-tier
+         Unlocks the Police Station (2001202144) and the upgrade-only Vanigar
+         Residence (2001202106). The Vanigar Residence is kept here by owner
+         direction (AGENTS.md ruling 5): vanilla unlocks its second-tier
          residence residence_colony01_tier02 (101255) at the 200 count of the
-         lower tier (trigger 130291), while Marudia's ladder runs 50/100/200/300.
-         The Hospital, Town Hall, Pier, Cannon Tower and Commuter Pier that used
-         to sit here moved out, because every one of them is a Vanigar-tab
-         entry: a tab renders when any leaf under it is unlocked, so unlocking
-         them at 300 Uzhavar lit the Vanigar tab with no Vanigar house. Their
-         new phases are Hospital at Vanigar 600 (2001202288), and Town Hall,
-         Pier, Cannon Tower and Commuter Pier at Vanigar 300 (2001202287).
-         The five Uzhavar-tier harbour buildings (Quay 2001202149, Depot
-         2001202157, Harbourmaster's Office 2001202158, Mounted Guns 2001202159,
-         Repair Crane 2001202175) are not here: the Quay is SBR always_on_entry
-         and the other four unlock at Vanigar entry (2001202286). -->
+         lower tier (trigger 130291), while Marudia runs its final ladder to
+         300. This is the last Uzhavar step, so it unhides nothing. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -454,7 +507,7 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001202135</Asset>
+                                                <Asset>2001202144</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202106</Asset>
@@ -511,17 +564,14 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001202286 - Vanigar entry.
-         Unlocks the Vanigar category, the Rice chain and the four Vanigar-entry
-         harbour buildings (Depot 2001202157, Harbourmaster's Office 2001202158,
-         Mounted Guns 2001202159, Repair Crane 2001202175), and unhides the
-         Godhumai Rotti chain, the Pier (2001202174) and the Cannon Tower
-         (2001202173) as grey previews.
-         Vanilla shape being copied: Jornalero 1 (130241) unhides the pier and
-         cannon tower while unlocking the depot and harbour office, and Obrero
-         300 (130242) then unlocks them. The four harbour buildings sit in the
-         Vanigar tier's Big Harbour submenu (2001202178), so their tab matches
-         this phase. -->
+    <!-- 2001202286 - Vanigar 1.
+         Unlocks the Vanigar category (2001202151), the Brick chain
+         (2001202172 with Clay Pit 2001202145 and Brick Factory 2001202146),
+         the Rice chain (2001202164), the Arrack chain (2001202184) and the
+         Town Hall (2001202148), and unhides the 300-count items (Angavastram
+         chain 2001202166, the Big Harbour set Pier 2001202174, Commuter Pier
+         2001202176, Cannon Tower 2001202173, Flame Tower 2001202494,
+         Anti-Armour Gun 2001202495, and Wheat Halwa chain 2001202185). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -552,60 +602,45 @@
                                                 <Asset>2001202151</Asset>
                                             </Item>
                                             <Item>
+                                                <Asset>2001202172</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202145</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202146</Asset>
+                                            </Item>
+                                            <Item>
                                                 <Asset>2001202164</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>1440200</Asset>
+                                                <Asset>2001202184</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001202157</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202158</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202159</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202175</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>1888999915</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>1900100246</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202075</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202076</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202077</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202078</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202079</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202080</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202081</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202082</Asset>
+                                                <Asset>2001202148</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
+                                                <Asset>2001202166</Asset>
+                                            </Item>
+                                            <Item>
                                                 <Asset>2001202174</Asset>
                                             </Item>
                                             <Item>
+                                                <Asset>2001202176</Asset>
+                                            </Item>
+                                            <Item>
                                                 <Asset>2001202173</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202494</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202495</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202185</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -660,24 +695,13 @@
     </ModOp>
 
     <!-- 2001202287 - Vanigar 300.
-         Unlocks the Godhumai Rotti chain, the Marudia Town Hall and the
-         Commuter Pier, and unhides the Angavastram and Olai Suvadi chains.
-         The Town Hall is placed here by owner direction, as the service
-         building of the first Vanigar threshold need, not by vanilla order:
-         vanilla unlocks town hall_colony01 (101285) already at Obrero 1
-         (trigger 130241). Recorded as a deliberate divergence.
-         The Pier and Cannon Tower are here because vanilla unlocks its New
-         World pier harbor_colony01_08 (101344) and cannon tower
-         harbor_colony01_05 (101570) at Obrero 300 (trigger 130242); before that
-         they are grey previews under 130241, which is what the Vanigar entry
-         trigger 2001202286's unhide list is for.
-         The Commuter Pier (2001202176) joins them by owner decision
-         2026-12-09: it sits in the Vanigar Big Harbour submenu (2001202178),
-         so it unlocks with the tab's own phase instead of at Uzhavar 100.
-         The Marudia Brick Chain (2001202172), Clay Pit (2001202145) and Brick
-         Factory (2001202146) join them in LoH-33 (2026-12-10): bricks are a
-         Vanigar-tier material, so the chain unlocks here and the chain's menu
-         entry moved from Uzhavar (2001202150) to Vanigar (2001202151). -->
+         Unlocks the Angavastram chain (2001202166), the Big Harbour set (Pier
+         2001202174, Commuter Pier 2001202176, Cannon Tower 2001202173, Flame
+         Tower 2001202494, Anti-Armour Gun 2001202495) and the Wheat Halwa chain
+         (2001202185), and unhides the 600-count items (Hospital 2001202147,
+         Attar chain 2001202170, Chappals chain 2001202168). The Pier and Cannon
+         Tower follow vanilla's Obrero 300 unlock (trigger 130242); Flame Tower
+         and Anti-Armour Gun are the mod's own clones (LoH-52). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -705,33 +729,36 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001202148</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202145</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202146</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202172</Asset>
+                                                <Asset>2001202166</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202174</Asset>
                                             </Item>
                                             <Item>
+                                                <Asset>2001202176</Asset>
+                                            </Item>
+                                            <Item>
                                                 <Asset>2001202173</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001202176</Asset>
+                                                <Asset>2001202494</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202495</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202185</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
-                                                <Asset>2001202166</Asset>
+                                                <Asset>2001202147</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001202167</Asset>
+                                                <Asset>2001202170</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202168</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -786,12 +813,12 @@
     </ModOp>
 
     <!-- 2001202288 - Vanigar 600.
-         Unlocks the Angavastram and Olai Suvadi chains and the Marudia Hospital,
-         and unhides the three closing chains. The Hospital comes here because
-         vanilla puts its New World hospital institution_colony01_03 (101276) at
-         Obrero 600 (trigger 130243), one step above the first service set. It
-         also carries Vanigar workforce 2001202037, a tier only reachable after
-         the Vanigar residence exists. -->
+         Unlocks the Hospital (2001202147), the Attar chain (2001202170) and
+         the Chappals chain (2001202168), and unhides the 1000-count items
+         (Olai Suvadi chain 2001202167 and Coffee chain 2001202186). The
+         Hospital follows vanilla's New World hospital institution_colony01_03
+         (101276) at Obrero 600 (trigger 130243), one step above the first
+         service set. It carries Vanigar workforce 2001202037. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -819,21 +846,21 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001202166</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202167</Asset>
-                                            </Item>
-                                            <Item>
                                                 <Asset>2001202147</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202170</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202168</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
-                                                <Asset>2001202168</Asset>
+                                                <Asset>2001202167</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001202170</Asset>
+                                                <Asset>2001202186</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -888,7 +915,10 @@
     </ModOp>
 
     <!-- 2001202289 - Vanigar 1000.
-         Unlocks the three closing chains. No grey preview remains. -->
+         Unlocks the Olai Suvadi chain (2001202167) and the Coffee chain
+         (2001202186), and unhides the Brass Plates chain (2001202187) as a
+         grey preview for the new Vanigar 1500 step. The Post Office slot (11)
+         is reserved but not built yet (LoH-53), so nothing unlocks for it. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -916,10 +946,102 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001202168</Asset>
+                                                <Asset>2001202167</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001202170</Asset>
+                                                <Asset>2001202186</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202187</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionPlayerCounter</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionPlayerCounter>
+                                                    <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                                    <Context>2001202031</Context>
+                                                    <CounterAmount>1000</CounterAmount>
+                                                </ConditionPlayerCounter>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202295 - Vanigar 1500.
+         Unlocks the Brass Plates chain (2001202187). The Temple Monument slot
+         Vanigar 1500 is deferred (LoH-5), so this trigger unhides nothing and
+         the slot stays reserved. Copied from the Vanigar 1000 trigger
+         (2001202289) by ruling 12; it is a new step, so it takes a new GUID.
+         GUIDs stay in the Land of Harvests band, never SBR's block. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202295</GUID>
+                    <Name>Marudia Vanigar population 1500</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202187</Asset>
                                             </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
@@ -940,7 +1062,7 @@
                                                 <ConditionPlayerCounter>
                                                     <PlayerCounter>PopulationByLevel</PlayerCounter>
                                                     <Context>2001202031</Context>
-                                                    <CounterAmount>1000</CounterAmount>
+                                                    <CounterAmount>1500</CounterAmount>
                                                 </ConditionPlayerCounter>
                                             </Values>
                                         </TriggerCondition>
@@ -1116,6 +1238,24 @@
                                             <Item>
                                                 <Asset>2001202148</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001202184</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202185</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202186</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202187</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202494</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202495</Asset>
+                                            </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
@@ -1226,6 +1366,24 @@
                                             <Item>
                                                 <Asset>2001202148</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001202184</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202185</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202186</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202187</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202494</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202495</Asset>
+                                            </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>
@@ -1276,7 +1434,10 @@
     </ModOp>
 
     <!-- 2001202293 - Uzhavar 150.
-         Unlocks the Koodai chain and unhides the Ellu Farm and the Ellu chain. -->
+         Unlocks the Paai chain (2001202162) and the Baskets chain
+         (2001202182), and unhides the 200-count items (Therukoothu Theatre
+         2001202135, Trade Union 2001202142, Sesame Oil chain 2001202183 and
+         Sesame Farm 2001202180). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -1304,15 +1465,24 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
+                                                <Asset>2001202162</Asset>
+                                            </Item>
+                                            <Item>
                                                 <Asset>2001202182</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
-                                                <Asset>2001202180</Asset>
+                                                <Asset>2001202135</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202142</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202183</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202180</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -1367,7 +1537,9 @@
     </ModOp>
 
     <!-- 2001202294 - Uzhavar 250.
-         Unlocks the Ellu Farm, the Ellu chain and the Vetrilai Pakku chain. -->
+         Unlocks the Vetrilai Pakku chain (2001202169) and the Fire Station
+         (2001202143), and unhides the Police Station (2001202144) for the
+         Uzhavar 300 step. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -1395,15 +1567,17 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001202180</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202183</Asset>
-                                            </Item>
-                                            <Item>
                                                 <Asset>2001202169</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001202143</Asset>
+                                            </Item>
                                         </UnlockAssets>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202144</Asset>
+                                            </Item>
+                                        </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>
                             </TriggerAction>
