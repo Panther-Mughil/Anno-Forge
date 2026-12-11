@@ -193,8 +193,12 @@
          Follow-up brief 06 (LoH-72): one variation floated in game. The original vanilla
          harbour_01_colony_01 model set for the kept variant (harbor_01_colony_01.cfg,
          harbor_depot_single_colony_01.cfg, rdm/ and maps/) is copied unchanged into this
-         component's data/graphics/buildings/special/harbor_01_colony_01/ and the Filename
-         below stays the same relative path, now resolving to the mod's own copy first.
+         component's data/graphics/buildings/special/loh_harbor_01_colony_01/ (mod-specific
+         directory, brief 07: the vanilla-identical path silently replaced the vanilla files
+         for every vanilla depot) and the Filename below points at that copy. The cfg's
+         internal references to its own .cfg/.rdm/maps were repointed to the loh_ directory;
+         every other reference (street lamps, props, shared textures, effects) stays pointing
+         at the vanilla game files.
          The var02 variation is removed entirely (owner's ruling (b)): its FILE offsets in
          the original cfg (Position.y -0.49 / -0.50, Position.z -7.17 / +6.93) place its
          sub-models well off the building tile, so it cannot sit correctly on the Marudia
@@ -225,7 +229,7 @@
                 <Object>
                     <Variations>
                         <Item>
-                            <Filename>data/graphics/buildings/special/harbor_01_colony_01/harbor_01_colony_01.cfg</Filename>
+                            <Filename>data/graphics/buildings/special/loh_harbor_01_colony_01/harbor_01_colony_01.cfg</Filename>
                         </Item>
                     </Variations>
                     <Skins>

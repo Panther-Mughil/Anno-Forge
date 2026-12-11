@@ -251,25 +251,6 @@
         </Item>
     </ModOp>
 
-    <!-- Small Godown (2001202136) warehouse hotkey (LoH-71, follow-up brief 06).
-         No second KeyBindings item is added here on purpose. The vanilla warehouse key
-         (GlobalGUIBalancing 2001271: game.startBuild(Small Warehouse 1010371), KeyTypes W,
-         Identifier 1010371, vanilla assets.xml:741509-741517) resolves through the
-         GlobalBalancing (2001270) GUIDRegionReplacements list, vanilla assets.xml:740874ff,
-         warehouse row vanilla assets.xml:740920-740935:
-         Moderate -> Small Warehouse (1010371), Colony01 -> Small Warehouse (101323),
-         Arctic -> Small Warehouse (112656), Africa -> Small Warehouse (114509).
-         Marudia (SessionSouthAmerica 2001202000) runs in the Colony01 region, so the
-         engine's region resolution would pick Small Warehouse (101323), not the Small
-         Godown (2001202136). That region entry is therefore repointed to the Small Godown
-         by the ModOp below: the Colony01 entry of the warehouse GUIDGroup, selected by
-         its Moderate entry so no other region row can be hit. The key itself is never
-         touched, so the binding still follows the player's own warehouse key
-         (up arrow) and no new binding of any kind is created. -->
-    <ModOp Type="replace" GUID="2001270" Path="/Values/GlobalConfig/GUIDRegionReplacements/Item[GUIDGroup/Moderate/AssetGUID='1010371']/GUIDGroup/Colony01/AssetGUID">
-        <AssetGUID>2001202136</AssetGUID>
-    </ModOp>
-
     <!-- Text references -->
     <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
         <Asset>
