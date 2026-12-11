@@ -270,10 +270,94 @@
         </Item>
     </ModOp>
 
+    <!-- UzhavarUnlockGoods 2001202029: Cotton 1010253, the Pit Loom Workshop input -->
+    <ModOp Type="add" GUID="2001202029" Condition="!~/Values/ProductList/List/Item[Product='1010253']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>1010253</Product>
+        </Item>
+    </ModOp>
+
+    <!-- UzhavarUnlockGoods 2001202029: Paddy 2001202079, the Rice Mill input -->
+    <ModOp Type="add" GUID="2001202029" Condition="!~/Values/ProductList/List/Item[Product='2001202079']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202079</Product>
+        </Item>
+    </ModOp>
+
     <!-- VanigarUnlockGoods 2001202039: Jaggery 2001202087, the Wheat Halwa chain input -->
     <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='2001202087']" Path="/Values/ProductList/List">
         <Item>
             <Product>2001202087</Product>
+        </Item>
+    </ModOp>
+
+    <!-- VanigarUnlockGoods 2001202039: Pearl Millet 2001202071, the Koozh Kitchen input -->
+    <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='2001202071']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202071</Product>
+        </Item>
+    </ModOp>
+
+    <!-- VanigarUnlockGoods 2001202039: Reed 2001202072, the Paai Weaver input -->
+    <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='2001202072']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202072</Product>
+        </Item>
+    </ModOp>
+
+    <!-- VanigarUnlockGoods 2001202039: Coconut 2001202073, the Toddy Tavern and Coconut Oil Press input -->
+    <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='2001202073']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202073</Product>
+        </Item>
+    </ModOp>
+
+    <!-- VanigarUnlockGoods 2001202039: Cotton 1010253, the Pit Loom Workshop input -->
+    <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='1010253']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>1010253</Product>
+        </Item>
+    </ModOp>
+
+    <!-- VanigarUnlockGoods 2001202039: Sugar Cane 1010251, the Jaggery Mill input -->
+    <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='1010251']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>1010251</Product>
+        </Item>
+    </ModOp>
+
+    <!-- VanigarUnlockGoods 2001202039: Coffee Beans 120031, the Coffee Roaster input -->
+    <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='120031']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>120031</Product>
+        </Item>
+    </ModOp>
+
+    <!-- VanigarUnlockGoods 2001202039: Grain 1010192, the Flour Mill input -->
+    <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='1010192']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>1010192</Product>
+        </Item>
+    </ModOp>
+
+    <!-- VanigarUnlockGoods 2001202039: Flour 1010235, the Halwa Kitchen input -->
+    <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='1010235']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>1010235</Product>
+        </Item>
+    </ModOp>
+
+    <!-- VanigarUnlockGoods 2001202039: Brass 1010204, the Brass Smith input -->
+    <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='1010204']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>1010204</Product>
+        </Item>
+    </ModOp>
+
+    <!-- VanigarUnlockGoods 2001202039: Sesame 2001202084, the Sesame Oil Press input -->
+    <ModOp Type="add" GUID="2001202039" Condition="!~/Values/ProductList/List/Item[Product='2001202084']" Path="/Values/ProductList/List">
+        <Item>
+            <Product>2001202084</Product>
         </Item>
     </ModOp>
 </ModOps>
