@@ -3618,7 +3618,7 @@
                 <Standard>
                     <GUID>2001202095</GUID>
                     <Name>Coffee Plantation</Name>
-                    <IconFilename>data/graphics/icons/icon_coffee_plantation.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_coffee_beans.png</IconFilename>
                     <InfoDescription>2001202305</InfoDescription>
                 </Standard>
                 <Building>
