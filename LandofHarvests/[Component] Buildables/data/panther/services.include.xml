@@ -58,7 +58,7 @@
                         <DefaultSkinName>2001202142</DefaultSkinName>
                         <DefaultSkinDescription>23853</DefaultSkinDescription>
                         <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
-                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc09/icon_tradeunion_default.png</OverrideDefaultIcon>
+                        <OverrideDefaultIcon>data/graphics/icons/icon_tradeunion_default.png</OverrideDefaultIcon>
                         <SkinList>
                             <Item>
                                 <SkinAssetGuid>5226</SkinAssetGuid>
@@ -194,7 +194,7 @@
                         <DefaultSkinName>2001202143</DefaultSkinName>
                         <DefaultSkinDescription>23853</DefaultSkinDescription>
                         <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
-                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc09/icon_firestation_default.png</OverrideDefaultIcon>
+                        <OverrideDefaultIcon>data/graphics/icons/icon_firestation_default.png</OverrideDefaultIcon>
                         <SkinList>
                             <Item>
                                 <SkinAssetGuid>5229</SkinAssetGuid>
@@ -345,7 +345,7 @@
                         <DefaultSkinName>2001202144</DefaultSkinName>
                         <DefaultSkinDescription>23853</DefaultSkinDescription>
                         <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
-                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc09/icon_policestation_default.png</OverrideDefaultIcon>
+                        <OverrideDefaultIcon>data/graphics/icons/icon_policestation_default.png</OverrideDefaultIcon>
                         <SkinList>
                             <Item>
                                 <SkinAssetGuid>5230</SkinAssetGuid>
@@ -482,7 +482,7 @@
                         <DefaultSkinName>2001202147</DefaultSkinName>
                         <DefaultSkinDescription>23853</DefaultSkinDescription>
                         <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
-                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc13/icon_hospital_default.png</OverrideDefaultIcon>
+                        <OverrideDefaultIcon>data/graphics/icons/icon_hospital_default.png</OverrideDefaultIcon>
                         <SkinList>
                             <Item>
                                 <SkinAssetGuid>30477</SkinAssetGuid>
@@ -623,7 +623,7 @@
                         <DefaultSkinName>2001202148</DefaultSkinName>
                         <DefaultSkinDescription>23853</DefaultSkinDescription>
                         <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
-                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc09/icon_townhall_default.png</OverrideDefaultIcon>
+                        <OverrideDefaultIcon>data/graphics/icons/icon_townhall_default.png</OverrideDefaultIcon>
                         <SkinList>
                             <Item>
                                 <SkinAssetGuid>5227</SkinAssetGuid>
