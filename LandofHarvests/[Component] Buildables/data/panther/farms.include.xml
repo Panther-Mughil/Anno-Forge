@@ -7,7 +7,7 @@
                             <Standard>
                               <GUID>2001202460</GUID>
                               <Name>Pearl_Millet_Farm_Field</Name>
-                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
                               <AssociatedRegions>Colony01</AssociatedRegions>
@@ -111,7 +111,7 @@
                             <Standard>
                               <GUID>2001202462</GUID>
                               <Name>Paddy Farm Field</Name>
-                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
                               <AssociatedRegions>Colony01</AssociatedRegions>
@@ -217,7 +217,7 @@
                             <Standard>
                               <GUID>2001202464</GUID>
                               <Name>Flax Farm Field</Name>
-                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
                               <AssociatedRegions>Colony01</AssociatedRegions>
@@ -385,7 +385,7 @@
                             <Standard>
                               <GUID>2001202467</GUID>
                               <Name>Betel Farm Field</Name>
-                              <IconFilename>data/ui/2kimages/main/3dicons/icon_general_module_01.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_general_module_01.png</IconFilename>
                             </Standard>
                             <Building>
                               <AssociatedRegions>Colony01</AssociatedRegions>
@@ -475,7 +475,7 @@
                             <Standard>
                               <GUID>2001202468</GUID>
                               <Name>Areca Grove Field</Name>
-                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
                               <AssociatedRegions>Colony01</AssociatedRegions>
@@ -565,7 +565,7 @@
                             <Standard>
                               <GUID>2001202469</GUID>
                               <Name>Jasmine Farm Field</Name>
-                              <IconFilename>data/ui/2kimages/main/3dicons/icon_general_module_01.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_general_module_01.png</IconFilename>
                             </Standard>
                             <Building>
                               <AssociatedRegions>Colony01</AssociatedRegions>
@@ -670,7 +670,7 @@
                             <Standard>
                               <GUID>2001202470</GUID>
                               <Name>Cotton Farm Field</Name>
-                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
                               <AssociatedRegions>Colony01</AssociatedRegions>
@@ -763,7 +763,7 @@
                             <Standard>
                               <GUID>2001202471</GUID>
                               <Name>Reed_Farm_Field</Name>
-                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
                               <AssociatedRegions>Colony01</AssociatedRegions>
@@ -2766,7 +2766,7 @@
                             <Standard>
                               <GUID>2001202123</GUID>
                               <Name>Palm Farm</Name>
-                              <IconFilename>data/ui/Icons/PalmL.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_palm.png</IconFilename>
                               <InfoDescription>2001202438</InfoDescription>
                             </Standard>
                             <Building>
@@ -2954,7 +2954,7 @@
                             <Standard>
                               <GUID>2001202487</GUID>
                               <Name>Sesame_Farm_Field</Name>
-                              <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
                               <AssociatedRegions>Colony01</AssociatedRegions>

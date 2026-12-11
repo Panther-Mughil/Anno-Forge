@@ -17,8 +17,8 @@
             <Values>
                 <Standard>
                     <GUID>2001202142</GUID>
-                    <Name>Marudia Trade Union</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_guildhouse.png</IconFilename>
+                    <Name>Trade_Union</Name>
+                    <IconFilename>data/graphics/icons/icon_guildhouse.png</IconFilename>
                     <InfoDescription>2001202455</InfoDescription>
                 </Standard>
                 <Building>
@@ -154,8 +154,8 @@
             <Values>
                 <Standard>
                     <GUID>2001202143</GUID>
-                    <Name>Marudia Fire Station</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/city_institution/icon_fire_brigade.png</IconFilename>
+                    <Name>Fire_Station</Name>
+                    <IconFilename>data/graphics/icons/icon_fire_brigade.png</IconFilename>
                     <InfoDescription>2001202456</InfoDescription>
                 </Standard>
                 <Building>
@@ -305,8 +305,8 @@
             <Values>
                 <Standard>
                     <GUID>2001202144</GUID>
-                    <Name>Marudia Police Station</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/city_institution/icon_police.png</IconFilename>
+                    <Name>Police_Station</Name>
+                    <IconFilename>data/graphics/icons/icon_police.png</IconFilename>
                     <InfoDescription>2001202457</InfoDescription>
                 </Standard>
                 <Building>
@@ -447,8 +447,8 @@
             <Values>
                 <Standard>
                     <GUID>2001202147</GUID>
-                    <Name>Marudia Hospital</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/city_institution/icon_hospital.png</IconFilename>
+                    <Name>Hospital</Name>
+                    <IconFilename>data/graphics/icons/icon_hospital.png</IconFilename>
                     <InfoDescription>2001202461</InfoDescription>
                 </Standard>
                 <Building>
@@ -586,8 +586,8 @@
             <Values>
                 <Standard>
                     <GUID>2001202148</GUID>
-                    <Name>Marudia Town Hall</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_townhall.png</IconFilename>
+                    <Name>Town_Hall</Name>
+                    <IconFilename>data/graphics/icons/icon_townhall.png</IconFilename>
                     <InfoDescription>2001202465</InfoDescription>
                 </Standard>
                 <Building>

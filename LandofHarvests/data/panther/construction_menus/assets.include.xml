@@ -173,7 +173,7 @@
                 <Standard>
                     <GUID>2001202152</GUID>
                     <Name>Marudia Materials</Name>
-                    <IconFilename>data/ui/2kimages/main/icons/icon_build_menu.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_build_menu.png</IconFilename>
                 </Standard>
                 <ConstructionCategory>
                     <BuildingList>
@@ -210,7 +210,7 @@
                 <Standard>
                     <GUID>2001202153</GUID>
                     <Name>Marudia City</Name>
-                    <IconFilename>data/ui/2kimages/main/icons/icon_stance_flee.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_stance_flee.png</IconFilename>
                 </Standard>
                 <ConstructionCategory>
                     <BuildingList>
@@ -253,7 +253,7 @@
                 <Standard>
                     <GUID>2001202154</GUID>
                     <Name>Marudia Public Services</Name>
-                    <IconFilename>data/ui/2kimages/main/icons/icon_marketplace_2d.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_marketplace_2d.png</IconFilename>
                 </Standard>
                 <ConstructionCategory>
                     <BuildingList>
@@ -294,7 +294,7 @@
                 <Standard>
                     <GUID>2001202155</GUID>
                     <Name>Marudia Needs</Name>
-                    <IconFilename>data/ui/2kimages/main/icons/icon_itemsockets_01.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_itemsockets_01.png</IconFilename>
                 </Standard>
                 <ConstructionCategory>
                     <BuildingList>
@@ -378,7 +378,7 @@
                 <Standard>
                     <GUID>2001202156</GUID>
                     <Name>Marudia Harbour</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_buildings.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_harbour_buildings.png</IconFilename>
                 </Standard>
                 <ConstructionCategory>
                     <BuildingList>
@@ -452,7 +452,7 @@
                 <Standard>
                     <GUID>2001202177</GUID>
                     <Name>Small Harbour</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_buildings.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_harbour_buildings.png</IconFilename>
                 </Standard>
                 <ConstructionCategory>
                     <BuildingList>
@@ -509,7 +509,7 @@
                 <Standard>
                     <GUID>2001202178</GUID>
                     <Name>Big Harbour</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_harbour_buildings.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_harbour_buildings.png</IconFilename>
                 </Standard>
                 <ConstructionCategory>
                     <BuildingList>
