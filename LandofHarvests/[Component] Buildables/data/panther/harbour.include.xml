@@ -190,19 +190,26 @@
          Vanilla source: harbor_01 (Depot) (1010519), Template HarborDepot.
          Colony01 variant is vanilla 101278. Cost kept verbatim (money 2500, timber 10,
          bricks 10, beams, etc.). Workforce Vanigar 2001202037.
-         Follow-up brief 06 (LoH-72): one variation floated in game. The original vanilla
-         harbour_01_colony_01 model set for the kept variant (harbor_01_colony_01.cfg,
-         harbor_depot_single_colony_01.cfg, rdm/ and maps/) is copied unchanged into this
-         component's data/graphics/buildings/special/loh_harbor_01_colony_01/ (mod-specific
-         directory, brief 07: the vanilla-identical path silently replaced the vanilla files
-         for every vanilla depot) and the Filename below points at that copy. The cfg's
-         internal references to its own .cfg/.rdm/maps were repointed to the loh_ directory;
-         every other reference (street lamps, props, shared textures, effects) stays pointing
-         at the vanilla game files.
-         The var02 variation is removed entirely (owner's ruling (b)): its FILE offsets in
-         the original cfg (Position.y -0.49 / -0.50, Position.z -7.17 / +6.93) place its
-         sub-models well off the building tile, so it cannot sit correctly on the Marudia
-         quay. Only the sitting variant remains.
+         Game test 2026-12-11 (brief 08, inverts the brief 06/07 ruling above): the variant
+         kept then, harbor_01_colony_01.cfg (var01), floats in game, and the var02 variation
+         that was removed sits correctly on the Marudia quay. The offsets quoted in the old
+         comment (Position.y -0.49 / -0.50, Position.z -7.17 / +6.93) are FILE transform
+         positions inside the cfg: they place var02's sub-models relative to its own origin,
+         they do not lift the building off the quay, so that reasoning was wrong. var02 is
+         now the only variation.
+         The vanilla harbor_01_colony_01_var02.cfg and its .bfg/.fc/.ifo sidecars are copied
+         unchanged into this component's
+         data/graphics/buildings/special/loh_harbor_01_colony_01/ (mod-specific directory,
+         brief 07: the vanilla-identical path silently replaced the vanilla files for every
+         vanilla depot) and the Filename below points at that copy. var02 references no file
+         under harbor_01_colony_01 at all: its own internal paths point at the vanilla
+         harbor_01 model set (harbor_01_var02_01.cfg, harbor_shed_01.cfg,
+         harbor_01_ground_plain.rdm and its maps), so every one of them is left pointing at
+         the vanilla game files, exactly as vanilla depot (101278) loads them. The var01
+         model set copied for briefs 06/07 (harbor_01_colony_01.cfg,
+         harbor_depot_single_colony_01.cfg, rdm/ and maps/) is no longer used by any
+         variation and is archived, with its folder layout, at
+         Archives/loh_depot_unused_model_2026_12_11/ (root workspace repo).
          ===================================================================== -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
@@ -229,7 +236,7 @@
                 <Object>
                     <Variations>
                         <Item>
-                            <Filename>data/graphics/buildings/special/loh_harbor_01_colony_01/harbor_01_colony_01.cfg</Filename>
+                            <Filename>data/graphics/buildings/special/loh_harbor_01_colony_01/harbor_01_colony_01_var02.cfg</Filename>
                         </Item>
                     </Variations>
                     <Skins>
