@@ -66,7 +66,6 @@
                             <Amount>0.00047619</Amount>
                             <SupplyWeight>6</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
-                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -75,7 +74,7 @@
                             <SupplyWeight>5</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>1000</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>599</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -84,7 +83,7 @@
                             <SupplyWeight>5</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>1000</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>599</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>299</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -93,7 +92,7 @@
                             <SupplyWeight>5</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>1500</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>599</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -102,7 +101,7 @@
                             <SupplyWeight>5</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>1000</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>599</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -111,7 +110,7 @@
                             <SupplyWeight>4</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>1500</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>1499</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <!-- LUXURY NEEDS (HappinessValue gives happiness and income, no residents) -->
@@ -140,6 +139,8 @@
                             <Amount>0.000238095</Amount>
                             <HappinessValue>6</HappinessValue>
                             <MoneyValue>25</MoneyValue>
+                            <FullWeightPopulationCount>300</FullWeightPopulationCount>
+                            <NoWeightPopulationCount>199</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -148,7 +149,7 @@
                             <HappinessValue>8</HappinessValue>
                             <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>1500</FullWeightPopulationCount>
-                            <NoWeightPopulationCount>999</NoWeightPopulationCount>
+                            <NoWeightPopulationCount>599</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -156,7 +157,7 @@
                             <Amount>0.0002</Amount>
                             <HappinessValue>6</HappinessValue>
                             <MoneyValue>25</MoneyValue>
-                            <FullWeightPopulationCount>1000</FullWeightPopulationCount>
+                            <FullWeightPopulationCount>1500</FullWeightPopulationCount>
                             <NoWeightPopulationCount>999</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>

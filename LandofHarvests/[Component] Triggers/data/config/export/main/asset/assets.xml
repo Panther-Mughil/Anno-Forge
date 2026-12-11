@@ -698,6 +698,114 @@
         </Asset>
     </ModOp>
 
+    <!-- 2001202009 - Vanigar 200 (Arrack need, owner decision 2026-12-11).
+         Copied from the Vanigar 300 trigger (2001202287); only the counter amount,
+         the GUID, the name and the action lists differ. It unlocks nothing new:
+         the Arrack chain (2001202184) already unlocks at Vanigar 1 and the
+         Arrack need (product 1900100246) is gated by its own
+         NoWeightPopulationCount 199 in Vanigar (2001202031), which is what makes
+         the need appear at 200. The trigger unhides the 300-count items a step
+         early, matching the preview (grey menu entry) convention of the other
+         steps. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202009</GUID>
+                    <Name>Marudia Vanigar population 200</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202166</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202174</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202176</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202173</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202494</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202495</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202185</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionPlayerCounter</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionPlayerCounter>
+                                                    <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                                    <Context>2001202031</Context>
+                                                    <CounterAmount>200</CounterAmount>
+                                                </ConditionPlayerCounter>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
     <!-- 2001202287 - Vanigar 300.
          Unlocks the Angavastram chain (2001202166), the Big Harbour set (Pier
          2001202174, Commuter Pier 2001202176, Cannon Tower 2001202173, Flame
