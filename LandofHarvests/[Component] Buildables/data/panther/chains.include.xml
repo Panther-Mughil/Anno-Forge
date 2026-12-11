@@ -510,7 +510,7 @@
                 <Standard>
                     <GUID>2001202186</GUID>
                     <Name>Coffee chain</Name>
-                    <IconFilename>data/graphics/icons/icon_coffee_roaster.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_coffee.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202096</Building>

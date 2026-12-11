@@ -1996,7 +1996,7 @@
                 <Standard>
                     <GUID>2001202096</GUID>
                     <Name>Coffee Roaster</Name>
-                    <IconFilename>data/graphics/icons/icon_coffee_roaster.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_coffee.png</IconFilename>
                     <InfoDescription>2001202306</InfoDescription>
                 </Standard>
                 <Building>
