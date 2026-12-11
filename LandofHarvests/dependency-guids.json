@@ -13,5 +13,13 @@
     "guids": {
       "1900100246": "Product Arrak"
     }
+  },
+  "rice-newhorizons": {
+    "version": "1.0.1",
+    "source": "mod.io 4908997, [Shared] Rice (loaded from the Public mod.io folder, not the game mods folder)",
+    "guids": {
+      "1440200": "Product Rice",
+      "1440251": "FarmBuilding IsMainFactory fake: Rice"
+    }
   }
 }
