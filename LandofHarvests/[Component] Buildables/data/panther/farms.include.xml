@@ -3771,7 +3771,7 @@
             <Template>Farmfield</Template>
             <Values>
                 <Standard>
-                    <GUID>2001202011</GUID>
+                    <GUID>2001202118</GUID>
                     <Name>Sugar Cane Farm Field</Name>
                     <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                 </Standard>
@@ -3904,7 +3904,7 @@
             <Template>FarmBuilding</Template>
             <Values>
                 <Standard>
-                    <GUID>2001202010</GUID>
+                    <GUID>2001202117</GUID>
                     <Name>Sugar Cane Plantation</Name>
                     <IconFilename>data/graphics/icons/icon_sugar_cane_plantation.png</IconFilename>
                     <InfoDescription>2001202313</InfoDescription>
@@ -4009,7 +4009,7 @@
                     </ModuleLimits>
                     <ConstructionOptions>
                         <Item>
-                            <ModuleGUID>2001202011</ModuleGUID>
+                            <ModuleGUID>2001202118</ModuleGUID>
                         </Item>
                     </ConstructionOptions>
                     <AdditionalModule>269849</AdditionalModule>
