@@ -3270,7 +3270,7 @@
                 <Standard>
                     <GUID>2001202098</GUID>
                     <Name>Wheat Farm Field</Name>
-                    <IconFilename>data/graphics/icons/icon_wheat_field.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
                     <AssociatedRegions>Colony01</AssociatedRegions>
@@ -3528,7 +3528,7 @@
                 <Standard>
                     <GUID>2001202099</GUID>
                     <Name>Coffee Farm Field</Name>
-                    <IconFilename>data/graphics/icons/icon_coffee_field.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_general_module_01.png</IconFilename>
                 </Standard>
                 <Building>
                     <AssociatedRegions>Colony01</AssociatedRegions>

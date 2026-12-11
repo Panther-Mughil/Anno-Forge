@@ -420,15 +420,15 @@
         </Asset>
     </ModOp>
 
-    <!-- Arrack chain -->
+    <!-- Arrak chain -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
             <Values>
                 <Standard>
                     <GUID>2001202184</GUID>
-                    <Name>Arrack chain</Name>
-                    <IconFilename>data/graphics/icons/icon_arrack_distillery.png</IconFilename>
+                    <Name>Arrak chain</Name>
+                    <IconFilename>data/ui/icons/icon_arrak.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>2001202091</Building>
@@ -448,7 +448,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Arrack</Text>
+                            <Text>Arrak</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

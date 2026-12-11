@@ -1523,15 +1523,15 @@
         </Asset>
     </ModOp>
 
-    <!-- Arrack Distillery — twin of the vanilla Rum Distillery (1010340): jaggery -> Arrak. -->
+    <!-- Arrak Distillery — twin of the vanilla Rum Distillery (1010340): jaggery -> Arrak. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>LoHFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001202091</GUID>
-                    <Name>Arrack Distillery</Name>
-                    <IconFilename>data/graphics/icons/icon_arrack_distillery.png</IconFilename>
+                    <Name>Arrak Distillery</Name>
+                    <IconFilename>data/ui/icons/icon_arrak.png</IconFilename>
                     <InfoDescription>2001202301</InfoDescription>
                 </Standard>
                 <Building>
