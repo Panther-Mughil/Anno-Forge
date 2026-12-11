@@ -11,7 +11,8 @@
     "version": "1.0",
     "source": "Mod-Library/india-prods/[Product] Shared_Arrak (ModID Shared_Arrak)",
     "guids": {
-      "1900100246": "Product Arrak"
+      "1900100246": "Product Arrak",
+      "1889000388": "FactoryBuilding7 IsMainFactory fake: Arrak"
     }
   },
   "rice-newhorizons": {
