@@ -568,6 +568,18 @@
             <Text>Coffee Plantation</Text>
         </Text>
         <Text>
+            <GUID>2001202010</GUID>
+            <Text>Sugar Cane Plantation</Text>
+        </Text>
+        <Text>
+            <GUID>2001202011</GUID>
+            <Text>Sugar Cane Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001202313</GUID>
+            <Text>Fields of sugar cane, the sweet stalk of the New World.</Text>
+        </Text>
+        <Text>
             <GUID>2001202096</GUID>
             <Text>Coffee Roaster</Text>
         </Text>
