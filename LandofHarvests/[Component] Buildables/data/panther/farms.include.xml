@@ -385,7 +385,7 @@
                             <Standard>
                               <GUID>2001202467</GUID>
                               <Name>Betel Farm Field</Name>
-                              <IconFilename>data/graphics/icons/icon_general_module_01.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
                               <AssociatedRegions>Colony01</AssociatedRegions>
@@ -565,7 +565,7 @@
                             <Standard>
                               <GUID>2001202469</GUID>
                               <Name>Jasmine Farm Field</Name>
-                              <IconFilename>data/graphics/icons/icon_general_module_01.png</IconFilename>
+                              <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
                               <AssociatedRegions>Colony01</AssociatedRegions>
@@ -3528,7 +3528,7 @@
                 <Standard>
                     <GUID>2001202099</GUID>
                     <Name>Coffee Farm Field</Name>
-                    <IconFilename>data/graphics/icons/icon_general_module_01.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
                     <AssociatedRegions>Colony01</AssociatedRegions>

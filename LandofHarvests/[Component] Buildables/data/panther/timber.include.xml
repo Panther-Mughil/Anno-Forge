@@ -28,7 +28,7 @@
                 <Standard>
                     <GUID>2001202140</GUID>
                     <Name>Timber_Yard</Name>
-                    <IconFilename>data/graphics/icons/icon_timber_yard.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_timber.png</IconFilename>
                 </Standard>
                 <Building>
                     <SkipUnlockMessage>1</SkipUnlockMessage>

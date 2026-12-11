@@ -218,7 +218,7 @@
                 <Standard>
                     <GUID>2001202146</GUID>
                     <Name>Brick_Factory</Name>
-                    <IconFilename>data/graphics/icons/icon_brick_factory.png</IconFilename>
+                    <IconFilename>data/graphics/icons/icon_bricks.png</IconFilename>
                     <InfoDescription>2001202459</InfoDescription>
                 </Standard>
                 <Building>
