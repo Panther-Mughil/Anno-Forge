@@ -42,6 +42,10 @@
                             <Amount>30</Amount>
                         </Item>
                         <Item>
+                            <Ingredient>838</Ingredient>
+                            <Amount>15</Amount>
+                        </Item>
+                        <Item>
                             <Ingredient>1010207</Ingredient>
                         </Item>
                         <Item>
@@ -64,6 +68,7 @@
                 </Object>
                 <Mesh />
                 <Selection>
+                    <GUIType>Production</GUIType>
                     <StaticHelpEntryPoint>EmpireOfTheSkies_Post_GatherMail</StaticHelpEntryPoint>
                     <OnSelection>
                         <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
@@ -72,7 +77,15 @@
                         </Values>
                     </OnSelection>
                 </Selection>
-                <Text />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Post Office</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>56560</LineID>
+                </Text>
                 <Constructable />
                 <Locked>
                     <DLCDependency>24962</DLCDependency>
@@ -91,11 +104,14 @@
                     <CycleTime>45</CycleTime>
                     <WarehouseTransporterAsset>829</WarehouseTransporterAsset>
                     <MissingConnectionInfolayer>0</MissingConnectionInfolayer>
+                    <IsMainFactory>0</IsMainFactory>
                 </FactoryBase>
                 <LogisticNode>
                     <TransporterCountMax>0</TransporterCountMax>
+                    <NeedsTransporterQueue>0</NeedsTransporterQueue>
                 </LogisticNode>
                 <Maintenance>
+                    <ConsumerPriority>1</ConsumerPriority>
                     <Maintenances>
                         <Item>
                             <Product>1010017</Product>
@@ -103,7 +119,7 @@
                             <InactiveAmount>200</InactiveAmount>
                         </Item>
                         <Item>
-                            <Product>1010367</Product>
+                            <Product>2001202037</Product>
                             <Amount>50</Amount>
                         </Item>
                     </Maintenances>
@@ -113,6 +129,7 @@
                 </Pausable>
                 <UpgradeList />
                 <ItemContainer>
+                    <SocketScope>Radius</SocketScope>
                     <SocketScopeRadius>24</SocketScopeRadius>
                     <SocketScopeRadiusOverlapCategory>Postbox</SocketScopeRadiusOverlapCategory>
                 </ItemContainer>
@@ -250,6 +267,7 @@
                     <ProductStorageList>4254</ProductStorageList>
                 </StorageBase>
                 <Warehouse>
+                    <StorageType>Depot</StorageType>
                     <WarehouseStorage>
                         <StorageMax>50</StorageMax>
                     </WarehouseStorage>

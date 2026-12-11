@@ -202,6 +202,7 @@
                     <InfoDescription>2001202474</InfoDescription>
                 </Standard>
                 <Building>
+                    <TerrainType>Water_Including_Coast</TerrainType>
                     <BuildingCategoryName>11150</BuildingCategoryName>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
                     <AssociatedRegions>Colony01</AssociatedRegions>
@@ -232,6 +233,7 @@
                 </AmbientMoodProvider>
                 <Constructable />
                 <Selection>
+                    <GUIType>Generic</GUIType>
                     <OnSelection>
                         <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                         <Values>
@@ -252,6 +254,19 @@
                         <Item>
                             <Ingredient>1010196</Ingredient>
                             <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
                         </Item>
                     </Costs>
                 </Cost>
@@ -282,13 +297,17 @@
                     <SelfHealPerHealTick>5</SelfHealPerHealTick>
                 </Attackable>
                 <Warehouse>
+                    <StorageType>Depot</StorageType>
                     <WarehouseStorage>
                         <StorageMax>50</StorageMax>
                     </WarehouseStorage>
                 </Warehouse>
-                <StorageBase />
+                <StorageBase>
+                    <ProductStorageList>120055</ProductStorageList>
+                </StorageBase>
                 <Locked />
                 <Maintenance>
+                    <IncomeCategory>InfrastructureBuildings</IncomeCategory>
                     <Maintenances>
                         <Item>
                             <Product>1010017</Product>

@@ -251,6 +251,24 @@
         </Item>
     </ModOp>
 
+    <!-- Small Godown (2001202136) warehouse hotkey (LoH-71). Copy of the vanilla warehouse key binding
+         on GlobalGUIBalancing (2001271), vanilla/assets.xml:741509-741517 (KeyTypes W,
+         Command game.startBuild(1010371), Text 17380 "Build Warehouse", Identifier 1010371).
+         The vanilla binding names the Moderate warehouse, so it cannot place the Marudia
+         Small Godown (2001202136). This second binding names the Small Godown itself and
+         carries the same key, so it follows the player's rebinding. -->
+    <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[Identifier='2001202136']" Path="/Values/GUIConfig/KeyBindings">
+        <Item>
+            <KeyTypes>W</KeyTypes>
+            <Command>game.startBuild(2001202136)</Command>
+            <Text>17380</Text>
+            <Active>Session</Active>
+            <Identifier>2001202136</Identifier>
+            <AudioEvent>200634</AudioEvent>
+            <AvailableOnPlatforms>PC;Xbox;PS;Stadia</AvailableOnPlatforms>
+        </Item>
+    </ModOp>
+
     <!-- Text references -->
     <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
         <Asset>

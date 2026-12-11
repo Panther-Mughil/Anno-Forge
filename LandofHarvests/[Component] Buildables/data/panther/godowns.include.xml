@@ -24,12 +24,17 @@
                             </Building>
                             <Cost />
                             <Selection>
+                              <GUIType>Warehouse</GUIType>
                               <OnSelection>
                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                 <Values>
                                   <ActionList />
                                 </Values>
                               </OnSelection>
+                              <ParticipantMessageTrigger>ClickKontor</ParticipantMessageTrigger>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
                             </Selection>
                             <Object>
                               <Variations>
@@ -108,12 +113,17 @@
                             </Building>
                             <Cost />
                             <Selection>
+                              <GUIType>Warehouse</GUIType>
                               <OnSelection>
                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                 <Values>
                                   <ActionList />
                                 </Values>
                               </OnSelection>
+                              <ParticipantMessageTrigger>ClickKontor</ParticipantMessageTrigger>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
                             </Selection>
                             <Object>
                               <Variations>
@@ -332,12 +342,17 @@
                               </Costs>
                             </Cost>
                             <Selection>
+                              <GUIType>Warehouse</GUIType>
                               <OnSelection>
                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                 <Values>
                                   <ActionList />
                                 </Values>
                               </OnSelection>
+                              <ParticipantMessageTrigger>ClickKontor</ParticipantMessageTrigger>
+                              <Colors>
+                                <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                              </Colors>
                             </Selection>
                             <Object>
                               <Variations>
