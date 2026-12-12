@@ -62,17 +62,24 @@
          Vanigar tabs back into the host menu. The gate makes the trigger fire
          only inside Marudia; the old condition stays as the SubTrigger AND. -->
 
-    <!-- 2001202316 - Madras island name pilot (LoH island names, task 1).
-         Names the Marudia map element moderate_10 (IslandLabel at
-         Scratch/work/map_12_islands/names_fertilities/marudia.xml:161) as
-         Madras, instead of the fallback Unsettled Island text (11507).
-         The action is copied verbatim from the vanilla campaign trigger
-         Chapter100_Banner (150594), assets.xml:751947-751957:
-         ActionSetIslandName with SessionIsland, IslandAsset and
-         NewIslandName. Here SessionIsland is Marudia session (2001202000),
-         IslandAsset is Island_MADRAS (2001202314, whose NameOfIsland equals
-         moderate_10) and NewIslandName is Text_MADRAS_island_name
-         (2001202315, Madras in all 11 languages).
+    <!-- 2001202316 - Madras island names (LoH island names, tasks 1 and 2).
+         Eighteen ActionSetIslandName items name every Marudia island:
+         moderate_10 as Madras (pilot, confirmed in game by the owner), and
+         colony01_02 as Salem, moderate_14 as North Arcot, colony01_03 as
+         Coimbatore, colony01_08 as Tinnevelly, moderate_03 as South Arcot,
+         colony01_06 as Nilgiris, colony01_01 as Trichinopoly, moderate_09
+         as Ramnad, moderate_l_08 as Chingleput, moderate_m_02 as Madura,
+         moderate_m_09 as Tanjore, moderate_s_01 as Rameswaram,
+         moderate_s_02 as Velankanni, moderate_s_06 as Pulicat,
+         moderate_s_07 as Hogenakkal, moderate_s_09 as Kodaikanal and
+         moderate_s_11 as Mamallapuram, instead of the fallback Unsettled
+         Island text (11507). Each action is copied verbatim from the
+         vanilla campaign trigger Chapter100_Banner (150594),
+         assets.xml:751947-751957: ActionSetIslandName with SessionIsland,
+         IslandAsset and NewIslandName. Here SessionIsland is Marudia
+         session (2001202000); each IslandAsset is the Island asset whose
+         NameOfIsland equals that map element's IslandLabel, and each
+         NewIslandName is its Text asset (the name in all 11 languages).
          There is no Lua way to set the name: lua_api search returns no
          entry for SetIsland or IslandName (4,538 entries; the only
          name-like hit, Selection.Object.Nameable.SetName, does not even
@@ -98,17 +105,16 @@
          ConditionActiveSession 2001202000 as the primary condition
          (a level condition, true for as long as Marudia is active),
          a 2 s ConditionTimer (a timer condition, 2000 ms) as the
-         SubTrigger, AutoRegisterTrigger 1, and a 2 s ConditionTimer
-         ResetTrigger so the name is re-applied after a host round trip.
-         The timer is justified by this mod's own triggers, not by
-         SBR ruling 7: ruling 7 records one failed setup (SBR's own
-         entry baseline, one-shot reset, after late registration) and
-         does not say session-entry triggers in general are unreliable.
-         The cost of the timer: the action re-runs every 2 s while
-         Marudia is active; re-setting the same name is idempotent
-         (safe to run twice). GUID 2001202316 came from guid_free in
-         the Land of Harvests band 2001202000-2001202499; never SBR's
-         reserved block 2001229960-2001229999. -->
+         SubTrigger, and AutoRegisterTrigger 1. The timer is justified
+         by this mod's own triggers, not by SBR ruling 7: ruling 7
+         records one failed setup (SBR's own entry baseline, one-shot
+         reset, after late registration) and does not say session-entry
+         triggers in general are unreliable.
+         The trigger fires once and has no ResetTrigger: there is no
+         2-second repeat now. The owner confirmed the pilot name stays
+         once set, so re-firing is not needed. GUID 2001202316 came from
+         guid_free in the Land of Harvests band 2001202000-2001202499;
+         never SBR's reserved block 2001229960-2001229999. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -141,6 +147,227 @@
                                 </Values>
                             </TriggerAction>
                         </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202317</IslandAsset>
+                                        <NewIslandName>2001202318</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202319</IslandAsset>
+                                        <NewIslandName>2001202320</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202321</IslandAsset>
+                                        <NewIslandName>2001202322</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202323</IslandAsset>
+                                        <NewIslandName>2001202324</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202325</IslandAsset>
+                                        <NewIslandName>2001202326</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202327</IslandAsset>
+                                        <NewIslandName>2001202328</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202329</IslandAsset>
+                                        <NewIslandName>2001202330</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202331</IslandAsset>
+                                        <NewIslandName>2001202332</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202333</IslandAsset>
+                                        <NewIslandName>2001202334</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202335</IslandAsset>
+                                        <NewIslandName>2001202336</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202337</IslandAsset>
+                                        <NewIslandName>2001202338</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202339</IslandAsset>
+                                        <NewIslandName>2001202340</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202341</IslandAsset>
+                                        <NewIslandName>2001202342</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202343</IslandAsset>
+                                        <NewIslandName>2001202344</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202345</IslandAsset>
+                                        <NewIslandName>2001202346</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202347</IslandAsset>
+                                        <NewIslandName>2001202348</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202349</IslandAsset>
+                                        <NewIslandName>2001202350</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
                     </TriggerActions>
                     <SubTriggers>
                         <Item>
@@ -162,22 +389,6 @@
                             </SubTrigger>
                         </Item>
                     </SubTriggers>
-                    <ResetTrigger>
-                        <Template>AutoCreateTrigger</Template>
-                        <Values>
-                            <Trigger>
-                                <TriggerCondition>
-                                    <Template>ConditionTimer</Template>
-                                    <Values>
-                                        <Condition />
-                                        <ConditionTimer>
-                                            <TimeLimit>2000</TimeLimit>
-                                        </ConditionTimer>
-                                    </Values>
-                                </TriggerCondition>
-                            </Trigger>
-                        </Values>
-                    </ResetTrigger>
                 </Trigger>
                 <TriggerSetup>
                     <AutoRegisterTrigger>1</AutoRegisterTrigger>

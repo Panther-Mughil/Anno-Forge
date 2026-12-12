@@ -393,20 +393,37 @@
         </Asset>
     </ModOp>
 
-    <!-- Pilot island name (LoH island names, task 1). The map element
-         moderate_10 (assets.xml IslandLabel at
-         Scratch/work/map_12_islands/names_fertilities/marudia.xml:161) is
-         named Madras by the trigger 2001202316 in [Component] Triggers,
-         through ActionSetIslandName. The Island asset below is copied
-         verbatim from Campaign_PlayerStartIsland (160002): same Standard
-         and Island blocks, same child order. Its NameOfIsland must equal
-         the map's IslandLabel string exactly, or the action matches no
-         island. The Text asset is copied verbatim from Ditchwater
-         (12231); its 11-language entries live in
-         [Map] Marudia/data/config/gui/texts_*.xml (Latin Madras in every
-         locale, per the owner's ruling). GUIDs 2001202314 and 2001202315
-         came from guid_free in the Land of Harvests band
-         2001202000-2001202499; never SBR's reserved block. -->
+    <!-- Island names (LoH island names, tasks 1 and 2). Each Marudia map
+         element is named by the trigger 2001202316 in [Component] Triggers
+         through ActionSetIslandName; the owner confirmed moderate_10 shows
+         Madras in game. Every Island asset below is copied verbatim from
+         Campaign_PlayerStartIsland (160002): same Standard and Island
+         blocks, same child order. Its NameOfIsland must equal the map's
+         IslandLabel string exactly, or the action matches no island. Every
+         Text asset is copied verbatim from Ditchwater (12231); its
+         11-language entries live in [Map] Marudia/data/config/gui/
+         texts_*.xml (Latin name in every locale, per the owner's ruling).
+         GUID pairs (Island N, Text N+1) came from guid_free in the Land of
+         Harvests band 2001202000-2001202499; never SBR's reserved block.
+             2001202314/2001202315 moderate_10 Madras (pilot, task 1)
+             2001202317/2001202318 colony01_02 Salem
+             2001202319/2001202320 moderate_14 North Arcot
+             2001202321/2001202322 colony01_03 Coimbatore
+             2001202323/2001202324 colony01_08 Tinnevelly
+             2001202325/2001202326 moderate_03 South Arcot
+             2001202327/2001202328 colony01_06 Nilgiris
+             2001202329/2001202330 colony01_01 Trichinopoly
+             2001202331/2001202332 moderate_09 Ramnad
+             2001202333/2001202334 moderate_l_08 Chingleput
+             2001202335/2001202336 moderate_m_02 Madura
+             2001202337/2001202338 moderate_m_09 Tanjore
+             2001202339/2001202340 moderate_s_01 Rameswaram
+             2001202341/2001202342 moderate_s_02 Velankanni
+             2001202343/2001202344 moderate_s_06 Pulicat
+             2001202345/2001202346 moderate_s_07 Hogenakkal
+             2001202347/2001202348 moderate_s_09 Kodaikanal
+             2001202349/2001202350 moderate_s_11 Mamallapuram
+         -->
     <ModOp Type="addNextSibling" GUID="160002">
         <Asset>
             <Template>Island</Template>
@@ -434,6 +451,601 @@
                     <LocaText>
                         <English>
                             <Text>Madras</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202317</GUID>
+                    <Name>Island_Salem</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>colony01_02</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202318</GUID>
+                    <Name>Text_Salem_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Salem</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202319</GUID>
+                    <Name>Island_NorthArcot</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_14</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202320</GUID>
+                    <Name>Text_NorthArcot_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>North Arcot</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202321</GUID>
+                    <Name>Island_Coimbatore</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>colony01_03</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202322</GUID>
+                    <Name>Text_Coimbatore_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Coimbatore</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202323</GUID>
+                    <Name>Island_Tinnevelly</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>colony01_08</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202324</GUID>
+                    <Name>Text_Tinnevelly_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Tinnevelly</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202325</GUID>
+                    <Name>Island_SouthArcot</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_03</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202326</GUID>
+                    <Name>Text_SouthArcot_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>South Arcot</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202327</GUID>
+                    <Name>Island_Nilgiris</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>colony01_06</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202328</GUID>
+                    <Name>Text_Nilgiris_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Nilgiris</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202329</GUID>
+                    <Name>Island_Trichinopoly</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>colony01_01</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202330</GUID>
+                    <Name>Text_Trichinopoly_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Trichinopoly</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202331</GUID>
+                    <Name>Island_Ramnad</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_09</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202332</GUID>
+                    <Name>Text_Ramnad_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Ramnad</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202333</GUID>
+                    <Name>Island_Chingleput</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_l_08</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202334</GUID>
+                    <Name>Text_Chingleput_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Chingleput</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202335</GUID>
+                    <Name>Island_Madura</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_m_02</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202336</GUID>
+                    <Name>Text_Madura_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Madura</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202337</GUID>
+                    <Name>Island_Tanjore</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_m_09</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202338</GUID>
+                    <Name>Text_Tanjore_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Tanjore</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202339</GUID>
+                    <Name>Island_Rameswaram</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_s_01</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202340</GUID>
+                    <Name>Text_Rameswaram_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Rameswaram</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202341</GUID>
+                    <Name>Island_Velankanni</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_s_02</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202342</GUID>
+                    <Name>Text_Velankanni_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Velankanni</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202343</GUID>
+                    <Name>Island_Pulicat</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_s_06</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202344</GUID>
+                    <Name>Text_Pulicat_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Pulicat</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202345</GUID>
+                    <Name>Island_Hogenakkal</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_s_07</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202346</GUID>
+                    <Name>Text_Hogenakkal_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Hogenakkal</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202347</GUID>
+                    <Name>Island_Kodaikanal</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_s_09</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202348</GUID>
+                    <Name>Text_Kodaikanal_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kodaikanal</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202349</GUID>
+                    <Name>Island_Mamallapuram</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_s_11</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202350</GUID>
+                    <Name>Text_Mamallapuram_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Mamallapuram</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
