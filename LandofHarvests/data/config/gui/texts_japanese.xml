@@ -39,43 +39,31 @@
         <!-- Fertilities (defined in data/panther/fertilities/fertilities.include.xml). -->
         <Text>
             <GUID>2001202230</GUID>
-            <Text>Pearl Millet</Text>
+            <Text>Pearl Milletの生産力</Text>
         </Text>
         <Text>
             <GUID>2001202231</GUID>
-            <Text>Reed</Text>
+            <Text>Reedの生産力</Text>
         </Text>
         <Text>
             <GUID>2001202235</GUID>
-            <Text>Betel Leaf</Text>
+            <Text>Betel Leafの生産力</Text>
         </Text>
         <Text>
             <GUID>2001202236</GUID>
-            <Text>Areca Nut</Text>
+            <Text>Areca Nutの生産力</Text>
         </Text>
         <Text>
             <GUID>2001202237</GUID>
-            <Text>Jasmine</Text>
-        </Text>
-        <Text>
-            <GUID>2001202238</GUID>
-            <Text>Wheat</Text>
-        </Text>
-        <Text>
-            <GUID>2001202239</GUID>
-            <Text>Flax</Text>
-        </Text>
-        <Text>
-            <GUID>2001202240</GUID>
-            <Text>Cotton</Text>
+            <Text>Jasmineの生産力</Text>
         </Text>
         <Text>
             <GUID>2001202241</GUID>
-            <Text>Rice</Text>
+            <Text>Riceの生産力</Text>
         </Text>
         <Text>
             <GUID>2001202242</GUID>
-            <Text>Sesame</Text>
+            <Text>Sesameの生産力</Text>
         </Text>
     </ModOp>
 </ModOps>

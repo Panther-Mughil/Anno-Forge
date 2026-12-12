@@ -1391,7 +1391,7 @@
                             <Infolayer />
                             <UpgradeList />
                             <Factory7>
-                              <NeededFertility>2001202239</NeededFertility>
+                              <NeededFertility>114343</NeededFertility>
                             </Factory7>
                             <FactoryBase>
                               <FactoryOutputs>
@@ -2337,7 +2337,7 @@
                             <Infolayer />
                             <UpgradeList />
                             <Factory7>
-                              <NeededFertility>2001202240</NeededFertility>
+                              <NeededFertility>1010576</NeededFertility>
                             </Factory7>
                             <FactoryBase>
                               <FactoryOutputs>
@@ -3437,7 +3437,7 @@
                 <Infolayer />
                 <UpgradeList />
                 <Factory7>
-                    <NeededFertility>2001202238</NeededFertility>
+                    <NeededFertility>1010571</NeededFertility>
                 </Factory7>
                 <FactoryBase>
                     <FactoryOutputs>

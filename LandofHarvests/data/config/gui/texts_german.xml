@@ -39,43 +39,31 @@
         <!-- Fertilities (defined in data/panther/fertilities/fertilities.include.xml). -->
         <Text>
             <GUID>2001202230</GUID>
-            <Text>Pearl Millet</Text>
+            <Text>Pearl Millet-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202231</GUID>
-            <Text>Reed</Text>
+            <Text>Reed-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202235</GUID>
-            <Text>Betel Leaf</Text>
+            <Text>Betel Leaf-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202236</GUID>
-            <Text>Areca Nut</Text>
+            <Text>Areca Nut-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202237</GUID>
-            <Text>Jasmine</Text>
-        </Text>
-        <Text>
-            <GUID>2001202238</GUID>
-            <Text>Wheat</Text>
-        </Text>
-        <Text>
-            <GUID>2001202239</GUID>
-            <Text>Flax</Text>
-        </Text>
-        <Text>
-            <GUID>2001202240</GUID>
-            <Text>Cotton</Text>
+            <Text>Jasmine-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202241</GUID>
-            <Text>Rice</Text>
+            <Text>Rice-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202242</GUID>
-            <Text>Sesame</Text>
+            <Text>Sesame-​Fruchtbarkeit</Text>
         </Text>
     </ModOp>
 </ModOps>

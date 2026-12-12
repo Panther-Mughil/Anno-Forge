@@ -12,7 +12,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Pearl Millet</Text>
+                            <Text>Pearl Millet Fertility</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -33,7 +33,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Reed</Text>
+                            <Text>Reed Fertility</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -54,7 +54,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Betel Leaf</Text>
+                            <Text>Betel Leaf Fertility</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -75,7 +75,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Areca Nut</Text>
+                            <Text>Areca Nut Fertility</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -96,7 +96,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Jasmine</Text>
+                            <Text>Jasmine Fertility</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -105,69 +105,7 @@
             </Values>
         </Asset>
     </ModOp>
-    <ModOp Type="addNextSibling" GUID="1010571">
-        <Asset>
-            <Template>Fertility</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001202238</GUID>
-                    <Name>Wheat Fertility</Name>
-                    <IconFilename>data/graphics/icons/icon_wheat_farm.png</IconFilename>
-                </Standard>
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Wheat</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-                <Fertility />
-            </Values>
-        </Asset>
-    </ModOp>
-    <ModOp Type="addNextSibling" GUID="1010571">
-        <Asset>
-            <Template>Fertility</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001202239</GUID>
-                    <Name>Flax Fertility</Name>
-                    <IconFilename>data/graphics/icons/icon_flax_farm.png</IconFilename>
-                </Standard>
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Flax</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-                <Fertility />
-            </Values>
-        </Asset>
-    </ModOp>
-    <ModOp Type="addNextSibling" GUID="1010571">
-        <Asset>
-            <Template>Fertility</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001202240</GUID>
-                    <Name>Cotton Fertility</Name>
-                    <IconFilename>data/graphics/icons/icon_cotton_farm.png</IconFilename>
-                </Standard>
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Cotton</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-                <Fertility />
-            </Values>
-        </Asset>
-    </ModOp>
+
     <ModOp Type="addNextSibling" GUID="1010571">
         <Asset>
             <Template>Fertility</Template>
@@ -180,7 +118,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Rice</Text>
+                            <Text>Rice Fertility</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -218,21 +156,6 @@
             <GUID>2001202237</GUID>
         </Item>
     </ModOp>
-    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202238']">
-        <Item>
-            <GUID>2001202238</GUID>
-        </Item>
-    </ModOp>
-    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202239']">
-        <Item>
-            <GUID>2001202239</GUID>
-        </Item>
-    </ModOp>
-    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202240']">
-        <Item>
-            <GUID>2001202240</GUID>
-        </Item>
-    </ModOp>
     <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001202241']">
         <Item>
             <GUID>2001202241</GUID>
@@ -250,7 +173,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Sesame</Text>
+                            <Text>Sesame Fertility</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
