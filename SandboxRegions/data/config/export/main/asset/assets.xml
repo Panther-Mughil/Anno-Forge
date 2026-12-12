@@ -102,10 +102,22 @@
     </Locked>
   </ModOp>
 
+  <!-- Marudia — Marudia session (2001202000), owned by Land of Harvests.
+       Provider: [Map] Marudia/data/config/export/main/asset/assets.xml:149-151 —
+       <Locked><DefaultLockedState>1</DefaultLockedState></Locked>; Marudia has been
+       locked by default since 2026-11-12 (commit 7d85566) and is revealed by the
+       expedition (trigger 2001202490). This op unlocks it in sandbox; creative mode
+       unlocks it through the mod's own trigger. The mod already adds the session to
+       WorldMap release (180036) and SessionScene (501680), so only the locked state
+       is changed here. -->
+  <ModOp Type="merge" Path="@2001202000/Locked">
+    <Locked>
+      <DefaultLockedState>0</DefaultLockedState>
+    </Locked>
+  </ModOp>
+
   <!-- Sessions that need no ModOp in this version:
          Old World — Europe_Session (180023): the starting session, open by default.
-         Marudia (2001202000): its own session asset already ships
-           DefaultLockedState 0 ([Map] Marudia/.../assets.xml:147-148).
          Kingsgrove (2121100): its own session asset already ships
            DefaultLockedState 0 ([Map] Kingsgrove/.../assets.xml:2428-2429).
        A ModOp that writes 0 where 0 already is would be noise. -->

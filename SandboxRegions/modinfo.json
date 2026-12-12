@@ -8,14 +8,20 @@
     "new_horizons_session",
     "natoncy_return_to_the_orient",
     "Taludas_NewWorldExpanded_Mayabeque",
-    "iximil"
+    "iximil",
+    "iximil_map",
+    "land_of_harvests",
+    "LoH_marudia"
   ],
   "LoadAfterIds": [
     "NewHorizons",
     "new_horizons_session",
     "natoncy_return_to_the_orient",
     "Taludas_NewWorldExpanded_Mayabeque",
-    "iximil"
+    "iximil",
+    "iximil_map",
+    "land_of_harvests",
+    "LoH_marudia"
   ],
   "Category": {
     "Chinese": "Gameplay",
