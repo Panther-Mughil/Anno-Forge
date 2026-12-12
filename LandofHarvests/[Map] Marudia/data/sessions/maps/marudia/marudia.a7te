@@ -1,8 +1,8 @@
 ﻿<AnnoEditorLevel>
   <FileVersion>3</FileVersion>
   <Dimensions>
-    <X>1536</X>
-    <Z>1536</Z>
+    <X>1920</X>
+    <Z>1920</Z>
   </Dimensions>
   <ChunkSize>
     <X>64</X>
@@ -34,6 +34,12 @@
       <Chunk>0x21</Chunk>
       <Chunk>0x22</Chunk>
       <Chunk>0x23</Chunk>
+      <Chunk>0x24</Chunk>
+      <Chunk>0x25</Chunk>
+      <Chunk>0x26</Chunk>
+      <Chunk>0x27</Chunk>
+      <Chunk>0x28</Chunk>
+      <Chunk>0x29</Chunk>
     </Column>
     <Column>
       <Chunk>1x0</Chunk>
@@ -60,6 +66,12 @@
       <Chunk>1x21</Chunk>
       <Chunk>1x22</Chunk>
       <Chunk>1x23</Chunk>
+      <Chunk>1x24</Chunk>
+      <Chunk>1x25</Chunk>
+      <Chunk>1x26</Chunk>
+      <Chunk>1x27</Chunk>
+      <Chunk>1x28</Chunk>
+      <Chunk>1x29</Chunk>
     </Column>
     <Column>
       <Chunk>2x0</Chunk>
@@ -86,6 +98,12 @@
       <Chunk>2x21</Chunk>
       <Chunk>2x22</Chunk>
       <Chunk>2x23</Chunk>
+      <Chunk>2x24</Chunk>
+      <Chunk>2x25</Chunk>
+      <Chunk>2x26</Chunk>
+      <Chunk>2x27</Chunk>
+      <Chunk>2x28</Chunk>
+      <Chunk>2x29</Chunk>
     </Column>
     <Column>
       <Chunk>3x0</Chunk>
@@ -112,6 +130,12 @@
       <Chunk>3x21</Chunk>
       <Chunk>3x22</Chunk>
       <Chunk>3x23</Chunk>
+      <Chunk>3x24</Chunk>
+      <Chunk>3x25</Chunk>
+      <Chunk>3x26</Chunk>
+      <Chunk>3x27</Chunk>
+      <Chunk>3x28</Chunk>
+      <Chunk>3x29</Chunk>
     </Column>
     <Column>
       <Chunk>4x0</Chunk>
@@ -138,6 +162,12 @@
       <Chunk>4x21</Chunk>
       <Chunk>4x22</Chunk>
       <Chunk>4x23</Chunk>
+      <Chunk>4x24</Chunk>
+      <Chunk>4x25</Chunk>
+      <Chunk>4x26</Chunk>
+      <Chunk>4x27</Chunk>
+      <Chunk>4x28</Chunk>
+      <Chunk>4x29</Chunk>
     </Column>
     <Column>
       <Chunk>5x0</Chunk>
@@ -164,6 +194,12 @@
       <Chunk>5x21</Chunk>
       <Chunk>5x22</Chunk>
       <Chunk>5x23</Chunk>
+      <Chunk>5x24</Chunk>
+      <Chunk>5x25</Chunk>
+      <Chunk>5x26</Chunk>
+      <Chunk>5x27</Chunk>
+      <Chunk>5x28</Chunk>
+      <Chunk>5x29</Chunk>
     </Column>
     <Column>
       <Chunk>6x0</Chunk>
@@ -190,6 +226,12 @@
       <Chunk>6x21</Chunk>
       <Chunk>6x22</Chunk>
       <Chunk>6x23</Chunk>
+      <Chunk>6x24</Chunk>
+      <Chunk>6x25</Chunk>
+      <Chunk>6x26</Chunk>
+      <Chunk>6x27</Chunk>
+      <Chunk>6x28</Chunk>
+      <Chunk>6x29</Chunk>
     </Column>
     <Column>
       <Chunk>7x0</Chunk>
@@ -216,6 +258,12 @@
       <Chunk>7x21</Chunk>
       <Chunk>7x22</Chunk>
       <Chunk>7x23</Chunk>
+      <Chunk>7x24</Chunk>
+      <Chunk>7x25</Chunk>
+      <Chunk>7x26</Chunk>
+      <Chunk>7x27</Chunk>
+      <Chunk>7x28</Chunk>
+      <Chunk>7x29</Chunk>
     </Column>
     <Column>
       <Chunk>8x0</Chunk>
@@ -242,6 +290,12 @@
       <Chunk>8x21</Chunk>
       <Chunk>8x22</Chunk>
       <Chunk>8x23</Chunk>
+      <Chunk>8x24</Chunk>
+      <Chunk>8x25</Chunk>
+      <Chunk>8x26</Chunk>
+      <Chunk>8x27</Chunk>
+      <Chunk>8x28</Chunk>
+      <Chunk>8x29</Chunk>
     </Column>
     <Column>
       <Chunk>9x0</Chunk>
@@ -268,6 +322,12 @@
       <Chunk>9x21</Chunk>
       <Chunk>9x22</Chunk>
       <Chunk>9x23</Chunk>
+      <Chunk>9x24</Chunk>
+      <Chunk>9x25</Chunk>
+      <Chunk>9x26</Chunk>
+      <Chunk>9x27</Chunk>
+      <Chunk>9x28</Chunk>
+      <Chunk>9x29</Chunk>
     </Column>
     <Column>
       <Chunk>10x0</Chunk>
@@ -294,6 +354,12 @@
       <Chunk>10x21</Chunk>
       <Chunk>10x22</Chunk>
       <Chunk>10x23</Chunk>
+      <Chunk>10x24</Chunk>
+      <Chunk>10x25</Chunk>
+      <Chunk>10x26</Chunk>
+      <Chunk>10x27</Chunk>
+      <Chunk>10x28</Chunk>
+      <Chunk>10x29</Chunk>
     </Column>
     <Column>
       <Chunk>11x0</Chunk>
@@ -320,6 +386,12 @@
       <Chunk>11x21</Chunk>
       <Chunk>11x22</Chunk>
       <Chunk>11x23</Chunk>
+      <Chunk>11x24</Chunk>
+      <Chunk>11x25</Chunk>
+      <Chunk>11x26</Chunk>
+      <Chunk>11x27</Chunk>
+      <Chunk>11x28</Chunk>
+      <Chunk>11x29</Chunk>
     </Column>
     <Column>
       <Chunk>12x0</Chunk>
@@ -346,6 +418,12 @@
       <Chunk>12x21</Chunk>
       <Chunk>12x22</Chunk>
       <Chunk>12x23</Chunk>
+      <Chunk>12x24</Chunk>
+      <Chunk>12x25</Chunk>
+      <Chunk>12x26</Chunk>
+      <Chunk>12x27</Chunk>
+      <Chunk>12x28</Chunk>
+      <Chunk>12x29</Chunk>
     </Column>
     <Column>
       <Chunk>13x0</Chunk>
@@ -372,6 +450,12 @@
       <Chunk>13x21</Chunk>
       <Chunk>13x22</Chunk>
       <Chunk>13x23</Chunk>
+      <Chunk>13x24</Chunk>
+      <Chunk>13x25</Chunk>
+      <Chunk>13x26</Chunk>
+      <Chunk>13x27</Chunk>
+      <Chunk>13x28</Chunk>
+      <Chunk>13x29</Chunk>
     </Column>
     <Column>
       <Chunk>14x0</Chunk>
@@ -398,6 +482,12 @@
       <Chunk>14x21</Chunk>
       <Chunk>14x22</Chunk>
       <Chunk>14x23</Chunk>
+      <Chunk>14x24</Chunk>
+      <Chunk>14x25</Chunk>
+      <Chunk>14x26</Chunk>
+      <Chunk>14x27</Chunk>
+      <Chunk>14x28</Chunk>
+      <Chunk>14x29</Chunk>
     </Column>
     <Column>
       <Chunk>15x0</Chunk>
@@ -424,6 +514,12 @@
       <Chunk>15x21</Chunk>
       <Chunk>15x22</Chunk>
       <Chunk>15x23</Chunk>
+      <Chunk>15x24</Chunk>
+      <Chunk>15x25</Chunk>
+      <Chunk>15x26</Chunk>
+      <Chunk>15x27</Chunk>
+      <Chunk>15x28</Chunk>
+      <Chunk>15x29</Chunk>
     </Column>
     <Column>
       <Chunk>16x0</Chunk>
@@ -450,6 +546,12 @@
       <Chunk>16x21</Chunk>
       <Chunk>16x22</Chunk>
       <Chunk>16x23</Chunk>
+      <Chunk>16x24</Chunk>
+      <Chunk>16x25</Chunk>
+      <Chunk>16x26</Chunk>
+      <Chunk>16x27</Chunk>
+      <Chunk>16x28</Chunk>
+      <Chunk>16x29</Chunk>
     </Column>
     <Column>
       <Chunk>17x0</Chunk>
@@ -476,6 +578,12 @@
       <Chunk>17x21</Chunk>
       <Chunk>17x22</Chunk>
       <Chunk>17x23</Chunk>
+      <Chunk>17x24</Chunk>
+      <Chunk>17x25</Chunk>
+      <Chunk>17x26</Chunk>
+      <Chunk>17x27</Chunk>
+      <Chunk>17x28</Chunk>
+      <Chunk>17x29</Chunk>
     </Column>
     <Column>
       <Chunk>18x0</Chunk>
@@ -502,6 +610,12 @@
       <Chunk>18x21</Chunk>
       <Chunk>18x22</Chunk>
       <Chunk>18x23</Chunk>
+      <Chunk>18x24</Chunk>
+      <Chunk>18x25</Chunk>
+      <Chunk>18x26</Chunk>
+      <Chunk>18x27</Chunk>
+      <Chunk>18x28</Chunk>
+      <Chunk>18x29</Chunk>
     </Column>
     <Column>
       <Chunk>19x0</Chunk>
@@ -528,6 +642,12 @@
       <Chunk>19x21</Chunk>
       <Chunk>19x22</Chunk>
       <Chunk>19x23</Chunk>
+      <Chunk>19x24</Chunk>
+      <Chunk>19x25</Chunk>
+      <Chunk>19x26</Chunk>
+      <Chunk>19x27</Chunk>
+      <Chunk>19x28</Chunk>
+      <Chunk>19x29</Chunk>
     </Column>
     <Column>
       <Chunk>20x0</Chunk>
@@ -554,6 +674,12 @@
       <Chunk>20x21</Chunk>
       <Chunk>20x22</Chunk>
       <Chunk>20x23</Chunk>
+      <Chunk>20x24</Chunk>
+      <Chunk>20x25</Chunk>
+      <Chunk>20x26</Chunk>
+      <Chunk>20x27</Chunk>
+      <Chunk>20x28</Chunk>
+      <Chunk>20x29</Chunk>
     </Column>
     <Column>
       <Chunk>21x0</Chunk>
@@ -580,6 +706,12 @@
       <Chunk>21x21</Chunk>
       <Chunk>21x22</Chunk>
       <Chunk>21x23</Chunk>
+      <Chunk>21x24</Chunk>
+      <Chunk>21x25</Chunk>
+      <Chunk>21x26</Chunk>
+      <Chunk>21x27</Chunk>
+      <Chunk>21x28</Chunk>
+      <Chunk>21x29</Chunk>
     </Column>
     <Column>
       <Chunk>22x0</Chunk>
@@ -606,6 +738,12 @@
       <Chunk>22x21</Chunk>
       <Chunk>22x22</Chunk>
       <Chunk>22x23</Chunk>
+      <Chunk>22x24</Chunk>
+      <Chunk>22x25</Chunk>
+      <Chunk>22x26</Chunk>
+      <Chunk>22x27</Chunk>
+      <Chunk>22x28</Chunk>
+      <Chunk>22x29</Chunk>
     </Column>
     <Column>
       <Chunk>23x0</Chunk>
@@ -632,6 +770,204 @@
       <Chunk>23x21</Chunk>
       <Chunk>23x22</Chunk>
       <Chunk>23x23</Chunk>
+      <Chunk>23x24</Chunk>
+      <Chunk>23x25</Chunk>
+      <Chunk>23x26</Chunk>
+      <Chunk>23x27</Chunk>
+      <Chunk>23x28</Chunk>
+      <Chunk>23x29</Chunk>
+    </Column>
+    <Column>
+      <Chunk>24x0</Chunk>
+      <Chunk>24x1</Chunk>
+      <Chunk>24x2</Chunk>
+      <Chunk>24x3</Chunk>
+      <Chunk>24x4</Chunk>
+      <Chunk>24x5</Chunk>
+      <Chunk>24x6</Chunk>
+      <Chunk>24x7</Chunk>
+      <Chunk>24x8</Chunk>
+      <Chunk>24x9</Chunk>
+      <Chunk>24x10</Chunk>
+      <Chunk>24x11</Chunk>
+      <Chunk>24x12</Chunk>
+      <Chunk>24x13</Chunk>
+      <Chunk>24x14</Chunk>
+      <Chunk>24x15</Chunk>
+      <Chunk>24x16</Chunk>
+      <Chunk>24x17</Chunk>
+      <Chunk>24x18</Chunk>
+      <Chunk>24x19</Chunk>
+      <Chunk>24x20</Chunk>
+      <Chunk>24x21</Chunk>
+      <Chunk>24x22</Chunk>
+      <Chunk>24x23</Chunk>
+      <Chunk>24x24</Chunk>
+      <Chunk>24x25</Chunk>
+      <Chunk>24x26</Chunk>
+      <Chunk>24x27</Chunk>
+      <Chunk>24x28</Chunk>
+      <Chunk>24x29</Chunk>
+    </Column>
+    <Column>
+      <Chunk>25x0</Chunk>
+      <Chunk>25x1</Chunk>
+      <Chunk>25x2</Chunk>
+      <Chunk>25x3</Chunk>
+      <Chunk>25x4</Chunk>
+      <Chunk>25x5</Chunk>
+      <Chunk>25x6</Chunk>
+      <Chunk>25x7</Chunk>
+      <Chunk>25x8</Chunk>
+      <Chunk>25x9</Chunk>
+      <Chunk>25x10</Chunk>
+      <Chunk>25x11</Chunk>
+      <Chunk>25x12</Chunk>
+      <Chunk>25x13</Chunk>
+      <Chunk>25x14</Chunk>
+      <Chunk>25x15</Chunk>
+      <Chunk>25x16</Chunk>
+      <Chunk>25x17</Chunk>
+      <Chunk>25x18</Chunk>
+      <Chunk>25x19</Chunk>
+      <Chunk>25x20</Chunk>
+      <Chunk>25x21</Chunk>
+      <Chunk>25x22</Chunk>
+      <Chunk>25x23</Chunk>
+      <Chunk>25x24</Chunk>
+      <Chunk>25x25</Chunk>
+      <Chunk>25x26</Chunk>
+      <Chunk>25x27</Chunk>
+      <Chunk>25x28</Chunk>
+      <Chunk>25x29</Chunk>
+    </Column>
+    <Column>
+      <Chunk>26x0</Chunk>
+      <Chunk>26x1</Chunk>
+      <Chunk>26x2</Chunk>
+      <Chunk>26x3</Chunk>
+      <Chunk>26x4</Chunk>
+      <Chunk>26x5</Chunk>
+      <Chunk>26x6</Chunk>
+      <Chunk>26x7</Chunk>
+      <Chunk>26x8</Chunk>
+      <Chunk>26x9</Chunk>
+      <Chunk>26x10</Chunk>
+      <Chunk>26x11</Chunk>
+      <Chunk>26x12</Chunk>
+      <Chunk>26x13</Chunk>
+      <Chunk>26x14</Chunk>
+      <Chunk>26x15</Chunk>
+      <Chunk>26x16</Chunk>
+      <Chunk>26x17</Chunk>
+      <Chunk>26x18</Chunk>
+      <Chunk>26x19</Chunk>
+      <Chunk>26x20</Chunk>
+      <Chunk>26x21</Chunk>
+      <Chunk>26x22</Chunk>
+      <Chunk>26x23</Chunk>
+      <Chunk>26x24</Chunk>
+      <Chunk>26x25</Chunk>
+      <Chunk>26x26</Chunk>
+      <Chunk>26x27</Chunk>
+      <Chunk>26x28</Chunk>
+      <Chunk>26x29</Chunk>
+    </Column>
+    <Column>
+      <Chunk>27x0</Chunk>
+      <Chunk>27x1</Chunk>
+      <Chunk>27x2</Chunk>
+      <Chunk>27x3</Chunk>
+      <Chunk>27x4</Chunk>
+      <Chunk>27x5</Chunk>
+      <Chunk>27x6</Chunk>
+      <Chunk>27x7</Chunk>
+      <Chunk>27x8</Chunk>
+      <Chunk>27x9</Chunk>
+      <Chunk>27x10</Chunk>
+      <Chunk>27x11</Chunk>
+      <Chunk>27x12</Chunk>
+      <Chunk>27x13</Chunk>
+      <Chunk>27x14</Chunk>
+      <Chunk>27x15</Chunk>
+      <Chunk>27x16</Chunk>
+      <Chunk>27x17</Chunk>
+      <Chunk>27x18</Chunk>
+      <Chunk>27x19</Chunk>
+      <Chunk>27x20</Chunk>
+      <Chunk>27x21</Chunk>
+      <Chunk>27x22</Chunk>
+      <Chunk>27x23</Chunk>
+      <Chunk>27x24</Chunk>
+      <Chunk>27x25</Chunk>
+      <Chunk>27x26</Chunk>
+      <Chunk>27x27</Chunk>
+      <Chunk>27x28</Chunk>
+      <Chunk>27x29</Chunk>
+    </Column>
+    <Column>
+      <Chunk>28x0</Chunk>
+      <Chunk>28x1</Chunk>
+      <Chunk>28x2</Chunk>
+      <Chunk>28x3</Chunk>
+      <Chunk>28x4</Chunk>
+      <Chunk>28x5</Chunk>
+      <Chunk>28x6</Chunk>
+      <Chunk>28x7</Chunk>
+      <Chunk>28x8</Chunk>
+      <Chunk>28x9</Chunk>
+      <Chunk>28x10</Chunk>
+      <Chunk>28x11</Chunk>
+      <Chunk>28x12</Chunk>
+      <Chunk>28x13</Chunk>
+      <Chunk>28x14</Chunk>
+      <Chunk>28x15</Chunk>
+      <Chunk>28x16</Chunk>
+      <Chunk>28x17</Chunk>
+      <Chunk>28x18</Chunk>
+      <Chunk>28x19</Chunk>
+      <Chunk>28x20</Chunk>
+      <Chunk>28x21</Chunk>
+      <Chunk>28x22</Chunk>
+      <Chunk>28x23</Chunk>
+      <Chunk>28x24</Chunk>
+      <Chunk>28x25</Chunk>
+      <Chunk>28x26</Chunk>
+      <Chunk>28x27</Chunk>
+      <Chunk>28x28</Chunk>
+      <Chunk>28x29</Chunk>
+    </Column>
+    <Column>
+      <Chunk>29x0</Chunk>
+      <Chunk>29x1</Chunk>
+      <Chunk>29x2</Chunk>
+      <Chunk>29x3</Chunk>
+      <Chunk>29x4</Chunk>
+      <Chunk>29x5</Chunk>
+      <Chunk>29x6</Chunk>
+      <Chunk>29x7</Chunk>
+      <Chunk>29x8</Chunk>
+      <Chunk>29x9</Chunk>
+      <Chunk>29x10</Chunk>
+      <Chunk>29x11</Chunk>
+      <Chunk>29x12</Chunk>
+      <Chunk>29x13</Chunk>
+      <Chunk>29x14</Chunk>
+      <Chunk>29x15</Chunk>
+      <Chunk>29x16</Chunk>
+      <Chunk>29x17</Chunk>
+      <Chunk>29x18</Chunk>
+      <Chunk>29x19</Chunk>
+      <Chunk>29x20</Chunk>
+      <Chunk>29x21</Chunk>
+      <Chunk>29x22</Chunk>
+      <Chunk>29x23</Chunk>
+      <Chunk>29x24</Chunk>
+      <Chunk>29x25</Chunk>
+      <Chunk>29x26</Chunk>
+      <Chunk>29x27</Chunk>
+      <Chunk>29x28</Chunk>
+      <Chunk>29x29</Chunk>
     </Column>
   </Chunks>
 </AnnoEditorLevel>
