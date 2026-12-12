@@ -1,5 +1,5 @@
 <!-- GUID RANGE
-2.001.200.000 - 2.001.200.024
+2.001.200.000 - 2.001.200.024, plus the island-name pilot below
 
 2001202000 - Session ID
 2001202001 - Session Description
@@ -7,6 +7,8 @@
 2001202003 - Background for the session (Trading)
 2001202004 - Icon for the session (Trading)
 2001202005 - WorldMapCardBackground / Background for the session card (World map)
+2001202314 - Island asset for the pilot island (map element moderate_10)
+2001202315 - Text asset holding the pilot island's name in all 11 languages
 -->
 
 <ModOps>
@@ -383,6 +385,55 @@
                     <LocaText>
                         <English>
                             <Text>Word travels of a fertile coast far to the west, where the Tamil lands grow rice and palm. Fit out an expedition and follow the old sea road to Marudia.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Pilot island name (LoH island names, task 1). The map element
+         moderate_10 (assets.xml IslandLabel at
+         Scratch/work/map_12_islands/names_fertilities/marudia.xml:161) is
+         named Madras by the trigger 2001202316 in [Component] Triggers,
+         through ActionSetIslandName. The Island asset below is copied
+         verbatim from Campaign_PlayerStartIsland (160002): same Standard
+         and Island blocks, same child order. Its NameOfIsland must equal
+         the map's IslandLabel string exactly, or the action matches no
+         island. The Text asset is copied verbatim from Ditchwater
+         (12231); its 11-language entries live in
+         [Map] Marudia/data/config/gui/texts_*.xml (Latin Madras in every
+         locale, per the owner's ruling). GUIDs 2001202314 and 2001202315
+         came from guid_free in the Land of Harvests band
+         2001202000-2001202499; never SBR's reserved block. -->
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202314</GUID>
+                    <Name>Island_MADRAS</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>moderate_10</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202315</GUID>
+                    <Name>Text_MADRAS_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Madras</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

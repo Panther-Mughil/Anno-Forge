@@ -62,6 +62,130 @@
          Vanigar tabs back into the host menu. The gate makes the trigger fire
          only inside Marudia; the old condition stays as the SubTrigger AND. -->
 
+    <!-- 2001202316 - Madras island name pilot (LoH island names, task 1).
+         Names the Marudia map element moderate_10 (IslandLabel at
+         Scratch/work/map_12_islands/names_fertilities/marudia.xml:161) as
+         Madras, instead of the fallback Unsettled Island text (11507).
+         The action is copied verbatim from the vanilla campaign trigger
+         Chapter100_Banner (150594), assets.xml:751947-751957:
+         ActionSetIslandName with SessionIsland, IslandAsset and
+         NewIslandName. Here SessionIsland is Marudia session (2001202000),
+         IslandAsset is Island_MADRAS (2001202314, whose NameOfIsland equals
+         moderate_10) and NewIslandName is Text_MADRAS_island_name
+         (2001202315, Madras in all 11 languages).
+         There is no Lua way to set the name: lua_api search returns no
+         entry for SetIsland or IslandName (4,538 entries; the only
+         name-like hit, Selection.Object.Nameable.SetName, does not even
+         resolve to an entry), so the XML action stays.
+         Vanilla precedent for the firing condition, checked 2026-12-13:
+         every vanilla ActionSetIslandName sits behind a quest state
+         (Trigger EnterSession 114120: ConditionActiveSession 180045 plus
+         a ConditionQuestState SubTrigger), a story event
+         (Chapter100_Banner 150594: ConditionEvent MovieFinished) or
+         campaign session-load machinery (CQ261_SessionLoadCheck 150695:
+         ConditionAlwaysTrue with ConditionEvent SessionLoaded and
+         MovieFinished SubTriggers, both OneShot with the empty
+         EmptyAutoCreateValue reset). The only AutoRegister-free vanilla
+         pattern is different in kind: InitCreativeMode-DLC3_IslandName
+         (20633) and InitCreativeMode_DLC1_QueenShips_IslandName (11085)
+         are native Trigger assets gated by ConditionIsCreativeMode with
+         a ConditionActiveSession SubTrigger and the empty one-shot
+         reset; they do not auto-register, so the engine registers them
+         at creative initialisation, not on session entry.
+         Marudia has no quest system, so the quest/event patterns cannot
+         be copied. The condition kept here is this mod's own proven
+         in-Marudia shape, the same as every progression trigger below:
+         ConditionActiveSession 2001202000 as the primary condition
+         (a level condition, true for as long as Marudia is active),
+         a 2 s ConditionTimer (a timer condition, 2000 ms) as the
+         SubTrigger, AutoRegisterTrigger 1, and a 2 s ConditionTimer
+         ResetTrigger so the name is re-applied after a host round trip.
+         The timer is justified by this mod's own triggers, not by
+         SBR ruling 7: ruling 7 records one failed setup (SBR's own
+         entry baseline, one-shot reset, after late registration) and
+         does not say session-entry triggers in general are unreliable.
+         The cost of the timer: the action re-runs every 2 s while
+         Marudia is active; re-setting the same name is idempotent
+         (safe to run twice). GUID 2001202316 came from guid_free in
+         the Land of Harvests band 2001202000-2001202499; never SBR's
+         reserved block 2001229960-2001229999. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202316</GUID>
+                    <Name>Marudia MADRAS island name</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001202000</SessionIsland>
+                                        <IslandAsset>2001202314</IslandAsset>
+                                        <NewIslandName>2001202315</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionTimer</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionTimer>
+                                                    <TimeLimit>2000</TimeLimit>
+                                                </ConditionTimer>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
     <!-- 2001202292 - Uzhavar 1 preview.
          Unhides the 50-count items (Koozh 2001202160 and Veshti 2001202161)
          greyed in the Uzhavar menu without unlocking them, firing after SBR's
