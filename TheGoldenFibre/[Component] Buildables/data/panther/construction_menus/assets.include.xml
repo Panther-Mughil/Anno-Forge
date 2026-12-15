@@ -34,9 +34,6 @@
                 <ConstructionCategory>
                     <BuildingList>
                         <Item>
-                            <Building>101308</Building>
-                        </Item>
-                        <Item>
                             <Building>2001204100</Building>
                         </Item>
                         <Item>
@@ -108,9 +105,6 @@
                 </Standard>
                 <ConstructionCategory>
                     <BuildingList>
-                        <Item>
-                            <Building>101309</Building>
-                        </Item>
                         <Item>
                             <Building>2001204110</Building>
                         </Item>
