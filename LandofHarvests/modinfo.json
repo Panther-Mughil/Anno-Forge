@@ -3,7 +3,6 @@
   "ModID": "land_of_harvests",
   "IncompatibleIds": [],
   "ModDependencies": [
-    "Streets_Unified",
     "rice-newhorizons",
     "session_based_regions",
     "Palm_Leaves",

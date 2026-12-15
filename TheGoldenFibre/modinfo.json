@@ -4,8 +4,7 @@
   "ModID": "iximil",
   "IncompatibleIds": [],
   "ModDependencies": [
-    "session_based_regions",
-    "Streets_Unified"
+    "session_based_regions"
   ],
   "LoadAfterIds": [
     "session_based_regions",
