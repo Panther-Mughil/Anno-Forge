@@ -116,6 +116,18 @@
     </Locked>
   </ModOp>
 
+  <!-- Manuhiva — Manuhiva session (1405000000), owned by Paradise in Chains.
+       Provider: data/config/export/main/asset/assets_includes/session/assets_session.xml:119-121 —
+       <Locked><DefaultLockedState>1</DefaultLockedState></Locked>. The mod already adds
+       the session to WorldMap release (180036) at line 147, SessionScene (501680) at line
+       129 and GameSetup maps (9470) at line 164 (creative mode loads it from the start),
+       so only the locked state is changed here. -->
+  <ModOp Type="merge" Path="@1405000000/Locked">
+    <Locked>
+      <DefaultLockedState>0</DefaultLockedState>
+    </Locked>
+  </ModOp>
+
   <!-- Sessions that need no ModOp in this version:
          Old World — Europe_Session (180023): the starting session, open by default.
          Kingsgrove (2121100): its own session asset already ships
