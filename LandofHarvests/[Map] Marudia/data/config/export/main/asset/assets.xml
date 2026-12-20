@@ -15,6 +15,12 @@
 2001202011 - Marudia Imperial Medium Trading Post (clone of Medium Trading Post 101294)
 2001202012 - Marudia Imperial Large Trading Post (clone of Large Trading Post 101295)
 2001202013 - Marudia Region name text (LineID of the cloned Region)
+2001202014 - Marudia Kontor II asset pool (Medium + Imperial Medium trading post clones, unlocked at Vanigar 1)
+2001202015 - Marudia Kontor III asset pool (Large + Imperial Large trading post clones, previewed at Vanigar 1000, unlocked at Vanigar 1500)
+2001202296 - Marudia Vanigar 1 trading post upgrade trigger (unlocks 2001202014)
+2001202297 - Marudia Vanigar 1000 trading post preview trigger (unhides 2001202015)
+2001202298 - Marudia Vanigar 1500 trading post upgrade trigger (unlocks 2001202015)
+2001202299 - Marudia creative mode trading post trigger (unlocks 2001202014 and 2001202015)
 2001202314 - Island asset for the pilot island (map element moderate_10)
 2001202315 - Text asset holding the pilot island's name in all 11 languages
 -->
@@ -3542,6 +3548,410 @@
                         </Item>
                     </SoundBanks>
                 </RequiredSoundBanks>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Marudia Kontor II asset pool (2001202014).
+         Copied from the vanilla AssetPool "asset pool colony01 warehouse & kontor II"
+         (130104, vanilla assets.xml:675077), which holds the vanilla Medium
+         Trading Post (101291) and Imperial Medium Trading Post (101294). The vanilla
+         Obrero 1 trigger (130241, vanilla assets.xml:672137) unlocks that pool.
+         This pool holds the Marudia clones instead, so the Marudia Vanigar 1 trigger
+         (2001202296) unlocks the Medium trading post upgrade inside Marudia only. -->
+    <ModOp Type="addNextSibling" GUID="130104">
+        <Asset>
+            <Template>AssetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202014</GUID>
+                    <Name>Marudia Kontor II pool</Name>
+                </Standard>
+                <AssetPool>
+                    <AssetList>
+                        <Item>
+                            <Asset>2001202008</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>2001202011</Asset>
+                        </Item>
+                    </AssetList>
+                </AssetPool>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Marudia Kontor III asset pool (2001202015).
+         Copied from the vanilla AssetPool "asset pool colony01 warehouse & kontor III"
+         (130105, vanilla assets.xml:675099), which holds the vanilla Large
+         Trading Post (101292) and Imperial Large Trading Post (101295). The vanilla
+         Obrero 1000 trigger (130244, vanilla assets.xml:672462) unhides that
+         pool as a grey preview and the Obrero 1500 trigger (130246, vanilla
+         assets.xml:672685-672747) unlocks it. This pool holds the Marudia clones,
+         unhidden by the Vanigar 1000 trigger (2001202297) and unlocked by the
+         Vanigar 1500 trigger (2001202298). -->
+    <ModOp Type="addNextSibling" GUID="130105">
+        <Asset>
+            <Template>AssetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202015</GUID>
+                    <Name>Marudia Kontor III pool</Name>
+                </Standard>
+                <AssetPool>
+                    <AssetList>
+                        <Item>
+                            <Asset>2001202009</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>2001202012</Asset>
+                        </Item>
+                    </AssetList>
+                </AssetPool>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202296 - Marudia Vanigar 1 trading post upgrade.
+         Copied from the Marudia Vanigar 1 trigger (2001202286). Vanilla's New World
+         equivalent is the Obrero 1 unlock of the kontor II pool (130104), which holds
+         the vanilla Medium Trading Post (101291) and Imperial Medium Trading Post
+         (101294) (vanilla assets.xml:672137). This unlock targets the Marudia
+         pool 2001202014 so the Medium upgrade appears at Vanigar 1, not Obrero 1. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202296</GUID>
+                    <Name>Marudia Vanigar 1 trading post upgrade</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202014</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionPlayerCounter</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionPlayerCounter>
+                                                    <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                                    <Context>2001202031</Context>
+                                                    <CounterAmount>1</CounterAmount>
+                                                </ConditionPlayerCounter>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202297 - Marudia Vanigar 1000 trading post preview.
+         Copied from the Marudia Vanigar 1000 trigger (2001202289). Vanilla's New World
+         equivalent is the Obrero 1000 trigger (130244), which unhides the kontor III
+         pool (130105) as a grey preview (vanilla assets.xml:672462). -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202297</GUID>
+                    <Name>Marudia Vanigar 1000 trading post preview</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>2001202015</Asset>
+                                            </Item>
+                                        </UnhideAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionPlayerCounter</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionPlayerCounter>
+                                                    <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                                    <Context>2001202031</Context>
+                                                    <CounterAmount>1000</CounterAmount>
+                                                </ConditionPlayerCounter>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202298 - Marudia Vanigar 1500 trading post upgrade.
+         Copied from the Marudia Vanigar 1500 trigger (2001202295). Vanilla's New World
+         equivalent is the Obrero 1500 unlock of the kontor III pool (130105), which
+         holds the vanilla Large Trading Post (101292) and Imperial Large Trading Post
+         (101295) (vanilla assets.xml:672698). This unlock targets the Marudia
+         pool 2001202015 so the Large upgrade appears at Vanigar 1500, not Obrero 1500. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202298</GUID>
+                    <Name>Marudia Vanigar 1500 trading post upgrade</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202015</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionPlayerCounter</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionPlayerCounter>
+                                                    <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                                    <Context>2001202031</Context>
+                                                    <CounterAmount>1500</CounterAmount>
+                                                </ConditionPlayerCounter>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001202299 - Marudia creative mode trading post unlock.
+         Copied from the Marudia creative trigger (2001202290); vanilla's creative
+         counterparts are 11961 (unlocks 130104) and 11986 (unlocks 130105)
+         (vanilla assets.xml:5080824 and 5081259). -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202299</GUID>
+                    <Name>Marudia creative mode trading post unlock</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001202000</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001202014</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202015</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsCreativeMode</Template>
+                                            <Values>
+                                                <ConditionPropsNegatable />
+                                                <Condition />
+                                                <ConditionIsCreativeMode />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
             </Values>
         </Asset>
     </ModOp>
