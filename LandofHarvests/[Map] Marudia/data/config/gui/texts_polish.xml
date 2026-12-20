@@ -88,5 +88,33 @@
       <GUID>2001202350</GUID>
       <Text>Mamallapuram</Text>
     </Text>
+    <Text>
+      <GUID>2001202007</GUID>
+      <Text>Small Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001202008</GUID>
+      <Text>Medium Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001202009</GUID>
+      <Text>Large Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001202010</GUID>
+      <Text>Small Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001202011</GUID>
+      <Text>Medium Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001202012</GUID>
+      <Text>Large Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001202013</GUID>
+      <Text>Marudia</Text>
+    </Text>
   </ModOp>
 </ModOps>
