@@ -89,7 +89,19 @@
       "2001203096": "ConstructionCategory Zinjira City",
       "2001203097": "ConstructionCategory Zinjira Public Services",
       "2001203098": "ConstructionCategory Zinjira Needs",
-      "2001203099": "ConstructionCategory Zinjira Harbour"
+      "2001203099": "ConstructionCategory Zinjira Harbour",
+      "2001203310": "Trigger Zinjira unlock 300 Old World Workers",
+      "2001203311": "Trigger Zinjira creative mode region unlock",
+      "2001203312": "Trigger Waswahili population 50",
+      "2001203313": "Trigger Waswahili population 100",
+      "2001203314": "Trigger Waswahili population 150",
+      "2001203315": "Trigger Waswahili population 200",
+      "2001203316": "Trigger Waswahili population 250",
+      "2001203317": "Trigger Waswahili population 300",
+      "2001203318": "Trigger Waarabu entry",
+      "2001203319": "Trigger Waarabu population 300",
+      "2001203320": "Trigger Waarabu population 600",
+      "2001203321": "Trigger Waarabu population 1000"
     }
   }
 }
