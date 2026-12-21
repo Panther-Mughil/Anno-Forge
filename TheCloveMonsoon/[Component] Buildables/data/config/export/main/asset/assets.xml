@@ -1,1 +1,3 @@
-<ModOps></ModOps>
+<ModOps>
+    <Include File="../../../../panther/raw_buildings.include.xml" />
+</ModOps>

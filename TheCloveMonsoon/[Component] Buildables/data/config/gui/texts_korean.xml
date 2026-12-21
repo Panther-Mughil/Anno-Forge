@@ -1,0 +1,44 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001203050</GUID>
+            <Text>Mangrove Grove</Text>
+        </Text>
+        <Text>
+            <GUID>2001203051</GUID>
+            <Text>Coral Cutter</Text>
+        </Text>
+        <Text>
+            <GUID>2001203052</GUID>
+            <Text>Sorghum Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001203053</GUID>
+            <Text>Toddy Palm Grove</Text>
+        </Text>
+        <Text>
+            <GUID>2001203054</GUID>
+            <Text>Coconut Palm Grove</Text>
+        </Text>
+        <Text>
+            <GUID>2001203055</GUID>
+            <Text>Clove Grove</Text>
+        </Text>
+        <Text>
+            <GUID>2001203056</GUID>
+            <Text>Cardamom Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001203057</GUID>
+            <Text>Tuna Fishery</Text>
+        </Text>
+        <Text>
+            <GUID>2001203058</GUID>
+            <Text>Lime Kiln</Text>
+        </Text>
+        <Text>
+            <GUID>2001203060</GUID>
+            <Text>Zinjira Farm Field</Text>
+        </Text>
+    </ModOp>
+</ModOps>
