@@ -1,0 +1,118 @@
+<ModOps>
+    <!-- START - Marudia people: reskinned copies of vanilla New World figures (owner, 2026-12-22).
+         Each block is a copy of the vanilla Inhabitant named in its comment; only GUID, Name and the cfg path differ.
+         Only the body texture (cModelDiffTex) differs inside each cfg. -->
+    <ModOp Type="addNextSibling" GUID="101623">
+        <!-- copy of production_generic_worker_colony_01_01 (101623) -->
+        <Asset>
+            <Template>Inhabitant</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202201</GUID>
+                    <Name>marudia_worker_01</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/panther/units/marudia_worker_01/marudia_worker_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Walking>
+                    <CurveSegmentDensity>Low</CurveSegmentDensity>
+                </Walking>
+                <DayNightReaction />
+            </Values>
+        </Asset>
+        <!-- copy of residence_colony_01_tier_01_muscular_m_01 (101611) -->
+        <Asset>
+            <Template>Inhabitant</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202202</GUID>
+                    <Name>marudia_man_muscular_01</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/panther/units/marudia_man_muscular_01/marudia_man_muscular_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Walking>
+                    <CurveSegmentDensity>Low</CurveSegmentDensity>
+                </Walking>
+                <DayNightReaction />
+            </Values>
+        </Asset>
+        <!-- copy of residence_colony_01_tier_01_normal_m_01 (101615) -->
+        <Asset>
+            <Template>Inhabitant</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202203</GUID>
+                    <Name>marudia_man_normal_01</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/panther/units/marudia_man_normal_01/marudia_man_normal_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Walking>
+                    <CurveSegmentDensity>Low</CurveSegmentDensity>
+                </Walking>
+                <DayNightReaction />
+            </Values>
+        </Asset>
+        <!-- copy of residence_colony_01_tier_01_normal_f_01 (101613) -->
+        <Asset>
+            <Template>Inhabitant</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202204</GUID>
+                    <Name>marudia_woman_normal_01</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/panther/units/marudia_woman_normal_01/marudia_woman_normal_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Walking>
+                    <CurveSegmentDensity>Low</CurveSegmentDensity>
+                </Walking>
+                <DayNightReaction />
+            </Values>
+        </Asset>
+        <!-- copy of residence_colony_01_tier_01_large_f_01 (101609) -->
+        <Asset>
+            <Template>Inhabitant</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202205</GUID>
+                    <Name>marudia_woman_large_01</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/panther/units/marudia_woman_large_01/marudia_woman_large_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Walking>
+                    <CurveSegmentDensity>Low</CurveSegmentDensity>
+                </Walking>
+                <DayNightReaction />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END - Marudia people -->
+</ModOps>

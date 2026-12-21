@@ -586,7 +586,7 @@
 <IdCounter>79</IdCounter>
 <SplineData></SplineData>
 <FeedbackDefinition><FeedbackConfigs><i><hasValue>1</hasValue>
-<AssetVariationList><GuidVariationList>CDATA[0   ÷Œ     øŒ     ùŒ     úŒ     ûŒ     üŒ     ]</GuidVariationList>
+<AssetVariationList><GuidVariationList>CDATA[   ìGw    ]</GuidVariationList>
 <AssetGroupNames></AssetGroupNames>
 </AssetVariationList>
 <MainObject>0</MainObject>
@@ -687,7 +687,7 @@
 <Description></Description>
 </i>
 <i><hasValue>1</hasValue>
-<AssetVariationList><GuidVariationList>CDATA[0   ÷Œ     øŒ     ùŒ     úŒ     ûŒ     üŒ     ]</GuidVariationList>
+<AssetVariationList><GuidVariationList>CDATA[   ìGw    ]</GuidVariationList>
 <AssetGroupNames></AssetGroupNames>
 </AssetVariationList>
 <MainObject>0</MainObject>
@@ -816,7 +816,7 @@
 <Description></Description>
 </i>
 <i><hasValue>1</hasValue>
-<AssetVariationList><GuidVariationList>CDATA[0   ÷Œ     øŒ     ùŒ     úŒ     ûŒ     üŒ     ]</GuidVariationList>
+<AssetVariationList><GuidVariationList>CDATA[   ìGw    ]</GuidVariationList>
 <AssetGroupNames></AssetGroupNames>
 </AssetVariationList>
 <MainObject>0</MainObject>
@@ -945,7 +945,7 @@
 <Description></Description>
 </i>
 <i><hasValue>1</hasValue>
-<AssetVariationList><GuidVariationList>CDATA[    ëŒ     ìŒ     ïŒ     ðŒ     ]</GuidVariationList>
+<AssetVariationList><GuidVariationList>CDATA[   ìGw    ìGw    ìGw    ]</GuidVariationList>
 <AssetGroupNames></AssetGroupNames>
 </AssetVariationList>
 <MainObject>0</MainObject>
@@ -1180,7 +1180,7 @@
 <Description></Description>
 </i>
 <i><hasValue>1</hasValue>
-<AssetVariationList><GuidVariationList>CDATA[0   ÷Œ     øŒ     ùŒ     úŒ     ûŒ     üŒ     ]</GuidVariationList>
+<AssetVariationList><GuidVariationList>CDATA[   ìGw    ]</GuidVariationList>
 <AssetGroupNames></AssetGroupNames>
 </AssetVariationList>
 <MainObject>0</MainObject>
@@ -1309,7 +1309,7 @@
 <Description></Description>
 </i>
 <i><hasValue>1</hasValue>
-<AssetVariationList><GuidVariationList>CDATA[    ïŒ     ðŒ     ëŒ     ìŒ     ]</GuidVariationList>
+<AssetVariationList><GuidVariationList>CDATA[   ìGw    ìGw    ìGw    ]</GuidVariationList>
 <AssetGroupNames></AssetGroupNames>
 </AssetVariationList>
 <MainObject>0</MainObject>
