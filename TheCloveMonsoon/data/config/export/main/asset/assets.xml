@@ -1,0 +1,4 @@
+<ModOps>
+    <!-- Fertility Includes -->
+    <Include File="../../../../panther/fertilities/fertilities.include.xml" />
+</ModOps>

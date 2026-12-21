@@ -1,0 +1,25 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <!-- Fertilities (defined in data/panther/fertilities/fertilities.include.xml). -->
+        <Text>
+            <GUID>2001203100</GUID>
+            <Text>Sorghum Fertility</Text>
+        </Text>
+        <Text>
+            <GUID>2001203101</GUID>
+            <Text>Toddy Palm Fertility</Text>
+        </Text>
+        <Text>
+            <GUID>2001203102</GUID>
+            <Text>Coconut Palm Fertility</Text>
+        </Text>
+        <Text>
+            <GUID>2001203103</GUID>
+            <Text>Cloves Fertility</Text>
+        </Text>
+        <Text>
+            <GUID>2001203104</GUID>
+            <Text>Cardamom Fertility</Text>
+        </Text>
+    </ModOp>
+</ModOps>
