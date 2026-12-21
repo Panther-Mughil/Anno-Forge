@@ -204,5 +204,13 @@
             <GUID>2001203099</GUID>
             <Text>Zinjira Harbour</Text>
         </Text>
+        <Text>
+            <GUID>2001203350</GUID>
+            <Text>Kusi — Clove Harvest</Text>
+        </Text>
+        <Text>
+            <GUID>2001203351</GUID>
+            <Text>Kaskazi — Dry Monsoon</Text>
+        </Text>
     </ModOp>
 </ModOps>

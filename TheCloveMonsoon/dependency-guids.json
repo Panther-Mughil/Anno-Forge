@@ -115,7 +115,14 @@
       "2001203322": "Icon Zinjira Session Background Trading",
       "2001203323": "Icon Zinjira Session Icon Trading",
       "2001203324": "Icon Zinjira WorldMapCardBackground",
-      "2001203325": "Text Region name Zinjira"
+      "2001203325": "Text Region name Zinjira",
+      "2001203350": "GuildhouseBuff Kusi Clove Harvest",
+      "2001203351": "GuildhouseBuff Kaskazi Dry Monsoon",
+      "2001203352": "ItemEffectTargetPool Zinjira Clove Groves",
+      "2001203353": "Trigger Monsoon Start Kusi",
+      "2001203354": "Trigger Monsoon Start Kaskazi",
+      "2001203355": "Trigger Monsoon Wait Kaskazi",
+      "2001203356": "Trigger Monsoon Wait Kusi"
     }
   }
 }

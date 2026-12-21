@@ -1,0 +1,141 @@
+<ModOps>
+    <!-- The Clove Monsoon - Monsoon mechanic buffs and target pool.
+         GUID allocation: 2001203350-2001203352 (inside the Zinjira band
+         2001203000-2001203499).
+             2001203350  GuildhouseBuff "Kusi - Clove Harvest"  (+50% productivity)
+             2001203351  GuildhouseBuff "Kaskazi - Dry Monsoon" (-10000%, stops)
+             2001203352  ItemEffectTargetPool "Zinjira Clove Groves" -> Clove Grove 2001203055
+
+         Mechanism copied from New Horizons:
+           - [Component] Seasons/data/config/export/main/asset/assets.xml
+             GuildhouseBuff 1414008651 (Harvest, +50) and 1414008650 (Monsoon, -10000)
+           - [Component] ItemEffectTargetPools/.../assets.xml pool 14443016,
+             an ItemEffectTargetPool aimed at specific farms.
+
+         Both buffs target ONLY our Clove Grove (2001203055) through our own
+         target pool 2001203352. The Clove Grove has no FactoryInputs, so the
+         New Horizons ReplaceInputs/InputAmountUpgrade stop trick is not needed;
+         New Horizons' own -10000 buff (1414008660) carries no input swap either.
+         Icons are verified vanilla paths. Child order copied from vanilla
+         GuildhouseBuff 101370 and ItemEffectTargetPool 14443016. -->
+
+    <!-- 2001203350 - Kusi (Clove Harvest): +50% productivity on Clove Grove. -->
+    <ModOp Type="addNextSibling" GUID="190093">
+        <Asset>
+            <Template>GuildhouseBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203350</GUID>
+                    <Name>Kusi_Clove_Harvest</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/scenario/icon_weather_sun_light.png</IconFilename>
+                </Standard>
+                <ItemEffect>
+                    <EffectTargets>
+                        <Item>
+                            <GUID>2001203352</GUID>
+                        </Item>
+                    </EffectTargets>
+                </ItemEffect>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kusi — Clove Harvest</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <FactoryUpgrade>
+                    <ProductivityUpgrade>
+                        <Value>50</Value>
+                        <Percental>1</Percental>
+                    </ProductivityUpgrade>
+                </FactoryUpgrade>
+                <BuildingUpgrade />
+                <Buff />
+                <CultureUpgrade>
+                    <HideBuff>1</HideBuff>
+                </CultureUpgrade>
+                <ModuleOwnerUpgrade />
+                <IncidentInfectableUpgrade />
+                <PowerplantUpgrade />
+                <IndustrializableUpgrade />
+                <ItemContainerUpgrade />
+                <IncidentInfluencerUpgrade />
+                <IrrigationUpgrade />
+                <EcoSystemProviderUpgrade />
+                <ResourceUpgrade />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001203351 - Kaskazi (Dry Monsoon): -10000% productivity, Clove Grove stops. -->
+    <ModOp Type="addNextSibling" GUID="190093">
+        <Asset>
+            <Template>GuildhouseBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203351</GUID>
+                    <Name>Kaskazi_Dry_Monsoon</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/scenario/icon_monsoon_light.png</IconFilename>
+                </Standard>
+                <ItemEffect>
+                    <EffectTargets>
+                        <Item>
+                            <GUID>2001203352</GUID>
+                        </Item>
+                    </EffectTargets>
+                </ItemEffect>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kaskazi — Dry Monsoon</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <FactoryUpgrade>
+                    <ProductivityUpgrade>
+                        <Value>-10000</Value>
+                        <Percental>1</Percental>
+                    </ProductivityUpgrade>
+                </FactoryUpgrade>
+                <BuildingUpgrade />
+                <Buff />
+                <CultureUpgrade>
+                    <HideBuff>1</HideBuff>
+                </CultureUpgrade>
+                <ModuleOwnerUpgrade />
+                <IncidentInfectableUpgrade />
+                <PowerplantUpgrade />
+                <IndustrializableUpgrade />
+                <ItemContainerUpgrade />
+                <IncidentInfluencerUpgrade />
+                <IrrigationUpgrade />
+                <EcoSystemProviderUpgrade />
+                <ResourceUpgrade />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001203352 - Target pool: ONLY our Clove Grove (2001203055). -->
+    <ModOp Type="addNextSibling" GUID="700048">
+        <Asset>
+            <Template>ItemEffectTargetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203352</GUID>
+                    <Name>Zinjira Clove Groves</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_arrowpoint_right.png</IconFilename>
+                </Standard>
+                <Text />
+                <ItemEffectTargetPool>
+                    <EffectTargetGUIDs>
+                        <Item>
+                            <GUID>2001203055</GUID>
+                        </Item>
+                    </EffectTargetGUIDs>
+                </ItemEffectTargetPool>
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>

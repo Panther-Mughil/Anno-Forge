@@ -1093,4 +1093,285 @@
             </Values>
         </Asset>
     </ModOp>
+    <!-- =====================================================================
+         Monsoon cycle, GUIDs 2001203353-2001203356 (Zinjira band). All four
+         are gated on ConditionActiveSession 2001203300 (Zinjira) so they fire
+         only inside Zinjira. Mechanism copied from New Horizons
+         [Component] Triggers assets.xml (Start Harvest 1443338 "Start Harvest
+         Season" anchor, ActionBuff 1414008650/1414008651 with BuffTimeout,
+         Wait-for-switch triggers 1443340 / 1443341 with ConditionTimer, and
+         ActionRegisterTrigger to swap the next season). Season length here is
+         12 minutes (720000 ms) per the design.
+
+             2001203353  Start Kusi (Clove Harvest), AutoRegister 1: adds
+                         2001203350 (Kusi +50%) with BuffTimeout 720000, removes
+                         2001203351 (Kaskazi), registers WaitKaskazi 2001203355.
+             2001203354  Start Kaskazi (Dry Monsoon): adds 2001203351 (-10000%)
+                         with BuffTimeout 720000, removes 2001203350 (Kusi),
+                         registers WaitKusi 2001203356.
+             2001203355  Wait for Switch to Kaskazi: ConditionTimer 720000,
+                         registers Start Kaskazi 2001203354.
+             2001203356  Wait for Switch to Kusi: ConditionTimer 720000,
+                         registers Start Kusi 2001203353.
+
+         The Wait triggers alternate registering the other Wait and the next
+         Start, the same mutual re-registration New Horizons uses. The buffs
+         themselves carry BuffTimeout 720000 so the effect lifts exactly when
+         the next season starts. 2001203353 is the bootstrap: AutoRegister 1
+         and ConditionActiveSession, so entering Zinjira starts Kusi at once.
+         ===================================================================== -->
+
+    <!-- 2001203353 - Start Kusi (Clove Harvest). Bootstrap, AutoRegister 1. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203353</GUID>
+                    <Name>Zinjira Monsoon Start Kusi</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001203300</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionBuff</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionBuff>
+                                        <BuffAsset>2001203350</BuffAsset>
+                                        <AddBuff>1</AddBuff>
+                                        <BuffProcessingParticipant>1</BuffProcessingParticipant>
+                                        <BuffTimeout>720000</BuffTimeout>
+                                    </ActionBuff>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionBuff</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionBuff>
+                                        <BuffAsset>2001203351</BuffAsset>
+                                        <AddBuff>0</AddBuff>
+                                        <BuffProcessingParticipant>1</BuffProcessingParticipant>
+                                    </ActionBuff>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionRegisterTrigger</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionRegisterTrigger>
+                                        <TriggerAsset>2001203355</TriggerAsset>
+                                    </ActionRegisterTrigger>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001203354 - Start Kaskazi (Dry Monsoon). -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203354</GUID>
+                    <Name>Zinjira Monsoon Start Kaskazi</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001203300</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionBuff</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionBuff>
+                                        <BuffAsset>2001203351</BuffAsset>
+                                        <AddBuff>1</AddBuff>
+                                        <BuffProcessingParticipant>1</BuffProcessingParticipant>
+                                        <BuffTimeout>720000</BuffTimeout>
+                                    </ActionBuff>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionBuff</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionBuff>
+                                        <BuffAsset>2001203350</BuffAsset>
+                                        <AddBuff>0</AddBuff>
+                                        <BuffProcessingParticipant>1</BuffProcessingParticipant>
+                                    </ActionBuff>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionRegisterTrigger</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionRegisterTrigger>
+                                        <TriggerAsset>2001203356</TriggerAsset>
+                                    </ActionRegisterTrigger>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>0</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001203355 - Wait for Switch to Kaskazi (12 min), then Start Kaskazi. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203355</GUID>
+                    <Name>Zinjira Monsoon Wait Kaskazi</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001203300</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionRegisterTrigger</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionRegisterTrigger>
+                                        <TriggerAsset>2001203354</TriggerAsset>
+                                    </ActionRegisterTrigger>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionTimer</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionTimer>
+                                                    <TimeLimit>720000</TimeLimit>
+                                                </ConditionTimer>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>0</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001203356 - Wait for Switch to Kusi (12 min), then Start Kusi. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203356</GUID>
+                    <Name>Zinjira Monsoon Wait Kusi</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001203300</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionRegisterTrigger</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionRegisterTrigger>
+                                        <TriggerAsset>2001203353</TriggerAsset>
+                                    </ActionRegisterTrigger>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionTimer</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionTimer>
+                                                    <TimeLimit>720000</TimeLimit>
+                                                </ConditionTimer>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>0</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>
