@@ -687,7 +687,7 @@
 <Description></Description>
 </i>
 <i><hasValue>1</hasValue>
-<AssetVariationList><GuidVariationList>CDATA[   ÏGw    ]</GuidVariationList>
+<AssetVariationList><GuidVariationList>CDATA[   ÏGw    ]</GuidVariationList>
 <AssetGroupNames></AssetGroupNames>
 </AssetVariationList>
 <MainObject>0</MainObject>
@@ -763,7 +763,7 @@
 </DefaultState>
 <ElementContainer><Elements><i><hasValue>1</hasValue>
 <elementType>12</elementType>
-<m_SequenceIds>CDATA[   Ω  ]</m_SequenceIds>
+<m_SequenceIds>CDATA[   º  ]</m_SequenceIds>
 <MinPlayCount>1</MinPlayCount>
 <MinPlayTime>0</MinPlayTime>
 <MaxPlayCount>0</MaxPlayCount>
@@ -784,7 +784,7 @@
 </DefaultState>
 <ElementContainer><Elements><i><hasValue>1</hasValue>
 <elementType>1</elementType>
-<m_IdleSequenceID>3005</m_IdleSequenceID>
+<m_IdleSequenceID>3004</m_IdleSequenceID>
 <MinPlayCount>1</MinPlayCount>
 <MinPlayTime>3000</MinPlayTime>
 <MaxPlayCount>0</MaxPlayCount>
@@ -816,7 +816,7 @@
 <Description></Description>
 </i>
 <i><hasValue>1</hasValue>
-<AssetVariationList><GuidVariationList>CDATA[   ÏGw    ]</GuidVariationList>
+<AssetVariationList><GuidVariationList>CDATA[   ÏGw    ]</GuidVariationList>
 <AssetGroupNames></AssetGroupNames>
 </AssetVariationList>
 <MainObject>0</MainObject>
@@ -892,7 +892,7 @@
 </DefaultState>
 <ElementContainer><Elements><i><hasValue>1</hasValue>
 <elementType>12</elementType>
-<m_SequenceIds>CDATA[   ª  º  ]</m_SequenceIds>
+<m_SequenceIds>CDATA[   È    ]</m_SequenceIds>
 <MinPlayCount>1</MinPlayCount>
 <MinPlayTime>0</MinPlayTime>
 <MaxPlayCount>0</MaxPlayCount>
@@ -1180,7 +1180,7 @@
 <Description></Description>
 </i>
 <i><hasValue>1</hasValue>
-<AssetVariationList><GuidVariationList>CDATA[   ÏGw    ]</GuidVariationList>
+<AssetVariationList><GuidVariationList>CDATA[   ÏGw    ]</GuidVariationList>
 <AssetGroupNames></AssetGroupNames>
 </AssetVariationList>
 <MainObject>0</MainObject>
@@ -1256,7 +1256,7 @@
 </DefaultState>
 <ElementContainer><Elements><i><hasValue>1</hasValue>
 <elementType>12</elementType>
-<m_SequenceIds>CDATA[   ª  º  ]</m_SequenceIds>
+<m_SequenceIds>CDATA[   È    ]</m_SequenceIds>
 <MinPlayCount>1</MinPlayCount>
 <MinPlayTime>0</MinPlayTime>
 <MaxPlayCount>0</MaxPlayCount>
@@ -1558,7 +1558,7 @@
 <ApplyScaleToMovementSpeed>1</ApplyScaleToMovementSpeed>
 <ActorCount>1</ActorCount>
 <MaxActorCount>1</MaxActorCount>
-<CreateChance>100</CreateChance>
+<CreateChance>0</CreateChance>
 <BoneLink>NoLink</BoneLink>
 <RenderFlags>0</RenderFlags>
 <MultiplyActorByDummyCount>replacement_ox</MultiplyActorByDummyCount>
