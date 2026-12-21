@@ -1,0 +1,69 @@
+{
+  "Version": "0.1.0",
+  "ModID": "clove_monsoon",
+  "IncompatibleIds": [],
+  "ModDependencies": [
+    "rice-newhorizons",
+    "session_based_regions"
+  ],
+  "LoadAfterIds": [
+    "rice-newhorizons",
+    "session_based_regions"
+  ],
+  "Category": {
+    "Chinese": "Gameplay",
+    "English": "Gameplay",
+    "French": "Gameplay",
+    "German": "Gameplay",
+    "Italian": "Gameplay",
+    "Japanese": "Gameplay",
+    "Korean": "Gameplay",
+    "Polish": "Gameplay",
+    "Russian": "Gameplay",
+    "Spanish": "Gameplay",
+    "Taiwanese": "Gameplay"
+  },
+  "ModName": {
+    "Chinese": "The Clove Monsoon",
+    "English": "The Clove Monsoon",
+    "French": "The Clove Monsoon",
+    "German": "The Clove Monsoon",
+    "Italian": "The Clove Monsoon",
+    "Japanese": "The Clove Monsoon",
+    "Korean": "The Clove Monsoon",
+    "Polish": "The Clove Monsoon",
+    "Russian": "The Clove Monsoon",
+    "Spanish": "The Clove Monsoon",
+    "Taiwanese": "The Clove Monsoon"
+  },
+  "Description": {
+    "Chinese": "A Zanzibar-inspired Zinjira Enclave in the New World with two population tiers, Waswahili and Waarabu, and 12 new goods and their production chains.",
+    "English": "A Zanzibar-inspired Zinjira Enclave in the New World with two population tiers, Waswahili and Waarabu, and 12 new goods and their production chains.",
+    "French": "A Zanzibar-inspired Zinjira Enclave in the New World with two population tiers, Waswahili and Waarabu, and 12 new goods and their production chains.",
+    "German": "A Zanzibar-inspired Zinjira Enclave in the New World with two population tiers, Waswahili and Waarabu, and 12 new goods and their production chains.",
+    "Italian": "A Zanzibar-inspired Zinjira Enclave in the New World with two population tiers, Waswahili and Waarabu, and 12 new goods and their production chains.",
+    "Japanese": "A Zanzibar-inspired Zinjira Enclave in the New World with two population tiers, Waswahili and Waarabu, and 12 new goods and their production chains.",
+    "Korean": "A Zanzibar-inspired Zinjira Enclave in the New World with two population tiers, Waswahili and Waarabu, and 12 new goods and their production chains.",
+    "Polish": "A Zanzibar-inspired Zinjira Enclave in the New World with two population tiers, Waswahili and Waarabu, and 12 new goods and their production chains.",
+    "Russian": "A Zanzibar-inspired Zinjira Enclave in the New World with two population tiers, Waswahili and Waarabu, and 12 new goods and their production chains.",
+    "Spanish": "A Zanzibar-inspired Zinjira Enclave in the New World with two population tiers, Waswahili and Waarabu, and 12 new goods and their production chains.",
+    "Taiwanese": "A Zanzibar-inspired Zinjira Enclave in the New World with two population tiers, Waswahili and Waarabu, and 12 new goods and their production chains."
+  },
+  "KnownIssues": [
+    {
+      "Chinese": null,
+      "English": null,
+      "French": null,
+      "German": null,
+      "Italian": null,
+      "Japanese": null,
+      "Korean": null,
+      "Polish": null,
+      "Russian": null,
+      "Spanish": null,
+      "Taiwanese": null
+    }
+  ],
+  "CreatorName": "Panther",
+  "CreatorContact": "Panther"
+}

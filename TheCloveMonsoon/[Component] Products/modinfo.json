@@ -1,0 +1,34 @@
+{
+  "Version": "0.1.0",
+  "ModID": "clove_monsoon_products",
+  "LoadAfterIds": [
+    "clove_monsoon"
+  ],
+  "Category": {
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
+  },
+  "ModName": {
+    "Chinese": "clove_monsoon_products",
+    "English": "clove_monsoon_products",
+    "French": "clove_monsoon_products",
+    "German": "clove_monsoon_products",
+    "Italian": "clove_monsoon_products",
+    "Japanese": "clove_monsoon_products",
+    "Korean": "clove_monsoon_products",
+    "Polish": "clove_monsoon_products",
+    "Russian": "clove_monsoon_products",
+    "Spanish": "clove_monsoon_products",
+    "Taiwanese": "clove_monsoon_products"
+  },
+  "CreatorName": "Panther"
+}

@@ -1,0 +1,34 @@
+{
+  "Version": "0.1.0",
+  "ModID": "clove_monsoon_triggers",
+  "LoadAfterIds": [
+    "clove_monsoon"
+  ],
+  "Category": {
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
+  },
+  "ModName": {
+    "Chinese": "clove_monsoon_triggers",
+    "English": "clove_monsoon_triggers",
+    "French": "clove_monsoon_triggers",
+    "German": "clove_monsoon_triggers",
+    "Italian": "clove_monsoon_triggers",
+    "Japanese": "clove_monsoon_triggers",
+    "Korean": "clove_monsoon_triggers",
+    "Polish": "clove_monsoon_triggers",
+    "Russian": "clove_monsoon_triggers",
+    "Spanish": "clove_monsoon_triggers",
+    "Taiwanese": "clove_monsoon_triggers"
+  },
+  "CreatorName": "Panther"
+}

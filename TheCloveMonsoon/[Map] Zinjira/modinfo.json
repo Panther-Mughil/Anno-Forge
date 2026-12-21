@@ -1,0 +1,34 @@
+{
+  "Version": "0.1.0",
+  "ModID": "clove_monsoon_zinjira",
+  "LoadAfterIds": [
+    "clove_monsoon"
+  ],
+  "Category": {
+    "Chinese": "Map",
+    "English": "Map",
+    "French": "Map",
+    "German": "Map",
+    "Italian": "Map",
+    "Japanese": "Map",
+    "Korean": "Map",
+    "Polish": "Map",
+    "Russian": "Map",
+    "Spanish": "Map",
+    "Taiwanese": "Map"
+  },
+  "ModName": {
+    "Chinese": "clove_monsoon_zinjira",
+    "English": "clove_monsoon_zinjira",
+    "French": "clove_monsoon_zinjira",
+    "German": "clove_monsoon_zinjira",
+    "Italian": "clove_monsoon_zinjira",
+    "Japanese": "clove_monsoon_zinjira",
+    "Korean": "clove_monsoon_zinjira",
+    "Polish": "clove_monsoon_zinjira",
+    "Russian": "clove_monsoon_zinjira",
+    "Spanish": "clove_monsoon_zinjira",
+    "Taiwanese": "clove_monsoon_zinjira"
+  },
+  "CreatorName": "Panther"
+}

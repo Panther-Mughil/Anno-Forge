@@ -1,0 +1,34 @@
+{
+  "Version": "0.1.0",
+  "ModID": "clove_monsoon_populations",
+  "LoadAfterIds": [
+    "clove_monsoon"
+  ],
+  "Category": {
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
+  },
+  "ModName": {
+    "Chinese": "clove_monsoon_populations",
+    "English": "clove_monsoon_populations",
+    "French": "clove_monsoon_populations",
+    "German": "clove_monsoon_populations",
+    "Italian": "clove_monsoon_populations",
+    "Japanese": "clove_monsoon_populations",
+    "Korean": "clove_monsoon_populations",
+    "Polish": "clove_monsoon_populations",
+    "Russian": "clove_monsoon_populations",
+    "Spanish": "clove_monsoon_populations",
+    "Taiwanese": "clove_monsoon_populations"
+  },
+  "CreatorName": "Panther"
+}

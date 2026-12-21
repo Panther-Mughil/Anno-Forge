@@ -1,0 +1,34 @@
+{
+  "Version": "0.1.0",
+  "ModID": "clove_monsoon_buildables",
+  "LoadAfterIds": [
+    "clove_monsoon"
+  ],
+  "Category": {
+    "Chinese": "Component",
+    "English": "Component",
+    "French": "Component",
+    "German": "Component",
+    "Italian": "Component",
+    "Japanese": "Component",
+    "Korean": "Component",
+    "Polish": "Component",
+    "Russian": "Component",
+    "Spanish": "Component",
+    "Taiwanese": "Component"
+  },
+  "ModName": {
+    "Chinese": "clove_monsoon_buildables",
+    "English": "clove_monsoon_buildables",
+    "French": "clove_monsoon_buildables",
+    "German": "clove_monsoon_buildables",
+    "Italian": "clove_monsoon_buildables",
+    "Japanese": "clove_monsoon_buildables",
+    "Korean": "clove_monsoon_buildables",
+    "Polish": "clove_monsoon_buildables",
+    "Russian": "clove_monsoon_buildables",
+    "Spanish": "clove_monsoon_buildables",
+    "Taiwanese": "clove_monsoon_buildables"
+  },
+  "CreatorName": "Panther"
+}
