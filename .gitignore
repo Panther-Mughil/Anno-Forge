@@ -4,3 +4,7 @@
 
 # Release archives are build output, not source
 LandofHarvests/dist/
+
+# SBR is bundled by symlink in dev; the release zip builder copies real files
+/LandofHarvests/[[]Shared] Session Based Regions
+/TheGoldenFibre/[[]Shared] Session Based Regions
