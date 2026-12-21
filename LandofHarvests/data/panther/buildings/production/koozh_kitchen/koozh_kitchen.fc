@@ -807,7 +807,7 @@
 <ApplyScaleToMovementSpeed>1</ApplyScaleToMovementSpeed>
 <ActorCount>1</ActorCount>
 <MaxActorCount>1</MaxActorCount>
-<CreateChance>100</CreateChance>
+<CreateChance>0</CreateChance>
 <BoneLink>NoLink</BoneLink>
 <RenderFlags>0</RenderFlags>
 <MultiplyActorByDummyCount>static_sweep</MultiplyActorByDummyCount>
