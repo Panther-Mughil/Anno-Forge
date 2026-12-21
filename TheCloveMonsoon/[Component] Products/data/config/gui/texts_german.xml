@@ -180,5 +180,37 @@
             <GUID>2001203043</GUID>
             <Text>Mosque</Text>
         </Text>
+        <Text>
+            <GUID>2001203440</GUID>
+            <Text>Clove Cake</Text>
+        </Text>
+        <Text>
+            <GUID>2001203423</GUID>
+            <Text>A sweet spiced cake enriched with Zinjira cloves, flour and sugar.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203441</GUID>
+            <Text>Mole</Text>
+        </Text>
+        <Text>
+            <GUID>2001203424</GUID>
+            <Text>A dark rich sauce of cocoa, red peppers and cloves, ladled over New World dishes.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203442</GUID>
+            <Text>Berbere</Text>
+        </Text>
+        <Text>
+            <GUID>2001203425</GUID>
+            <Text>A fiery Enbesan spice blend of red peppers, cardamom and cloves.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203443</GUID>
+            <Text>Spiced Pemmican</Text>
+        </Text>
+        <Text>
+            <GUID>2001203426</GUID>
+            <Text>Pemmican cured with cloves, a warming provision for the Arctic cold.</Text>
+        </Text>
     </ModOp>
 </ModOps>

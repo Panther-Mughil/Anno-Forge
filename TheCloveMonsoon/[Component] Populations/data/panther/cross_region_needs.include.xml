@@ -1,0 +1,74 @@
+<ModOps>
+    <!-- The Clove Monsoon - cross-region clove goods as lifestyle (bonus)
+         needs on vanilla population tiers.
+         Shape copied from Mod-Library pet-needs-for-residents and
+         enbesa-tourism-lion053 (guarded add to PopulationInputs with
+         IsBonusNeed 1 + AdditionalGlobalUnlockRequirement + Exclude from
+         money/consumption), matching Land of Harvests uzhavar.include.xml.
+         Each need unlocks at 50 of its own tier, the same threshold as the
+         building trigger. Path predicate makes the add idempotent. -->
+
+    <!-- Old World Artisans (15000002): Clove Cake (2001203440) -->
+    <ModOp Type="add" GUID="15000002" Path="/Values/PopulationLevel7/PopulationInputs[not(Item/Product='2001203440')]">
+        <Item>
+            <Product>2001203440</Product>
+            <Amount>0.000333333</Amount>
+            <SupplyWeight>4</SupplyWeight>
+            <MoneyValue>25</MoneyValue>
+            <AdditionalGlobalUnlockRequirement>
+                <Population>15000002</Population>
+                <MinPopulationAmount>50</MinPopulationAmount>
+            </AdditionalGlobalUnlockRequirement>
+            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+            <IsBonusNeed>1</IsBonusNeed>
+        </Item>
+    </ModOp>
+
+    <!-- New World Obreros (15000006): Mole (2001203441) -->
+    <ModOp Type="add" GUID="15000006" Path="/Values/PopulationLevel7/PopulationInputs[not(Item/Product='2001203441')]">
+        <Item>
+            <Product>2001203441</Product>
+            <Amount>0.00025</Amount>
+            <SupplyWeight>4</SupplyWeight>
+            <MoneyValue>30</MoneyValue>
+            <AdditionalGlobalUnlockRequirement>
+                <Population>15000006</Population>
+                <MinPopulationAmount>50</MinPopulationAmount>
+            </AdditionalGlobalUnlockRequirement>
+            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+            <IsBonusNeed>1</IsBonusNeed>
+        </Item>
+    </ModOp>
+
+    <!-- Enbesa Elders (114330): Berbere (2001203442) -->
+    <ModOp Type="add" GUID="114330" Path="/Values/PopulationLevel7/PopulationInputs[not(Item/Product='2001203442')]">
+        <Item>
+            <Product>2001203442</Product>
+            <Amount>0.000166667</Amount>
+            <SupplyWeight>3</SupplyWeight>
+            <MoneyValue>20</MoneyValue>
+            <AdditionalGlobalUnlockRequirement>
+                <Population>114330</Population>
+                <MinPopulationAmount>50</MinPopulationAmount>
+            </AdditionalGlobalUnlockRequirement>
+            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+            <IsBonusNeed>1</IsBonusNeed>
+        </Item>
+    </ModOp>
+
+    <!-- Arctic Explorers (112642): Spiced Pemmican (2001203443) -->
+    <ModOp Type="add" GUID="112642" Path="/Values/PopulationLevel7/PopulationInputs[not(Item/Product='2001203443')]">
+        <Item>
+            <Product>2001203443</Product>
+            <Amount>0.0002</Amount>
+            <SupplyWeight>3</SupplyWeight>
+            <MoneyValue>30</MoneyValue>
+            <AdditionalGlobalUnlockRequirement>
+                <Population>112642</Population>
+                <MinPopulationAmount>50</MinPopulationAmount>
+            </AdditionalGlobalUnlockRequirement>
+            <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+            <IsBonusNeed>1</IsBonusNeed>
+        </Item>
+    </ModOp>
+</ModOps>

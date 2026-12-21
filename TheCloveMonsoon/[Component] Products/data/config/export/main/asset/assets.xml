@@ -1,4 +1,5 @@
 <ModOps>
     <Include File="../../../../panther/items.include.xml" />
     <Include File="../../../../panther/storage_lists.include.xml" />
+    <Include File="../../../../panther/cross_region_products.include.xml" />
 </ModOps>

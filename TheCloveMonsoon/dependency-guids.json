@@ -122,7 +122,25 @@
       "2001203353": "Trigger Monsoon Start Kusi",
       "2001203354": "Trigger Monsoon Start Kaskazi",
       "2001203355": "Trigger Monsoon Wait Kaskazi",
-      "2001203356": "Trigger Monsoon Wait Kusi"
+      "2001203356": "Trigger Monsoon Wait Kusi",
+      "2001203326": "Trigger Clove Monsoon unlock Spice Bakery at 50 Artisans",
+      "2001203327": "Trigger Clove Monsoon unlock Mole Kitchen at 50 Obreros",
+      "2001203328": "Trigger Clove Monsoon unlock Berbere Grinder at 50 Elders",
+      "2001203329": "Trigger Clove Monsoon unlock Field Kitchen at 50 Explorers",
+      "2001203440": "Product Clove Cake",
+      "2001203441": "Product Mole",
+      "2001203442": "Product Berbere",
+      "2001203443": "Product Spiced Pemmican",
+      "2001203444": "Building Spice Bakery",
+      "2001203445": "Building Mole Kitchen",
+      "2001203446": "Building Berbere Grinder",
+      "2001203447": "Building Field Kitchen",
+      "2001203423": "Text Clove Cake description",
+      "2001203424": "Text Mole description",
+      "2001203425": "Text Berbere description",
+      "2001203426": "Text Spiced Pemmican description",
+      "2001203427": "Text Waarabu Happy",
+      "2001203428": "Text Waarabu Euphoric"
     }
   }
 }

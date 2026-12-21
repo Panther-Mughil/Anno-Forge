@@ -2,4 +2,5 @@
     <Include File="../../../../panther/zinjira.include.xml" />
     <Include File="../../../../panther/waswahili.include.xml" />
     <Include File="../../../../panther/waarabu.include.xml" />
+    <Include File="../../../../panther/cross_region_needs.include.xml" />
 </ModOps>

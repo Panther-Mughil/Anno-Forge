@@ -1,0 +1,196 @@
+<ModOps>
+    <!-- The Clove Monsoon - cross-region clove goods.
+         Product GUID sub-band: 2001203440-2001203443 (inside the Zinjira
+         band 2001203000-2001203499). Description text GUIDs:
+         2001203423-2001203426. Each block is a hand-edited copy of a vanilla
+         Product of the same region:
+           Clove Cake (2001203440)     <- Bread (1010213), Moderate
+           Mole (2001203441)           <- Tortillas (120035), Colony01
+           Berbere (2001203442)        <- Spices (114369), Africa
+           Spiced Pemmican (2001203443)<- Pemmican (112705), Arctic
+         The two Africa/Arctic vanilla blocks carry a DLCDependency; omitted
+         here so the goods exist in every game, while the buildings stay in
+         their regional menu categories. Icons are vanilla placeholders. -->
+
+    <!-- Clove Cake (2001203440) - Old World finished good -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203440</GUID>
+                    <Name>Clove Cake</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_bread.png</IconFilename>
+                    <InfoDescription>2001203423</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Clove Cake</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>280</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Moderate</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Moderate</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>10</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Mole (2001203441) - New World finished good -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203441</GUID>
+                    <Name>Mole</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_burrito.png</IconFilename>
+                    <InfoDescription>2001203424</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Mole</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>320</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>10</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Berbere (2001203442) - Enbesa finished good -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203442</GUID>
+                    <Name>Berbere</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_spices.png</IconFilename>
+                    <InfoDescription>2001203425</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Berbere</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>260</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Africa</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Africa</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Spiced Pemmican (2001203443) - Arctic finished good -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203443</GUID>
+                    <Name>Spiced Pemmican</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_pemmican.png</IconFilename>
+                    <InfoDescription>2001203426</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Spiced Pemmican</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>650</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Arctic</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Arctic</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>10</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Storage list 120055 membership for the four cross-region goods. -->
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203440']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203440</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203441']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203441</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203442']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203442</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203443']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203443</Product>
+        </Item>
+    </ModOp>
+</ModOps>

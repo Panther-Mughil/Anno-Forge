@@ -212,5 +212,21 @@
             <GUID>2001203351</GUID>
             <Text>Kaskazi — Dry Monsoon</Text>
         </Text>
+        <Text>
+            <GUID>2001203444</GUID>
+            <Text>Spice Bakery</Text>
+        </Text>
+        <Text>
+            <GUID>2001203445</GUID>
+            <Text>Mole Kitchen</Text>
+        </Text>
+        <Text>
+            <GUID>2001203446</GUID>
+            <Text>Berbere Grinder</Text>
+        </Text>
+        <Text>
+            <GUID>2001203447</GUID>
+            <Text>Field Kitchen</Text>
+        </Text>
     </ModOp>
 </ModOps>
