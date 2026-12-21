@@ -1,1 +1,5 @@
-<ModOps></ModOps>
+<ModOps>
+    <Include File="../../../../panther/zinjira.include.xml" />
+    <Include File="../../../../panther/waswahili.include.xml" />
+    <Include File="../../../../panther/waarabu.include.xml" />
+</ModOps>

@@ -1,0 +1,127 @@
+<ModOps>
+    <!-- START - ZINJIRA POPULATION GROUP AND WIRING -->
+    <!-- Copies the Marudia pattern in LandofHarvests [Component] Populations
+         (marudia.include.xml), which copies the vanilla Colony01 Population
+         (15000083). Zinjira has two tiers: Waswahili (2001203010) and
+         Waarabu (2001203011). -->
+
+    <!-- START Zinjira PopulationGroup7 (anchor 15000083, Colony01 Population) -->
+    <ModOp Type="addNextSibling" GUID="15000083">
+        <Asset>
+            <Template>PopulationGroup7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203012</GUID>
+                    <Name>Zinjira Population</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Population: Zinjira</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <PopulationGroup7>
+                    <PopulationLevels>
+                        <Item>
+                            <Level>2001203010</Level>
+                        </Item>
+                        <Item>
+                            <Level>2001203011</Level>
+                        </Item>
+                    </PopulationLevels>
+                    <Regional>Colony01</Regional>
+                </PopulationGroup7>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- END Zinjira PopulationGroup7 -->
+
+    <!-- START ADD ZINJIRA TIERS TO GLOBAL POPULATION (anchor 2001271 GlobalGUIBalancing) -->
+    <ModOp Type="addNextSibling" GUID="2001271"
+        Path="/Values/GUIConfig/PopulationLevelList/Item[PopulationLevel='15000006']">
+        <Item>
+            <PopulationLevel>2001203010</PopulationLevel>
+        </Item>
+        <Item>
+            <PopulationLevel>2001203011</PopulationLevel>
+        </Item>
+    </ModOp>
+    <!-- END ADD ZINJIRA TIERS TO GLOBAL POPULATION -->
+
+    <!-- START ADD ZINJIRA TIERS TO KEYWORDFILTER (anchor 501962) -->
+    <ModOp Type="add" GUID="501962" Condition="!~/Values/KeywordFilter/Keywords/Item[Keyword='2001203010']" Path="/Values/KeywordFilter/Keywords">
+        <Item>
+            <Keyword>2001203010</Keyword>
+            <ProductList>2001203013</ProductList>
+            <ProductList>2001203014</ProductList>
+            <ProductList>2001203015</ProductList>
+        </Item>
+        <Item>
+            <Keyword>2001203011</Keyword>
+            <ProductList>2001203016</ProductList>
+            <ProductList>2001203017</ProductList>
+            <ProductList>2001203018</ProductList>
+        </Item>
+    </ModOp>
+    <!-- END ADD ZINJIRA TIERS TO KEYWORDFILTER -->
+
+    <!-- START ADD ZINJIRA TIERS TO RESIDENCE SCENE (anchor 25000118 ObjectmenuResidenceScene) -->
+    <ModOp Type="add" GUID="25000118"
+        Condition="!~/Values/ObjectmenuResidenceScene/HappinessConfigs/Item[PopulationLevel='2001203010']"
+        Path="/Values/ObjectmenuResidenceScene/HappinessConfigs">
+        <Item>
+            <PopulationLevel>2001203010</PopulationLevel>
+            <AssignedConfig>502287</AssignedConfig>
+        </Item>
+        <Item>
+            <PopulationLevel>2001203011</PopulationLevel>
+            <AssignedConfig>502287</AssignedConfig>
+        </Item>
+    </ModOp>
+    <!-- END ADD ZINJIRA TIERS TO RESIDENCE SCENE -->
+
+    <!-- START ADD ZINJIRA WORKFORCE TO ISLANDBARSCENE (anchor 25000121 IslandBarScene) -->
+    <ModOp Type="addNextSibling" GUID="25000121"
+        Path="/Values/IslandBarScene/WorkforceOrder/Item[WorkforceEntry='1010367']">
+        <Item>
+            <WorkforceEntry>2001203041</WorkforceEntry>
+        </Item>
+        <Item>
+            <WorkforceEntry>2001203042</WorkforceEntry>
+        </Item>
+    </ModOp>
+    <!-- END ADD ZINJIRA WORKFORCE TO ISLANDBARSCENE -->
+
+    <!-- START ADD ZINJIRA WORKFORCE TO WORKFORCE LIST (anchor 25000087 WorkforceMenu) -->
+    <ModOp Type="add" GUID="25000087"
+        Condition="!~/Values/WorkforceMenu/WorkforceList/Item[Asset='2001203041']"
+        Path="/Values/WorkforceMenu/WorkforceList">
+        <Item>
+            <Asset>2001203041</Asset>
+        </Item>
+        <Item>
+            <Asset>2001203042</Asset>
+        </Item>
+    </ModOp>
+    <!-- END ADD ZINJIRA WORKFORCE TO WORKFORCE LIST -->
+
+    <!-- START ADD ZINJIRA WORKFORCE VALUES TO GOODVALUEBALANCING (anchor 142977) -->
+    <!-- Vanilla Colony01 values: 1.262857 (tier 1 Jornalero) and 3.00122
+         (tier 2 Obrero); the same values are reused for Waswahili and Waarabu. -->
+    <ModOp Type="add" GUID="142977"
+        Condition="!~/Values/GoodValueBalancing/WorkforceData/Colony01/Tiers/Item[WorkforceGUID='2001203041']"
+        Path="/Values/GoodValueBalancing/WorkforceData/Colony01/Tiers">
+        <Item>
+            <WorkforceValue>1.262857</WorkforceValue>
+            <WorkforceGUID>2001203041</WorkforceGUID>
+        </Item>
+        <Item>
+            <WorkforceValue>3.00122</WorkforceValue>
+            <WorkforceGUID>2001203042</WorkforceGUID>
+        </Item>
+    </ModOp>
+    <!-- END ADD ZINJIRA WORKFORCE VALUES TO GOODVALUEBALANCING -->
+    <!-- END - ZINJIRA POPULATION GROUP AND WIRING -->
+</ModOps>

@@ -1,0 +1,80 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001203012</GUID>
+            <Text>Population: Zinjira</Text>
+        </Text>
+        <Text>
+            <GUID>2001203010</GUID>
+            <Text>Waswahili</Text>
+        </Text>
+        <Text>
+            <GUID>2001203432</GUID>
+            <Text>Waswahili Angry</Text>
+        </Text>
+        <Text>
+            <GUID>2001203433</GUID>
+            <Text>Waswahili Unhappy</Text>
+        </Text>
+        <Text>
+            <GUID>2001203434</GUID>
+            <Text>Waswahili Neutral</Text>
+        </Text>
+        <Text>
+            <GUID>2001203435</GUID>
+            <Text>Waswahili Happy</Text>
+        </Text>
+        <Text>
+            <GUID>2001203436</GUID>
+            <Text>Waswahili Euphoric</Text>
+        </Text>
+        <Text>
+            <GUID>2001203013</GUID>
+            <Text>Waswahili Consumer Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001203014</GUID>
+            <Text>Waswahili Unlock Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001203015</GUID>
+            <Text>Waswahili Workforce Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001203011</GUID>
+            <Text>Waarabu</Text>
+        </Text>
+        <Text>
+            <GUID>2001203437</GUID>
+            <Text>Waarabu Angry</Text>
+        </Text>
+        <Text>
+            <GUID>2001203438</GUID>
+            <Text>Waarabu Unhappy</Text>
+        </Text>
+        <Text>
+            <GUID>2001203439</GUID>
+            <Text>Waarabu Neutral</Text>
+        </Text>
+        <Text>
+            <GUID>2001203440</GUID>
+            <Text>Waarabu Happy</Text>
+        </Text>
+        <Text>
+            <GUID>2001203441</GUID>
+            <Text>Waarabu Euphoric</Text>
+        </Text>
+        <Text>
+            <GUID>2001203016</GUID>
+            <Text>Waarabu Consumer Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001203017</GUID>
+            <Text>Waarabu Unlock Goods</Text>
+        </Text>
+        <Text>
+            <GUID>2001203018</GUID>
+            <Text>Waarabu Workforce Goods</Text>
+        </Text>
+    </ModOp>
+</ModOps>

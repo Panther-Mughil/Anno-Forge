@@ -176,5 +176,9 @@
             <GUID>2001203042</GUID>
             <Text>Waarabu Workforce</Text>
         </Text>
+        <Text>
+            <GUID>2001203043</GUID>
+            <Text>Mosque</Text>
+        </Text>
     </ModOp>
 </ModOps>

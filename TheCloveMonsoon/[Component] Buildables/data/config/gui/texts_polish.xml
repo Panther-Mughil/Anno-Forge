@@ -88,5 +88,25 @@
             <GUID>2001203072</GUID>
             <Text>Shisha Workshop</Text>
         </Text>
+        <Text>
+            <GUID>2001203073</GUID>
+            <Text>Waswahili Residence</Text>
+        </Text>
+        <Text>
+            <GUID>2001203430</GUID>
+            <Text>Waswahili Residence Building.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203074</GUID>
+            <Text>Waarabu Residence</Text>
+        </Text>
+        <Text>
+            <GUID>2001203431</GUID>
+            <Text>Waarabu Residence Building.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203075</GUID>
+            <Text>Soko</Text>
+        </Text>
     </ModOp>
 </ModOps>
