@@ -1,0 +1,911 @@
+<ModOps>
+    <!-- The Clove Monsoon - Zinjira Products
+         Product GUID band: 2001203020-2001203042 (reserved exactly).
+         Description text GUIDs: 2001203400-2001203422.
+         Every block is a hand-edited copy of a vanilla Product block:
+           raw crop: Cotton (1010253) / Corn (120034) / Grain (1010192)
+           raw sea: Fish (1010200)
+           intermediate: Coconut Oil (133095) / Spices (114369) pattern
+           finished good: Canned Food (1010217) pattern
+           construction material: Timber (1010196) / Bricks (1010205) / Clay (1010201)
+           workforce: Obrero Workforce (1010367) / LoH Uzhavar Workforce (2001202027) pattern
+         Icons are vanilla placeholder paths. -->
+
+    <!-- Sorghum (raw crop) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203020</GUID>
+                    <Name>Sorghum</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_cereals_2.png</IconFilename>
+                    <InfoDescription>2001203400</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Sorghum</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11702</ProductCategory>
+                    <BasePrice>15</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Tuna (raw sea product) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203021</GUID>
+                    <Name>Tuna</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_fish.png</IconFilename>
+                    <InfoDescription>2001203401</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Tuna</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11702</ProductCategory>
+                    <BasePrice>20</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Copra (raw crop) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203022</GUID>
+                    <Name>Copra</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_coconut.png</IconFilename>
+                    <InfoDescription>2001203402</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Copra</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11702</ProductCategory>
+                    <BasePrice>20</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Palm Sap (raw crop) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203023</GUID>
+                    <Name>Palm Sap</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_coconut.png</IconFilename>
+                    <InfoDescription>2001203403</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Palm Sap</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11702</ProductCategory>
+                    <BasePrice>15</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Cloves (raw crop) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203024</GUID>
+                    <Name>Cloves</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_spices.png</IconFilename>
+                    <InfoDescription>2001203404</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Cloves</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11702</ProductCategory>
+                    <BasePrice>40</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Cardamom (raw crop) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203025</GUID>
+                    <Name>Cardamom</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_spices.png</IconFilename>
+                    <InfoDescription>2001203405</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Cardamom</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11702</ProductCategory>
+                    <BasePrice>35</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Pilau Spice (intermediate) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203026</GUID>
+                    <Name>Pilau Spice</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_spices.png</IconFilename>
+                    <InfoDescription>2001203406</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Pilau Spice</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11703</ProductCategory>
+                    <BasePrice>75</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Clove Oil (intermediate) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203027</GUID>
+                    <Name>Clove Oil</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_oil.png</IconFilename>
+                    <InfoDescription>2001203407</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Clove Oil</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11703</ProductCategory>
+                    <BasePrice>90</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Uji (finished good) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203028</GUID>
+                    <Name>Uji</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_canned_goulash.png</IconFilename>
+                    <InfoDescription>2001203408</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Uji</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>60</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Dried Tuna (finished good) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203029</GUID>
+                    <Name>Dried Tuna</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_fish.png</IconFilename>
+                    <InfoDescription>2001203409</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Dried Tuna</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>45</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Kanga (finished good) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203030</GUID>
+                    <Name>Kanga</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_traditional_clothing.png</IconFilename>
+                    <InfoDescription>2001203410</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kanga</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>120</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Palm Toddy (finished good) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203031</GUID>
+                    <Name>Palm Toddy</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_rum.png</IconFilename>
+                    <InfoDescription>2001203411</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Palm Toddy</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>70</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Halva (finished good) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203032</GUID>
+                    <Name>Halva</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_chocolate.png</IconFilename>
+                    <InfoDescription>2001203412</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Halva</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>90</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Pilau (finished good) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203033</GUID>
+                    <Name>Pilau</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_canned_goulash.png</IconFilename>
+                    <InfoDescription>2001203413</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Pilau</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>140</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Qahwa (finished good) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203034</GUID>
+                    <Name>Qahwa</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_coffe_cup.png</IconFilename>
+                    <InfoDescription>2001203414</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Qahwa</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>110</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Kofia (finished good) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203035</GUID>
+                    <Name>Kofia</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_traditional_clothing.png</IconFilename>
+                    <InfoDescription>2001203415</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kofia</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>130</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Bakhoor (finished good) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203036</GUID>
+                    <Name>Bakhoor</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_tobacco.png</IconFilename>
+                    <InfoDescription>2001203416</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Bakhoor</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>160</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Shisha (finished good) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203037</GUID>
+                    <Name>Shisha</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_tobacco.png</IconFilename>
+                    <InfoDescription>2001203417</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Shisha</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11704</ProductCategory>
+                    <BasePrice>180</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Mangrove Timber (construction material, Timber 1010196 pattern) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203038</GUID>
+                    <Name>Mangrove Timber</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_wooden_planks.png</IconFilename>
+                    <InfoDescription>2001203418</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Mangrove Timber</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11707</ProductCategory>
+                    <BasePrice>5</BasePrice>
+                    <CivLevel>1</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Coral Stone (construction material, Bricks 1010205 pattern) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203039</GUID>
+                    <Name>Coral Stone</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_bricks.png</IconFilename>
+                    <InfoDescription>2001203419</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Coral Stone</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11707</ProductCategory>
+                    <BasePrice>25</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Lime Mortar (tier 2 construction material, Clay 1010201 pattern) -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203040</GUID>
+                    <Name>Lime Mortar</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_clay.png</IconFilename>
+                    <InfoDescription>2001203420</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Lime Mortar</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Building</StorageLevel>
+                    <ProductCategory>11707</ProductCategory>
+                    <BasePrice>40</BasePrice>
+                    <CivLevel>2</CivLevel>
+                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <ProductionRegions>
+                        <Item>
+                            <RegionType>Colony01</RegionType>
+                        </Item>
+                    </ProductionRegions>
+                </Product>
+                <ExpeditionAttribute>
+                    <BaseMorale>0</BaseMorale>
+                    <ExpeditionAttributes />
+                </ExpeditionAttribute>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Waswahili Workforce (LoH Uzhavar Workforce 2001202027 pattern) -->
+    <ModOp Type="addNextSibling" GUID="1010367">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203041</GUID>
+                    <Name>Waswahili Workforce</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/workforce/icon_workforce_2.5d_jornalero.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Waswahili Workforce</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Area</StorageLevel>
+                    <DeltaOnly>1</DeltaOnly>
+                    <IsWorkforce>1</IsWorkforce>
+                </Product>
+                <ExpeditionAttribute />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Waarabu Workforce (LoH Vanigar Workforce 2001202037 pattern) -->
+    <ModOp Type="addNextSibling" GUID="1010367">
+        <Asset>
+            <Template>Product</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203042</GUID>
+                    <Name>Waarabu Workforce</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/workforce/icon_workforce_2.5d_obrero.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Waarabu Workforce</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked />
+                <Product>
+                    <StorageLevel>Area</StorageLevel>
+                    <DeltaOnly>1</DeltaOnly>
+                    <IsWorkforce>1</IsWorkforce>
+                </Product>
+                <ExpeditionAttribute />
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>

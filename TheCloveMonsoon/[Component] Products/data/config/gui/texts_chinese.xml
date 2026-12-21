@@ -1,0 +1,180 @@
+<ModOps>
+    <ModOp Type="add" Path="/TextExport/Texts">
+        <Text>
+            <GUID>2001203020</GUID>
+            <Text>Sorghum</Text>
+        </Text>
+        <Text>
+            <GUID>2001203400</GUID>
+            <Text>A hardy grain that ripens in the dry season. The staple flour of the Zinjira coast.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203021</GUID>
+            <Text>Tuna</Text>
+        </Text>
+        <Text>
+            <GUID>2001203401</GUID>
+            <Text>A silver fish taken from the open sea off Zinjira, landed fresh for the drying racks.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203022</GUID>
+            <Text>Copra</Text>
+        </Text>
+        <Text>
+            <GUID>2001203402</GUID>
+            <Text>Dried coconut flesh, split and sun-cured to draw out its oil.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203023</GUID>
+            <Text>Palm Sap</Text>
+        </Text>
+        <Text>
+            <GUID>2001203403</GUID>
+            <Text>Sweet sap tapped from the crown of the palm at dawn.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203024</GUID>
+            <Text>Cloves</Text>
+        </Text>
+        <Text>
+            <GUID>2001203404</GUID>
+            <Text>Dried flower buds of the clove tree, sharp and fragrant. The spice that gives Zinjira its name.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203025</GUID>
+            <Text>Cardamom</Text>
+        </Text>
+        <Text>
+            <GUID>2001203405</GUID>
+            <Text>Green cardamom pods, picked young and dried whole for their warm aroma.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203026</GUID>
+            <Text>Pilau Spice</Text>
+        </Text>
+        <Text>
+            <GUID>2001203406</GUID>
+            <Text>Cloves, cardamom and other aromatics ground together for the rice dish they name.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203027</GUID>
+            <Text>Clove Oil</Text>
+        </Text>
+        <Text>
+            <GUID>2001203407</GUID>
+            <Text>A fragrant oil distilled from clove buds, prized for medicine and perfume.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203028</GUID>
+            <Text>Uji</Text>
+        </Text>
+        <Text>
+            <GUID>2001203408</GUID>
+            <Text>A smooth millet porridge, cooked slow and eaten warm with milk or honey.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203029</GUID>
+            <Text>Dried Tuna</Text>
+        </Text>
+        <Text>
+            <GUID>2001203409</GUID>
+            <Text>Tuna split and dried in the sea wind, keeping well for the long trade routes.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203030</GUID>
+            <Text>Kanga</Text>
+        </Text>
+        <Text>
+            <GUID>2001203410</GUID>
+            <Text>A brightly patterned cotton wrap, worn across the Zinjira coast.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203031</GUID>
+            <Text>Palm Toddy</Text>
+        </Text>
+        <Text>
+            <GUID>2001203411</GUID>
+            <Text>A sweet fermented drink tapped from the palm, taken at dusk.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203032</GUID>
+            <Text>Halva</Text>
+        </Text>
+        <Text>
+            <GUID>2001203412</GUID>
+            <Text>A dense sweet of sesame and honey, cut into rich squares.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203033</GUID>
+            <Text>Pilau</Text>
+        </Text>
+        <Text>
+            <GUID>2001203413</GUID>
+            <Text>Spiced rice cooked in broth with cloves and cardamom, the feast dish of Zinjira.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203034</GUID>
+            <Text>Qahwa</Text>
+        </Text>
+        <Text>
+            <GUID>2001203414</GUID>
+            <Text>Strong spiced coffee, served in small cups to guests and traders.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203035</GUID>
+            <Text>Kofia</Text>
+        </Text>
+        <Text>
+            <GUID>2001203415</GUID>
+            <Text>An embroidered cap, the mark of a Zinjira householder.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203036</GUID>
+            <Text>Bakhoor</Text>
+        </Text>
+        <Text>
+            <GUID>2001203416</GUID>
+            <Text>Resinous incense chips, burned on a charcoal burner to perfume the house.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203037</GUID>
+            <Text>Shisha</Text>
+        </Text>
+        <Text>
+            <GUID>2001203417</GUID>
+            <Text>A water pipe of tobacco and molasses, shared in the evenings.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203038</GUID>
+            <Text>Mangrove Timber</Text>
+        </Text>
+        <Text>
+            <GUID>2001203418</GUID>
+            <Text>Hard dark planks cut from the tidal mangroves, the standard building wood of Zinjira.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203039</GUID>
+            <Text>Coral Stone</Text>
+        </Text>
+        <Text>
+            <GUID>2001203419</GUID>
+            <Text>Blocks of coral rock quarried from the shore, the walling stone of Zinjira.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203040</GUID>
+            <Text>Lime Mortar</Text>
+        </Text>
+        <Text>
+            <GUID>2001203420</GUID>
+            <Text>A binder of burned coral lime and sand, joining stone for the second tier of building.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203041</GUID>
+            <Text>Waswahili Workforce</Text>
+        </Text>
+        <Text>
+            <GUID>2001203042</GUID>
+            <Text>Waarabu Workforce</Text>
+        </Text>
+    </ModOp>
+</ModOps>

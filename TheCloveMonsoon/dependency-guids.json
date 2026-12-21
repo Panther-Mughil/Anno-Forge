@@ -2,6 +2,30 @@
   "clove_monsoon": {
     "version": "0.1.0",
     "source": "Projects/Anno-Forge/TheCloveMonsoon",
-    "guids": {}
+    "guids": {
+      "2001203020": "Product Sorghum",
+      "2001203021": "Product Tuna",
+      "2001203022": "Product Copra",
+      "2001203023": "Product Palm Sap",
+      "2001203024": "Product Cloves",
+      "2001203025": "Product Cardamom",
+      "2001203026": "Product Pilau Spice",
+      "2001203027": "Product Clove Oil",
+      "2001203028": "Product Uji",
+      "2001203029": "Product Dried Tuna",
+      "2001203030": "Product Kanga",
+      "2001203031": "Product Palm Toddy",
+      "2001203032": "Product Halva",
+      "2001203033": "Product Pilau",
+      "2001203034": "Product Qahwa",
+      "2001203035": "Product Kofia",
+      "2001203036": "Product Bakhoor",
+      "2001203037": "Product Shisha",
+      "2001203038": "Product Mangrove Timber",
+      "2001203039": "Product Coral Stone",
+      "2001203040": "Product Lime Mortar",
+      "2001203041": "Product Waswahili Workforce",
+      "2001203042": "Product Waarabu Workforce"
+    }
   }
 }
