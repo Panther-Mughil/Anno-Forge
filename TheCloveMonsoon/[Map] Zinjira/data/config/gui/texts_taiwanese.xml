@@ -1,0 +1,40 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2001203300</GUID>
+      <Text>Zinjira</Text>
+    </Text>
+    <Text>
+      <GUID>2001203309</GUID>
+      <Text>Enter "Zinjira"</Text>
+    </Text>
+    <Text>
+      <GUID>2001203302</GUID>
+      <Text>Small Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001203303</GUID>
+      <Text>Medium Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001203304</GUID>
+      <Text>Large Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001203305</GUID>
+      <Text>Small Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001203306</GUID>
+      <Text>Medium Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001203307</GUID>
+      <Text>Large Trading Post</Text>
+    </Text>
+    <Text>
+      <GUID>2001203325</GUID>
+      <Text>Zinjira</Text>
+    </Text>
+  </ModOp>
+</ModOps>

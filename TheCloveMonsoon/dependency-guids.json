@@ -101,7 +101,21 @@
       "2001203318": "Trigger Waarabu entry",
       "2001203319": "Trigger Waarabu population 300",
       "2001203320": "Trigger Waarabu population 600",
-      "2001203321": "Trigger Waarabu population 1000"
+      "2001203321": "Trigger Waarabu population 1000",
+      "2001203300": "Session Zinjira",
+      "2001203301": "Region Zinjira",
+      "2001203302": "Building Zinjira Small Trading Post",
+      "2001203303": "Building Zinjira Medium Trading Post",
+      "2001203304": "Building Zinjira Large Trading Post",
+      "2001203305": "Building Zinjira Imperial Small Trading Post",
+      "2001203306": "Building Zinjira Imperial Medium Trading Post",
+      "2001203307": "Building Zinjira Imperial Large Trading Post",
+      "2001203308": "MapTemplate Zinjira",
+      "2001203309": "Text Session Switch Zinjira",
+      "2001203322": "Icon Zinjira Session Background Trading",
+      "2001203323": "Icon Zinjira Session Icon Trading",
+      "2001203324": "Icon Zinjira WorldMapCardBackground",
+      "2001203325": "Text Region name Zinjira"
     }
   }
 }
