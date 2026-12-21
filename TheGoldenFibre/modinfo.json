@@ -8,7 +8,6 @@
   ],
   "LoadAfterIds": [
     "session_based_regions",
-    "Streets_Unified",
     "land_of_harvests"
   ],
   "Category": {
