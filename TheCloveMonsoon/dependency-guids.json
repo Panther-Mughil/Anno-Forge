@@ -69,7 +69,27 @@
       "2001203101": "Fertility Toddy Palm",
       "2001203102": "Fertility Coconut Palm",
       "2001203103": "Fertility Cloves",
-      "2001203104": "Fertility Cardamom"
+      "2001203104": "Fertility Cardamom",
+      "2001203080": "ProductionChain Uji",
+      "2001203081": "ProductionChain Dried Tuna",
+      "2001203082": "ProductionChain Kanga",
+      "2001203083": "ProductionChain Palm Toddy",
+      "2001203084": "ProductionChain Halva",
+      "2001203085": "ProductionChain Pilau",
+      "2001203086": "ProductionChain Qahwa",
+      "2001203087": "ProductionChain Kofia",
+      "2001203088": "ProductionChain Bakhoor",
+      "2001203089": "ProductionChain Shisha",
+      "2001203090": "ProductionChain Mangrove Timber",
+      "2001203091": "ProductionChain Coral Stone",
+      "2001203092": "ProductionChain Lime Mortar",
+      "2001203093": "ConstructionCategory Waswahili",
+      "2001203094": "ConstructionCategory Waarabu",
+      "2001203095": "ConstructionCategory Zinjira Materials",
+      "2001203096": "ConstructionCategory Zinjira City",
+      "2001203097": "ConstructionCategory Zinjira Public Services",
+      "2001203098": "ConstructionCategory Zinjira Needs",
+      "2001203099": "ConstructionCategory Zinjira Harbour"
     }
   }
 }

@@ -1,0 +1,424 @@
+<ModOps>
+    <!-- Production chains shown in the Zinjira build menu. One asset per chain,
+         named after the finished product (vanilla precedent: 500091 "timber chain").
+         GUIDs 2001203080-2001203092, inside the Zinjira construction-menu band.
+         The menu category lists these chain GUIDs, not the root building.
+         Every block is a hand-edited copy of the LandofHarvests chain card
+         (LandofHarvests/[Component] Buildables/data/panther/chains.include.xml).
+         Icons are the verified vanilla placeholder icons used by the matching
+         product (2001203028-2001203040). -->
+
+    <!-- Uji -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203080</GUID>
+                    <Name>Uji chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_canned_goulash.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203061</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203052</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Uji</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Dried Tuna -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203081</GUID>
+                    <Name>Dried Tuna chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_fish.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203062</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203057</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Dried Tuna</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Kanga -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203082</GUID>
+                    <Name>Kanga chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_traditional_clothing.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203063</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kanga</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Palm Toddy -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203083</GUID>
+                    <Name>Palm Toddy chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_rum.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203064</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203053</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Palm Toddy</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Halva -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203084</GUID>
+                    <Name>Halva chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_chocolate.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203065</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203054</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Halva</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Pilau -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203085</GUID>
+                    <Name>Pilau chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_canned_goulash.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203067</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203066</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001203055</Building>
+                                </Item>
+                                <Item>
+                                    <Building>2001203056</Building>
+                                </Item>
+                            </Tier2>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Pilau</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Qahwa -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203086</GUID>
+                    <Name>Qahwa chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_coffe_cup.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203068</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203056</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Qahwa</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Kofia -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203087</GUID>
+                    <Name>Kofia chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_traditional_clothing.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203069</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kofia</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Bakhoor -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203088</GUID>
+                    <Name>Bakhoor chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_tobacco.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203071</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203070</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001203055</Building>
+                                </Item>
+                            </Tier2>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Bakhoor</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Shisha -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203089</GUID>
+                    <Name>Shisha chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_tobacco.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203072</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203070</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001203055</Building>
+                                </Item>
+                            </Tier2>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Shisha</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Mangrove Timber -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203090</GUID>
+                    <Name>Mangrove Timber chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_wooden_planks.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203050</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Mangrove Timber</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Coral Stone -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203091</GUID>
+                    <Name>Coral Stone chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_bricks.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203051</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Coral Stone</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Lime Mortar -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203092</GUID>
+                    <Name>Lime Mortar chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_clay.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203058</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203051</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Lime Mortar</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>

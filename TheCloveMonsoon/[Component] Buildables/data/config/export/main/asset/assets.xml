@@ -3,4 +3,5 @@
     <Include File="../../../../panther/processing_buildings.include.xml" />
     <Include File="../../../../panther/residences.include.xml" />
     <Include File="../../../../panther/services.include.xml" />
+    <Include File="../../../../panther/chains.include.xml" />
 </ModOps>

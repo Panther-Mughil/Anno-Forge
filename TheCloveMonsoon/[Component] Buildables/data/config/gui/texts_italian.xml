@@ -124,5 +124,85 @@
             <GUID>2001203079</GUID>
             <Text>Town Hall</Text>
         </Text>
+        <Text>
+            <GUID>2001203080</GUID>
+            <Text>Uji</Text>
+        </Text>
+        <Text>
+            <GUID>2001203081</GUID>
+            <Text>Dried Tuna</Text>
+        </Text>
+        <Text>
+            <GUID>2001203082</GUID>
+            <Text>Kanga</Text>
+        </Text>
+        <Text>
+            <GUID>2001203083</GUID>
+            <Text>Palm Toddy</Text>
+        </Text>
+        <Text>
+            <GUID>2001203084</GUID>
+            <Text>Halva</Text>
+        </Text>
+        <Text>
+            <GUID>2001203085</GUID>
+            <Text>Pilau</Text>
+        </Text>
+        <Text>
+            <GUID>2001203086</GUID>
+            <Text>Qahwa</Text>
+        </Text>
+        <Text>
+            <GUID>2001203087</GUID>
+            <Text>Kofia</Text>
+        </Text>
+        <Text>
+            <GUID>2001203088</GUID>
+            <Text>Bakhoor</Text>
+        </Text>
+        <Text>
+            <GUID>2001203089</GUID>
+            <Text>Shisha</Text>
+        </Text>
+        <Text>
+            <GUID>2001203090</GUID>
+            <Text>Mangrove Timber</Text>
+        </Text>
+        <Text>
+            <GUID>2001203091</GUID>
+            <Text>Coral Stone</Text>
+        </Text>
+        <Text>
+            <GUID>2001203092</GUID>
+            <Text>Lime Mortar</Text>
+        </Text>
+        <Text>
+            <GUID>2001203093</GUID>
+            <Text>Waswahili</Text>
+        </Text>
+        <Text>
+            <GUID>2001203094</GUID>
+            <Text>Waarabu</Text>
+        </Text>
+        <Text>
+            <GUID>2001203095</GUID>
+            <Text>Zinjira Materials</Text>
+        </Text>
+        <Text>
+            <GUID>2001203096</GUID>
+            <Text>Zinjira City</Text>
+        </Text>
+        <Text>
+            <GUID>2001203097</GUID>
+            <Text>Zinjira Public Services</Text>
+        </Text>
+        <Text>
+            <GUID>2001203098</GUID>
+            <Text>Zinjira Needs</Text>
+        </Text>
+        <Text>
+            <GUID>2001203099</GUID>
+            <Text>Zinjira Harbour</Text>
+        </Text>
     </ModOp>
 </ModOps>
