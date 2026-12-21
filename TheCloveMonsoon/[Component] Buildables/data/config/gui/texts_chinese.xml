@@ -40,5 +40,53 @@
             <GUID>2001203060</GUID>
             <Text>Zinjira Farm Field</Text>
         </Text>
+        <Text>
+            <GUID>2001203061</GUID>
+            <Text>Uji Kitchen</Text>
+        </Text>
+        <Text>
+            <GUID>2001203062</GUID>
+            <Text>Drying Rack</Text>
+        </Text>
+        <Text>
+            <GUID>2001203063</GUID>
+            <Text>Kanga Printer</Text>
+        </Text>
+        <Text>
+            <GUID>2001203064</GUID>
+            <Text>Toddy Still</Text>
+        </Text>
+        <Text>
+            <GUID>2001203065</GUID>
+            <Text>Halva Kitchen</Text>
+        </Text>
+        <Text>
+            <GUID>2001203066</GUID>
+            <Text>Spice Grinder</Text>
+        </Text>
+        <Text>
+            <GUID>2001203067</GUID>
+            <Text>Pilau Kitchen</Text>
+        </Text>
+        <Text>
+            <GUID>2001203068</GUID>
+            <Text>Qahwa Roaster</Text>
+        </Text>
+        <Text>
+            <GUID>2001203069</GUID>
+            <Text>Kofia Workshop</Text>
+        </Text>
+        <Text>
+            <GUID>2001203070</GUID>
+            <Text>Clove Still</Text>
+        </Text>
+        <Text>
+            <GUID>2001203071</GUID>
+            <Text>Incense Burner</Text>
+        </Text>
+        <Text>
+            <GUID>2001203072</GUID>
+            <Text>Shisha Workshop</Text>
+        </Text>
     </ModOp>
 </ModOps>
