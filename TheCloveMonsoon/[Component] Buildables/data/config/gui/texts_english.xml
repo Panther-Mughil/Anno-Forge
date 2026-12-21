@@ -108,5 +108,21 @@
             <GUID>2001203075</GUID>
             <Text>Soko</Text>
         </Text>
+        <Text>
+            <GUID>2001203076</GUID>
+            <Text>Zinjira Warehouse</Text>
+        </Text>
+        <Text>
+            <GUID>2001203077</GUID>
+            <Text>Mosque</Text>
+        </Text>
+        <Text>
+            <GUID>2001203078</GUID>
+            <Text>Dhow Landing</Text>
+        </Text>
+        <Text>
+            <GUID>2001203079</GUID>
+            <Text>Town Hall</Text>
+        </Text>
     </ModOp>
 </ModOps>

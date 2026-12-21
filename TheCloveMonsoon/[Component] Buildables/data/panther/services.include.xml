@@ -1,0 +1,626 @@
+<ModOps>
+    <!-- The Clove Monsoon - Zinjira service buildings.
+         Building GUID sub-band: 2001203075-2001203079.
+         2001203075 Soko (market; satisfies the Marketplace need 120020
+         RequiredBuilding 2001203075 on Waswahili and Waarabu)
+         2001203076 Zinjira Warehouse (New World warehouse clone)
+         2001203077 Mosque (worship service for the Mosque need product 2001203043)
+         2001203078 Dhow Landing (island-to-island commuter pier)
+         2001203079 Town Hall
+         Every block is a hand-edited copy of the LandofHarvests equivalent
+         (marketplace_building.include.xml, godowns.include.xml,
+         therukoothu.include.xml, harbour.include.xml, services.include.xml).
+         Costs use coins (1010017) plus our own Mangrove Timber (2001203038),
+         Coral Stone (2001203039) and Lime Mortar (2001203040) only.
+         Icons and 3D models are vanilla placeholders. -->
+
+    <!-- Soko (2001203075): copy of LoH Sandhai (Marketplace) 2001202102,
+         which copies vanilla New World Marketplace 1010372. Supplies the
+         Market need 120020 for both Zinjira tiers. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <BaseAssetGUID>1010372</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>2001203075</GUID>
+                    <Name>Soko</Name>
+                    <IconFilename>data/graphics/icons/icon_market.png</IconFilename>
+                </Standard>
+                <Text />
+                <Blocking />
+                <Building>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <Colors>
+                        <WeakSelectionColor>-781454701</WeakSelectionColor>
+                    </Colors>
+                </Selection>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/public/logistic_01/logistic_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Constructable />
+                <Mesh />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>203443</Sound>
+                        </Item>
+                    </ActiveSounds>
+                </SoundEmitter>
+                <Locked />
+                <Infolayer />
+                <FeedbackController />
+                <UpgradeList />
+                <AmbientMoodProvider />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>20</Amount>
+                            <InactiveAmount>10</InactiveAmount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Market />
+                <StorageBase>
+                    <ProductStorageList>120057</ProductStorageList>
+                </StorageBase>
+                <Attackable />
+                <Pausable />
+                <IncidentInfectable />
+                <LogisticNode />
+                <PublicService />
+                <Culture />
+                <StreetActivation />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Zinjira Warehouse (2001203076): copy of LoH Small Godown 2001202136,
+         which copies vanilla New World Warehouse 1010371. No upgrade path
+         (Upgradable emptied) so no vanilla or LoH building is linked. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <BaseAssetGUID>1010371</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>2001203076</GUID>
+                    <Name>Zinjira_Warehouse</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Zinjira Warehouse</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Blocking />
+                <Building>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>4</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Selection>
+                    <GUIType>Warehouse</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageTrigger>ClickKontor</ParticipantMessageTrigger>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>Warehouse</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Filename>data/graphics/buildings/public/logistic_colony01_01/logistic_colony01_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Constructable />
+                <Mesh />
+                <SoundEmitter />
+                <Locked />
+                <Infolayer />
+                <FeedbackController />
+                <Warehouse />
+                <LogisticNode />
+                <UpgradeList />
+                <AmbientMoodProvider />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>20</Amount>
+                            <InactiveAmount>10</InactiveAmount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <StorageBase />
+                <Attackable />
+                <Upgradable />
+                <Pausable />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Mosque (2001203077): copy of LoH Therukoothu Theatre 2001202135,
+         which copies vanilla Cabaret 1010361. Public service supplying the
+         Mosque need product 2001203043, staffed by Waarabu (2001203042). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>PublicServiceBuildingWithBus</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203077</GUID>
+                    <Name>Mosque</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_church.png</IconFilename>
+                </Standard>
+                <Building>
+                    <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>15</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203040</Ingredient>
+                            <Amount>8</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/public/service_05/service_05.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <GUIType>PublicService</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200853</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <ConstructionSounds>
+                        <BuildSuccessful>
+                            <Item>
+                                <VectorElement>
+                                    <InheritanceMapV2>
+                                        <Entry>
+                                            <TemplateName>PublicServiceBuilding</TemplateName>
+                                            <Index>0</Index>
+                                        </Entry>
+                                    </InheritanceMapV2>
+                                </VectorElement>
+                                <Sound>214786</Sound>
+                            </Item>
+                        </BuildSuccessful>
+                    </ConstructionSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <FeedbackController>
+                    <NightBehavior>HideNone</NightBehavior>
+                </FeedbackController>
+                <Infolayer />
+                <UpgradeList />
+                <LogisticNode />
+                <PublicService>
+                    <FullSatisfactionDistance>40</FullSatisfactionDistance>
+                    <NoSatisfactionDistance>80</NoSatisfactionDistance>
+                    <PublicServiceOutputs>
+                        <Item>
+                            <Product>2001203043</Product>
+                        </Item>
+                    </PublicServiceOutputs>
+                </PublicService>
+                <AmbientMoodProvider>
+                    <AmbientMood>ResidenceTier1</AmbientMood>
+                    <DynamicEnvironmentType>Building_Residence</DynamicEnvironmentType>
+                </AmbientMoodProvider>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>100</Amount>
+                            <InactiveAmount>50</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001203042</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>3000</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Fire>
+                            <Base>1</Base>
+                        </Fire>
+                    </Infectable>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                        </Fire>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Culture />
+                <BusActivation>
+                    <BusNeed>133573</BusNeed>
+                </BusActivation>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Dhow Landing (2001203078): copy of LoH Commuter Pier 2001202176
+         (Template WorkforceConnector). Island-to-island commuter link,
+         cheap cost in Mangrove Timber and Coral Stone, staffed by Waarabu. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>WorkforceConnector</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203078</GUID>
+                    <Name>Dhow_Landing</Name>
+                    <IconFilename>data/graphics/icons/icon_commuter_pier.png</IconFilename>
+                </Standard>
+                <Building>
+                    <BuildingCategoryName>11150</BuildingCategoryName>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAssetExtra>100691</GroundDecalAssetExtra>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                </Blocking>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/workforce_transfer_building/workforce_transfer_building.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001203078</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <AmbientMoodProvider>
+                    <Murmur>Harbor</Murmur>
+                </AmbientMoodProvider>
+                <Constructable />
+                <Selection>
+                    <GUIType>WorkforceConnector</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>20</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>15</Amount>
+                        </Item>
+                    </Costs>
+                    <InfluenceCostType>WorkforceTransfer</InfluenceCostType>
+                </Cost>
+                <Locked />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>500</Amount>
+                            <InactiveAmount>250</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001203042</Product>
+                            <Amount>15</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Infolayer />
+                <Attackable>
+                    <AttackableType>HarbourBuilding</AttackableType>
+                    <MaximumHitPoints>5000</MaximumHitPoints>
+                    <PausedTimeIfAttacked>0</PausedTimeIfAttacked>
+                    <HPBarOffset>5</HPBarOffset>
+                    <MoralePower>100</MoralePower>
+                    <IslandWarFlag>102303</IslandWarFlag>
+                    <ExplosionEffects>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>WorkforceConnector</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <ExplosionEffectFilePath>data/graphics/effects/military/explosions/harbor_generic_xpl_02.cfg</ExplosionEffectFilePath>
+                        </Item>
+                    </ExplosionEffects>
+                    <ExplosionEffectsMin>2</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>3</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>5</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable>
+                    <CanPauseManually>1</CanPauseManually>
+                </Pausable>
+                <SoundEmitter>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <IncidentInfectable />
+                <FeedbackController />
+                <WorkforceConnector />
+                <UpgradeList />
+                <BuildingUnique>
+                    <Uniques>
+                        <Item>
+                            <UniqueType>WorkforceConnector</UniqueType>
+                            <UniqueScope>Area</UniqueScope>
+                        </Item>
+                    </Uniques>
+                </BuildingUnique>
+                <StreetActivation />
+                <LogisticNode>
+                    <TransporterCountMax>0</TransporterCountMax>
+                </LogisticNode>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Town Hall (2001203079): copy of LoH Town Hall 2001202148
+         (Template Guildhouse), staffed by Waarabu (2001203042). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Guildhouse</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203079</GUID>
+                    <Name>Town_Hall</Name>
+                    <IconFilename>data/graphics/icons/icon_townhall.png</IconFilename>
+                </Standard>
+                <Building>
+                    <BuildingCategoryName>11152</BuildingCategoryName>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>20</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>15</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203040</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Costs>
+                    <InfluenceCostType>Townhall</InfluenceCostType>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/special/town_hall/town_hall.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001203079</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                        <OverrideDefaultIcon>data/graphics/icons/icon_townhall_default.png</OverrideDefaultIcon>
+                        <SkinList>
+                            <Item>
+                                <SkinAssetGuid>5227</SkinAssetGuid>
+                            </Item>
+                        </SkinList>
+                    </Skins>
+                </Object>
+                <Mesh>
+                    <DefaultSequence>default</DefaultSequence>
+                </Mesh>
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRuined>
+                        <Item>
+                            <Sound>203848</Sound>
+                        </Item>
+                    </BuildingRuined>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <ItemContainer>
+                    <SocketAllocation>RadiusBuilding;TownHall</SocketAllocation>
+                    <SocketScopeRadiusOverlapCategory>Townhall</SocketScopeRadiusOverlapCategory>
+                    <UnsocketSound>247106</UnsocketSound>
+                </ItemContainer>
+                <UpgradeList />
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>4000</MaximumHitPoints>
+                    <ExplosionEffectsMin>1</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>1</ExplosionEffectsMax>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>50</Amount>
+                            <InactiveAmount>25</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001203042</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <IncidentInfluencer />
+                <Culture />
+                <StorageBase />
+                <Warehouse />
+                <LogisticNode />
+                <Distribution />
+                <InfluenceSource>
+                    <InfluenceSource>Culture</InfluenceSource>
+                </InfluenceSource>
+                <BuildingUnique />
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>
