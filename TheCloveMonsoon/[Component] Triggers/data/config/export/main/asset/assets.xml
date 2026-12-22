@@ -1717,4 +1717,92 @@
             </Values>
         </Asset>
     </ModOp>
+
+    <!-- 2001203333 - Zinjira neutral trader: discover Madame Kahina
+         (Third_party_08_Kahina), reveal and name her harbour island
+         (Island 2001203331, text 2001203332). Copied from Paradise in Chains
+         assets_trader_meet.xml (ConditionActiveSession + the three actions),
+         with the Zinjira entry-baseline 2 s ConditionTimer reset so it re-fires
+         on each entry. GUID allocated from the Clove Monsoon Zinjira band
+         2001203000-2001203499. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203333</GUID>
+                    <Name>Zinjira Madame Kahina discovery and harbour name</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001203300</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionDiscoverParticipant</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionDiscoverParticipant>
+                                        <UseProcessingSourceParticipant>1</UseProcessingSourceParticipant>
+                                        <DiscoverTargetParticipant>Third_party_08_Kahina</DiscoverTargetParticipant>
+                                        <DiscoverParticipantOmitWelcomeMessage>1</DiscoverParticipantOmitWelcomeMessage>
+                                    </ActionDiscoverParticipant>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionDiscoverIsland</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionDiscoverIsland>
+                                        <TargetIsland>2001203331</TargetIsland>
+                                    </ActionDiscoverIsland>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001203300</SessionIsland>
+                                        <IslandAsset>2001203331</IslandAsset>
+                                        <NewIslandName>2001203332</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>

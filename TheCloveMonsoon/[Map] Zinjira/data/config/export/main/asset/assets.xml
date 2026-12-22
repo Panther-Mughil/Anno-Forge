@@ -251,6 +251,11 @@
                     <IslandSize>Small;Medium;Large</IslandSize>
                     <TemplateFilename>data/sessions/maps/zinjira/zinjira.a7t</TemplateFilename>
                     <TemplateSize>Large</TemplateSize>
+                    <FixedPreplacedParticipants>
+                        <Item>
+                            <ParticipantID>Third_party_08_Kahina</ParticipantID>
+                        </Item>
+                    </FixedPreplacedParticipants>
                     <TemplateRegion>Colony01</TemplateRegion>
                 </MapTemplate>
             </Values>
@@ -2763,5 +2768,111 @@
                 </RequiredSoundBanks>
             </Values>
         </Asset>
+    </ModOp>
+
+    <!-- Madame Kahina neutral trader in Zinjira.
+         2001203331 - Island asset for the fixed map island label kahina_harbour.
+         2001203332 - Text asset "Kahina's Harbour" (used by ActionSetIslandName).
+         Profile 78 patches: AllowedRegions gains Colony01 (Zinjira's RegionID) so
+         Kahina's island spawns here; Cloves (2001203024) and Clove Oil (2001203027)
+         are added to every PreferedGoods stage that already has the list, each
+         guarded so re-application stays idempotent. -->
+    <ModOp Type="addNextSibling" GUID="140373">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203331</GUID>
+                    <Name>kahina_harbour</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>kahina_harbour</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Text reference for Kahina's Harbour -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203332</GUID>
+                    <Name>Island Name - Kahina's Harbour</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kahina's Harbour</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Madame Kahina (profile 78): allow her in Zinjira's region (RegionID Colony01) -->
+    <ModOp Type="merge" GUID="78" Path="/Values/ThirdParty">
+        <AllowedRegions>Moderate;Colony01</AllowedRegions>
+    </ModOp>
+
+    <!-- Madame Kahina (profile 78): prefer Cloves and Clove Oil at a premium -->
+    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/MidGame/PreferedGoods/Item[Product='2001203024']" Path="/Values/Trader/Progression/MidGame/PreferedGoods">
+        <Item>
+            <Product>2001203024</Product>
+            <PriceMultiplier>4</PriceMultiplier>
+            <ReputationMultiplier>2</ReputationMultiplier>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/MidGame/PreferedGoods/Item[Product='2001203027']" Path="/Values/Trader/Progression/MidGame/PreferedGoods">
+        <Item>
+            <Product>2001203027</Product>
+            <PriceMultiplier>4</PriceMultiplier>
+            <ReputationMultiplier>2</ReputationMultiplier>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/LateMidGame/PreferedGoods/Item[Product='2001203024']" Path="/Values/Trader/Progression/LateMidGame/PreferedGoods">
+        <Item>
+            <Product>2001203024</Product>
+            <PriceMultiplier>4</PriceMultiplier>
+            <ReputationMultiplier>2</ReputationMultiplier>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/LateMidGame/PreferedGoods/Item[Product='2001203027']" Path="/Values/Trader/Progression/LateMidGame/PreferedGoods">
+        <Item>
+            <Product>2001203027</Product>
+            <PriceMultiplier>4</PriceMultiplier>
+            <ReputationMultiplier>2</ReputationMultiplier>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/LateGame/PreferedGoods/Item[Product='2001203024']" Path="/Values/Trader/Progression/LateGame/PreferedGoods">
+        <Item>
+            <Product>2001203024</Product>
+            <PriceMultiplier>4</PriceMultiplier>
+            <ReputationMultiplier>2</ReputationMultiplier>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/LateGame/PreferedGoods/Item[Product='2001203027']" Path="/Values/Trader/Progression/LateGame/PreferedGoods">
+        <Item>
+            <Product>2001203027</Product>
+            <PriceMultiplier>4</PriceMultiplier>
+            <ReputationMultiplier>2</ReputationMultiplier>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/EndGame/PreferedGoods/Item[Product='2001203024']" Path="/Values/Trader/Progression/EndGame/PreferedGoods">
+        <Item>
+            <Product>2001203024</Product>
+            <PriceMultiplier>4</PriceMultiplier>
+            <ReputationMultiplier>2</ReputationMultiplier>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/EndGame/PreferedGoods/Item[Product='2001203027']" Path="/Values/Trader/Progression/EndGame/PreferedGoods">
+        <Item>
+            <Product>2001203027</Product>
+            <PriceMultiplier>4</PriceMultiplier>
+            <ReputationMultiplier>2</ReputationMultiplier>
+        </Item>
     </ModOp>
 </ModOps>
