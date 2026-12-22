@@ -23,7 +23,8 @@
              2001202490  Marudia region unlock, 1 Engineer 15000003 AND 1 Obrero
                          15000006, unlocks the expedition 2001202488/2001202489
              2001202491  Creative-mode Marudia region unlock, ConditionIsCreativeMode,
-                         unlocks the session 2001202000 and the expedition
+                         unlocks the session 2001202000 only (LoH-79: creative
+                         never offers the expedition, matching vanilla)
 
          Each progression trigger UNLOCKS its own step's items and UNHIDES the
          next step's items as grey previews (the vanilla pattern). The count-0
@@ -2082,14 +2083,24 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001202491 - Creative-mode Marudia unlock (LoH-61), wave 4G.
+    <!-- 2001202491 - Creative-mode Marudia unlock (LoH-61), wave 4G; LoH-79.
          Progression triggers are disabled in creative mode, so the gate
          trigger 2001202490 never fires there. Vanilla creative mode unlocks
          every session outright (InitCreativeMode), so this trigger does the
          same for Marudia: ConditionIsCreativeMode, with no session gate,
-         unlocks the session 2001202000 and the expedition/slot, exactly as the
-         vanilla InitCreativeMode-DLC triggers unlock their sessions. Re-firing
-         is idempotent; the 2 s reset matches 2001202290. -->
+         unlocks only the session 2001202000, exactly as the vanilla
+         InitCreativeMode-DLC triggers unlock their sessions.
+         LoH-79 adds the vanilla Arctic creative takeover: ActionHostileTakeover
+         on Madras (2001202314), the pilot island in session Marudia
+         (2001202000), copied from InitCreativeMode_TakeoverArctic (11081),
+         vanilla assets.xml:5099201-5099207. The reset is the one-shot vanilla
+         InitCreativeMode (10126) form, vanilla assets.xml:5097239-5097253:
+         IsBaseAutoCreateAsset + EmptyAutoCreateValue.
+         LoH-79 follow-up: vanilla has no action that completes an expedition
+         and vanilla creative never unlocks Discovery Land of Lions Singleplayer
+         (117787), so this trigger no longer unlocks Marudia_Unlock
+         (2001202488) or Discovery Voyage to Marudia (2001202489). The
+         normal-play gate 2001202490 still unlocks both. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -2110,6 +2121,19 @@
                     <TriggerActions>
                         <Item>
                             <TriggerAction>
+                                <Template>ActionHostileTakeover</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionHostileTakeover>
+                                        <IslandSession>2001202000</IslandSession>
+                                        <TakeoverIsland>2001202314</TakeoverIsland>
+                                        <SuppressTakeoverNotification>1</SuppressTakeoverNotification>
+                                    </ActionHostileTakeover>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
                                 <Template>ActionUnlockAsset</Template>
                                 <Values>
                                     <Action />
@@ -2118,12 +2142,6 @@
                                             <Item>
                                                 <Asset>2001202000</Asset>
                                             </Item>
-                                            <Item>
-                                                <Asset>2001202488</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202489</Asset>
-                                            </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
                                 </Values>
@@ -2131,19 +2149,9 @@
                         </Item>
                     </TriggerActions>
                     <ResetTrigger>
-                        <Template>AutoCreateTrigger</Template>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                         <Values>
-                            <Trigger>
-                                <TriggerCondition>
-                                    <Template>ConditionTimer</Template>
-                                    <Values>
-                                        <Condition />
-                                        <ConditionTimer>
-                                            <TimeLimit>2000</TimeLimit>
-                                        </ConditionTimer>
-                                    </Values>
-                                </TriggerCondition>
-                            </Trigger>
+                            <EmptyAutoCreateValue />
                         </Values>
                     </ResetTrigger>
                 </Trigger>
