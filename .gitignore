@@ -8,3 +8,4 @@ LandofHarvests/dist/
 # SBR is bundled by symlink in dev; the release zip builder copies real files
 /LandofHarvests/session_based_regions
 /TheGoldenFibre/session_based_regions
+/TheCloveMonsoon/session_based_regions
