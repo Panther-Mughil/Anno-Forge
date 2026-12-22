@@ -1254,6 +1254,17 @@
                                 </Values>
                             </TriggerAction>
                         </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionExecuteScript</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionExecuteScript>
+                                        <ScriptFileName>data/script/clove_monsoon/dhow_wharf.lua</ScriptFileName>
+                                    </ActionExecuteScript>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
                     </TriggerActions>
                 </Trigger>
                 <TriggerSetup>
