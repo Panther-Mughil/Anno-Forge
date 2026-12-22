@@ -12,7 +12,9 @@
     "iximil_map",
     "land_of_harvests",
     "LoH_marudia",
-    "natoncy_paradise_in_chains"
+    "natoncy_paradise_in_chains",
+    "clove_monsoon",
+    "clove_monsoon_zinjira"
   ],
   "LoadAfterIds": [
     "NewHorizons",
@@ -23,7 +25,9 @@
     "iximil_map",
     "land_of_harvests",
     "LoH_marudia",
-    "natoncy_paradise_in_chains"
+    "natoncy_paradise_in_chains",
+    "clove_monsoon",
+    "clove_monsoon_zinjira"
   ],
   "Category": {
     "Chinese": "Gameplay",

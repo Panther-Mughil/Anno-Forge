@@ -17,7 +17,7 @@
      No ActionLoadSession op: that action is how vanilla quests open a session at a story
      beat; no map mod uses it to make a session reachable. It is deliberately not used here.
 
-     The three sessions owned by other mods are addressed with the loader's documented
+     The sessions owned by other mods are addressed with the loader's documented
      Path shortcut @<guid>/rest instead of GUID="<guid>", because this workspace's lint
      builds its GUID index from vanilla only. Both forms rewrite to
      //Values[Standard/GUID='<guid>']/rest.
@@ -111,6 +111,19 @@
        WorldMap release (180036) and SessionScene (501680), so only the locked state
        is changed here. -->
   <ModOp Type="merge" Path="@2001202000/Locked">
+    <Locked>
+      <DefaultLockedState>0</DefaultLockedState>
+    </Locked>
+  </ModOp>
+
+  <!-- Zinjira — Zinjira session (2001203300), owned by The Clove Monsoon.
+       Provider: [Map] Zinjira/data/config/export/main/asset/assets.xml:155-157 —
+       <Locked><DefaultLockedState>1</DefaultLockedState></Locked>. It is revealed by
+       trigger 2001203310 at 300 Old World Workers, and creative mode has its own
+       trigger 2001203311. The mod already adds the session to WorldMap release (180036)
+       at line 235 and SessionScene (501680) at line 225, so only the locked state is
+       changed here. -->
+  <ModOp Type="merge" Path="@2001203300/Locked">
     <Locked>
       <DefaultLockedState>0</DefaultLockedState>
     </Locked>
