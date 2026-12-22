@@ -21,7 +21,12 @@
                         <Item>
                             <Asset>2001203465</Asset>
                         </Item>
-                        <!-- TODO (brief 19b): add chapters 4 and 5 quest GUIDs here. -->
+                        <Item>
+                            <Asset>2001203472</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>2001203473</Asset>
+                        </Item>
                     </QuestLineQuests>
                 </QuestLine>
             </Values>
