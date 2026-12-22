@@ -1,0 +1,30 @@
+<ModOps>
+    <!-- The Clove Edict quest line. Copied from Paradise in Chains
+         assets_quest_line.xml. GUID 2001203461 (band 2001203460-2001203499). -->
+    <ModOp Type="addNextSibling" GUID="116954">
+        <Asset>
+            <Template>QuestLine</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203461</GUID>
+                    <Name>clove_questline_story</Name>
+                    <IconFilename>data/ui/2kimages/main/profiles/3rd_party_08.png</IconFilename>
+                </Standard>
+                <QuestLine>
+                    <QuestLineQuests>
+                        <Item>
+                            <Asset>2001203463</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>2001203464</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>2001203465</Asset>
+                        </Item>
+                        <!-- TODO (brief 19b): add chapters 4 and 5 quest GUIDs here. -->
+                    </QuestLineQuests>
+                </QuestLine>
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>

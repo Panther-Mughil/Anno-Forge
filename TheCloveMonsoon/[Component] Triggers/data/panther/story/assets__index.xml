@@ -1,0 +1,9 @@
+<ModOps>
+    <Include File="assets_feature_unlock.xml" />
+    <Include File="assets_quest_pool.xml" />
+    <Include File="assets_quest_line.xml" />
+    <Include File="assets_texts.xml" />
+    <Include File="quests/assets_q1_the_sealed_edict.xml" />
+    <Include File="quests/assets_q2_landfall_on_unguja.xml" />
+    <Include File="quests/assets_q3_the_clove_question.xml" />
+</ModOps>

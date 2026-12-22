@@ -1,0 +1,137 @@
+<ModOps>
+    <!-- Single player story pool for The Clove Edict. Copied from Paradise in
+         Chains assets_quest_pool.xml. GUID 2001203460 (band
+         2001203460-2001203499). -->
+    <ModOp Type="addNextSibling" GUID="114119">
+        <Asset>
+            <Template>QuestPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203460</GUID>
+                    <Name>clove_questpool_story</Name>
+                    <IconFilename>data/ui/2kimages/main/profiles/3rd_party_08.png</IconFilename>
+                </Standard>
+                <QuestPool>
+                    <Quests>
+                        <Item>
+                            <Quest>2001203461</Quest>
+                        </Item>
+                    </Quests>
+                    <IsMainStoryPool>1</IsMainStoryPool>
+                    <IsTopLevel>1</IsTopLevel>
+                    <QuestLimit>1</QuestLimit>
+                    <PoolCooldown>0</PoolCooldown>
+                    <QuestCooldown>0</QuestCooldown>
+                    <QuestPoolActionCallbacks>
+                        <OnQuestStart>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <ActionList />
+                            </Values>
+                        </OnQuestStart>
+                        <OnQuestDeclined>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <ActionList />
+                            </Values>
+                        </OnQuestDeclined>
+                        <OnQuestActive>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <ActionList />
+                            </Values>
+                        </OnQuestActive>
+                        <OnQuestAborted>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <ActionList />
+                            </Values>
+                        </OnQuestAborted>
+                        <OnQuestTimedOut>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <ActionList />
+                            </Values>
+                        </OnQuestTimedOut>
+                        <OnQuestFailed>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <ActionList />
+                            </Values>
+                        </OnQuestFailed>
+                        <OnQuestSucceeded>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <ActionList />
+                            </Values>
+                        </OnQuestSucceeded>
+                        <OnQuestEnd>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <ActionList />
+                            </Values>
+                        </OnQuestEnd>
+                        <OnQuestDiscarded>
+                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                            <Values>
+                                <ActionList />
+                            </Values>
+                        </OnQuestDiscarded>
+                    </QuestPoolActionCallbacks>
+                </QuestPool>
+                <Locked />
+                <PreConditionList>
+                    <Condition>
+                        <Template>ConditionUnlocked</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionUnlocked>
+                                <UnlockNeeded>2001203462</UnlockNeeded>
+                            </ConditionUnlocked>
+                            <ConditionPropsNegatable />
+                        </Values>
+                    </Condition>
+                    <SubConditions>
+                        <Item>
+                            <SubCondition>
+                                <Template>PreConditionList</Template>
+                                <Values>
+                                    <PreConditionList>
+                                        <Condition>
+                                            <Template>ConditionIsMultiplayer</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionIsMultiplayer />
+                                                <ConditionPropsNegatable>
+                                                    <NegateCondition>1</NegateCondition>
+                                                </ConditionPropsNegatable>
+                                            </Values>
+                                        </Condition>
+                                    </PreConditionList>
+                                </Values>
+                            </SubCondition>
+                        </Item>
+                    </SubConditions>
+                </PreConditionList>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- Creative mode disables story pools -->
+    <ModOp Type="add" GUID="10440" Path="/Values/Trigger/TriggerActions">
+        <Item>
+            <TriggerAction>
+                <Values>
+                    <Action />
+                    <ActionSetQuestPoolEnablement>
+                        <QuestPoolListToChange>
+                            <Item>
+                                <QuestPool>2001203460</QuestPool>
+                            </Item>
+                        </QuestPoolListToChange>
+                    </ActionSetQuestPoolEnablement>
+                </Values>
+                <Template>ActionSetQuestPoolEnablement</Template>
+            </TriggerAction>
+        </Item>
+    </ModOp>
+</ModOps>

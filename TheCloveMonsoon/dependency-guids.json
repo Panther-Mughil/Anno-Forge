@@ -144,7 +144,19 @@
       "2001203428": "Text Waarabu Euphoric",
       "2001203331": "Island Kahina's Harbour",
       "2001203332": "Text Kahina's Harbour",
-      "2001203333": "Trigger Zinjira Madame Kahina discovery and harbour name"
+      "2001203333": "Trigger Zinjira Madame Kahina discovery and harbour name",
+      "2001203460": "QuestPool The Clove Edict story",
+      "2001203461": "QuestLine The Clove Edict",
+      "2001203462": "FeatureUnlock The Clove Edict starter gate",
+      "2001203463": "Quest The Sealed Edict (ch1)",
+      "2001203464": "Quest Landfall on Unguja (ch2)",
+      "2001203465": "Quest The Clove Question (ch3)",
+      "2001203466": "Text clove_q1_story",
+      "2001203467": "Text clove_q1_hint",
+      "2001203468": "Text clove_q2_story",
+      "2001203469": "Text clove_q2_hint",
+      "2001203470": "Text clove_q3_story",
+      "2001203471": "Text clove_q3_hint"
     }
   }
 }

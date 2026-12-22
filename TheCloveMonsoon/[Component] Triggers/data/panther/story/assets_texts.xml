@@ -1,0 +1,109 @@
+<ModOps>
+    <!-- Story and hint texts for The Clove Edict, chapters 1-3. All 11
+         languages live in data/config/gui/texts_*.xml. Copied from Paradise
+         in Chains texts/assets_quests.xml. GUIDs 2001203466-2001203471. -->
+    <ModOp Type="addNextSibling" GUID="12715">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203466</GUID>
+                    <Name>clove_q1_story</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Madame Kahina's dhow lies at anchor in your harbour, her crew exhausted and her hold scraped bare. She carries a sealed edict from the Sultanate of Zinjira: the clove lease of Unguja is at stake, and the Eastern Straits Company means to seize it before the next monsoon. "I need my dhow refitted, and quickly," she says. "Twenty Timber for the hull and ten Sails for the rigging. Do this, and I will take you to Zinjira myself."</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203467</GUID>
+                    <Name>clove_q1_hint</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Keep 20 Timber and 10 Sails in storage to refit Kahina's dhow. Both can be produced in the Old World.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203468</GUID>
+                    <Name>clove_q2_story</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>The dhow runs aground on the black sand of Unguja. From the shade of the clove trees the Waswahili watch you, wary of strangers - the Eastern Straits Company has sent men before, and none of them brought good news. "They will not hear a word until they see a settlement that feeds itself," Kahina says. "Raise homes for fifty Waswahili. Let them see that you are not with the Company."</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203469</GUID>
+                    <Name>clove_q2_hint</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Build Waswahili Residences and reach 50 Waswahili in Zinjira.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203470</GUID>
+                    <Name>clove_q3_story</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>The first clove buds are ready for picking, and with them comes the question the whole coast is asking: who will the harvest feed? The Sultanate's edict promises the crop to its own lease, but the Eastern Straits Company would sooner see it rot in the warehouse. Bring in the first harvest - fifty Cloves in Zinjira - and prove the island can stand on its own.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203471</GUID>
+                    <Name>clove_q3_hint</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Build Clove Groves on Unguja and bring 50 Cloves into storage in Zinjira.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>
