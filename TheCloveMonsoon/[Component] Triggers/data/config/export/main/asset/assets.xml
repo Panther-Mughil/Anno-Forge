@@ -21,12 +21,20 @@
              2001203311  Creative-mode Zinjira region unlock,
                          ConditionIsCreativeMode, unlocks the session
                          2001203300 only
+             2001203330  Zinjira entry baseline (Waswahili Residence 2001203073,
+                         Soko 2001203075, Warehouse 2001203076, Mangrove Timber
+                         chain 2001203090, Coral Stone chain 2001203091),
+                         ConditionActiveSession 2001203300, re-arms on a 2 s
+                         ConditionTimer. Guards SBR's start list and unlocks
+                         the same five at entry if SBR is absent.
 
          Each progression trigger UNLOCKS its own step's items and UNHIDES the
          next step's items as grey previews (the vanilla pattern). The count-0
          entry baseline (Soko 2001203075, Waswahili Residence 2001203073,
          Warehouse 2001203076, Mangrove Timber chain 2001203090, Coral Stone
-         chain 2001203091) is SBR always_on_entry, not a trigger (ruling 7).
+         chain 2001203091) is SBR always_on_entry (ruling 7); trigger 2001203330
+         is a guard that re-unlocks the same five at entry so the gate passes
+         with the SBR start list and the baseline still unlocks if SBR is absent.
          The Waarabu Residence (2001203074) is upgrade-only and unlocked here
          at Waswahili 300 (ruling 5).
 
@@ -1601,6 +1609,84 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>2001203447</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001203330 - Zinjira entry baseline.
+         Unlocks the five count-0 entry assets: Waswahili Residence (2001203073),
+         Soko (2001203075), Warehouse (2001203076), Mangrove Timber chain
+         (2001203090) and Coral Stone chain (2001203091). Gated on
+         ConditionActiveSession 2001203300 and re-armed on a 2 s ConditionTimer
+         exactly like the progression triggers above. No UnhideAssets list: these
+         are baseline items, not grey previews. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203330</GUID>
+                    <Name>Zinjira entry baseline</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001203300</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001203073</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001203075</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001203076</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001203090</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001203091</Asset>
                                             </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
