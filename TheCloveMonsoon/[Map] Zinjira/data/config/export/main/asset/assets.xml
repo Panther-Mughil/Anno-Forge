@@ -15,6 +15,16 @@
 2001203323 - Icon for the session (Trading)
 2001203324 - WorldMapCardBackground / Background for the session card (World map)
 2001203325 - Zinjira Region name text (LineID of the cloned Region)
+2001203331 - kahina_harbour Island asset (name target for map label kahina_harbour)
+2001203332 - "Kahina's Harbour" Text asset
+2001203334 - harlow_harbour Island asset (name target for map label harlow_harbour)
+2001203335 - "Harlow's Harbour" Text asset
+2001203360/61 - Unguja Island asset / Text (colony01_l_04)
+2001203362/63 - Pemba Island asset / Text (colony01_m_04)
+2001203364/65 - Mafia Island asset / Text (colony01_m_03)
+2001203366/67 - Tumbatu Island asset / Text (colony01_s_01)
+2001203368/69 - Kojani Island asset / Text (colony01_s_02)
+2001203370/71 - Chole Island asset / Text (colony01_s_03)
 -->
 
 <ModOps>
@@ -2903,5 +2913,238 @@
          ruling of leaving profile 73 untouched. -->
     <ModOp Type="merge" GUID="73" Path="/Values/ThirdParty">
         <AllowedRegions>Moderate;Colony01</AllowedRegions>
+    </ModOp>
+
+    <!-- Zinjira island names (CM-30). Six settleable islands of the Zinjira map,
+         named by the trigger 2001203372 in [Component] Triggers through
+         ActionSetIslandName. Recipe: B8-island-names-recipe.md. Each Island
+         asset below is copied verbatim from Campaign_PlayerStartIsland (160002),
+         same Standard and Island blocks and child order, as Marudia's Island
+         assets are. Its NameOfIsland must equal the map element's IslandLabel
+         string exactly, or the action matches no island. Each Text asset is
+         copied verbatim from Marudia's Madras Text asset (2001202315); its
+         11-language entries live in [Map] Zinjira/data/config/gui/texts_*.xml
+         (name identical in every language, per the recipe).
+         GUID pairs (Island N, Text N+1) from guid_free in the Zinjira band
+         2001203000-2001203499:
+             2001203360/2001203361 colony01_l_04 Unguja
+             2001203362/2001203363 colony01_m_04 Pemba
+             2001203364/2001203365 colony01_m_03 Mafia
+             2001203366/2001203367 colony01_s_01 Tumbatu
+             2001203368/2001203369 colony01_s_02 Kojani
+             2001203370/2001203371 colony01_s_03 Chole
+         Note: the labels also exist as Name on vanilla RandomIsland assets
+         (e.g. 140400, 140389), which are island-type templates, not Island
+         naming assets; the engine matches an Island asset by SessionIsland
+         (2001203300) plus NameOfIsland against that session's map element, so
+         the strings do not collide with another session's labels. -->
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203360</GUID>
+                    <Name>Island_Unguja</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>colony01_l_04</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203361</GUID>
+                    <Name>Text_Unguja_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Unguja</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203362</GUID>
+                    <Name>Island_Pemba</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>colony01_m_04</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203363</GUID>
+                    <Name>Text_Pemba_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Pemba</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203364</GUID>
+                    <Name>Island_Mafia</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>colony01_m_03</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203365</GUID>
+                    <Name>Text_Mafia_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Mafia</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203366</GUID>
+                    <Name>Island_Tumbatu</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>colony01_s_01</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203367</GUID>
+                    <Name>Text_Tumbatu_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Tumbatu</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203368</GUID>
+                    <Name>Island_Kojani</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>colony01_s_02</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203369</GUID>
+                    <Name>Text_Kojani_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kojani</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="160002">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203370</GUID>
+                    <Name>Island_Chole</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>colony01_s_03</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203371</GUID>
+                    <Name>Text_Chole_island_name</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Chole</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
     </ModOp>
 </ModOps>

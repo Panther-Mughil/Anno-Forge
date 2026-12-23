@@ -1834,6 +1834,152 @@
         </Asset>
     </ModOp>
 
+    <!-- 2001203372 - Zinjira island names (CM-30).
+         Six ActionSetIslandName items name the six settleable Zinjira islands,
+         copied verbatim from Land of Harvests Marudia trigger 2001202316 and
+         the vanilla Chapter100_Banner (150594): ActionSetIslandName with
+         SessionIsland, IslandAsset and NewIslandName. SessionIsland is Zinjira
+         session (2001203300); each IslandAsset is the Island asset in [Map]
+         Zinjira whose NameOfIsland equals that map element's IslandLabel, and
+         each NewIslandName is its Text asset (same name in all 11 languages):
+             colony01_l_04 Unguja    (Island 2001203360, Text 2001203361)
+             colony01_m_04 Pemba     (Island 2001203362, Text 2001203363)
+             colony01_m_03 Mafia     (Island 2001203364, Text 2001203365)
+             colony01_s_01 Tumbatu   (Island 2001203366, Text 2001203367)
+             colony01_s_02 Kojani    (Island 2001203368, Text 2001203369)
+             colony01_s_03 Chole     (Island 2001203370, Text 2001203371)
+         ConditionActiveSession 2001203300 as the primary condition, a 2000 ms
+         ConditionTimer as the SubTrigger, AutoRegisterTrigger 1, and NO
+         ResetTrigger: the trigger fires once about 2 s after Zinjira becomes
+         active and the names are stored. A repeat would undo a player's own
+         renamings. GUID 2001203372 came from guid_free in the Zinjira band
+         2001203000-2001203499. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203372</GUID>
+                    <Name>Zinjira island names</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001203300</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001203300</SessionIsland>
+                                        <IslandAsset>2001203360</IslandAsset>
+                                        <NewIslandName>2001203361</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001203300</SessionIsland>
+                                        <IslandAsset>2001203362</IslandAsset>
+                                        <NewIslandName>2001203363</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001203300</SessionIsland>
+                                        <IslandAsset>2001203364</IslandAsset>
+                                        <NewIslandName>2001203365</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001203300</SessionIsland>
+                                        <IslandAsset>2001203366</IslandAsset>
+                                        <NewIslandName>2001203367</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001203300</SessionIsland>
+                                        <IslandAsset>2001203368</IslandAsset>
+                                        <NewIslandName>2001203369</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001203300</SessionIsland>
+                                        <IslandAsset>2001203370</IslandAsset>
+                                        <NewIslandName>2001203371</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionTimer</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionTimer>
+                                                    <TimeLimit>2000</TimeLimit>
+                                                </ConditionTimer>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
     <!-- 2001203336 - Zinjira pirate: discover Anne Harlow
          (Third_party_03_Pirate_Harlow, profile 73), reveal and name her
          harbour island (Island 2001203334, text 2001203335). Copied from
