@@ -2875,4 +2875,49 @@
             <ReputationMultiplier>2</ReputationMultiplier>
         </Item>
     </ModOp>
+
+    <!-- Anne Harlow pirate harbour in Zinjira (map-placed, profile 73 untouched).
+         2001203334 - Island asset for the fixed map island label harlow_harbour
+         (moderate_3rdparty03_01, vanilla RandomIsland 140798, IslandType
+         PirateIsland per dataset IslandType 431, datasets.xml:19463).
+         2001203335 - Text asset "Harlow's Harbour" (used by ActionSetIslandName).
+         The map element sits at (1500,1584): the island is 192 wide (a7minfo
+         MapSize), so the old islet anchor (1500,1600) would overflow the
+         playable area (top edge 1792 > 1776). Copy of the kahina_harbour
+         pattern, assets.xml:2780-2814. -->
+    <ModOp Type="addNextSibling" GUID="140373">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203334</GUID>
+                    <Name>harlow_harbour</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>harlow_harbour</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Text reference for Harlow's Harbour -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203335</GUID>
+                    <Name>Island Name - Harlow's Harbour</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Harlow's Harbour</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>

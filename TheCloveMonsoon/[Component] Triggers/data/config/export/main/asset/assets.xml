@@ -1832,4 +1832,95 @@
             </Values>
         </Asset>
     </ModOp>
+
+    <!-- 2001203336 - Zinjira pirate: discover Anne Harlow
+         (Third_party_03_Pirate_Harlow, profile 73), reveal and name her
+         harbour island (Island 2001203334, text 2001203335). Copied from
+         trigger 2001203333 (Madame Kahina) in this file: same
+         ConditionActiveSession + the three actions, same 2 s
+         ConditionTimer reset so it re-fires on each entry. Profile 73 is
+         NOT patched by this mod; the harbour is map-placed only. Behaviour
+         when Anne Harlow is disabled in the game setup is UNVERIFIED.
+         GUID allocated from the Clove Monsoon Zinjira band
+         2001203000-2001203499. -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203336</GUID>
+                    <Name>Zinjira Anne Harlow discovery and harbour name</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionActiveSession</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionActiveSession>
+                                <ActiveSession>2001203300</ActiveSession>
+                            </ConditionActiveSession>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionDiscoverParticipant</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionDiscoverParticipant>
+                                        <UseProcessingSourceParticipant>1</UseProcessingSourceParticipant>
+                                        <DiscoverTargetParticipant>Third_party_03_Pirate_Harlow</DiscoverTargetParticipant>
+                                        <DiscoverParticipantOmitWelcomeMessage>1</DiscoverParticipantOmitWelcomeMessage>
+                                    </ActionDiscoverParticipant>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionDiscoverIsland</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionDiscoverIsland>
+                                        <TargetIsland>2001203334</TargetIsland>
+                                    </ActionDiscoverIsland>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionSetIslandName</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionSetIslandName>
+                                        <SessionIsland>2001203300</SessionIsland>
+                                        <IslandAsset>2001203334</IslandAsset>
+                                        <NewIslandName>2001203335</NewIslandName>
+                                    </ActionSetIslandName>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>
