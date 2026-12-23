@@ -1,7 +1,7 @@
 <ModOps>
-    <!-- Land of Harvests - Marudia harbour set (eight buildings).
+    <!-- Land of Harvests - Marudia harbour set (seven buildings; the quay is the base game's own, SBR-66).
          GUID allocation (Land of Harvests band 2001202000-2001202499):
-           buildings     2001202149 Quay, 2001202157 Depot, 2001202158 Harbourmaster's Office,
+           buildings     2001202157 Depot, 2001202158 Harbourmaster's Office,
                          2001202159 Mounted Guns, 2001202173 Cannon Tower, 2001202174 Pier,
                          2001202175 Repair Crane, 2001202176 Commuter Pier.
            descriptions  2001202473-2001202480 (the 2400-2472 description/farm-field slots
@@ -19,171 +19,13 @@
          vanilla's own colony01 overlay is used; the mechanism (a complete asset, no
          BaseAssetGUID) is the mod's proven clone pattern.
 
-         Workforce rule: a service staffs from its own tier. The 0-Uzhavar pieces (Quay,
-         Pier) carry Uzhavar workforce 2001202027; the 300-Uzhavar pieces carry Vanigar
-         workforce 2001202037. The Quay is a Street, and streets carry no Maintenance by
-         vanilla design, so it has no workforce line.
+         Workforce rule: a service staffs from its own tier. The 0-Uzhavar piece (the
+         Pier) carries Uzhavar workforce 2001202027; the 300-Uzhavar pieces carry Vanigar
+         workforce 2001202037.
 
          None of these needs a harbour-slot type: they are harbour-area buildings placed
          on the shoreline, and no base block references a HarbourSlot/KontorSlot. The
          Commuter Pier keeps vanilla's BuildingUnique WorkforceConnector/Area flag. -->
-
-    <!-- =====================================================================
-         Marudia Quay (2001202149)
-         Vanilla source: Quay System (1010567), Template Street.
-         The Colony01 variant is vanilla 101339 (Quay System Colony01), a Street that
-         points at the colony quay cfg with InternalID 30. New GUID, new ID, the colony
-         cfg, a free InternalID (32; vanilla uses 11 and 30, 31 is the decal base), and
-         the picking asset point at the new GUID. Cost is the base quay cost verbatim.
-         ===================================================================== -->
-    <ModOp Type="addNextSibling" GUID="1010217">
-        <Asset>
-            <Template>Street</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001202149</GUID>
-                    <Name>Quay</Name>
-                    <IconFilename>data/graphics/icons/icon_quay.png</IconFilename>
-                    <ID>QuaySystemMarudia</ID>
-                    <InfoDescription>2001202473</InfoDescription>
-                </Standard>
-                <Cost>
-                    <Costs>
-                        <Item>
-                            <Ingredient>1010017</Ingredient>
-                            <Amount>5</Amount>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>1</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>Street</TemplateName>
-                                        <Index>1</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>2</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>Street</TemplateName>
-                                        <Index>2</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>3</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>Street</TemplateName>
-                                        <Index>3</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>4</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>Street</TemplateName>
-                                        <Index>4</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>5</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>Street</TemplateName>
-                                        <Index>5</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                        </Item>
-                    </Costs>
-                </Cost>
-                <Street>
-                    <CfgFileName>data/graphics/buildings/special/quay_system_colony01_01/props/quay_system_colony01_01.cfg</CfgFileName>
-                    <InternalID>32</InternalID>
-                    <DecalMapping>data/config/street/quay_new.txt.bin</DecalMapping>
-                    <DecalVariation>data/config/street/quay_new_var.txt</DecalVariation>
-                    <StyleRows>8</StyleRows>
-                    <StyleCols>8</StyleCols>
-                    <OverbuildRule>Harbour</OverbuildRule>
-                    <IsLogicRoad>0</IsLogicRoad>
-                    <IsHarbour>1</IsHarbour>
-                    <IsPlazza>1</IsPlazza>
-                    <HasFeedbackPathPlanningPenalty>0</HasFeedbackPathPlanningPenalty>
-                    <AdaptToNeighbors>
-                        <AdaptGroups>Quay_And_QuaySpecial;Quay_And_QuayBase_And_HiddenFences</AdaptGroups>
-                        <NeighborsThatMakeUsAdapt>Quay_And_QuaySpecial;QuayStreet</NeighborsThatMakeUsAdapt>
-                    </AdaptToNeighbors>
-                    <NeighbourToTransitionRule>44</NeighbourToTransitionRule>
-                </Street>
-                <Constructable />
-                <Locked />
-                <SoundEmitter>
-                    <DestroySounds>
-                        <Item>
-                            <Sound>9818756</Sound>
-                        </Item>
-                    </DestroySounds>
-                    <ConstructionSounds>
-                        <BuildSuccessful>
-                            <Item>
-                                <Sound>215916</Sound>
-                            </Item>
-                        </BuildSuccessful>
-                        <BuildMoveStart>
-                            <Item>
-                                <Sound>9818755</Sound>
-                            </Item>
-                        </BuildMoveStart>
-                        <BuildMoveSuccess>
-                            <Item>
-                                <Sound>203995</Sound>
-                            </Item>
-                        </BuildMoveSuccess>
-                        <BuildMoveEnd>
-                            <Item>
-                                <Sound>200141</Sound>
-                            </Item>
-                        </BuildMoveEnd>
-                    </ConstructionSounds>
-                    <ConstructionStreetSounds>
-                        <BuildAddWaypoint>
-                            <Item>
-                                <Sound>215918</Sound>
-                            </Item>
-                        </BuildAddWaypoint>
-                    </ConstructionStreetSounds>
-                </SoundEmitter>
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Quay</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-                <Building>
-                    <BuildingCategoryName>11150</BuildingCategoryName>
-                    <Movable>0</Movable>
-                    <PickingAsset>2001202149</PickingAsset>
-                    <TerrainType>Water_Including_Coast</TerrainType>
-                </Building>
-                <Ornament />
-            </Values>
-        </Asset>
-    </ModOp>
 
     <!-- =====================================================================
          Marudia Depot (2001202157)

@@ -492,7 +492,7 @@
     <!-- 2001202283 - Uzhavar 50.
          Unlocks the Koozh chain (2001202160) and the Veshti chain
          (2001202161), and unhides the 100-count items (Kallu chain 2001202163
-         and the Small Harbour set: Quay 2001202149, Depot 2001202157,
+         and the Small Harbour set: Depot 2001202157,
          Harbourmaster's Office 2001202158, Repair Crane 2001202175, Mounted
          Guns 2001202159) as grey previews. -->
     <ModOp Type="addNextSibling" GUID="130248">
@@ -531,9 +531,6 @@
                                         <UnhideAssets>
                                             <Item>
                                                 <Asset>2001202163</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202149</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202157</Asset>
@@ -601,7 +598,7 @@
 
     <!-- 2001202291 - Uzhavar 100.
          Unlocks the Kallu chain (2001202163) and the whole Small Harbour set
-         (Quay 2001202149, Depot 2001202157, Harbourmaster's Office
+         (Depot 2001202157, Harbourmaster's Office
          2001202158, Repair Crane 2001202175, Mounted Guns 2001202159), and
          unhides the 150-count items (Paai chain 2001202162 and Baskets chain
          2001202182). The Commuter Pier (2001202176) is not here; it sits in
@@ -634,9 +631,6 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>2001202163</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202149</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202157</Asset>
@@ -1499,9 +1493,6 @@
                                                 <Asset>2001202178</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001202149</Asset>
-                                            </Item>
-                                            <Item>
                                                 <Asset>2001202174</Asset>
                                             </Item>
                                             <Item>
@@ -1631,9 +1622,6 @@
                                             </Item>
                                             <Item>
                                                 <Asset>2001202178</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001202149</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001202174</Asset>

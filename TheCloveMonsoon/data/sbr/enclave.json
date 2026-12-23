@@ -65,5 +65,10 @@
     2001203038, 2001203039, 2001203040, 2001203043, 2001203440, 2001203441,
     2001203442, 2001203443
   ],
-  "own_trigger": []
+  "own_trigger": [],
+  "network": {
+    "paved_road": { "tier": "waarabu", "count": 1 },
+    "quay": { "tier": "waswahili", "count": 100 },
+    "railway": "never"
+  }
 }

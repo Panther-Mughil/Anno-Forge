@@ -363,10 +363,9 @@
     <!-- END SORTED CATEGORY MARUDIA NEEDS -->
 
     <!-- START SORTED CATEGORY MARUDIA HARBOUR -->
-    <!-- The ten harbour buildings in the sorted view (the flat Harbour tab is
+    <!-- The nine harbour buildings in the sorted view (the flat Harbour tab is
          kept beside the two tier subcategories). Every entry is listed here
-         regardless of phase, so the tab itself is stable. Phases: Quay
-         (2001202149), Depot (2001202157), Harbourmaster's Office (2001202158),
+         regardless of phase, so the tab itself is stable. Phases: Depot (2001202157), Harbourmaster's Office (2001202158),
          Repair Crane (2001202175) and Mounted Guns (2001202159) at Uzhavar 100
          (trigger 2001202291); Pier (2001202174), Commuter Pier (2001202176),
          Cannon Tower (2001202173), Flame Tower (2001202494) and Anti-Armour Gun
@@ -382,9 +381,6 @@
                 </Standard>
                 <ConstructionCategory>
                     <BuildingList>
-                            <Item>
-                                <Building>2001202149</Building>
-                            </Item>
                             <Item>
                                 <Building>2001202174</Building>
                             </Item>
@@ -438,8 +434,7 @@
          <Locked /> and renders under the unlocked Uzhavar tier; it is added
          to the creative-mode trigger 2001202290 so the whole menu unlocks in
          creative too.
-         Membership is phase-matched to the Uzhavar 100 step: Quay 2001202149,
-         Depot 2001202157, Harbourmaster's Office 2001202158, Repair Crane
+         Membership is phase-matched to the Uzhavar 100 step: Depot 2001202157, Harbourmaster's Office 2001202158, Repair Crane
          2001202175 and Mounted Guns 2001202159 all unlock together at Uzhavar
          100 (trigger 2001202291). The Commuter Pier (2001202176) is not here;
          it sits in the Vanigar Big Harbour submenu (2001202178) because its
@@ -456,9 +451,6 @@
                 </Standard>
                 <ConstructionCategory>
                     <BuildingList>
-                            <Item>
-                                <Building>2001202149</Building>
-                            </Item>
                             <Item>
                                 <Building>2001202157</Building>
                             </Item>
