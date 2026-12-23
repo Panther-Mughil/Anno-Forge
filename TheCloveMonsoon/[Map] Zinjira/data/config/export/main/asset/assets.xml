@@ -2876,7 +2876,8 @@
         </Item>
     </ModOp>
 
-    <!-- Anne Harlow pirate harbour in Zinjira (map-placed, profile 73 untouched).
+    <!-- Anne Harlow pirate harbour in Zinjira (map-placed; profile 73 patched
+         below with the same AllowedRegions merge as Kahina, profile 78).
          2001203334 - Island asset for the fixed map island label harlow_harbour
          (moderate_3rdparty03_01, vanilla RandomIsland 140798, IslandType
          PirateIsland per dataset IslandType 431, datasets.xml:19463).
@@ -2919,5 +2920,14 @@
                 </Text>
             </Values>
         </Asset>
+    </ModOp>
+
+    <!-- Anne Harlow (profile 73): allow her in Zinjira's region (RegionID
+         Colony01), same merge as Madame Kahina (profile 78) above. Vanilla
+         AllowedRegions is Moderate, so Moderate;Colony01 keeps the Old World
+         (Moderate) access and adds Zinjira. This replaces the earlier option-2
+         ruling of leaving profile 73 untouched. -->
+    <ModOp Type="merge" GUID="73" Path="/Values/ThirdParty">
+        <AllowedRegions>Moderate;Colony01</AllowedRegions>
     </ModOp>
 </ModOps>
