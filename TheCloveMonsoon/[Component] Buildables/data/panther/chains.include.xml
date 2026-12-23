@@ -336,7 +336,10 @@
         </Asset>
     </ModOp>
 
-    <!-- Mangrove Timber -->
+    <!-- Mangrove Timber: Lumberjack's Hut (2001203045) makes Wood (120008),
+         Sawmill (2001203046) turns it into Mangrove Timber (2001203038).
+         The old single-building producer Mangrove Grove (2001203050) is out
+         of the chain. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>
@@ -347,7 +350,12 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_wooden_planks.png</IconFilename>
                 </Standard>
                 <ProductionChain>
-                    <Building>2001203050</Building>
+                    <Building>2001203046</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203045</Building>
+                        </Item>
+                    </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
                 </ProductionChain>
                 <Locked />

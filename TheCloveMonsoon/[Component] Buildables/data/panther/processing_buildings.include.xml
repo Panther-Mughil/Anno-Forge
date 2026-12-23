@@ -5,6 +5,10 @@
          Lime Kiln (2001203058) in raw_buildings.include.xml (a copy of vanilla
          Brick Factory 1010268), with the LoH production-chain conventions:
          CycleTime 60, inputs/outputs Amount 1.
+         All 12 use the template ZinjiraFactoryBuilding7 (templates.xml): a
+         verbatim copy of vanilla FactoryBuilding7 without the electricity
+         property line, so no Zinjira factory can be electrified. The asset-side
+         Electrifiable blocks that zeroed the boost are gone with the template.
          All 12 outputs are our own products, so each producer is that product's
          main factory (IsMainFactory 1). Shared Rice (1440200) is an INPUT only.
          Workforce: Waswahili (2001203041) or Waarabu (2001203042) through the
@@ -15,7 +19,7 @@
     <!-- Uji Kitchen (2001203061): Sorghum (2001203020) -> Uji (2001203028) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203061</GUID>
@@ -162,10 +166,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -174,7 +174,7 @@
     <!-- Drying Rack (2001203062): Tuna (2001203021) -> Dried Tuna (2001203029) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203062</GUID>
@@ -321,10 +321,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -333,7 +329,7 @@
     <!-- Kanga Printer (2001203063): Cotton Fabric (1010240) -> Kanga (2001203030) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203063</GUID>
@@ -484,10 +480,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -496,7 +488,7 @@
     <!-- Toddy Still (2001203064): Palm Sap (2001203023) -> Palm Toddy (2001203031) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203064</GUID>
@@ -647,10 +639,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -659,7 +647,7 @@
     <!-- Halva Kitchen (2001203065): Copra (2001203022) + Sugar (1010239) -> Halva (2001203032) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203065</GUID>
@@ -815,10 +803,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -827,7 +811,7 @@
     <!-- Spice Grinder (2001203066): Cloves (2001203024) + Cardamom (2001203025) -> Pilau Spice (2001203026) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203066</GUID>
@@ -983,10 +967,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -995,7 +975,7 @@
     <!-- Pilau Kitchen (2001203067): Pilau Spice (2001203026) + Rice (1440200) -> Pilau (2001203033) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203067</GUID>
@@ -1151,10 +1131,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -1163,7 +1139,7 @@
     <!-- Qahwa Roaster (2001203068): Coffee Beans (120031) + Cardamom (2001203025) -> Qahwa (2001203034) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203068</GUID>
@@ -1319,10 +1295,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -1331,7 +1303,7 @@
     <!-- Kofia Workshop (2001203069): Wool (1010197) -> Kofia (2001203035) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203069</GUID>
@@ -1482,10 +1454,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -1494,7 +1462,7 @@
     <!-- Clove Still (2001203070): Cloves (2001203024) -> Clove Oil (2001203027) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203070</GUID>
@@ -1645,10 +1613,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -1657,7 +1621,7 @@
     <!-- Incense Burner (2001203071): Resin (135086) + Clove Oil (2001203027) -> Bakhoor (2001203036) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203071</GUID>
@@ -1813,10 +1777,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -1825,7 +1785,7 @@
     <!-- Shisha Workshop (2001203072): Tobacco (1010252) + Clove Oil (2001203027) -> Shisha (2001203037) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203072</GUID>
@@ -1981,10 +1941,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>

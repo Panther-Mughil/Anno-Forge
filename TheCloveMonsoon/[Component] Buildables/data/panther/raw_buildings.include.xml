@@ -1,24 +1,624 @@
 <ModOps>
     <!-- The Clove Monsoon - Zinjira raw production buildings.
-         Building GUID sub-band: 2001203050-2001203059.
-         Every block is a hand-edited copy of a vanilla building:
-           Mangrove Grove / Toddy Palm Grove / Coconut Palm Grove / Clove Grove:
+         Building GUID sub-band: 2001203045-2001203060.
+         Every block is a hand-edited copy of a vanilla or Land of Harvests building:
+           Zinjira Lumberjack's Hut: FreeAreaBuilding copy of Marudia Lumberjack (2001202141)
+           Zinjira Sawmill: copy of Marudia Timber Yard (2001202140)
+           Mangrove Grove / Toddy Palm Grove / Coconut Palm Grove:
              FreeAreaBuilding copy of vanilla Timber Yard (1010260) via LoH Coconut Grove (2001202112)
+           Clove Plantation: FarmBuilding copy of LoH Cotton Farm (2001202134) pattern
            Sorghum Farm / Cardamom Farm:
              FarmBuilding copy of vanilla Grain Farm (1010262)
-           Coral Cutter: FactoryBuilding7, Clay Pit (1010267) model and block set
-           Tuna Fishery: FactoryBuilding7 copy of vanilla Fishery (1010278)
-           Lime Kiln: FactoryBuilding7 copy of vanilla Brick Factory (1010268)
-         Products 2001203020-2001203040 are our own, so every producer here is
-         that product's main factory (IsMainFactory 1).
+           Coral Cutter / Tuna Fishery / Lime Kiln: ZinjiraFactoryBuilding7
+             (no electricity, see templates.xml) copies of vanilla Clay Pit (1010267),
+             Fishery (1010278) and Brick Factory (1010268)
+           Sorghum Field / Clove Field: Farmfield copy of vanilla Grain Field (1010270)
+           Zinjira Fertiliser Silo: BuffFactoryModule copy of Marudia Fertilizer Module (2001202472)
+         Products 2001203020-2001203040 are our own, so their producers are
+         that product's main factory (IsMainFactory 1) — except the Mangrove
+         Grove (2001203050), retired in favour of the Lumberjack's Hut -> Sawmill
+         timber chain: Wood (120008) is a vanilla good, so the Lumberjack's Hut
+         (2001203045) carries IsMainFactory 0, and the orphaned Mangrove Grove
+         was set to 0 too so only the Sawmill (2001203046) is main.
          Workforce: all staff from Waswahili Workforce 2001203041 through the
          Maintenance block (LoH Maintenance/Product pattern).
          Costs use coins (1010017) plus our own Mangrove Timber (2001203038)
          and/or Coral Stone (2001203039) only.
-         Farm fields reuse vanilla Grain Field (1010270) as a placeholder module.
-         Icons and 3D models are vanilla placeholders. -->
+         Sorghum and Clove fields are the farms' own modules; the Cardamom Farm
+         still reuses the shared Zinjira Farm Field (2001203060) until it is
+         dropped. Icons and 3D models are vanilla placeholders. -->
 
-    <!-- Mangrove Grove (2001203050): produces Mangrove Timber (2001203038) -->
+    <!-- Zinjira Lumberjack's Hut (2001203045): produces Wood (120008), the
+         first step of the Mangrove Timber chain. Copy of Marudia Lumberjack
+         (2001202141), which copies vanilla Lumberjack's Hut (1010266).
+         IsMainFactory 0: vanilla already produces Wood (120008). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <BaseAssetGUID>1010266</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>2001203045</GUID>
+                    <Name>Zinjira_Lumberjacks_Hut</Name>
+                    <IconFilename>data/graphics/icons/icon_lumberjack.png</IconFilename>
+                </Standard>
+                <Building>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>100</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>2</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_colony01_06/agriculture_colony01_06.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>Resident_tier01_atWork</ParticipantMessageArcheType>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Lumberjack's Hut</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200795</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>200555</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <ConstructionSounds>
+                        <BuildSuccessful>
+                            <Item>
+                                <Sound>214783</Sound>
+                            </Item>
+                        </BuildSuccessful>
+                    </ConstructionSounds>
+                    <RFX>
+                        <Item>
+                            <RFX>240069</RFX>
+                        </Item>
+                        <Item>
+                            <RFX>240070</RFX>
+                        </Item>
+                    </RFX>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
+                <FactoryBase>
+                    <FactoryOutputs>
+                        <Item>
+                            <Product>120008</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>8</StorageAmount>
+                        </Item>
+                    </FactoryOutputs>
+                    <CycleTime>15</CycleTime>
+                    <IsMainFactory>0</IsMainFactory>
+                </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
+                </AmbientMoodProvider>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>10</Amount>
+                            <InactiveAmount>5</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001203041</Product>
+                            <Amount>5</Amount>
+                            <ShutdownThreshold>0.2</ShutdownThreshold>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Attackable />
+                <FreeAreaProductivity />
+                <Pausable />
+                <IncidentInfectable />
+                <Culture />
+                <EcoSystemProvider />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Zinjira Sawmill (2001203046): Wood (120008) -> Mangrove Timber
+         (2001203038), the second step of the Mangrove Timber chain. Copy of
+         Marudia Timber Yard (2001202140). Main factory for our own Mangrove
+         Timber (IsMainFactory 1). No electricity: template
+         ZinjiraFactoryBuilding7 (see templates.xml). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ZinjiraFactoryBuilding7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203046</GUID>
+                    <Name>Zinjira_Sawmill</Name>
+                    <IconFilename>data/graphics/icons/icon_timber.png</IconFilename>
+                </Standard>
+                <Building>
+                    <SkipUnlockMessage>1</SkipUnlockMessage>
+                    <BuildModeRandomRotation>180</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>250</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>2</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/factory_colony_01_01/factory_colony_01_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>100451</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Sawmill</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200802</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>200587</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <MaterialType>Wood</MaterialType>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
+                <FactoryBase>
+                    <FactoryInputs>
+                        <Item>
+                            <Product>120008</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>8</StorageAmount>
+                        </Item>
+                    </FactoryInputs>
+                    <FactoryOutputs>
+                        <Item>
+                            <Product>2001203038</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>8</StorageAmount>
+                        </Item>
+                    </FactoryOutputs>
+                    <CycleTime>15</CycleTime>
+                    <IsMainFactory>1</IsMainFactory>
+                </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>10</Amount>
+                            <InactiveAmount>5</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001203041</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1500</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <EcoSystemProvider>
+                    <AffectedQuality>Air</AffectedQuality>
+                    <DeltaValue>1</DeltaValue>
+                </EcoSystemProvider>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Sorghum Field (2001203047): the Sorghum Farm's own field module.
+         Copy of vanilla Grain Field (1010270) as the shared Zinjira Farm
+         Field (2001203060); farmfield icon per the plan. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Farmfield</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203047</GUID>
+                    <Name>Sorghum Field</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                </Standard>
+                <Building>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>101200</GroundDecalAsset>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                </Blocking>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>5</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>1</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_02.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_03.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_04.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_05.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_06.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_07.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_08.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_09.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_10.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Sorghum Field</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter />
+                <FeedbackController />
+                <Infolayer />
+                <BuildingModule />
+                <AmbientMoodProvider />
+                <ModuleIrrigation />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Clove Field (2001203048): the Clove Plantation's own field module.
+         Copy of vanilla Grain Field (1010270) as the shared Zinjira Farm
+         Field (2001203060); farmfield icon per the plan. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Farmfield</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203048</GUID>
+                    <Name>Clove Field</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
+                </Standard>
+                <Building>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking>
+                    <GroundDecalAsset>101200</GroundDecalAsset>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                </Blocking>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>5</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>1</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_02.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_03.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_04.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_05.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_06.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_07.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_08.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_09.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/agriculture_01/agriculture_01_field_10.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Clove Field</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter />
+                <FeedbackController />
+                <Infolayer />
+                <BuildingModule />
+                <AmbientMoodProvider />
+                <ModuleIrrigation />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Zinjira Fertiliser Silo (2001203049): copy of Marudia Fertilizer
+         Module (2001202472). Consumes vanilla Fertiliser (24808) and grants
+         the vanilla productivity buff 25713 to the farm that carries it. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>BuffFactoryModule</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203049</GUID>
+                    <Name>Zinjira_Fertilizer_Silo</Name>
+                    <IconFilename>data/graphics/icons/icon_silo.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Fertiliser Silo</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Building>
+                    <BuildingType>BuildingModule</BuildingType>
+                    <BuildingCategoryName>269960</BuildingCategoryName>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <SecondPartyRelevant>0</SecondPartyRelevant>
+                </Building>
+                <Blocking />
+                <Mesh />
+                <BuffFactory>
+                    <ProductionBuffs>
+                        <Item>
+                            <ProductivityBuff>25713</ProductivityBuff>
+                        </Item>
+                    </ProductionBuffs>
+                </BuffFactory>
+                <FactoryBase>
+                    <FactoryInputs>
+                        <Item>
+                            <Product>24808</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>5</StorageAmount>
+                        </Item>
+                    </FactoryInputs>
+                    <CycleTime>300</CycleTime>
+                    <ClampMaxTransporterLogisticCost>1</ClampMaxTransporterLogisticCost>
+                    <ClampedMaxTransporterLogisticCost>60</ClampedMaxTransporterLogisticCost>
+                </FactoryBase>
+                <FeedbackController />
+                <Pausable />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <HasRuinState>1</HasRuinState>
+                </Attackable>
+                <Maintenance />
+                <AmbientMoodProvider />
+                <LogisticNode />
+                <Constructable />
+                <Locked />
+                <IncidentInfectable />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/dlc10/graphics/buildings/production/agriculture_silo_02/agriculture_silo_colony_02_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>270121</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <DestroySounds>
+                        <Item>
+                            <Sound>9818756</Sound>
+                        </Item>
+                    </DestroySounds>
+                </SoundEmitter>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>1000</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>20</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <BuildingModule>
+                    <ModuleType>FertilizerModule</ModuleType>
+                </BuildingModule>
+                <Infolayer />
+                <UpgradeList />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Mangrove Grove (2001203050): produces Mangrove Timber (2001203038).
+         Retired in favour of the Lumberjack's Hut (2001203045) -> Sawmill
+         (2001203046) chain; kept defined but out of every menu, and
+         IsMainFactory 0 so only the Sawmill is the main factory. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>FreeAreaBuilding</Template>
@@ -125,7 +725,7 @@
                         </Item>
                     </FactoryOutputs>
                     <CycleTime>15</CycleTime>
-                    <IsMainFactory>1</IsMainFactory>
+                    <IsMainFactory>0</IsMainFactory>
                 </FactoryBase>
                 <LogisticNode />
                 <AmbientMoodProvider>
@@ -199,7 +799,7 @@
     <!-- Coral Cutter (2001203051): produces Coral Stone (2001203039), no input, no fertility -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203051</GUID>
@@ -356,10 +956,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -465,9 +1061,13 @@
                     </ModuleLimits>
                     <ConstructionOptions>
                         <Item>
-                            <ModuleGUID>2001203060</ModuleGUID>
+                            <ModuleGUID>2001203047</ModuleGUID>
                         </Item>
                     </ConstructionOptions>
+                    <FertilizerModuleData>
+                        <Module>2001203049</Module>
+                    </FertilizerModuleData>
+                    <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
                     <ModuleBuildRadius>0</ModuleBuildRadius>
                     <HardFarmsConfig>1</HardFarmsConfig>
                     <FarmType>PlantFarm</FarmType>
@@ -881,14 +1481,19 @@
         </Asset>
     </ModOp>
 
-    <!-- Clove Grove (2001203055): produces Cloves (2001203024), needs Cloves Fertility (2001203103) -->
+    <!-- Clove Plantation (2001203055): produces Cloves (2001203024), needs
+         Cloves Fertility (2001203103). Was the Clove Grove (FreeAreaBuilding);
+         converted to a FarmBuilding with its own Clove Field (2001203048) and
+         the Zinjira Fertiliser Silo (2001203049), following the LoH Cotton
+         Farm (2001202134) pattern. GUID kept: the monsoon buff (2001203350 /
+         2001203351 via pool 2001203352) targets it. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FreeAreaBuilding</Template>
+            <Template>FarmBuilding</Template>
             <Values>
                 <Standard>
                     <GUID>2001203055</GUID>
-                    <Name>Clove_Grove</Name>
+                    <Name>Clove_Plantation</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_spices.png</IconFilename>
                 </Standard>
                 <Building>
@@ -933,7 +1538,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Clove Grove</Text>
+                            <Text>Clove Plantation</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -993,6 +1598,25 @@
                     <IsMainFactory>1</IsMainFactory>
                 </FactoryBase>
                 <LogisticNode />
+                <ModuleOwner>
+                    <ModuleLimits>
+                        <Main>
+                            <Limit>168</Limit>
+                        </Main>
+                    </ModuleLimits>
+                    <ConstructionOptions>
+                        <Item>
+                            <ModuleGUID>2001203048</ModuleGUID>
+                        </Item>
+                    </ConstructionOptions>
+                    <FertilizerModuleData>
+                        <Module>2001203049</Module>
+                    </FertilizerModuleData>
+                    <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
+                    <ModuleBuildRadius>0</ModuleBuildRadius>
+                    <HardFarmsConfig>1</HardFarmsConfig>
+                    <FarmType>PlantFarm</FarmType>
+                </ModuleOwner>
                 <AmbientMoodProvider>
                     <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
                     <Murmur>Farm</Murmur>
@@ -1017,13 +1641,6 @@
                     <MaximumHitPoints>1500</MaximumHitPoints>
                     <SelfHealPerHealTick>4</SelfHealPerHealTick>
                 </Attackable>
-                <FreeAreaProductivity>
-                    <InfluenceRadius>9</InfluenceRadius>
-                    <NeededAreaPercent>80</NeededAreaPercent>
-                    <MaxWorkerAmount>3</MaxWorkerAmount>
-                    <AdditionalWorkerForForestation>9</AdditionalWorkerForForestation>
-                    <WorkerPause>10000</WorkerPause>
-                </FreeAreaProductivity>
                 <Pausable />
                 <IncidentInfectable>
                     <Infectable>
@@ -1056,7 +1673,9 @@
                 <Culture>
                     <CultureType>Landscaping</CultureType>
                 </Culture>
+                <QuestObject />
                 <EcoSystemProvider />
+                <MonoCulture />
             </Values>
         </Asset>
     </ModOp>
@@ -1220,7 +1839,7 @@
     <!-- Tuna Fishery (2001203057): produces Tuna (2001203021), sea building -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203057</GUID>
@@ -1408,10 +2027,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>
@@ -1420,7 +2035,7 @@
     <!-- Lime Kiln (2001203058): Coral Stone (2001203039) -> Lime Mortar (2001203040) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
-            <Template>FactoryBuilding7</Template>
+            <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203058</GUID>
@@ -1572,10 +2187,6 @@
                     <CultureType>Culture</CultureType>
                 </Culture>
                 <QuestObject />
-                <Electrifiable>
-                    <ElectricityBoost>0</ElectricityBoost>
-                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
-                </Electrifiable>
                 <EcoSystemProvider />
             </Values>
         </Asset>

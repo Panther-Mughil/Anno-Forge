@@ -1,6 +1,26 @@
 <ModOps>
     <ModOp Type="add" Path="/TextExport/Texts">
         <Text>
+            <GUID>2001203045</GUID>
+            <Text>Lumberjack's Hut</Text>
+        </Text>
+        <Text>
+            <GUID>2001203046</GUID>
+            <Text>Sawmill</Text>
+        </Text>
+        <Text>
+            <GUID>2001203047</GUID>
+            <Text>Sorghum Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001203048</GUID>
+            <Text>Clove Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001203049</GUID>
+            <Text>Fertiliser Silo</Text>
+        </Text>
+        <Text>
             <GUID>2001203050</GUID>
             <Text>Mangrove Grove</Text>
         </Text>
@@ -22,7 +42,7 @@
         </Text>
         <Text>
             <GUID>2001203055</GUID>
-            <Text>Clove Grove</Text>
+            <Text>Clove Plantation</Text>
         </Text>
         <Text>
             <GUID>2001203056</GUID>
@@ -106,11 +126,11 @@
         </Text>
         <Text>
             <GUID>2001203075</GUID>
-            <Text>Soko</Text>
+            <Text>Marketplace</Text>
         </Text>
         <Text>
             <GUID>2001203076</GUID>
-            <Text>Zinjira Warehouse</Text>
+            <Text>Warehouse</Text>
         </Text>
         <Text>
             <GUID>2001203077</GUID>
