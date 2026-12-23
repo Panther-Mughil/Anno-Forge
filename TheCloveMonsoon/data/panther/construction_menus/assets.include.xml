@@ -30,13 +30,13 @@
                                 <Building>2001203080</Building>
                             </Item>
                             <Item>
-                                <Building>2001203081</Building>
-                            </Item>
-                            <Item>
                                 <Building>2001203082</Building>
                             </Item>
                             <Item>
-                                <Building>2001203083</Building>
+                                <Building>2001203140</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001203141</Building>
                             </Item>
                             <Item>
                                 <Building>2001203084</Building>
@@ -78,12 +78,6 @@
                             </Item>
                             <Item>
                                 <Building>2001203085</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001203086</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001203087</Building>
                             </Item>
                             <Item>
                                 <Building>2001203088</Building>
@@ -242,7 +236,10 @@
     <!-- END SORTED CATEGORY ZINJIRA PUBLIC SERVICES -->
 
     <!-- START SORTED CATEGORY ZINJIRA NEEDS -->
-    <!-- The ten finished-good chain cards 2001203080-2001203089. -->
+    <!-- The finished-good chain cards for the plan-table needs after brief 5:
+         Uji 3080, Kanga 3082, Mkeka 3140, Wanzuki 3141, Halva 3084,
+         Pilau 3085, Bakhoor 3088, Shisha 3089. Taa za Mafuta and Sanduku
+         join in brief 6. -->
     <ModOp Type="addNextSibling" GUID='2001203097'>
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -258,25 +255,19 @@
                                 <Building>2001203080</Building>
                             </Item>
                             <Item>
-                                <Building>2001203081</Building>
-                            </Item>
-                            <Item>
                                 <Building>2001203082</Building>
                             </Item>
                             <Item>
-                                <Building>2001203083</Building>
+                                <Building>2001203140</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001203141</Building>
                             </Item>
                             <Item>
                                 <Building>2001203084</Building>
                             </Item>
                             <Item>
                                 <Building>2001203085</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001203086</Building>
-                            </Item>
-                            <Item>
-                                <Building>2001203087</Building>
                             </Item>
                             <Item>
                                 <Building>2001203088</Building>

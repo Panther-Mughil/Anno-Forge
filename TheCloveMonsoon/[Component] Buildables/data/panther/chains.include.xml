@@ -84,6 +84,16 @@
                 </Standard>
                 <ProductionChain>
                     <Building>2001203063</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203121</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001203120</Building>
+                                </Item>
+                            </Tier2>
+                        </Item>
+                    </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
                 </ProductionChain>
                 <Locked />
@@ -145,7 +155,10 @@
                     <Building>2001203065</Building>
                     <Tier1>
                         <Item>
-                            <Building>2001203054</Building>
+                            <Building>2001203126</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001203055</Building>
                         </Item>
                     </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
@@ -422,6 +435,70 @@
                     <LocaText>
                         <English>
                             <Text>Lime Mortar</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Mkeka: Palm Farm (2001203123) -> Mkeka Weaver (2001203122). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203140</GUID>
+                    <Name>Mkeka chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_traditional_clothing.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203122</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203123</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Mkeka</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Wanzuki: Apiary (2001203124) -> Wanzuki Fermenter (2001203125). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203141</GUID>
+                    <Name>Wanzuki chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_rum.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203125</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203124</Building>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Wanzuki</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

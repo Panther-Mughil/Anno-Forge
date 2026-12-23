@@ -4,10 +4,12 @@
   "IncompatibleIds": [],
   "ModDependencies": [
     "rice-newhorizons",
+    "Palm_Leaves",
     "session_based_regions"
   ],
   "LoadAfterIds": [
     "rice-newhorizons",
+    "Palm_Leaves",
     "session_based_regions"
   ],
   "Category": {

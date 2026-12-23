@@ -49,7 +49,25 @@
       "2001203060": "Building Zinjira Farm Field",
       "2001203061": "Building Uji Kitchen",
       "2001203062": "Building Drying Rack",
-      "2001203063": "Building Kanga Printer",
+      "2001203063": "Building Kanga Weaver",
+      "2001203110": "Product Mkeka",
+      "2001203111": "Product Honey",
+      "2001203112": "Product Wanzuki",
+      "2001203120": "Building Cotton Farm",
+      "2001203121": "Building Cotton Mill",
+      "2001203122": "Building Mkeka Weaver",
+      "2001203123": "Building Palm Farm",
+      "2001203124": "Building Apiary",
+      "2001203125": "Building Wanzuki Fermenter",
+      "2001203126": "Building Sugar Cane Plantation",
+      "2001203130": "Farmfield Cotton Field",
+      "2001203131": "Farmfield Sugar Cane Field",
+      "2001203132": "Farmfield Honey Field",
+      "2001203140": "ProductionChain Mkeka",
+      "2001203141": "ProductionChain Wanzuki",
+      "2001203480": "Text Mkeka description",
+      "2001203481": "Text Honey description",
+      "2001203482": "Text Wanzuki description",
       "2001203064": "Building Toddy Still",
       "2001203065": "Building Halva Kitchen",
       "2001203066": "Building Spice Grinder",
@@ -175,6 +193,13 @@
     "guids": {
       "1440200": "Product Rice",
       "1440251": "FarmBuilding IsMainFactory fake: Rice"
+    }
+  },
+  "Palm_Leaves": {
+    "version": "1.0",
+    "source": "[Product] PalmLeaf_Satanoy (bundled in this mod, copied unchanged from Land of Harvests)",
+    "guids": {
+      "1888999915": "Product Palm Leaves"
     }
   }
 }

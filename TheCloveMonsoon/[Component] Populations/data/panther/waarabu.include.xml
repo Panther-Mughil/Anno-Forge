@@ -2,15 +2,19 @@
     <!-- START - POPULATION - WAARABU -->
     <!-- Tier 2 of 2. Copy of the LandofHarvests Vanigar block (vanigar.include.xml),
          which is a hand-edited copy of vanilla Obreros (15000006).
-         Basic needs (SupplyWeight, count toward upgrade): the four Waswahili
-         basics plus Pilau 2001203033, Qahwa 2001203034, Kofia 2001203035,
-         Bakhoor 2001203036. SupplyWeight 5 + 4 + 3 + 3 + 4 + 4 + 3 + 4 = 30,
-         the Waarabu Residence ResidentMax.
+         CM-26 (brief 5) plan-table needs. Basic needs (SupplyWeight, count
+         toward upgrade): the four Waswahili basics (Marketplace 120020,
+         Uji 2001203028, Kanga 2001203030, Mkeka 2001203110) plus Bakhoor
+         2001203036 and Pilau 2001203033. SupplyWeight
+         5 + 4 + 3 + 3 + 4 + 4 = 23 after brief 5; Taa za Mafuta (3) and
+         Sanduku (4) join in brief 6 to make 30, the Waarabu Residence
+         ResidentMax.
          Luxury needs (HappinessValue only, do not count toward upgrade):
-         Palm Toddy 2001203031, Halva 2001203032, Shisha 2001203037,
+         Wanzuki 2001203112, Halva 2001203032, Shisha 2001203037,
          Mosque 2001203043.
          Unlock thresholds via AdditionalGlobalUnlockRequirement (the LoH pattern):
-         Pilau 1, Qahwa 300, Kofia 600, Bakhoor 1000, Shisha 300, Mosque 1000.
+         Bakhoor 1, Pilau 300, Shisha 300, Mosque 1000; Taa 600 and Sanduku
+         1000 in brief 6.
          The Waarabu Workforce product 2001203042 lives in [Component] Products. -->
 
     <!-- START WAARABU - PopulationLevel7 (anchor 15000006, Colony01 Population 2) -->
@@ -47,13 +51,6 @@
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
-                            <Product>2001203029</Product>
-                            <Amount>0.00047619</Amount>
-                            <SupplyWeight>3</SupplyWeight>
-                            <MoneyValue>25</MoneyValue>
-                            <IsConsideredByAI>1</IsConsideredByAI>
-                        </Item>
-                        <Item>
                             <Product>2001203030</Product>
                             <Amount>0.000416667</Amount>
                             <SupplyWeight>3</SupplyWeight>
@@ -61,36 +58,10 @@
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
-                            <Product>2001203033</Product>
-                            <Amount>0.00047619</Amount>
-                            <SupplyWeight>4</SupplyWeight>
-                            <MoneyValue>25</MoneyValue>
-                            <AdditionalGlobalUnlockRequirement>
-                                <Population>2001203011</Population>
-                                <MinPopulationAmount>1</MinPopulationAmount>
-                            </AdditionalGlobalUnlockRequirement>
-                            <IsConsideredByAI>1</IsConsideredByAI>
-                        </Item>
-                        <Item>
-                            <Product>2001203034</Product>
-                            <Amount>0.0002</Amount>
-                            <SupplyWeight>4</SupplyWeight>
-                            <MoneyValue>25</MoneyValue>
-                            <AdditionalGlobalUnlockRequirement>
-                                <Population>2001203011</Population>
-                                <MinPopulationAmount>300</MinPopulationAmount>
-                            </AdditionalGlobalUnlockRequirement>
-                            <IsConsideredByAI>1</IsConsideredByAI>
-                        </Item>
-                        <Item>
-                            <Product>2001203035</Product>
+                            <Product>2001203110</Product>
                             <Amount>0.000416667</Amount>
                             <SupplyWeight>3</SupplyWeight>
                             <MoneyValue>25</MoneyValue>
-                            <AdditionalGlobalUnlockRequirement>
-                                <Population>2001203011</Population>
-                                <MinPopulationAmount>600</MinPopulationAmount>
-                            </AdditionalGlobalUnlockRequirement>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <Item>
@@ -100,13 +71,24 @@
                             <MoneyValue>25</MoneyValue>
                             <AdditionalGlobalUnlockRequirement>
                                 <Population>2001203011</Population>
-                                <MinPopulationAmount>1000</MinPopulationAmount>
+                                <MinPopulationAmount>1</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001203033</Product>
+                            <Amount>0.00047619</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001203011</Population>
+                                <MinPopulationAmount>300</MinPopulationAmount>
                             </AdditionalGlobalUnlockRequirement>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
                         <!-- LUXURY NEEDS -->
                         <Item>
-                            <Product>2001203031</Product>
+                            <Product>2001203112</Product>
                             <Amount>0.000238095</Amount>
                             <HappinessValue>6</HappinessValue>
                             <MoneyValue>25</MoneyValue>
@@ -193,28 +175,22 @@
                             <Product>2001203028</Product>
                         </Item>
                         <Item>
-                            <Product>2001203029</Product>
-                        </Item>
-                        <Item>
                             <Product>2001203030</Product>
                         </Item>
                         <Item>
-                            <Product>2001203031</Product>
+                            <Product>2001203110</Product>
                         </Item>
                         <Item>
-                            <Product>2001203032</Product>
+                            <Product>2001203036</Product>
                         </Item>
                         <Item>
                             <Product>2001203033</Product>
                         </Item>
                         <Item>
-                            <Product>2001203034</Product>
+                            <Product>2001203112</Product>
                         </Item>
                         <Item>
-                            <Product>2001203035</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001203036</Product>
+                            <Product>2001203032</Product>
                         </Item>
                         <Item>
                             <Product>2001203037</Product>
@@ -254,49 +230,19 @@
                             <Product>2001203020</Product>
                         </Item>
                         <Item>
-                            <Product>2001203021</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001203022</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001203023</Product>
-                        </Item>
-                        <Item>
                             <Product>2001203024</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001203025</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001203026</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001203027</Product>
                         </Item>
                         <Item>
                             <Product>2001203028</Product>
                         </Item>
                         <Item>
-                            <Product>2001203029</Product>
-                        </Item>
-                        <Item>
                             <Product>2001203030</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001203031</Product>
                         </Item>
                         <Item>
                             <Product>2001203032</Product>
                         </Item>
                         <Item>
                             <Product>2001203033</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001203034</Product>
-                        </Item>
-                        <Item>
-                            <Product>2001203035</Product>
                         </Item>
                         <Item>
                             <Product>2001203036</Product>
@@ -308,7 +254,22 @@
                             <Product>2001203043</Product>
                         </Item>
                         <Item>
+                            <Product>2001203110</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203111</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203112</Product>
+                        </Item>
+                        <Item>
                             <Product>1440200</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010251</Product>
+                        </Item>
+                        <Item>
+                            <Product>1888999915</Product>
                         </Item>
                         <Item>
                             <Product>1010197</Product>
@@ -327,9 +288,6 @@
                         </Item>
                         <Item>
                             <Product>1010240</Product>
-                        </Item>
-                        <Item>
-                            <Product>1010239</Product>
                         </Item>
                     </List>
                 </ProductList>

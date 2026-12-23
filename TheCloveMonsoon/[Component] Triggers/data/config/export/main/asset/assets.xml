@@ -63,9 +63,9 @@
 
          No 11-language texts: LoH Triggers carries Standard/Name only. -->
 
-    <!-- 2001203312 - Waswahili 50.
-         Unlocks the Uji chain (2001203080) and unhides the Dried Tuna chain
-         (2001203081). -->
+    <!-- 2001203312 - Waswahili 50 (CM-26 brief 5 plan table).
+         Unlocks the Uji chain (2001203080) and unhides the Kanga chain
+         (2001203082). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -98,7 +98,7 @@
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
-                                                <Asset>2001203081</Asset>
+                                                <Asset>2001203082</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -152,9 +152,9 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001203313 - Waswahili 100.
-         Unlocks the Dried Tuna chain (2001203081) and unhides the Kanga chain
-         (2001203082). -->
+    <!-- 2001203313 - Waswahili 100 (CM-26 brief 5 plan table).
+         Unlocks the Kanga chain (2001203082) and unhides the Mkeka chain
+         (2001203140). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -182,12 +182,12 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001203081</Asset>
+                                                <Asset>2001203082</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
-                                                <Asset>2001203082</Asset>
+                                                <Asset>2001203140</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -241,9 +241,9 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001203314 - Waswahili 150.
-         Unlocks the Kanga chain (2001203082) and unhides the Palm Toddy chain
-         (2001203083). -->
+    <!-- 2001203314 - Waswahili 150 (CM-26 brief 5 plan table).
+         Unlocks the Mkeka chain (2001203140) and unhides the Wanzuki chain
+         (2001203141). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -271,12 +271,12 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001203082</Asset>
+                                                <Asset>2001203140</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
-                                                <Asset>2001203083</Asset>
+                                                <Asset>2001203141</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -330,8 +330,8 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001203315 - Waswahili 200.
-         Unlocks the Palm Toddy chain (2001203083) and unhides the Halva chain
+    <!-- 2001203315 - Waswahili 200 (CM-26 brief 5 plan table).
+         Unlocks the Wanzuki chain (2001203141) and unhides the Halva chain
          (2001203084). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
@@ -360,7 +360,7 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001203083</Asset>
+                                                <Asset>2001203141</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>

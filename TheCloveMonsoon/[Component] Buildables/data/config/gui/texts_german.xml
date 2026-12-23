@@ -70,7 +70,7 @@
         </Text>
         <Text>
             <GUID>2001203063</GUID>
-            <Text>Kanga Printer</Text>
+            <Text>Kanga Weaver</Text>
         </Text>
         <Text>
             <GUID>2001203064</GUID>
@@ -247,6 +247,54 @@
         <Text>
             <GUID>2001203447</GUID>
             <Text>Field Kitchen</Text>
+        </Text>
+        <Text>
+            <GUID>2001203120</GUID>
+            <Text>Cotton Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001203121</GUID>
+            <Text>Cotton Mill</Text>
+        </Text>
+        <Text>
+            <GUID>2001203122</GUID>
+            <Text>Mkeka Weaver</Text>
+        </Text>
+        <Text>
+            <GUID>2001203123</GUID>
+            <Text>Palm Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001203124</GUID>
+            <Text>Apiary</Text>
+        </Text>
+        <Text>
+            <GUID>2001203125</GUID>
+            <Text>Wanzuki Fermenter</Text>
+        </Text>
+        <Text>
+            <GUID>2001203126</GUID>
+            <Text>Sugar Cane Plantation</Text>
+        </Text>
+        <Text>
+            <GUID>2001203130</GUID>
+            <Text>Cotton Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001203131</GUID>
+            <Text>Sugar Cane Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001203132</GUID>
+            <Text>Honey Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001203140</GUID>
+            <Text>Mkeka</Text>
+        </Text>
+        <Text>
+            <GUID>2001203141</GUID>
+            <Text>Wanzuki</Text>
         </Text>
     </ModOp>
 </ModOps>

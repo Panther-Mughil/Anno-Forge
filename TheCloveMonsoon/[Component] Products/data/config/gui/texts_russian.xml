@@ -212,5 +212,29 @@
             <GUID>2001203426</GUID>
             <Text>Pemmican cured with cloves, a warming provision for the Arctic cold.</Text>
         </Text>
+        <Text>
+            <GUID>2001203110</GUID>
+            <Text>Mkeka</Text>
+        </Text>
+        <Text>
+            <GUID>2001203480</GUID>
+            <Text>A woven palm-leaf mat, plaited by hand for the Zinjira hearth.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203111</GUID>
+            <Text>Honey</Text>
+        </Text>
+        <Text>
+            <GUID>2001203481</GUID>
+            <Text>Golden honey gathered from the Zinjira hives.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203112</GUID>
+            <Text>Wanzuki</Text>
+        </Text>
+        <Text>
+            <GUID>2001203482</GUID>
+            <Text>A spiced honey brew, fermented slowly in earthen jars.</Text>
+        </Text>
     </ModOp>
 </ModOps>
