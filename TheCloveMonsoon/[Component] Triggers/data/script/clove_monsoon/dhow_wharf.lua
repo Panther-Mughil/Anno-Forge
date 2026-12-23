@@ -3,10 +3,9 @@
 -- ActionExecuteScript, once per Kaskazi start. No loop.
 --
 -- Mechanic: on Kaskazi (the dry monsoon) the Dhow Wharf buys stored Cloves
--- (2001203024) and Clove Oil (2001203027) from the player's current island
--- area at a premium, up to 50 Cloves and 25 Clove Oil per Kaskazi:
---   50 Cloves    x 40 coins = 2000 coins (BasePrice 40)
---   25 Clove Oil x 90 coins = 2250 coins (BasePrice 90)
+-- (2001203024) from the player's current island area at a premium, up to
+-- 50 Cloves per Kaskazi:
+--   50 Cloves x 40 coins = 2000 coins (BasePrice 40)
 -- Goods are removed from the current island area's storage
 -- (ts.Area.Current.Economy.AddAmount with a negative amount); the coins are
 -- paid into the player's global treasury (ts.Economy.MetaStorage.AddAmount
@@ -31,13 +30,10 @@
 --    launch is required to confirm the trade fires and pays once per Kaskazi.
 
 local CLOVES = 2001203024
-local CLOVE_OIL = 2001203027
 local COINS = 1010017
 
 local CLOVE_CAP = 50
-local OIL_CAP = 25
 local CLOVE_PRICE = 40
-local OIL_PRICE = 90
 
 local LOG_PATH = "logs/CloveMonsoon_dhow_wharf.log"
 
@@ -110,19 +106,16 @@ local function run_trade()
     end
 
     local cloves_have = storage_amount(CLOVES)
-    local oil_have = storage_amount(CLOVE_OIL)
 
     local cloves_sell = cloves_have
     if cloves_sell > CLOVE_CAP then cloves_sell = CLOVE_CAP end
-    local oil_sell = oil_have
-    if oil_sell > OIL_CAP then oil_sell = OIL_CAP end
 
-    if cloves_sell <= 0 and oil_sell <= 0 then
-        log_line("no Cloves or Clove Oil stored; nothing to sell")
+    if cloves_sell <= 0 then
+        log_line("no Cloves stored; nothing to sell")
         return
     end
 
-    local cloves_sold, oil_sold = 0, 0
+    local cloves_sold = 0
 
     if cloves_sell > 0 then
         local ok = pcall(function() econ.AddAmount(CLOVES, -cloves_sell) end)
@@ -133,16 +126,7 @@ local function run_trade()
         end
     end
 
-    if oil_sell > 0 then
-        local ok = pcall(function() econ.AddAmount(CLOVE_OIL, -oil_sell) end)
-        if ok then
-            oil_sold = oil_sell
-        else
-            log_line("failed to deduct " .. tostring(oil_sell) .. " Clove Oil")
-        end
-    end
-
-    local total = cloves_sold * CLOVE_PRICE + oil_sold * OIL_PRICE
+    local total = cloves_sold * CLOVE_PRICE
     if total <= 0 then
         log_line("nothing sold; skipping coin payment")
         return
@@ -157,8 +141,8 @@ local function run_trade()
     end
 
     log_line("participant " .. tostring(participant_id())
-        .. " sold " .. tostring(cloves_sold) .. " Cloves and "
-        .. tostring(oil_sold) .. " Clove Oil for " .. tostring(total) .. " coins")
+        .. " sold " .. tostring(cloves_sold) .. " Cloves for "
+        .. tostring(total) .. " coins")
 end
 
 if system and system.start then

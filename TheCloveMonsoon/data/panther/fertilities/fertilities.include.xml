@@ -21,48 +21,7 @@
             </Values>
         </Asset>
     </ModOp>
-    <ModOp Type="addNextSibling" GUID="1010571">
-        <Asset>
-            <Template>Fertility</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001203101</GUID>
-                    <Name>Toddy_Palm_Fertility</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_banana.png</IconFilename>
-                </Standard>
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Toddy Palm Fertility</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-                <Fertility />
-            </Values>
-        </Asset>
-    </ModOp>
-    <ModOp Type="addNextSibling" GUID="1010571">
-        <Asset>
-            <Template>Fertility</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001203102</GUID>
-                    <Name>Coconut_Palm_Fertility</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/ornaments/regrowing_trees/icon_coconut_palm_trees.png</IconFilename>
-                </Standard>
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Coconut Palm Fertility</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-                <Fertility />
-            </Values>
-        </Asset>
-    </ModOp>
+
     <ModOp Type="addNextSibling" GUID="1010571">
         <Asset>
             <Template>Fertility</Template>
@@ -84,27 +43,7 @@
             </Values>
         </Asset>
     </ModOp>
-    <ModOp Type="addNextSibling" GUID="1010571">
-        <Asset>
-            <Template>Fertility</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001203104</GUID>
-                    <Name>Cardamom_Fertility</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/production_goods/icon_herbs_with_flower.png</IconFilename>
-                </Standard>
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Cardamom Fertility</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-                <Fertility />
-            </Values>
-        </Asset>
-    </ModOp>
+
     <!-- Rice Fertility (2001203171), CM-27 brief 6 copy of Marudia Rice
          Fertility (2001202241). Icon is our own copy of icon_paddy.png. -->
     <ModOp Type="addNextSibling" GUID="1010571">
@@ -127,5 +66,25 @@
                 <Fertility />
             </Values>
         </Asset>
+    </ModOp>
+
+    <!-- Minimap legend: MinimapScene (500204) draws one icon per entry in
+         FertilityOrder. The three fertilities that stay are added as siblings
+         of Banana Fertility (120040), guarded so a second load adds nothing.
+         Pattern: LandofHarvests/data/panther/fertilities/fertilities.include.xml:130-163. -->
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001203100']">
+        <Item>
+            <GUID>2001203100</GUID>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001203103']">
+        <Item>
+            <GUID>2001203103</GUID>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="/Values/MinimapScene/FertilityOrder/Item[GUID='120040']" Condition="!~/Values/MinimapScene/FertilityOrder/Item[GUID='2001203171']">
+        <Item>
+            <GUID>2001203171</GUID>
+        </Item>
     </ModOp>
 </ModOps>

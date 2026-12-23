@@ -20,10 +20,7 @@
             <GUID>2001203049</GUID>
             <Text>Fertiliser Silo</Text>
         </Text>
-        <Text>
-            <GUID>2001203050</GUID>
-            <Text>Mangrove Grove</Text>
-        </Text>
+        
         <Text>
             <GUID>2001203051</GUID>
             <Text>Coral Cutter</Text>
@@ -32,74 +29,41 @@
             <GUID>2001203052</GUID>
             <Text>Sorghum Farm</Text>
         </Text>
-        <Text>
-            <GUID>2001203053</GUID>
-            <Text>Toddy Palm Grove</Text>
-        </Text>
-        <Text>
-            <GUID>2001203054</GUID>
-            <Text>Coconut Palm Grove</Text>
-        </Text>
+        
+        
         <Text>
             <GUID>2001203055</GUID>
             <Text>Clove Plantation</Text>
         </Text>
-        <Text>
-            <GUID>2001203056</GUID>
-            <Text>Cardamom Farm</Text>
-        </Text>
-        <Text>
-            <GUID>2001203057</GUID>
-            <Text>Tuna Fishery</Text>
-        </Text>
+        
+        
         <Text>
             <GUID>2001203058</GUID>
             <Text>Lime Kiln</Text>
         </Text>
-        <Text>
-            <GUID>2001203060</GUID>
-            <Text>Zinjira Farm Field</Text>
-        </Text>
+        
         <Text>
             <GUID>2001203061</GUID>
             <Text>Uji Kitchen</Text>
         </Text>
-        <Text>
-            <GUID>2001203062</GUID>
-            <Text>Drying Rack</Text>
-        </Text>
+        
         <Text>
             <GUID>2001203063</GUID>
             <Text>Kanga Weaver</Text>
         </Text>
-        <Text>
-            <GUID>2001203064</GUID>
-            <Text>Toddy Still</Text>
-        </Text>
+        
         <Text>
             <GUID>2001203065</GUID>
             <Text>Halva Kitchen</Text>
         </Text>
-        <Text>
-            <GUID>2001203066</GUID>
-            <Text>Spice Grinder</Text>
-        </Text>
+        
         <Text>
             <GUID>2001203067</GUID>
             <Text>Pilau Kitchen</Text>
         </Text>
-        <Text>
-            <GUID>2001203068</GUID>
-            <Text>Qahwa Roaster</Text>
-        </Text>
-        <Text>
-            <GUID>2001203069</GUID>
-            <Text>Kofia Workshop</Text>
-        </Text>
-        <Text>
-            <GUID>2001203070</GUID>
-            <Text>Clove Still</Text>
-        </Text>
+        
+        
+        
         <Text>
             <GUID>2001203071</GUID>
             <Text>Bakhoor Perfumery</Text>
@@ -148,18 +112,12 @@
             <GUID>2001203080</GUID>
             <Text>Uji</Text>
         </Text>
-        <Text>
-            <GUID>2001203081</GUID>
-            <Text>Dried Tuna</Text>
-        </Text>
+        
         <Text>
             <GUID>2001203082</GUID>
             <Text>Kanga</Text>
         </Text>
-        <Text>
-            <GUID>2001203083</GUID>
-            <Text>Palm Toddy</Text>
-        </Text>
+        
         <Text>
             <GUID>2001203084</GUID>
             <Text>Halva</Text>
@@ -168,14 +126,8 @@
             <GUID>2001203085</GUID>
             <Text>Pilau</Text>
         </Text>
-        <Text>
-            <GUID>2001203086</GUID>
-            <Text>Qahwa</Text>
-        </Text>
-        <Text>
-            <GUID>2001203087</GUID>
-            <Text>Kofia</Text>
-        </Text>
+        
+        
         <Text>
             <GUID>2001203088</GUID>
             <Text>Bakhoor</Text>

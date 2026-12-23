@@ -40,37 +40,8 @@
         </Asset>
     </ModOp>
 
-    <!-- Dried Tuna -->
-    <ModOp Type="addNextSibling" GUID="1010217">
-        <Asset>
-            <Template>ProductionChain</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001203081</GUID>
-                    <Name>Dried Tuna chain</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_fish.png</IconFilename>
-                </Standard>
-                <ProductionChain>
-                    <Building>2001203062</Building>
-                    <Tier1>
-                        <Item>
-                            <Building>2001203057</Building>
-                        </Item>
-                    </Tier1>
-                    <InfoTipHeight>450</InfoTipHeight>
-                </ProductionChain>
-                <Locked />
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Dried Tuna</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-            </Values>
-        </Asset>
-    </ModOp>
+    
+    
 
     <!-- Kanga -->
     <ModOp Type="addNextSibling" GUID="1010217">
@@ -109,37 +80,8 @@
         </Asset>
     </ModOp>
 
-    <!-- Palm Toddy -->
-    <ModOp Type="addNextSibling" GUID="1010217">
-        <Asset>
-            <Template>ProductionChain</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001203083</GUID>
-                    <Name>Palm Toddy chain</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_rum.png</IconFilename>
-                </Standard>
-                <ProductionChain>
-                    <Building>2001203064</Building>
-                    <Tier1>
-                        <Item>
-                            <Building>2001203053</Building>
-                        </Item>
-                    </Tier1>
-                    <InfoTipHeight>450</InfoTipHeight>
-                </ProductionChain>
-                <Locked />
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Palm Toddy</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-            </Values>
-        </Asset>
-    </ModOp>
+    
+    
 
     <!-- Halva -->
     <ModOp Type="addNextSibling" GUID="1010217">
@@ -214,64 +156,11 @@
         </Asset>
     </ModOp>
 
-    <!-- Qahwa -->
-    <ModOp Type="addNextSibling" GUID="1010217">
-        <Asset>
-            <Template>ProductionChain</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001203086</GUID>
-                    <Name>Qahwa chain</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_coffe_cup.png</IconFilename>
-                </Standard>
-                <ProductionChain>
-                    <Building>2001203068</Building>
-                    <Tier1>
-                        <Item>
-                            <Building>2001203056</Building>
-                        </Item>
-                    </Tier1>
-                    <InfoTipHeight>450</InfoTipHeight>
-                </ProductionChain>
-                <Locked />
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Qahwa</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-            </Values>
-        </Asset>
-    </ModOp>
+    
+    
 
-    <!-- Kofia -->
-    <ModOp Type="addNextSibling" GUID="1010217">
-        <Asset>
-            <Template>ProductionChain</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001203087</GUID>
-                    <Name>Kofia chain</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/goods_africa/icon_traditional_clothing.png</IconFilename>
-                </Standard>
-                <ProductionChain>
-                    <Building>2001203069</Building>
-                    <InfoTipHeight>450</InfoTipHeight>
-                </ProductionChain>
-                <Locked />
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Kofia</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-            </Values>
-        </Asset>
-    </ModOp>
+    
+    
 
     <!-- Bakhoor -->
     <ModOp Type="addNextSibling" GUID="1010217">
@@ -344,9 +233,7 @@
     </ModOp>
 
     <!-- Mangrove Timber: Lumberjack's Hut (2001203045) makes Wood (120008),
-         Sawmill (2001203046) turns it into Mangrove Timber (2001203038).
-         The old single-building producer Mangrove Grove (2001203050) is out
-         of the chain. -->
+         Sawmill (2001203046) turns it into Mangrove Timber (2001203038). -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ProductionChain</Template>

@@ -2,8 +2,8 @@
     <!-- Q4 - The Monsoon Bet (Zinjira). Copied from Paradise in Chains
          quests/assets_q3_bread_and_water.xml (A7_QuestStatusQuo). GUID
          2001203472. Precondition: chapter 3 (2001203465) reached. Stockpile
-         for the monsoon: Cloves (2001203024) x100 and Clove Oil
-         (2001203027) x25 held at the same time in Zinjira. -->
+         for the monsoon: Cloves (2001203024) x100 and Halva
+         (2001203032) x25 held at the same time in Zinjira. -->
     <ModOp Type="addNextSibling" GUID="114117">
         <Asset>
             <Template>A7_QuestStatusQuo</Template>
@@ -347,7 +347,7 @@
                                     </ConditionQuestObjective>
                                     <ConditionPlayerCounter>
                                         <PlayerCounter>GoodsInStock</PlayerCounter>
-                                        <Context>2001203027</Context>
+                                        <Context>2001203032</Context>
                                         <CounterAmount>25</CounterAmount>
                                         <CounterScope>Session</CounterScope>
                                         <CounterScopeUseCurrentContext>0</CounterScopeUseCurrentContext>

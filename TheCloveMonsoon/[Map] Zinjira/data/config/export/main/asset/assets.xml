@@ -2774,9 +2774,7 @@
          2001203331 - Island asset for the fixed map island label kahina_harbour.
          2001203332 - Text asset "Kahina's Harbour" (used by ActionSetIslandName).
          Profile 78 patches: AllowedRegions gains Colony01 (Zinjira's RegionID) so
-         Kahina's island spawns here; Cloves (2001203024) and Clove Oil (2001203027)
-         are added to every PreferedGoods stage that already has the list, each
-         guarded so re-application stays idempotent. -->
+         Kahina's island spawns here; Cloves (2001203024) is added to every PreferedGoods stage that already has the list, each guarded so re-application stays idempotent. -->
     <ModOp Type="addNextSibling" GUID="140373">
         <Asset>
             <Template>Island</Template>
@@ -2818,7 +2816,7 @@
         <AllowedRegions>Moderate;Colony01</AllowedRegions>
     </ModOp>
 
-    <!-- Madame Kahina (profile 78): prefer Cloves and Clove Oil at a premium -->
+    <!-- Madame Kahina (profile 78): prefer Cloves at a premium -->
     <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/MidGame/PreferedGoods/Item[Product='2001203024']" Path="/Values/Trader/Progression/MidGame/PreferedGoods">
         <Item>
             <Product>2001203024</Product>
@@ -2826,13 +2824,7 @@
             <ReputationMultiplier>2</ReputationMultiplier>
         </Item>
     </ModOp>
-    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/MidGame/PreferedGoods/Item[Product='2001203027']" Path="/Values/Trader/Progression/MidGame/PreferedGoods">
-        <Item>
-            <Product>2001203027</Product>
-            <PriceMultiplier>4</PriceMultiplier>
-            <ReputationMultiplier>2</ReputationMultiplier>
-        </Item>
-    </ModOp>
+    
     <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/LateMidGame/PreferedGoods/Item[Product='2001203024']" Path="/Values/Trader/Progression/LateMidGame/PreferedGoods">
         <Item>
             <Product>2001203024</Product>
@@ -2840,13 +2832,7 @@
             <ReputationMultiplier>2</ReputationMultiplier>
         </Item>
     </ModOp>
-    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/LateMidGame/PreferedGoods/Item[Product='2001203027']" Path="/Values/Trader/Progression/LateMidGame/PreferedGoods">
-        <Item>
-            <Product>2001203027</Product>
-            <PriceMultiplier>4</PriceMultiplier>
-            <ReputationMultiplier>2</ReputationMultiplier>
-        </Item>
-    </ModOp>
+    
     <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/LateGame/PreferedGoods/Item[Product='2001203024']" Path="/Values/Trader/Progression/LateGame/PreferedGoods">
         <Item>
             <Product>2001203024</Product>
@@ -2854,13 +2840,7 @@
             <ReputationMultiplier>2</ReputationMultiplier>
         </Item>
     </ModOp>
-    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/LateGame/PreferedGoods/Item[Product='2001203027']" Path="/Values/Trader/Progression/LateGame/PreferedGoods">
-        <Item>
-            <Product>2001203027</Product>
-            <PriceMultiplier>4</PriceMultiplier>
-            <ReputationMultiplier>2</ReputationMultiplier>
-        </Item>
-    </ModOp>
+    
     <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/EndGame/PreferedGoods/Item[Product='2001203024']" Path="/Values/Trader/Progression/EndGame/PreferedGoods">
         <Item>
             <Product>2001203024</Product>
@@ -2868,13 +2848,7 @@
             <ReputationMultiplier>2</ReputationMultiplier>
         </Item>
     </ModOp>
-    <ModOp Type="add" GUID="78" Condition="!~/Values/Trader/Progression/EndGame/PreferedGoods/Item[Product='2001203027']" Path="/Values/Trader/Progression/EndGame/PreferedGoods">
-        <Item>
-            <Product>2001203027</Product>
-            <PriceMultiplier>4</PriceMultiplier>
-            <ReputationMultiplier>2</ReputationMultiplier>
-        </Item>
-    </ModOp>
+    
 
     <!-- Anne Harlow pirate harbour in Zinjira (map-placed; profile 73 patched
          below with the same AllowedRegions merge as Kahina, profile 78).

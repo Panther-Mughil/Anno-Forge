@@ -7,8 +7,7 @@
            Berbere Grinder (2001203446)<- Teff Mill (114459), Africa
            Field Kitchen (2001203447) <- Pemmican Cookhouse (112668), Arctic
          Regional template, regional workforce and placeholder vanilla model
-         kept from the copy. Inputs are Cloves (2001203024), Cardamom
-         (2001203025) and the vanilla goods named in the design. Costs use
+         kept from the copy. Inputs are Cloves (2001203024) and the vanilla goods named in the design. Costs use
          coins (1010017) plus our own Mangrove Timber (2001203038) and Coral
          Stone (2001203039) only, never vanilla steel beams. Each output is
          our own product, so IsMainFactory is 1. Electrifiable is zeroed
@@ -455,11 +454,7 @@
                             <Amount>1</Amount>
                             <StorageAmount>4</StorageAmount>
                         </Item>
-                        <Item>
-                            <Product>2001203025</Product>
-                            <Amount>1</Amount>
-                            <StorageAmount>4</StorageAmount>
-                        </Item>
+                        
                     </FactoryInputs>
                     <FactoryOutputs>
                         <Item>
