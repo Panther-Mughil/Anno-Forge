@@ -106,4 +106,89 @@
             <Product>2001203040</Product>
         </Item>
     </ModOp>
+
+    <!-- Soko (2001203075) marketplace storage list, GUID 2001203044, the first
+         free slot after the product band 2001203020-2001203043 (proven free
+         with guid_free). Holds every good Waswahili (2001203010) and Waarabu
+         (2001203011) consume, per their PopulationInputs rows: Uji 2001203028,
+         Dried Tuna 2001203029, Kanga 2001203030, Palm Toddy 2001203031,
+         Halva 2001203032, Pilau 2001203033, Qahwa 2001203034,
+         Kofia 2001203035, Bakhoor 2001203036, Shisha 2001203037.
+         Excluded: Market (120020) and Mosque (2001203043) are IsAbstract and
+         cannot be stored; workforce products 2001203041 and 2001203042 are
+         not stored goods; Mangrove Timber 2001203038, Coral Stone 2001203039
+         and Lime Mortar 2001203040 are construction materials, not
+         resident-consumed goods. Shape copied from Land of Harvests
+         StandardMarketplaceMarudiaStorageList (2001202200). -->
+    <ModOp Type="addNextSibling" GUID="120058">
+        <Asset>
+            <Template>ProductStorageList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203044</GUID>
+                    <Name>StandardMarketplaceSokoStorageList</Name>
+                </Standard>
+                <ProductStorageList>
+                    <ProductList>
+                        <Item>
+                            <Product>2001203028</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203029</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203030</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203031</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203032</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203033</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203034</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203035</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203036</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203037</Product>
+                        </Item>
+                    </ProductList>
+                </ProductStorageList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Cross-region clove goods added to their own region's marketplace
+         list, each guarded so it is added once. Regions per the products'
+         AssociatedRegion: Clove Cake 2001203440 to Moderate (120057),
+         Mole 2001203441 to Colony (120058), Berbere 2001203442 to Africa
+         (122362), Spiced Pemmican 2001203443 to Arctic (120059). -->
+    <ModOp Type="add" GUID="120057" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203440']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203440</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120058" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203441']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203441</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="122362" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203442']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203442</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120059" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203443']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203443</Product>
+        </Item>
+    </ModOp>
 </ModOps>

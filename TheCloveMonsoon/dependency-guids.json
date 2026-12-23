@@ -27,6 +27,7 @@
       "2001203041": "Product Waswahili Workforce",
       "2001203042": "Product Waarabu Workforce",
       "2001203043": "Product Mosque",
+      "2001203044": "ProductStorageList Soko",
       "2001203010": "PopulationLevel7 Waswahili",
       "2001203011": "PopulationLevel7 Waarabu",
       "2001203012": "PopulationGroup7 Zinjira Population",
@@ -163,6 +164,14 @@
       "2001203475": "Text clove_q4_hint",
       "2001203476": "Text clove_q5_story",
       "2001203477": "Text clove_q5_hint"
+    }
+  },
+  "rice-newhorizons": {
+    "version": "1.0.1",
+    "source": "mod.io 4908997, [Shared] Rice (bundled in this mod, copied unchanged from Land of Harvests)",
+    "guids": {
+      "1440200": "Product Rice",
+      "1440251": "FarmBuilding IsMainFactory fake: Rice"
     }
   }
 }

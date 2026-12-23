@@ -1400,13 +1400,14 @@
     <!-- =====================================================================
          Cross-region clove goods unlock triggers, GUIDs 2001203326-2001203329.
          Each fires when the host region's target population tier reaches 50,
-         unlocks its own building (2001203444-2001203447), and re-arms on a
-         2 s ConditionTimer (Land of Harvests progression shape) so the
+         unlocks its own building (2001203444-2001203447) together with the
+         matching cross-region clove good (2001203440-2001203443), and re-arms
+         on a 2 s ConditionTimer (Land of Harvests progression shape) so the
          unlock is recovered after a host round trip. NOT gated on
          ConditionActiveSession: these must fire in the host region (Moderate,
          Colony01, Africa, Arctic), not inside Zinjira. -->
 
-    <!-- 2001203326 - Spice Bakery (2001203444) at 50 Artisans (15000002). -->
+    <!-- 2001203326 - Spice Bakery (2001203444) and Clove Cake (2001203440) at 50 Artisans (15000002). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -1438,6 +1439,9 @@
                                             <Item>
                                                 <Asset>2001203444</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>2001203440</Asset>
+                                            </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
                                 </Values>
@@ -1468,7 +1472,7 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001203327 - Mole Kitchen (2001203445) at 50 Obreros (15000006). -->
+    <!-- 2001203327 - Mole Kitchen (2001203445) and Mole (2001203441) at 50 Obreros (15000006). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -1500,67 +1504,8 @@
                                             <Item>
                                                 <Asset>2001203445</Asset>
                                             </Item>
-                                        </UnlockAssets>
-                                    </ActionUnlockAsset>
-                                </Values>
-                            </TriggerAction>
-                        </Item>
-                    </TriggerActions>
-                    <ResetTrigger>
-                        <Template>AutoCreateTrigger</Template>
-                        <Values>
-                            <Trigger>
-                                <TriggerCondition>
-                                    <Template>ConditionTimer</Template>
-                                    <Values>
-                                        <Condition />
-                                        <ConditionTimer>
-                                            <TimeLimit>2000</TimeLimit>
-                                        </ConditionTimer>
-                                    </Values>
-                                </TriggerCondition>
-                            </Trigger>
-                        </Values>
-                    </ResetTrigger>
-                </Trigger>
-                <TriggerSetup>
-                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
-                </TriggerSetup>
-            </Values>
-        </Asset>
-    </ModOp>
-
-    <!-- 2001203328 - Berbere Grinder (2001203446) at 50 Elders (114330). -->
-    <ModOp Type="addNextSibling" GUID="130248">
-        <Asset>
-            <Template>Trigger</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001203328</GUID>
-                    <Name>Clove Monsoon unlock: Berbere at 50 Elders</Name>
-                </Standard>
-                <Trigger>
-                    <TriggerCondition>
-                        <Template>ConditionPlayerCounter</Template>
-                        <Values>
-                            <Condition />
-                            <ConditionPlayerCounter>
-                                <PlayerCounter>PopulationByLevel</PlayerCounter>
-                                <Context>114330</Context>
-                                <CounterAmount>50</CounterAmount>
-                            </ConditionPlayerCounter>
-                        </Values>
-                    </TriggerCondition>
-                    <TriggerActions>
-                        <Item>
-                            <TriggerAction>
-                                <Template>ActionUnlockAsset</Template>
-                                <Values>
-                                    <Action />
-                                    <ActionUnlockAsset>
-                                        <UnlockAssets>
                                             <Item>
-                                                <Asset>2001203446</Asset>
+                                                <Asset>2001203441</Asset>
                                             </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
@@ -1592,7 +1537,72 @@
         </Asset>
     </ModOp>
 
-    <!-- 2001203329 - Field Kitchen (2001203447) at 50 Explorers (112642). -->
+    <!-- 2001203328 - Berbere Grinder (2001203446) and Berbere (2001203442) at 50 Elders (114330). -->
+    <ModOp Type="addNextSibling" GUID="130248">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203328</GUID>
+                    <Name>Clove Monsoon unlock: Berbere at 50 Elders</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>114330</Context>
+                                <CounterAmount>50</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>2001203446</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001203442</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <Template>AutoCreateTrigger</Template>
+                        <Values>
+                            <Trigger>
+                                <TriggerCondition>
+                                    <Template>ConditionTimer</Template>
+                                    <Values>
+                                        <Condition />
+                                        <ConditionTimer>
+                                            <TimeLimit>2000</TimeLimit>
+                                        </ConditionTimer>
+                                    </Values>
+                                </TriggerCondition>
+                            </Trigger>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <AutoRegisterTrigger>1</AutoRegisterTrigger>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001203329 - Field Kitchen (2001203447) and Spiced Pemmican (2001203443) at 50 Explorers (112642). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -1623,6 +1633,9 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>2001203447</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001203443</Asset>
                                             </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
