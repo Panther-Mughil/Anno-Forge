@@ -105,4 +105,27 @@
             </Values>
         </Asset>
     </ModOp>
+    <!-- Rice Fertility (2001203171), CM-27 brief 6 copy of Marudia Rice
+         Fertility (2001202241). Icon is our own copy of icon_paddy.png. -->
+    <ModOp Type="addNextSibling" GUID="1010571">
+        <Asset>
+            <Template>Fertility</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203171</GUID>
+                    <Name>Rice_Fertility</Name>
+                    <IconFilename>data/graphics/icons/icon_paddy.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Rice Fertility</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Fertility />
+            </Values>
+        </Asset>
+    </ModOp>
 </ModOps>

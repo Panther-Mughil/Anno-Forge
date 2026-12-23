@@ -102,7 +102,7 @@
         </Text>
         <Text>
             <GUID>2001203071</GUID>
-            <Text>Incense Burner</Text>
+            <Text>Bakhoor Perfumery</Text>
         </Text>
         <Text>
             <GUID>2001203072</GUID>
@@ -295,6 +295,58 @@
         <Text>
             <GUID>2001203141</GUID>
             <Text>Wanzuki</Text>
+        </Text>
+        <Text>
+            <GUID>2001203160</GUID>
+            <Text>Resin Harvester</Text>
+        </Text>
+        <Text>
+            <GUID>2001203161</GUID>
+            <Text>Rice Paddy</Text>
+        </Text>
+        <Text>
+            <GUID>2001203162</GUID>
+            <Text>Rice Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001203163</GUID>
+            <Text>Goat Farm</Text>
+        </Text>
+        <Text>
+            <GUID>2001203164</GUID>
+            <Text>Goat Pen</Text>
+        </Text>
+        <Text>
+            <GUID>2001203165</GUID>
+            <Text>Taa za Mafuta Maker</Text>
+        </Text>
+        <Text>
+            <GUID>2001203166</GUID>
+            <Text>Teak Lumberjack's Hut</Text>
+        </Text>
+        <Text>
+            <GUID>2001203167</GUID>
+            <Text>Teak Sawmill</Text>
+        </Text>
+        <Text>
+            <GUID>2001203168</GUID>
+            <Text>Sanduku Carpentry</Text>
+        </Text>
+        <Text>
+            <GUID>2001203169</GUID>
+            <Text>Tobacco Plantation</Text>
+        </Text>
+        <Text>
+            <GUID>2001203170</GUID>
+            <Text>Tobacco Field</Text>
+        </Text>
+        <Text>
+            <GUID>2001203180</GUID>
+            <Text>Taa za Mafuta</Text>
+        </Text>
+        <Text>
+            <GUID>2001203181</GUID>
+            <Text>Sanduku</Text>
         </Text>
     </ModOp>
 </ModOps>

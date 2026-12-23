@@ -125,18 +125,57 @@
         </Item>
     </ModOp>
 
+    <!-- CM-27 (brief 6) new goods: Frankincense 2001203150, Goat Meat
+         2001203151, Taa za Mafuta 2001203152, Teak 2001203153, Teak Planks
+         2001203154, Sanduku 2001203155. Brass (1010204) and Coconut Oil
+         (133095) are already in vanilla storage list 120055
+         (vanilla/assets.xml:665261-665837), so the imports need no patch. -->
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203150']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203150</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203151']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203151</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203152']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203152</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203153']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203153</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203154']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203154</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001203155']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>2001203155</Product>
+        </Item>
+    </ModOp>
+
     <!-- Soko (2001203075) marketplace storage list, GUID 2001203044. Holds
          every good Waswahili (2001203010) and Waarabu (2001203011) consume,
          per the plan table needs that exist after brief 5: Uji 2001203028,
          Kanga 2001203030, Mkeka 2001203110, Halva 2001203032,
          Wanzuki 2001203112, Pilau 2001203033, Bakhoor 2001203036,
-         Shisha 2001203037. Taa za Mafuta and Sanduku join in brief 6.
+         Shisha 2001203037, Taa za Mafuta 2001203152, Sanduku 2001203155.
          Excluded: Market (120020) and Mosque (2001203043) are IsAbstract and
-         cannot be stored; Honey 2001203111 is a raw good, not a resident
-         need; workforce products 2001203041 and 2001203042 are not stored
-         goods; Mangrove Timber 2001203038, Coral Stone 2001203039 and Lime
-         Mortar 2001203040 are construction materials. Shape copied from Land
-         of Harvests StandardMarketplaceMarudiaStorageList (2001202200). -->
+         cannot be stored; Honey 2001203111, Frankincense 2001203150 and Goat
+         Meat 2001203151 are raw goods, not resident needs; workforce products
+         2001203041 and 2001203042 are not stored goods; Mangrove Timber
+         2001203038, Coral Stone 2001203039, Lime Mortar 2001203040, Teak
+         2001203153 and Teak Planks 2001203154 are construction/intermediate
+         goods. Brass (1010204) and Coconut Oil (133095) are production inputs
+         imported through the warehouse, not resident needs. Shape copied from
+         Land of Harvests StandardMarketplaceMarudiaStorageList (2001202200). -->
     <ModOp Type="addNextSibling" GUID="120058">
         <Asset>
             <Template>ProductStorageList</Template>
@@ -170,6 +209,12 @@
                         </Item>
                         <Item>
                             <Product>2001203037</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203152</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203155</Product>
                         </Item>
                     </ProductList>
                 </ProductStorageList>

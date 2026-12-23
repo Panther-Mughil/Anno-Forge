@@ -77,10 +77,16 @@
                                 <Building>2001203092</Building>
                             </Item>
                             <Item>
+                                <Building>2001203088</Building>
+                            </Item>
+                            <Item>
                                 <Building>2001203085</Building>
                             </Item>
                             <Item>
-                                <Building>2001203088</Building>
+                                <Building>2001203180</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001203181</Building>
                             </Item>
                             <Item>
                                 <Building>2001203089</Building>
@@ -236,10 +242,10 @@
     <!-- END SORTED CATEGORY ZINJIRA PUBLIC SERVICES -->
 
     <!-- START SORTED CATEGORY ZINJIRA NEEDS -->
-    <!-- The finished-good chain cards for the plan-table needs after brief 5:
+    <!-- The finished-good chain cards for the plan-table needs after brief 6:
          Uji 3080, Kanga 3082, Mkeka 3140, Wanzuki 3141, Halva 3084,
-         Pilau 3085, Bakhoor 3088, Shisha 3089. Taa za Mafuta and Sanduku
-         join in brief 6. -->
+         Pilau 3085, Bakhoor 3088, Shisha 3089, Taa za Mafuta 3180,
+         Sanduku 3181. -->
     <ModOp Type="addNextSibling" GUID='2001203097'>
         <Asset>
             <Template>ConstructionCategory</Template>
@@ -268,6 +274,12 @@
                             </Item>
                             <Item>
                                 <Building>2001203085</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001203180</Building>
+                            </Item>
+                            <Item>
+                                <Building>2001203181</Building>
                             </Item>
                             <Item>
                                 <Building>2001203088</Building>

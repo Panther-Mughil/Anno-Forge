@@ -976,7 +976,7 @@
         </Asset>
     </ModOp>
 
-    <!-- Pilau Kitchen (2001203067): Pilau Spice (2001203026) + Rice (1440200) -> Pilau (2001203033) -->
+    <!-- Pilau Kitchen (2001203067): Rice (1440200) + Goat Meat (2001203151) + Cloves (2001203024) -> Pilau (2001203033) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ZinjiraFactoryBuilding7</Template>
@@ -1062,12 +1062,17 @@
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
-                            <Product>2001203026</Product>
+                            <Product>1440200</Product>
                             <Amount>1</Amount>
                             <StorageAmount>4</StorageAmount>
                         </Item>
                         <Item>
-                            <Product>1440200</Product>
+                            <Product>2001203151</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>4</StorageAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001203024</Product>
                             <Amount>1</Amount>
                             <StorageAmount>4</StorageAmount>
                         </Item>
@@ -1622,14 +1627,14 @@
         </Asset>
     </ModOp>
 
-    <!-- Incense Burner (2001203071): Resin (135086) + Clove Oil (2001203027) -> Bakhoor (2001203036) -->
+    <!-- Bakhoor Perfumery (2001203071, was Incense Burner): Frankincense (2001203150) + Cloves (2001203024) -> Bakhoor (2001203036) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ZinjiraFactoryBuilding7</Template>
             <Values>
                 <Standard>
                     <GUID>2001203071</GUID>
-                    <Name>Incense_Burner</Name>
+                    <Name>Bakhoor_Perfumery</Name>
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_tobacco.png</IconFilename>
                 </Standard>
                 <Building>
@@ -1676,7 +1681,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Incense Burner</Text>
+                            <Text>Bakhoor Perfumery</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>
@@ -1708,12 +1713,12 @@
                 <FactoryBase>
                     <FactoryInputs>
                         <Item>
-                            <Product>135086</Product>
+                            <Product>2001203150</Product>
                             <Amount>1</Amount>
                             <StorageAmount>4</StorageAmount>
                         </Item>
                         <Item>
-                            <Product>2001203027</Product>
+                            <Product>2001203024</Product>
                             <Amount>1</Amount>
                             <StorageAmount>4</StorageAmount>
                         </Item>
@@ -1786,7 +1791,7 @@
         </Asset>
     </ModOp>
 
-    <!-- Shisha Workshop (2001203072): Tobacco (1010252) + Clove Oil (2001203027) -> Shisha (2001203037) -->
+    <!-- Shisha Workshop (2001203072): Tobacco (1010252) + Cloves (2001203024) -> Shisha (2001203037) -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>ZinjiraFactoryBuilding7</Template>
@@ -1877,7 +1882,7 @@
                             <StorageAmount>4</StorageAmount>
                         </Item>
                         <Item>
-                            <Product>2001203027</Product>
+                            <Product>2001203024</Product>
                             <Amount>1</Amount>
                             <StorageAmount>4</StorageAmount>
                         </Item>
@@ -2382,6 +2387,336 @@
                 <Attackable>
                     <AttackableType>IslandBuilding</AttackableType>
                     <MaximumHitPoints>2000</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <EcoSystemProvider />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- CM-27 (brief 6) new processing buildings: Taa za Mafuta Maker
+         (2001203165) and Sanduku Carpentry (2001203168). Both use the
+         ZinjiraFactoryBuilding7 template (no electricity) and the Zinjira
+         processing-building pattern. -->
+
+    <!-- Taa za Mafuta Maker (2001203165): Brass (1010204, import) + Coconut
+         Oil (133095, import) -> Taa za Mafuta (2001203152). IsMainFactory 1. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ZinjiraFactoryBuilding7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203165</GUID>
+                    <Name>Taa_za_Mafuta_Maker</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_oil.png</IconFilename>
+                </Standard>
+                <Building>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>900</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>4</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>2</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/workshop_colony01_01/workshop_colony01_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Taa za Mafuta Maker</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200802</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>200601</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <MaterialType>Soil</MaterialType>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
+                <FactoryBase>
+                    <FactoryInputs>
+                        <Item>
+                            <Product>1010204</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>4</StorageAmount>
+                        </Item>
+                        <Item>
+                            <Product>133095</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>4</StorageAmount>
+                        </Item>
+                    </FactoryInputs>
+                    <FactoryOutputs>
+                        <Item>
+                            <Product>2001203152</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>4</StorageAmount>
+                        </Item>
+                    </FactoryOutputs>
+                    <CycleTime>60</CycleTime>
+                    <IsMainFactory>1</IsMainFactory>
+                </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>35</Amount>
+                            <InactiveAmount>18</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001203042</Product>
+                            <Amount>25</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>2250</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Industrializable />
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <QuestObject />
+                <EcoSystemProvider />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Sanduku Carpentry (2001203168): Teak Planks (2001203154) -> Sanduku
+         (2001203155). IsMainFactory 1. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ZinjiraFactoryBuilding7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203168</GUID>
+                    <Name>Sanduku_Carpentry</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_wooden_planks.png</IconFilename>
+                </Standard>
+                <Building>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>1000</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>4</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>2</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/workshop_colony01_01/workshop_colony01_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Sanduku Carpentry</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200802</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>200601</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <MaterialType>Soil</MaterialType>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
+                <FactoryBase>
+                    <FactoryInputs>
+                        <Item>
+                            <Product>2001203154</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>4</StorageAmount>
+                        </Item>
+                    </FactoryInputs>
+                    <FactoryOutputs>
+                        <Item>
+                            <Product>2001203155</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>4</StorageAmount>
+                        </Item>
+                    </FactoryOutputs>
+                    <CycleTime>60</CycleTime>
+                    <IsMainFactory>1</IsMainFactory>
+                </FactoryBase>
+                <LogisticNode />
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                    <DynamicEnvironmentType>None</DynamicEnvironmentType>
+                </AmbientMoodProvider>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>40</Amount>
+                            <InactiveAmount>20</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001203042</Product>
+                            <Amount>25</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>2250</MaximumHitPoints>
                     <SelfHealPerHealTick>4</SelfHealPerHealTick>
                 </Attackable>
                 <Pausable />

@@ -190,15 +190,13 @@
                     <Building>2001203067</Building>
                     <Tier1>
                         <Item>
-                            <Building>2001203066</Building>
-                            <Tier2>
-                                <Item>
-                                    <Building>2001203055</Building>
-                                </Item>
-                                <Item>
-                                    <Building>2001203056</Building>
-                                </Item>
-                            </Tier2>
+                            <Building>2001203161</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001203163</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001203055</Building>
                         </Item>
                     </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
@@ -289,12 +287,10 @@
                     <Building>2001203071</Building>
                     <Tier1>
                         <Item>
-                            <Building>2001203070</Building>
-                            <Tier2>
-                                <Item>
-                                    <Building>2001203055</Building>
-                                </Item>
-                            </Tier2>
+                            <Building>2001203160</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001203055</Building>
                         </Item>
                     </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
@@ -326,12 +322,10 @@
                     <Building>2001203072</Building>
                     <Tier1>
                         <Item>
-                            <Building>2001203070</Building>
-                            <Tier2>
-                                <Item>
-                                    <Building>2001203055</Building>
-                                </Item>
-                            </Tier2>
+                            <Building>2001203169</Building>
+                        </Item>
+                        <Item>
+                            <Building>2001203055</Building>
                         </Item>
                     </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
@@ -499,6 +493,72 @@
                     <LocaText>
                         <English>
                             <Text>Wanzuki</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Taa za Mafuta: Taa za Mafuta Maker (2001203165) takes Brass (1010204)
+         and Coconut Oil (133095), both imports, so no tier building. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203180</GUID>
+                    <Name>Taa za Mafuta chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_oil.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203165</Building>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Taa za Mafuta</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Sanduku: Teak Lumberjack's Hut (2001203166) -> Teak Sawmill
+         (2001203167) -> Sanduku Carpentry (2001203168). -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203181</GUID>
+                    <Name>Sanduku chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_wooden_planks.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>2001203168</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>2001203167</Building>
+                            <Tier2>
+                                <Item>
+                                    <Building>2001203166</Building>
+                                </Item>
+                            </Tier2>
+                        </Item>
+                    </Tier1>
+                    <InfoTipHeight>450</InfoTipHeight>
+                </ProductionChain>
+                <Locked />
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Sanduku</Text>
                             <Status>Exported</Status>
                         </English>
                     </LocaText>

@@ -236,5 +236,53 @@
             <GUID>2001203482</GUID>
             <Text>A spiced honey brew, fermented slowly in earthen jars.</Text>
         </Text>
+        <Text>
+            <GUID>2001203150</GUID>
+            <Text>Frankincense</Text>
+        </Text>
+        <Text>
+            <GUID>2001203483</GUID>
+            <Text>A fragrant resin tapped from Zinjira's trees and burned as incense.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203151</GUID>
+            <Text>Goat Meat</Text>
+        </Text>
+        <Text>
+            <GUID>2001203484</GUID>
+            <Text>Tender meat from the Zinjira goat pens, prized for the pot.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203152</GUID>
+            <Text>Taa za Mafuta</Text>
+        </Text>
+        <Text>
+            <GUID>2001203485</GUID>
+            <Text>A brass oil lamp that lights the evening hearth.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203153</GUID>
+            <Text>Teak</Text>
+        </Text>
+        <Text>
+            <GUID>2001203486</GUID>
+            <Text>Hard, golden teak logs felled for the box trade.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203154</GUID>
+            <Text>Teak Planks</Text>
+        </Text>
+        <Text>
+            <GUID>2001203487</GUID>
+            <Text>Teak sawn into smooth planks for fine carpentry.</Text>
+        </Text>
+        <Text>
+            <GUID>2001203155</GUID>
+            <Text>Sanduku</Text>
+        </Text>
+        <Text>
+            <GUID>2001203488</GUID>
+            <Text>A carved teak chest, the pride of a Zinjira household.</Text>
+        </Text>
     </ModOp>
 </ModOps>

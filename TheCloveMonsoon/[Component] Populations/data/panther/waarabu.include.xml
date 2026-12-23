@@ -2,19 +2,18 @@
     <!-- START - POPULATION - WAARABU -->
     <!-- Tier 2 of 2. Copy of the LandofHarvests Vanigar block (vanigar.include.xml),
          which is a hand-edited copy of vanilla Obreros (15000006).
-         CM-26 (brief 5) plan-table needs. Basic needs (SupplyWeight, count
+         CM-27 (brief 6) plan-table needs. Basic needs (SupplyWeight, count
          toward upgrade): the four Waswahili basics (Marketplace 120020,
          Uji 2001203028, Kanga 2001203030, Mkeka 2001203110) plus Bakhoor
-         2001203036 and Pilau 2001203033. SupplyWeight
-         5 + 4 + 3 + 3 + 4 + 4 = 23 after brief 5; Taa za Mafuta (3) and
-         Sanduku (4) join in brief 6 to make 30, the Waarabu Residence
-         ResidentMax.
+         2001203036, Pilau 2001203033, Taa za Mafuta 2001203152 and Sanduku
+         2001203155. SupplyWeight 5 + 4 + 3 + 3 + 4 + 4 + 3 + 4 = 30, the
+         Waarabu Residence ResidentMax.
          Luxury needs (HappinessValue only, do not count toward upgrade):
          Wanzuki 2001203112, Halva 2001203032, Shisha 2001203037,
          Mosque 2001203043.
          Unlock thresholds via AdditionalGlobalUnlockRequirement (the LoH pattern):
-         Bakhoor 1, Pilau 300, Shisha 300, Mosque 1000; Taa 600 and Sanduku
-         1000 in brief 6.
+         Bakhoor 1, Pilau 300, Taa za Mafuta 600, Sanduku 1000, Shisha 300,
+         Mosque 1000.
          The Waarabu Workforce product 2001203042 lives in [Component] Products. -->
 
     <!-- START WAARABU - PopulationLevel7 (anchor 15000006, Colony01 Population 2) -->
@@ -83,6 +82,28 @@
                             <AdditionalGlobalUnlockRequirement>
                                 <Population>2001203011</Population>
                                 <MinPopulationAmount>300</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001203152</Product>
+                            <Amount>0.0002</Amount>
+                            <SupplyWeight>3</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001203011</Population>
+                                <MinPopulationAmount>600</MinPopulationAmount>
+                            </AdditionalGlobalUnlockRequirement>
+                            <IsConsideredByAI>1</IsConsideredByAI>
+                        </Item>
+                        <Item>
+                            <Product>2001203155</Product>
+                            <Amount>0.0002</Amount>
+                            <SupplyWeight>4</SupplyWeight>
+                            <MoneyValue>25</MoneyValue>
+                            <AdditionalGlobalUnlockRequirement>
+                                <Population>2001203011</Population>
+                                <MinPopulationAmount>1000</MinPopulationAmount>
                             </AdditionalGlobalUnlockRequirement>
                             <IsConsideredByAI>1</IsConsideredByAI>
                         </Item>
@@ -187,6 +208,12 @@
                             <Product>2001203033</Product>
                         </Item>
                         <Item>
+                            <Product>2001203152</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203155</Product>
+                        </Item>
+                        <Item>
                             <Product>2001203112</Product>
                         </Item>
                         <Item>
@@ -263,7 +290,31 @@
                             <Product>2001203112</Product>
                         </Item>
                         <Item>
+                            <Product>2001203150</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203151</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203152</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203153</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203154</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203155</Product>
+                        </Item>
+                        <Item>
                             <Product>1440200</Product>
+                        </Item>
+                        <Item>
+                            <Product>1010204</Product>
+                        </Item>
+                        <Item>
+                            <Product>133095</Product>
                         </Item>
                         <Item>
                             <Product>1010251</Product>

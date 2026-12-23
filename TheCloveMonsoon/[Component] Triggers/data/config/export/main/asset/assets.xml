@@ -518,7 +518,7 @@
     <!-- 2001203317 - Waswahili 300.
          Unlocks the Waarabu tab (2001203094) and the upgrade-only Waarabu
          Residence (2001203074), and unhides the Waarabu 1 step items (Lime
-         Mortar chain 2001203092, Pilau chain 2001203085, Town Hall
+         Mortar chain 2001203092, Bakhoor chain 2001203088, Town Hall
          2001203079, Dhow Landing 2001203078). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
@@ -558,7 +558,7 @@
                                                 <Asset>2001203092</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001203085</Asset>
+                                                <Asset>2001203088</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001203079</Asset>
@@ -619,9 +619,10 @@
     </ModOp>
 
     <!-- 2001203318 - Waarabu 1.
-         Unlocks the Lime Mortar chain (2001203092), Pilau chain (2001203085),
-         Town Hall (2001203079) and Dhow Landing (2001203078), and unhides the
-         Qahwa chain (2001203086) and Shisha chain (2001203089). -->
+         Unlocks the Bakhoor chain (2001203088), Lime Mortar chain
+         (2001203092), Town Hall (2001203079) and Dhow Landing (2001203078),
+         and unhides the 300 step: Pilau chain (2001203085) and Shisha chain
+         (2001203089). CM-27 plan: Bakhoor unlocks at 1. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -649,10 +650,10 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001203092</Asset>
+                                                <Asset>2001203088</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>2001203085</Asset>
+                                                <Asset>2001203092</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001203079</Asset>
@@ -663,7 +664,7 @@
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
-                                                <Asset>2001203086</Asset>
+                                                <Asset>2001203085</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001203089</Asset>
@@ -721,8 +722,8 @@
     </ModOp>
 
     <!-- 2001203319 - Waarabu 300.
-         Unlocks the Qahwa chain (2001203086) and Shisha chain (2001203089),
-         and unhides the Kofia chain (2001203087). -->
+         Unlocks the Pilau chain (2001203085) and Shisha chain (2001203089),
+         and unhides the Taa za Mafuta chain (2001203180). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -750,7 +751,7 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001203086</Asset>
+                                                <Asset>2001203085</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001203089</Asset>
@@ -758,7 +759,7 @@
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
-                                                <Asset>2001203087</Asset>
+                                                <Asset>2001203180</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -813,8 +814,8 @@
     </ModOp>
 
     <!-- 2001203320 - Waarabu 600.
-         Unlocks the Kofia chain (2001203087) and unhides the Bakhoor chain
-         (2001203088) and the Mosque (2001203077). -->
+         Unlocks the Taa za Mafuta chain (2001203180) and unhides the Sanduku
+         chain (2001203181) and the Mosque (2001203077). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -842,12 +843,12 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001203087</Asset>
+                                                <Asset>2001203180</Asset>
                                             </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
-                                                <Asset>2001203088</Asset>
+                                                <Asset>2001203181</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001203077</Asset>
@@ -905,7 +906,7 @@
     </ModOp>
 
     <!-- 2001203321 - Waarabu 1000.
-         Unlocks the Bakhoor chain (2001203088) and the Mosque (2001203077).
+         Unlocks the Sanduku chain (2001203181) and the Mosque (2001203077).
          Final step; nothing left to unhide. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
@@ -934,7 +935,7 @@
                                     <ActionUnlockAsset>
                                         <UnlockAssets>
                                             <Item>
-                                                <Asset>2001203088</Asset>
+                                                <Asset>2001203181</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001203077</Asset>
