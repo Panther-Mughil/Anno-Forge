@@ -1,0 +1,460 @@
+<ModOps>
+    <!-- LoH - specialist item target lists for Marudia buildings.
+         Joins every Marudia building to the ItemEffectTargetPool lists its New World
+         counterpart is on (brief 2026-12-24T123000). Method: Type="add" ModOps on
+         /Values/ItemEffectTargetPool/EffectTargetGUIDs, one Item per list, guarded by
+         a negative Condition so a second load cannot duplicate the entry.
+         GUID band: buildings are the LoH Buildables band (2001202000-2001202499);
+         list GUIDs are vanilla. Excluded: scenario/event lists (S03_, GGJ, DLC),
+         DONT USE maintenance lists, one-tier residence lists, lists whose
+         counterpart includes our building in a wrong one-good chain (192566 for
+         farms, 192435 beer, 190842/191042 for oil presses). -->
+
+    <!-- Uzhavar Residence (2001202104) -->
+    <ModOp Type="add" GUID="25677" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202104']"><Item><GUID>2001202104</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190762" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202104']"><Item><GUID>2001202104</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193957" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202104']"><Item><GUID>2001202104</GUID></Item></ModOp>
+
+    <!-- Vanigar Residence (2001202106) -->
+    <ModOp Type="add" GUID="25677" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202106']"><Item><GUID>2001202106</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190762" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202106']"><Item><GUID>2001202106</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193957" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202106']"><Item><GUID>2001202106</GUID></Item></ModOp>
+
+    <!-- Sandhai (Marketplace) (2001202102) -->
+    <ModOp Type="add" GUID="191501" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202102']"><Item><GUID>2001202102</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191540" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202102']"><Item><GUID>2001202102</GUID></Item></ModOp>
+
+    <!-- Pearl_Millet_Farm (2001202108) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202108']"><Item><GUID>2001202108</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202108']"><Item><GUID>2001202108</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202108']"><Item><GUID>2001202108</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202108']"><Item><GUID>2001202108</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="144187" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202108']"><Item><GUID>2001202108</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202108']"><Item><GUID>2001202108</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202108']"><Item><GUID>2001202108</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191472" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202108']"><Item><GUID>2001202108</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202108']"><Item><GUID>2001202108</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202108']"><Item><GUID>2001202108</GUID></Item></ModOp>
+
+    <!-- Koozh Kitchen (2001202109) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202109']"><Item><GUID>2001202109</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202109']"><Item><GUID>2001202109</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202109']"><Item><GUID>2001202109</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202109']"><Item><GUID>2001202109</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190897" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202109']"><Item><GUID>2001202109</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202109']"><Item><GUID>2001202109</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202109']"><Item><GUID>2001202109</GUID></Item></ModOp>
+
+    <!-- Pit_Loom_Workshop (2001202110) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202110']"><Item><GUID>2001202110</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202110']"><Item><GUID>2001202110</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202110']"><Item><GUID>2001202110</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190890" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202110']"><Item><GUID>2001202110</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202110']"><Item><GUID>2001202110</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202110']"><Item><GUID>2001202110</GUID></Item></ModOp>
+
+    <!-- Paai_Weaver (2001202111) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202111']"><Item><GUID>2001202111</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202111']"><Item><GUID>2001202111</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202111']"><Item><GUID>2001202111</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190890" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202111']"><Item><GUID>2001202111</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202111']"><Item><GUID>2001202111</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202111']"><Item><GUID>2001202111</GUID></Item></ModOp>
+
+    <!-- Coconut Grove (2001202112) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']"><Item><GUID>2001202112</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']"><Item><GUID>2001202112</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25736" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']"><Item><GUID>2001202112</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']"><Item><GUID>2001202112</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']"><Item><GUID>2001202112</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']"><Item><GUID>2001202112</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190778" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']"><Item><GUID>2001202112</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']"><Item><GUID>2001202112</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']"><Item><GUID>2001202112</GUID></Item></ModOp>
+
+    <!-- Toddy_Tavern (2001202113) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202113']"><Item><GUID>2001202113</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202113']"><Item><GUID>2001202113</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202113']"><Item><GUID>2001202113</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202113']"><Item><GUID>2001202113</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190901" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202113']"><Item><GUID>2001202113</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="192566" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202113']"><Item><GUID>2001202113</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193778" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202113']"><Item><GUID>2001202113</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202113']"><Item><GUID>2001202113</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202113']"><Item><GUID>2001202113</GUID></Item></ModOp>
+
+    <!-- Paddy Farm (2001202114) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202114']"><Item><GUID>2001202114</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202114']"><Item><GUID>2001202114</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202114']"><Item><GUID>2001202114</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202114']"><Item><GUID>2001202114</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="144187" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202114']"><Item><GUID>2001202114</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202114']"><Item><GUID>2001202114</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202114']"><Item><GUID>2001202114</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191472" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202114']"><Item><GUID>2001202114</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202114']"><Item><GUID>2001202114</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202114']"><Item><GUID>2001202114</GUID></Item></ModOp>
+
+    <!-- Rice Mill (2001202115) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202115']"><Item><GUID>2001202115</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202115']"><Item><GUID>2001202115</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202115']"><Item><GUID>2001202115</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190897" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202115']"><Item><GUID>2001202115</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202115']"><Item><GUID>2001202115</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202115']"><Item><GUID>2001202115</GUID></Item></ModOp>
+
+    <!-- Rice_Kitchen (2001202116) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202116']"><Item><GUID>2001202116</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202116']"><Item><GUID>2001202116</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202116']"><Item><GUID>2001202116</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202116']"><Item><GUID>2001202116</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190897" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202116']"><Item><GUID>2001202116</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202116']"><Item><GUID>2001202116</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202116']"><Item><GUID>2001202116</GUID></Item></ModOp>
+
+    <!-- Sugar Cane Plantation (2001202117) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202117']"><Item><GUID>2001202117</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202117']"><Item><GUID>2001202117</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202117']"><Item><GUID>2001202117</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202117']"><Item><GUID>2001202117</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="144187" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202117']"><Item><GUID>2001202117</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202117']"><Item><GUID>2001202117</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202117']"><Item><GUID>2001202117</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191472" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202117']"><Item><GUID>2001202117</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202117']"><Item><GUID>2001202117</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202117']"><Item><GUID>2001202117</GUID></Item></ModOp>
+
+    <!-- Flax Farm (2001202120) -->
+    <ModOp Type="add" GUID="125109" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202120']"><Item><GUID>2001202120</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202120']"><Item><GUID>2001202120</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202120']"><Item><GUID>2001202120</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202120']"><Item><GUID>2001202120</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193955" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202120']"><Item><GUID>2001202120</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202120']"><Item><GUID>2001202120</GUID></Item></ModOp>
+
+    <!-- Linen_Mill (2001202121) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202121']"><Item><GUID>2001202121</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202121']"><Item><GUID>2001202121</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202121']"><Item><GUID>2001202121</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190890" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202121']"><Item><GUID>2001202121</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202121']"><Item><GUID>2001202121</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202121']"><Item><GUID>2001202121</GUID></Item></ModOp>
+
+    <!-- Angavastram_Loom (2001202122) -->
+    <ModOp Type="add" GUID="24350" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202122']"><Item><GUID>2001202122</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202122']"><Item><GUID>2001202122</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202122']"><Item><GUID>2001202122</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202122']"><Item><GUID>2001202122</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202122']"><Item><GUID>2001202122</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190890" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202122']"><Item><GUID>2001202122</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202122']"><Item><GUID>2001202122</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202122']"><Item><GUID>2001202122</GUID></Item></ModOp>
+
+    <!-- Palm Farm (2001202123) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']"><Item><GUID>2001202123</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']"><Item><GUID>2001202123</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25736" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']"><Item><GUID>2001202123</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']"><Item><GUID>2001202123</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']"><Item><GUID>2001202123</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']"><Item><GUID>2001202123</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190778" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']"><Item><GUID>2001202123</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']"><Item><GUID>2001202123</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']"><Item><GUID>2001202123</GUID></Item></ModOp>
+
+    <!-- Manuscript_Maker (2001202124) -->
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202124']"><Item><GUID>2001202124</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193960" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202124']"><Item><GUID>2001202124</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202124']"><Item><GUID>2001202124</GUID></Item></ModOp>
+
+    <!-- Cattle Farm (2001202125) -->
+    <ModOp Type="add" GUID="5844" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']"><Item><GUID>2001202125</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']"><Item><GUID>2001202125</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']"><Item><GUID>2001202125</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']"><Item><GUID>2001202125</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']"><Item><GUID>2001202125</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="144187" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']"><Item><GUID>2001202125</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']"><Item><GUID>2001202125</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190872" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']"><Item><GUID>2001202125</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']"><Item><GUID>2001202125</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193958" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']"><Item><GUID>2001202125</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']"><Item><GUID>2001202125</GUID></Item></ModOp>
+
+    <!-- Tannery (2001202126) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202126']"><Item><GUID>2001202126</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202126']"><Item><GUID>2001202126</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202126']"><Item><GUID>2001202126</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202126']"><Item><GUID>2001202126</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202126']"><Item><GUID>2001202126</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202126']"><Item><GUID>2001202126</GUID></Item></ModOp>
+
+    <!-- Chappal_Cobbler (2001202127) -->
+    <ModOp Type="add" GUID="190890" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202127']"><Item><GUID>2001202127</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202127']"><Item><GUID>2001202127</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193875" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202127']"><Item><GUID>2001202127</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202127']"><Item><GUID>2001202127</GUID></Item></ModOp>
+
+    <!-- Betel Farm (2001202128) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202128']"><Item><GUID>2001202128</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202128']"><Item><GUID>2001202128</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202128']"><Item><GUID>2001202128</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202128']"><Item><GUID>2001202128</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="144187" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202128']"><Item><GUID>2001202128</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202128']"><Item><GUID>2001202128</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202128']"><Item><GUID>2001202128</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191472" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202128']"><Item><GUID>2001202128</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202128']"><Item><GUID>2001202128</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202128']"><Item><GUID>2001202128</GUID></Item></ModOp>
+
+    <!-- Areca Grove (2001202129) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202129']"><Item><GUID>2001202129</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202129']"><Item><GUID>2001202129</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202129']"><Item><GUID>2001202129</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="144187" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202129']"><Item><GUID>2001202129</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202129']"><Item><GUID>2001202129</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202129']"><Item><GUID>2001202129</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191472" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202129']"><Item><GUID>2001202129</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202129']"><Item><GUID>2001202129</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202129']"><Item><GUID>2001202129</GUID></Item></ModOp>
+
+    <!-- Betel_Stall (2001202130) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202130']"><Item><GUID>2001202130</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202130']"><Item><GUID>2001202130</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202130']"><Item><GUID>2001202130</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202130']"><Item><GUID>2001202130</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202130']"><Item><GUID>2001202130</GUID></Item></ModOp>
+
+    <!-- Jasmine Farm (2001202131) -->
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202131']"><Item><GUID>2001202131</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202131']"><Item><GUID>2001202131</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191472" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202131']"><Item><GUID>2001202131</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202131']"><Item><GUID>2001202131</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202131']"><Item><GUID>2001202131</GUID></Item></ModOp>
+
+    <!-- Attar_Still (2001202132) -->
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202132']"><Item><GUID>2001202132</GUID></Item></ModOp>
+
+    <!-- Coconut Oil Press (2001202133) -->
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202133']"><Item><GUID>2001202133</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202133']"><Item><GUID>2001202133</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202133']"><Item><GUID>2001202133</GUID></Item></ModOp>
+
+    <!-- Cotton Farm (2001202134) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202134']"><Item><GUID>2001202134</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202134']"><Item><GUID>2001202134</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202134']"><Item><GUID>2001202134</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="144187" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202134']"><Item><GUID>2001202134</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202134']"><Item><GUID>2001202134</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202134']"><Item><GUID>2001202134</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191472" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202134']"><Item><GUID>2001202134</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202134']"><Item><GUID>2001202134</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202134']"><Item><GUID>2001202134</GUID></Item></ModOp>
+
+    <!-- Therukoothu Theatre (2001202135) -->
+    <ModOp Type="add" GUID="190784" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202135']"><Item><GUID>2001202135</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191501" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202135']"><Item><GUID>2001202135</GUID></Item></ModOp>
+
+    <!-- Reed_Farm (2001202139) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202139']"><Item><GUID>2001202139</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202139']"><Item><GUID>2001202139</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202139']"><Item><GUID>2001202139</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202139']"><Item><GUID>2001202139</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="144187" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202139']"><Item><GUID>2001202139</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202139']"><Item><GUID>2001202139</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202139']"><Item><GUID>2001202139</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191472" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202139']"><Item><GUID>2001202139</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202139']"><Item><GUID>2001202139</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202139']"><Item><GUID>2001202139</GUID></Item></ModOp>
+
+    <!-- Timber_Yard (2001202140) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202140']"><Item><GUID>2001202140</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202140']"><Item><GUID>2001202140</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25736" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202140']"><Item><GUID>2001202140</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202140']"><Item><GUID>2001202140</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202140']"><Item><GUID>2001202140</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190914" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202140']"><Item><GUID>2001202140</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202140']"><Item><GUID>2001202140</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202140']"><Item><GUID>2001202140</GUID></Item></ModOp>
+
+    <!-- Lumberjack (2001202141) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202141']"><Item><GUID>2001202141</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202141']"><Item><GUID>2001202141</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25736" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202141']"><Item><GUID>2001202141</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202141']"><Item><GUID>2001202141</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202141']"><Item><GUID>2001202141</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202141']"><Item><GUID>2001202141</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190778" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202141']"><Item><GUID>2001202141</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202141']"><Item><GUID>2001202141</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202141']"><Item><GUID>2001202141</GUID></Item></ModOp>
+
+    <!-- Trade_Union (2001202142) -->
+    <ModOp Type="add" GUID="193990" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202142']"><Item><GUID>2001202142</GUID></Item></ModOp>
+
+    <!-- Fire_Station (2001202143) -->
+    <ModOp Type="add" GUID="190775" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202143']"><Item><GUID>2001202143</GUID></Item></ModOp>
+
+    <!-- Police_Station (2001202144) -->
+    <ModOp Type="add" GUID="190776" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202144']"><Item><GUID>2001202144</GUID></Item></ModOp>
+
+    <!-- Clay_Pit (2001202145) -->
+    <ModOp Type="add" GUID="7284" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']"><Item><GUID>2001202145</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']"><Item><GUID>2001202145</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']"><Item><GUID>2001202145</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']"><Item><GUID>2001202145</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']"><Item><GUID>2001202145</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190886" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']"><Item><GUID>2001202145</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191592" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']"><Item><GUID>2001202145</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']"><Item><GUID>2001202145</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']"><Item><GUID>2001202145</GUID></Item></ModOp>
+
+    <!-- Brick_Factory (2001202146) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202146']"><Item><GUID>2001202146</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202146']"><Item><GUID>2001202146</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202146']"><Item><GUID>2001202146</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202146']"><Item><GUID>2001202146</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190918" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202146']"><Item><GUID>2001202146</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202146']"><Item><GUID>2001202146</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202146']"><Item><GUID>2001202146</GUID></Item></ModOp>
+
+    <!-- Hospital (2001202147) -->
+    <ModOp Type="add" GUID="190777" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202147']"><Item><GUID>2001202147</GUID></Item></ModOp>
+
+    <!-- Town_Hall (2001202148) -->
+    <ModOp Type="add" GUID="190781" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202148']"><Item><GUID>2001202148</GUID></Item></ModOp>
+
+    <!-- Depot (2001202157) -->
+    <ModOp Type="add" GUID="191508" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202157']"><Item><GUID>2001202157</GUID></Item></ModOp>
+
+    <!-- Harbourmasters_Office (2001202158) -->
+    <ModOp Type="add" GUID="191508" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202158']"><Item><GUID>2001202158</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202158']"><Item><GUID>2001202158</GUID></Item></ModOp>
+
+    <!-- Mounted_Guns (2001202159) -->
+    <ModOp Type="add" GUID="191443" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202159']"><Item><GUID>2001202159</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193986" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202159']"><Item><GUID>2001202159</GUID></Item></ModOp>
+
+    <!-- Cannon_Tower (2001202173) -->
+    <ModOp Type="add" GUID="191443" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202173']"><Item><GUID>2001202173</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193986" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202173']"><Item><GUID>2001202173</GUID></Item></ModOp>
+
+    <!-- Pier (2001202174) -->
+    <ModOp Type="add" GUID="191508" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202174']"><Item><GUID>2001202174</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193480" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202174']"><Item><GUID>2001202174</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193897" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202174']"><Item><GUID>2001202174</GUID></Item></ModOp>
+
+    <!-- Repair_Crane (2001202175) -->
+    <ModOp Type="add" GUID="191508" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202175']"><Item><GUID>2001202175</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191887" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202175']"><Item><GUID>2001202175</GUID></Item></ModOp>
+
+    <!-- Commuter_Pier (2001202176) -->
+    <ModOp Type="add" GUID="191508" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202176']"><Item><GUID>2001202176</GUID></Item></ModOp>
+
+    <!-- Baskets_Workshop (2001202179) -->
+    <ModOp Type="add" GUID="24350" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202179']"><Item><GUID>2001202179</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202179']"><Item><GUID>2001202179</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202179']"><Item><GUID>2001202179</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202179']"><Item><GUID>2001202179</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202179']"><Item><GUID>2001202179</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190890" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202179']"><Item><GUID>2001202179</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202179']"><Item><GUID>2001202179</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202179']"><Item><GUID>2001202179</GUID></Item></ModOp>
+
+    <!-- Sesame_Farm (2001202180) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202180']"><Item><GUID>2001202180</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202180']"><Item><GUID>2001202180</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202180']"><Item><GUID>2001202180</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202180']"><Item><GUID>2001202180</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="144187" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202180']"><Item><GUID>2001202180</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202180']"><Item><GUID>2001202180</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202180']"><Item><GUID>2001202180</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191472" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202180']"><Item><GUID>2001202180</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202180']"><Item><GUID>2001202180</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202180']"><Item><GUID>2001202180</GUID></Item></ModOp>
+
+    <!-- Sesame_Oil_Press (2001202181) -->
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202181']"><Item><GUID>2001202181</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202181']"><Item><GUID>2001202181</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202181']"><Item><GUID>2001202181</GUID></Item></ModOp>
+
+    <!-- Jaggery Mill (2001202090) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202090']"><Item><GUID>2001202090</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202090']"><Item><GUID>2001202090</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202090']"><Item><GUID>2001202090</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190897" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202090']"><Item><GUID>2001202090</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202090']"><Item><GUID>2001202090</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202090']"><Item><GUID>2001202090</GUID></Item></ModOp>
+
+    <!-- Arrak Distillery (2001202091) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']"><Item><GUID>2001202091</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']"><Item><GUID>2001202091</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']"><Item><GUID>2001202091</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']"><Item><GUID>2001202091</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190901" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']"><Item><GUID>2001202091</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="192566" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']"><Item><GUID>2001202091</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193778" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']"><Item><GUID>2001202091</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']"><Item><GUID>2001202091</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']"><Item><GUID>2001202091</GUID></Item></ModOp>
+
+    <!-- Wheat Farm (2001202092) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']"><Item><GUID>2001202092</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']"><Item><GUID>2001202092</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']"><Item><GUID>2001202092</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']"><Item><GUID>2001202092</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="144187" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']"><Item><GUID>2001202092</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']"><Item><GUID>2001202092</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']"><Item><GUID>2001202092</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191472" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']"><Item><GUID>2001202092</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']"><Item><GUID>2001202092</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']"><Item><GUID>2001202092</GUID></Item></ModOp>
+
+    <!-- Flour Mill (2001202093) -->
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202093']"><Item><GUID>2001202093</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193875" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202093']"><Item><GUID>2001202093</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202093']"><Item><GUID>2001202093</GUID></Item></ModOp>
+
+    <!-- Halwa Kitchen (2001202094) -->
+    <ModOp Type="add" GUID="190897" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202094']"><Item><GUID>2001202094</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202094']"><Item><GUID>2001202094</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193875" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202094']"><Item><GUID>2001202094</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202094']"><Item><GUID>2001202094</GUID></Item></ModOp>
+
+    <!-- Coffee Plantation (2001202095) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']"><Item><GUID>2001202095</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']"><Item><GUID>2001202095</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']"><Item><GUID>2001202095</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']"><Item><GUID>2001202095</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="144187" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']"><Item><GUID>2001202095</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190011" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']"><Item><GUID>2001202095</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190865" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']"><Item><GUID>2001202095</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="191472" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']"><Item><GUID>2001202095</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']"><Item><GUID>2001202095</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']"><Item><GUID>2001202095</GUID></Item></ModOp>
+
+    <!-- Coffee Roaster (2001202096) -->
+    <ModOp Type="add" GUID="25599" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202096']"><Item><GUID>2001202096</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25608" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202096']"><Item><GUID>2001202096</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="25767" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202096']"><Item><GUID>2001202096</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="139859" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202096']"><Item><GUID>2001202096</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="190901" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202096']"><Item><GUID>2001202096</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193778" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202096']"><Item><GUID>2001202096</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202096']"><Item><GUID>2001202096</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202096']"><Item><GUID>2001202096</GUID></Item></ModOp>
+
+    <!-- Brass Smith (2001202097) -->
+    <ModOp Type="add" GUID="190842" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202097']"><Item><GUID>2001202097</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193771" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202097']"><Item><GUID>2001202097</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193856" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202097']"><Item><GUID>2001202097</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193875" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202097']"><Item><GUID>2001202097</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="6000018" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202097']"><Item><GUID>2001202097</GUID></Item></ModOp>
+
+    <!-- Flame_Tower (2001202494) -->
+    <ModOp Type="add" GUID="191443" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202494']"><Item><GUID>2001202494</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193986" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202494']"><Item><GUID>2001202494</GUID></Item></ModOp>
+
+    <!-- Anti_Armour_Gun (2001202495) -->
+    <ModOp Type="add" GUID="191443" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202495']"><Item><GUID>2001202495</GUID></Item></ModOp>
+    <ModOp Type="add" GUID="193986" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202495']"><Item><GUID>2001202495</GUID></Item></ModOp>
+
+    <!-- Post Office (2001202496) -->
+    <ModOp Type="add" GUID="4455" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202496']"><Item><GUID>2001202496</GUID></Item></ModOp>
+
+</ModOps>
