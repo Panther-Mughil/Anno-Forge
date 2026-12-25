@@ -25,7 +25,7 @@
                             <Level>2001202031</Level>
                         </Item>
                     </PopulationLevels>
-                    <Regional>Colony01</Regional>
+                    <Regional>Mod1</Regional>
                 </PopulationGroup7>
             </Values>
         </Asset>
@@ -200,8 +200,8 @@
     <!-- Vanilla Colony01 values are 1.262857 (tier 1) and 3.00122 (tier 2);
          use the same values for the matching Marudia tiers. -->
     <ModOp Type="add" GUID="142977"
-        Condition="!~/Values/GoodValueBalancing/WorkforceData/Colony01/Tiers/Item[WorkforceGUID='2001202027']"
-        Path="/Values/GoodValueBalancing/WorkforceData/Colony01/Tiers">
+        Condition="!~/Values/GoodValueBalancing/WorkforceData/Mod1/Tiers/Item[WorkforceGUID='2001202027']"
+        Path="/Values/GoodValueBalancing/WorkforceData/Mod1/Tiers">
         <Item>
             <WorkforceValue>1.262857</WorkforceValue>
             <WorkforceGUID>2001202027</WorkforceGUID>
@@ -212,4 +212,23 @@
         </Item>
     </ModOp>
     <!-- END ADD WORKFORCE VALUES TO GOODVALUEBALANCING -->
+
+    <!-- START ADD MARUDIA WORKFORCES TO MOD1 COMMUTER PIER LIST -->
+    <!-- SBR owns the Mod1 WorkforceToRegion container on ObjectmenuCommuterHarbourScene
+         (501065); add only Marudia's own workforce rows for the commuter pier. -->
+    <ModOp Type="add" GUID="501065"
+        Condition="!~/Values/ObjectmenuCommuterHarbourScene/WorkforceToRegion/Mod1/WorkforceList/Item[Workforce='2001202027']"
+        Path="/Values/ObjectmenuCommuterHarbourScene/WorkforceToRegion/Mod1/WorkforceList">
+        <Item>
+            <Workforce>2001202027</Workforce>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="501065"
+        Condition="!~/Values/ObjectmenuCommuterHarbourScene/WorkforceToRegion/Mod1/WorkforceList/Item[Workforce='2001202037']"
+        Path="/Values/ObjectmenuCommuterHarbourScene/WorkforceToRegion/Mod1/WorkforceList">
+        <Item>
+            <Workforce>2001202037</Workforce>
+        </Item>
+    </ModOp>
+    <!-- END ADD MARUDIA WORKFORCES TO MOD1 COMMUTER PIER LIST -->
 </ModOps>

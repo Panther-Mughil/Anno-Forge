@@ -20,7 +20,7 @@
                             </Text>
                             <Blocking />
                             <Building>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Cost />
                             <Selection>
@@ -108,8 +108,8 @@
                             </Text>
                             <Blocking />
                             <Building>
-                              <PickingAsset>101323</PickingAsset>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <PickingAsset>2001202136</PickingAsset>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Cost />
                             <Selection>
@@ -267,8 +267,8 @@
                             </Text>
                             <Blocking />
                             <Building>
-                              <PickingAsset>101323</PickingAsset>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <PickingAsset>2001202136</PickingAsset>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Cost>
                               <Costs>

@@ -22,7 +22,7 @@
                 <Building>
                     <BuildingType>BuildingModule</BuildingType>
                     <BuildingCategoryName>269960</BuildingCategoryName>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                     <SecondPartyRelevant>0</SecondPartyRelevant>
                 </Building>
                 <Blocking />

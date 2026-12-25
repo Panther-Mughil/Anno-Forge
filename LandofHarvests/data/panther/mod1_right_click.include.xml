@@ -1,0 +1,62 @@
+<ModOps>
+    <!-- Brief 9: Marudia entries in RightClickMenu (500107) Mod1 RightClickBuildings.
+         Vanilla shape (CONTRACT.md section 9.3 and vanilla 500107): one Item per
+         building, Config/CustomizableButtonConfig with CustomizableBuilding and
+         BuildingInfotip 500132. Vanilla New World entries use the chain's main
+         <Building> (101261 Sawmill/Timber Factory), not its Tier1 Lumberjack's
+         Hut (101260); Marudia's Timber chain (2001202171) has main Building
+         2001202140 Timber Yard and Tier1 2001202141 Lumberjack, so the chain
+         entry is 2001202140. Every building is AssociatedRegions Mod1. -->
+    <ModOp Type="add" GUID="500107" Path="/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings" Condition="!~/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings/Item[Config/Values/CustomizableButtonConfig/CustomizableBuilding='2001202104']">
+        <Item>
+            <Config>
+                <Template>CustomizableButtonConfig</Template>
+                <Values>
+                    <CustomizableButtonConfig>
+                        <CustomizableBuilding>2001202104</CustomizableBuilding>
+                        <BuildingInfotip>500132</BuildingInfotip>
+                    </CustomizableButtonConfig>
+                </Values>
+            </Config>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="500107" Path="/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings" Condition="!~/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings/Item[Config/Values/CustomizableButtonConfig/CustomizableBuilding='2001202102']">
+        <Item>
+            <Config>
+                <Template>CustomizableButtonConfig</Template>
+                <Values>
+                    <CustomizableButtonConfig>
+                        <CustomizableBuilding>2001202102</CustomizableBuilding>
+                        <BuildingInfotip>500132</BuildingInfotip>
+                    </CustomizableButtonConfig>
+                </Values>
+            </Config>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="500107" Path="/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings" Condition="!~/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings/Item[Config/Values/CustomizableButtonConfig/CustomizableBuilding='2001202136']">
+        <Item>
+            <Config>
+                <Template>CustomizableButtonConfig</Template>
+                <Values>
+                    <CustomizableButtonConfig>
+                        <CustomizableBuilding>2001202136</CustomizableBuilding>
+                        <BuildingInfotip>500132</BuildingInfotip>
+                    </CustomizableButtonConfig>
+                </Values>
+            </Config>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="500107" Path="/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings" Condition="!~/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings/Item[Config/Values/CustomizableButtonConfig/CustomizableBuilding='2001202140']">
+        <Item>
+            <Config>
+                <Template>CustomizableButtonConfig</Template>
+                <Values>
+                    <CustomizableButtonConfig>
+                        <CustomizableBuilding>2001202140</CustomizableBuilding>
+                        <BuildingInfotip>500132</BuildingInfotip>
+                    </CustomizableButtonConfig>
+                </Values>
+            </Config>
+        </Item>
+    </ModOp>
+</ModOps>

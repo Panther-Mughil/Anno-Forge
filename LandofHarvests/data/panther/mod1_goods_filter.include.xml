@@ -1,0 +1,322 @@
+<ModOps>
+    <!-- Brief 9: add every storable good of the Marudia Enclave to SBR's Mod1 goods
+         filter lists. Targets are SBR's six lists (CONTRACT.md section 9.1):
+           All goods 2001228058
+           Consumer Goods 2001228059
+           Agricultural Products 2001228062
+           Intermediate Products 2001228063
+         Each good appears once in All goods and once in its group; the negative
+         Condition keeps every add idempotent on reload and safe when two Enclaves
+         share a good. Own ProductCategory codes: 11702 Resource -> Agricultural,
+         11703 Processing Good -> Intermediate, 11704 Supply Good and 11705
+         Happiness Good -> Consumer. Shared goods (Rice, Palm Leaves, Arrak) are
+         ProductCategory 11702 -> Agricultural. -->
+
+    <!-- Consumer Goods (2001228059), 12 goods -->
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202060']">
+        <Item>
+            <Product>2001202060</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202060']">
+        <Item>
+            <Product>2001202060</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202061']">
+        <Item>
+            <Product>2001202061</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202061']">
+        <Item>
+            <Product>2001202061</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202062']">
+        <Item>
+            <Product>2001202062</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202062']">
+        <Item>
+            <Product>2001202062</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202063']">
+        <Item>
+            <Product>2001202063</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202063']">
+        <Item>
+            <Product>2001202063</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202066']">
+        <Item>
+            <Product>2001202066</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202066']">
+        <Item>
+            <Product>2001202066</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202067']">
+        <Item>
+            <Product>2001202067</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202067']">
+        <Item>
+            <Product>2001202067</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202068']">
+        <Item>
+            <Product>2001202068</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202068']">
+        <Item>
+            <Product>2001202068</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202069']">
+        <Item>
+            <Product>2001202069</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202069']">
+        <Item>
+            <Product>2001202069</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202070']">
+        <Item>
+            <Product>2001202070</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202070']">
+        <Item>
+            <Product>2001202070</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202083']">
+        <Item>
+            <Product>2001202083</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202083']">
+        <Item>
+            <Product>2001202083</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202088']">
+        <Item>
+            <Product>2001202088</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202088']">
+        <Item>
+            <Product>2001202088</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202089']">
+        <Item>
+            <Product>2001202089</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202089']">
+        <Item>
+            <Product>2001202089</Product>
+        </Item>
+    </ModOp>
+
+    <!-- Agricultural Products (2001228062), 12 goods: 9 own Resource goods and
+         the 3 shared submod goods Rice (1440200), Palm Leaves (1888999915),
+         Arrak (1900100246). No submod is patched. -->
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1440200']">
+        <Item>
+            <Product>1440200</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1440200']">
+        <Item>
+            <Product>1440200</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1888999915']">
+        <Item>
+            <Product>1888999915</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1888999915']">
+        <Item>
+            <Product>1888999915</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1900100246']">
+        <Item>
+            <Product>1900100246</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1900100246']">
+        <Item>
+            <Product>1900100246</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202071']">
+        <Item>
+            <Product>2001202071</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202071']">
+        <Item>
+            <Product>2001202071</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202072']">
+        <Item>
+            <Product>2001202072</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202072']">
+        <Item>
+            <Product>2001202072</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202073']">
+        <Item>
+            <Product>2001202073</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202073']">
+        <Item>
+            <Product>2001202073</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202075']">
+        <Item>
+            <Product>2001202075</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202075']">
+        <Item>
+            <Product>2001202075</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202076']">
+        <Item>
+            <Product>2001202076</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202076']">
+        <Item>
+            <Product>2001202076</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202077']">
+        <Item>
+            <Product>2001202077</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202077']">
+        <Item>
+            <Product>2001202077</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202078']">
+        <Item>
+            <Product>2001202078</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202078']">
+        <Item>
+            <Product>2001202078</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202079']">
+        <Item>
+            <Product>2001202079</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202079']">
+        <Item>
+            <Product>2001202079</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202084']">
+        <Item>
+            <Product>2001202084</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202084']">
+        <Item>
+            <Product>2001202084</Product>
+        </Item>
+    </ModOp>
+
+    <!-- Intermediate Products (2001228063), 6 goods -->
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202064']">
+        <Item>
+            <Product>2001202064</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228063" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202064']">
+        <Item>
+            <Product>2001202064</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202080']">
+        <Item>
+            <Product>2001202080</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228063" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202080']">
+        <Item>
+            <Product>2001202080</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202081']">
+        <Item>
+            <Product>2001202081</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228063" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202081']">
+        <Item>
+            <Product>2001202081</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202082']">
+        <Item>
+            <Product>2001202082</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228063" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202082']">
+        <Item>
+            <Product>2001202082</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202085']">
+        <Item>
+            <Product>2001202085</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228063" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202085']">
+        <Item>
+            <Product>2001202085</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202087']">
+        <Item>
+            <Product>2001202087</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228063" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202087']">
+        <Item>
+            <Product>2001202087</Product>
+        </Item>
+    </ModOp>
+</ModOps>

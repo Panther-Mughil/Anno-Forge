@@ -22,5 +22,40 @@
       "1440200": "Product Rice",
       "1440251": "FarmBuilding IsMainFactory fake: Rice"
     }
+  },
+  "session_based_regions": {
+    "version": "2.0.0-test.1",
+    "source": "Projects/Mod1_Test/SBR/Source (ModID session_based_regions, Mod1 trial)",
+    "guids": {
+      "2001228000": "ConstructionCategory Network Mod1",
+      "2001228001": "ConstructionCategory Ornaments Mod1",
+      "2001228002": "Street SBR Dirt Road",
+      "2001228003": "Street SBR Brick Road",
+      "2001228004": "Street SBR Quay",
+      "2001228007": "Street SBR Rails",
+      "2001228011": "Street SBR Canal",
+      "2001228119": "Street SBR Quay Street",
+      "2001228120": "Street SBR Enbesa Dirt Road",
+      "2001228121": "Street SBR Enbesa Brick Road",
+      "2001228122": "Street SBR Enbesa Quay",
+      "2001228123": "Street SBR Enbesa Quay Street",
+      "2001228124": "Street SBR Arctic Quay Street",
+      "2001228014": "ItemEffectTargetPool SBR Enclave Houses",
+      "2001228015": "ItemEffectTargetPool SBR Crop Farms",
+      "2001228016": "ItemEffectTargetPool SBR Animal Farms",
+      "2001228017": "ItemEffectTargetPool SBR Orchards",
+      "2001228018": "ItemEffectTargetPool SBR Workshops",
+      "2001228019": "ItemEffectTargetPool SBR Public Services",
+      "2001228020": "ItemEffectTargetPool SBR Harbour Buildings",
+      "2001228021": "ItemEffectTargetPool SBR Town Halls",
+      "2001228022": "ItemEffectTargetPool SBR Trade Unions",
+      "2001228023": "ItemEffectTargetPool SBR Harbourmaster's Offices",
+      "2001228058": "ProductList AllGoodsUnlock_Mod1Sort_WithoutOil",
+      "2001228059": "ProductList AllConsumerGoods_Mod1Sort",
+      "2001228060": "ProductList ConstructionMaterials_Mod1",
+      "2001228061": "ProductList AllRawMaterials_Mod1Sort",
+      "2001228062": "ProductList AllAgricultureGoods_Mod1Sort",
+      "2001228063": "ProductList AllIntermediateGoods_Mod1Sort"
+    }
   }
 }

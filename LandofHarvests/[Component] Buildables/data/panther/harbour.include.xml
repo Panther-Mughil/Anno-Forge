@@ -67,11 +67,11 @@
                     <TerrainType>Water_Including_Coast</TerrainType>
                     <BuildingCategoryName>11150</BuildingCategoryName>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
-                    <GroundDecalAsset>102460</GroundDecalAsset>
-                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAsset>100446</GroundDecalAsset>
+                    <GroundDecalInvisible>101008</GroundDecalInvisible>
                     <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
                 </Blocking>
                 <Mesh />
@@ -240,11 +240,11 @@
                 <Building>
                     <BuildingCategoryName>11152</BuildingCategoryName>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
-                    <GroundDecalAsset>102460</GroundDecalAsset>
-                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAsset>100446</GroundDecalAsset>
+                    <GroundDecalInvisible>101008</GroundDecalInvisible>
                     <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
                 </Blocking>
                 <Cost>
@@ -400,11 +400,11 @@
                 </Standard>
                 <Building>
                     <BuildingCategoryName>11150</BuildingCategoryName>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
-                    <GroundDecalAsset>102460</GroundDecalAsset>
-                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAsset>100446</GroundDecalAsset>
+                    <GroundDecalInvisible>101008</GroundDecalInvisible>
                     <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
                     <RemoveGrass>0</RemoveGrass>
                 </Blocking>
@@ -621,11 +621,11 @@
                 </Standard>
                 <Building>
                     <BuildingCategoryName>11150</BuildingCategoryName>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
-                    <GroundDecalAsset>102460</GroundDecalAsset>
-                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAsset>100446</GroundDecalAsset>
+                    <GroundDecalInvisible>101008</GroundDecalInvisible>
                     <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
                     <RemoveGrass>0</RemoveGrass>
                 </Blocking>
@@ -828,8 +828,8 @@
                 </Standard>
                 <Text />
                 <Blocking>
-                    <GroundDecalAsset>102460</GroundDecalAsset>
-                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAsset>100446</GroundDecalAsset>
+                    <GroundDecalInvisible>101008</GroundDecalInvisible>
                     <GroundDecalAssetExtra>100691</GroundDecalAssetExtra>
                     <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
                     <HarbourAreaExpand>1</HarbourAreaExpand>
@@ -838,7 +838,7 @@
                     <BuildingCategoryName>11150</BuildingCategoryName>
                     <Destructable>1</Destructable>
                     <TerrainType>Water_Including_Coast</TerrainType>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Cost>
                     <Costs>
@@ -992,11 +992,11 @@
                 </Standard>
                 <Building>
                     <BuildingCategoryName>11150</BuildingCategoryName>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
-                    <GroundDecalAsset>102460</GroundDecalAsset>
-                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAsset>100446</GroundDecalAsset>
+                    <GroundDecalInvisible>101008</GroundDecalInvisible>
                     <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
                 </Blocking>
                 <Mesh />
@@ -1148,11 +1148,11 @@
                 </Standard>
                 <Building>
                     <BuildingCategoryName>11150</BuildingCategoryName>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
-                    <GroundDecalAsset>102460</GroundDecalAsset>
-                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAsset>100446</GroundDecalAsset>
+                    <GroundDecalInvisible>101008</GroundDecalInvisible>
                     <GroundDecalAssetExtra>100691</GroundDecalAssetExtra>
                     <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
                 </Blocking>
@@ -1305,11 +1305,11 @@
                 </Standard>
                 <Building>
                     <BuildingCategoryName>11150</BuildingCategoryName>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
-                    <GroundDecalAsset>102460</GroundDecalAsset>
-                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAsset>100446</GroundDecalAsset>
+                    <GroundDecalInvisible>101008</GroundDecalInvisible>
                     <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
                     <RemoveGrass>0</RemoveGrass>
                 </Blocking>
@@ -1511,11 +1511,11 @@
                 </Standard>
                 <Building>
                     <BuildingCategoryName>11150</BuildingCategoryName>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
-                    <GroundDecalAsset>102460</GroundDecalAsset>
-                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                    <GroundDecalAsset>100446</GroundDecalAsset>
+                    <GroundDecalInvisible>101008</GroundDecalInvisible>
                     <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
                     <RemoveGrass>0</RemoveGrass>
                 </Blocking>

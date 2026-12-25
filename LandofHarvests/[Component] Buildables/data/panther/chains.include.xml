@@ -546,19 +546,6 @@
                 </Standard>
                 <ProductionChain>
                     <Building>2001202097</Building>
-                    <Tier1>
-                        <Item>
-                            <Building>1010282</Building>
-                            <Tier2>
-                                <Item>
-                                    <Building>1010307</Building>
-                                </Item>
-                                <Item>
-                                    <Building>1010308</Building>
-                                </Item>
-                            </Tier2>
-                        </Item>
-                    </Tier1>
                     <InfoTipHeight>450</InfoTipHeight>
                 </ProductionChain>
                 <Locked />

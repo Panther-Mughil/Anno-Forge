@@ -10,7 +10,7 @@
                               <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking>
                               <GroundDecalAsset>101200</GroundDecalAsset>
@@ -114,7 +114,7 @@
                               <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking>
                               <GroundDecalAsset>101200</GroundDecalAsset>
@@ -220,7 +220,7 @@
                               <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking>
                               <GroundDecalAsset>101058</GroundDecalAsset>
@@ -313,7 +313,7 @@
                               <Name>Cattle Farm Field</Name>
                             </Standard>
                             <Building>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking />
                             <Cost />
@@ -388,7 +388,7 @@
                               <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking>
                               <GroundDecalAsset>101058</GroundDecalAsset>
@@ -478,7 +478,7 @@
                               <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking>
                               <GroundDecalAsset>101058</GroundDecalAsset>
@@ -568,7 +568,7 @@
                               <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking>
                               <GroundDecalAsset>101058</GroundDecalAsset>
@@ -673,7 +673,7 @@
                               <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking>
                               <GroundDecalAsset>101058</GroundDecalAsset>
@@ -766,7 +766,7 @@
                               <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking>
                               <GroundDecalAsset>101058</GroundDecalAsset>
@@ -894,7 +894,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking />
                             <Cost>
@@ -1107,7 +1107,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking />
                             <Cost>
@@ -1319,7 +1319,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking />
                             <Cost>
@@ -1486,7 +1486,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking />
                             <Cost>
@@ -1796,7 +1796,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking />
                             <Cost>
@@ -1949,7 +1949,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking />
                             <Cost>
@@ -2103,7 +2103,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking />
                             <Cost>
@@ -2268,7 +2268,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking />
                             <Cost>
@@ -2431,7 +2431,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking />
                             <Cost>
@@ -2591,7 +2591,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking>
                               <DeletePropsRadius>1</DeletePropsRadius>
@@ -2771,7 +2771,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking>
                               <DeletePropsRadius>1</DeletePropsRadius>
@@ -2957,7 +2957,7 @@
                               <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                             </Standard>
                             <Building>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking>
                               <GroundDecalAsset>101200</GroundDecalAsset>
@@ -3063,7 +3063,7 @@
                             </Standard>
                             <Building>
                               <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                              <AssociatedRegions>Colony01</AssociatedRegions>
+                              <AssociatedRegions>Mod1</AssociatedRegions>
                             </Building>
                             <Blocking />
                             <Cost>
@@ -3273,7 +3273,7 @@
                     <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <GroundDecalAsset>101200</GroundDecalAsset>
@@ -3378,7 +3378,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -3531,7 +3531,7 @@
                     <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <GroundDecalAsset>101058</GroundDecalAsset>
@@ -3623,7 +3623,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -3776,7 +3776,7 @@
                     <IconFilename>data/graphics/icons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <GroundDecalAsset>101058</GroundDecalAsset>
@@ -3911,7 +3911,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -4012,7 +4012,6 @@
                             <ModuleGUID>2001202118</ModuleGUID>
                         </Item>
                     </ConstructionOptions>
-                    <AdditionalModule>269849</AdditionalModule>
                     <FertilizerModuleData>
                         <Module>2001202472</Module>
                     </FertilizerModuleData>

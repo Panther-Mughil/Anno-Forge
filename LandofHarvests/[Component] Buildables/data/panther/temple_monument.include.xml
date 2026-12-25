@@ -6,7 +6,7 @@
          Harvests band: 2001202351-2001202354 assets, 2001202355-2001202357
          stage fluff texts, 2001202358 finished temple description.
          All four carry the same block set and BuildingUnique Monument01
-         (Area), as the World's Fair (1010489) has it. Region Colony01. -->
+         (Area), as the World's Fair (1010489) has it. Region Mod1. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <Template>Monument</Template>
@@ -17,7 +17,7 @@
                     <IconFilename>data/panther/ui/icon_temple.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -143,7 +143,7 @@
                     <IconFilename>data/panther/ui/icon_temple.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -268,7 +268,7 @@
                     <IconFilename>data/panther/ui/icon_temple.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -394,7 +394,7 @@
                     <InfoDescription>2001202358</InfoDescription>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>

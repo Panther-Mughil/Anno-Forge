@@ -33,7 +33,7 @@
                 <Building>
                     <SkipUnlockMessage>1</SkipUnlockMessage>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -203,7 +203,7 @@
                     <IconFilename>data/graphics/icons/icon_lumberjack.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>

@@ -24,10 +24,10 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>25</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -63,10 +63,10 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>100</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -102,10 +102,10 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>60</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -141,10 +141,10 @@
                     <ProductCategory>11705</ProductCategory>
                     <BasePrice>250</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -180,10 +180,10 @@
                     <ProductCategory>11703</ProductCategory>
                     <BasePrice>60</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -219,10 +219,10 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>150</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -258,10 +258,10 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>80</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -297,10 +297,10 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>120</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -336,10 +336,10 @@
                     <ProductCategory>11705</ProductCategory>
                     <BasePrice>300</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -375,10 +375,10 @@
                     <ProductCategory>11705</ProductCategory>
                     <BasePrice>350</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -414,10 +414,10 @@
                     <ProductCategory>11702</ProductCategory>
                     <BasePrice>10</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -453,10 +453,10 @@
                     <ProductCategory>11702</ProductCategory>
                     <BasePrice>5</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -492,10 +492,10 @@
                     <ProductCategory>11702</ProductCategory>
                     <BasePrice>10</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -531,10 +531,10 @@
                     <ProductCategory>11702</ProductCategory>
                     <BasePrice>25</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -570,10 +570,10 @@
                     <ProductCategory>11702</ProductCategory>
                     <BasePrice>15</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -609,10 +609,10 @@
                     <ProductCategory>11702</ProductCategory>
                     <BasePrice>15</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -648,10 +648,10 @@
                     <ProductCategory>11702</ProductCategory>
                     <BasePrice>20</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -687,10 +687,10 @@
                     <ProductCategory>11702</ProductCategory>
                     <BasePrice>10</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -726,10 +726,10 @@
                     <ProductCategory>11703</ProductCategory>
                     <BasePrice>45</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -765,10 +765,10 @@
                     <ProductCategory>11703</ProductCategory>
                     <BasePrice>45</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -804,10 +804,10 @@
                     <ProductCategory>11703</ProductCategory>
                     <BasePrice>60</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -843,10 +843,10 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>60</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -882,10 +882,10 @@
                     <ProductCategory>11702</ProductCategory>
                     <BasePrice>10</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -921,10 +921,10 @@
                     <ProductCategory>11703</ProductCategory>
                     <BasePrice>45</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -959,7 +959,7 @@
                     <StorageLevel>Building</StorageLevel>
                     <ProductCategory>11709</ProductCategory>
                     <IsAbstract>1</IsAbstract>
-                    <AssociatedRegion>Moderate</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                 </Product>
                 <ExpeditionAttribute />
             </Values>
@@ -990,10 +990,10 @@
                     <ProductCategory>11703</ProductCategory>
                     <BasePrice>40</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -1029,10 +1029,10 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>80</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -1068,10 +1068,10 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>120</BasePrice>
                     <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
-                            <RegionType>Colony01</RegionType>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>

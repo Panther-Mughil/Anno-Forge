@@ -12,7 +12,7 @@
                 <Text />
                 <Blocking />
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Cost />
                 <Selection>

@@ -149,15 +149,19 @@
     <!-- END CONSTRUCTION CATEGORY VANIGAR -->
 
     <!-- START ADD CONSTRUCTION MENU -->
-    <!-- Both tiers are registered in the Colony01 construction menu.
+    <!-- Both tiers are registered in the Mod1 construction menu (Mod1 trial).
          Uzhavar (2001202150) and Vanigar (2001202151) each render only while
          at least one of their entries is unlocked in the current session. -->
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/Item[Category='2001202150']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/Tier/Categories/Item[Category='2001202150']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/Tier/Categories/">
         <Item>
             <Category>2001202150</Category>
         </Item>
+    </ModOp>
+    <ModOp Type="add" GUID='25000035'
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/Tier/Categories/Item[Category='2001202151']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/Tier/Categories/">
         <Item>
             <Category>2001202151</Category>
         </Item>
@@ -166,7 +170,7 @@
 
     <!-- START SORTED CATEGORY MARUDIA MATERIALS -->
     <!-- Sorted (BuildingCategory) branch. Same tab pattern as Uzhavar/Vanigar,
-         but added to Colony01/CategoryMode/BuildingCategory/Categories so the
+         but added to Mod1/CategoryMode/BuildingCategory/Categories so the
          sorted view is not empty inside Marudia. Farms, mills and Marudia
          Timber. -->
     <ModOp Type="addNextSibling" GUID='2001202151'>
@@ -540,41 +544,41 @@
     <!-- END HARBOUR SUBCATEGORY BIG HARBOUR -->
 
     <!-- START ADD SORTED CONSTRUCTION MENU -->
-    <!-- The five Marudia sorted tabs are added to Colony01's BuildingCategory
+    <!-- The five Marudia sorted tabs are added to Mod1's BuildingCategory
          branch, never to the Tier branch. Each add is guarded on its own
          category so a reload cannot double the entry. Marudia Harbour
          (2001202156) is the fifth tab and lists the eight harbour buildings. -->
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001202152']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/Item[Category='2001202152']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/">
         <Item>
             <Category>2001202152</Category>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001202153']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/Item[Category='2001202153']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/">
         <Item>
             <Category>2001202153</Category>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001202154']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/Item[Category='2001202154']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/">
         <Item>
             <Category>2001202154</Category>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001202155']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/Item[Category='2001202155']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/">
         <Item>
             <Category>2001202155</Category>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001202156']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/Item[Category='2001202156']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/">
         <Item>
             <Category>2001202156</Category>
         </Item>
