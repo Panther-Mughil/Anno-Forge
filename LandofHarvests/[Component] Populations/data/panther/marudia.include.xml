@@ -231,4 +231,44 @@
         </Item>
     </ModOp>
     <!-- END ADD MARUDIA WORKFORCES TO MOD1 COMMUTER PIER LIST -->
+
+    <!-- START ADD MARUDIA TIERS TO MOD1 INCIDENT UNLOCKS -->
+    <!-- SBR owns GeneralIncidentConfiguration (2001023) PerRegionUnlocks/Mod1
+         with the vanilla Colony01 row. Add Marudia's tiers where their New World
+         equivalents sit, with the same thresholds: Uzhavar (2001202021) is the
+         Jornalero (15000005) equivalent (Fire 200, Riot 250, Explosion 200);
+         Vanigar (2001202031) is the Obrero (15000006) equivalent (Illness 1). -->
+    <ModOp Type="add" GUID="2001023"
+        Condition="!~/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Fire/AreaPopulationUnlocks/Item[Population='2001202021']"
+        Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Fire/AreaPopulationUnlocks">
+        <Item>
+            <Population>2001202021</Population>
+            <Amount>200</Amount>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001023"
+        Condition="!~/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Riot/AreaPopulationUnlocks/Item[Population='2001202021']"
+        Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Riot/AreaPopulationUnlocks">
+        <Item>
+            <Population>2001202021</Population>
+            <Amount>250</Amount>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001023"
+        Condition="!~/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Illness/AreaPopulationUnlocks/Item[Population='2001202031']"
+        Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Illness/AreaPopulationUnlocks">
+        <Item>
+            <Population>2001202031</Population>
+            <Amount>1</Amount>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001023"
+        Condition="!~/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Explosion/AreaPopulationUnlocks/Item[Population='2001202021']"
+        Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Explosion/AreaPopulationUnlocks">
+        <Item>
+            <Population>2001202021</Population>
+            <Amount>200</Amount>
+        </Item>
+    </ModOp>
+    <!-- END ADD MARUDIA TIERS TO MOD1 INCIDENT UNLOCKS -->
 </ModOps>
