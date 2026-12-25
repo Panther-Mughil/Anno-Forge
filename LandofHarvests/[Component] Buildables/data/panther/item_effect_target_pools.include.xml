@@ -6,18 +6,18 @@
          kind. One guarded Type=add ModOp per building, with a single GUID per
          ModOp so the lint passes:
          SBR Enclave Houses (2001228014), SBR Crop Farms (2001228015),
-         SBR Animal Farms (2001228016), SBR Orchards (2001228017 - no Marudia
-         building is a vanilla orchard/TreePlanter), SBR Workshops (2001228018),
-         SBR Public Services (2001228019), SBR Harbour Buildings (2001228020),
-         SBR Town Halls (2001228021), SBR Trade Unions (2001228022),
-         SBR Harbourmaster's Offices (2001228023).
-         Kind notes: Coconut Grove and Palm Farm are FreeAreaBuilding copies of
-         the Timber Yard producing crop goods; they join SBR Crop Farms so the
-         All Farms (190011) and All Production (6000018) nesting reaches them as
-         in vanilla. Lumberjack and Clay Pit are production buildings, so they
-         join SBR Workshops. The four harbour defence turrets join SBR Harbour
-         Buildings because SBR has no defence pool. Post Office joins SBR Public
-         Services as a public building. -->
+         SBR Animal Farms (2001228016), SBR Orchards (2001228017),
+         SBR Workshops (2001228018), SBR Public Services (2001228019),
+         SBR Harbour Buildings (2001228020), SBR Town Halls (2001228021),
+         SBR Trade Unions (2001228022), SBR Harbourmaster's Offices
+         (2001228023).
+         Kind notes: Coconut Grove and Palm Farm are FreeAreaBuilding tree
+         groves (copies of the Timber Yard producing tree crops), so they
+         join SBR Orchards as tree planters do in vanilla All Orchards (194008).
+         Lumberjack and Clay Pit are production buildings, so they join SBR
+         Workshops. The four harbour defence turrets join SBR Harbour Buildings
+         because SBR has no defence pool. Post Office joins SBR Public Services
+         as a public building. -->
 
     <!-- SBR Enclave Houses (2001228014) -->
     <!-- Uzhavar Residence (2001202104) -->
@@ -106,18 +106,6 @@
             <GUID>2001202117</GUID>
         </Item>
     </ModOp>
-    <!-- Coconut Grove (2001202112) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202112</GUID>
-        </Item>
-    </ModOp>
-    <!-- Palm Farm (2001202123) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202123</GUID>
-        </Item>
-    </ModOp>
 
     <!-- SBR Animal Farms (2001228016) -->
     <!-- Cattle Farm (2001202125) -->
@@ -127,8 +115,19 @@
         </Item>
     </ModOp>
 
-    <!-- SBR Orchards (2001228017): no Marudia building is a vanilla orchard
-         (FreeAreaRecipeBuilding TreePlanter), so none joins this list. -->
+    <!-- SBR Orchards (2001228017) -->
+    <!-- Coconut Grove (2001202112) -->
+    <ModOp Type="add" GUID="2001228017" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202112</GUID>
+        </Item>
+    </ModOp>
+    <!-- Palm Farm (2001202123) -->
+    <ModOp Type="add" GUID="2001228017" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202123</GUID>
+        </Item>
+    </ModOp>
 
     <!-- SBR Workshops (2001228018) -->
     <!-- Koozh Kitchen (2001202109) -->
