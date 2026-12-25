@@ -1,0 +1,71 @@
+<ModOps>
+    <!-- F3 (CONTRACT.md section 9.2): Colony01-only vanilla goods that Zinjira's
+         own chains and needs use, missing from SBR's Mod1 goods filter
+         (Filter by Good Type - Mod1 2001228057, lists 2001228058-2001228104;
+         SBR removed every product whose AssociatedRegion was exactly Colony01).
+         Each good is added once to All goods (2001228058) and once to its
+         vanilla group. In vanilla Filter by Good Type - KontorSouthAmerica
+         (502029), all four sat in AgriculturalGoods_SouthAmerica (502038), so
+         their Mod1 group is Agricultural Products (2001228062). The negative
+         Condition keeps every add idempotent on reload and harmless when two
+         Enclaves add the same good.
+
+         Sugar Cane (1010251): Halva (2001203032) input, Waswahili and Waarabu
+           need, produced by Zinjira's own Sugar Cane Plantation (2001203126).
+         Coffee Beans (120031): Waarabu need.
+         Coconut Oil (133095): Waarabu need and Taa za Mafuta Maker input.
+         Fertilizer (24808): Zinjira Fertiliser Silo (2001203049) input.
+
+         Not added: Sugar (1010239) and Cocoa (1010254), which no Mod1 building
+         or need uses (Spice Bakery 2001203444 in the Old World and Mole Kitchen
+         2001203445 in the New World use them, and their own regions' filters
+         already hold them). -->
+
+    <!-- Sugar Cane (1010251) -->
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1010251']">
+        <Item>
+            <Product>1010251</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1010251']">
+        <Item>
+            <Product>1010251</Product>
+        </Item>
+    </ModOp>
+
+    <!-- Coffee Beans (120031) -->
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='120031']">
+        <Item>
+            <Product>120031</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='120031']">
+        <Item>
+            <Product>120031</Product>
+        </Item>
+    </ModOp>
+
+    <!-- Coconut Oil (133095) -->
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='133095']">
+        <Item>
+            <Product>133095</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='133095']">
+        <Item>
+            <Product>133095</Product>
+        </Item>
+    </ModOp>
+
+    <!-- Fertilizer (24808) -->
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='24808']">
+        <Item>
+            <Product>24808</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='24808']">
+        <Item>
+            <Product>24808</Product>
+        </Item>
+    </ModOp>
+</ModOps>
