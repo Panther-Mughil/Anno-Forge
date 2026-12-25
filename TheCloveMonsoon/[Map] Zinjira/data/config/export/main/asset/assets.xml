@@ -266,7 +266,7 @@
                             <ParticipantID>Third_party_08_Kahina</ParticipantID>
                         </Item>
                     </FixedPreplacedParticipants>
-                    <TemplateRegion>Colony01</TemplateRegion>
+                    <TemplateRegion>Mod1</TemplateRegion>
                 </MapTemplate>
             </Values>
         </Asset>
@@ -311,9 +311,10 @@
          whose DistributionCenter is the vanilla Small Trading Post (101290). That building
          is in the Influence Expansion buff target pool All Trading Posts (191298), so the
          vanilla Jornalero/Obrero/Artista workforce bonus landed on Zinjira islands. The
-         Region clone keeps RegionID Colony01 and points DistributionCenter at the cloned
-         Small Trading Post (2001203302); the vanilla pool 191298 lists only the vanilla
-         GUIDs, so the bonus no longer targets Zinjira.
+         Region clone carries RegionID Mod1 (the SBR Mod1 slot) and points
+         DistributionCenter at the cloned Small Trading Post (2001203302); the vanilla
+         pool 191298 lists only the vanilla GUIDs, so the bonus no longer targets
+         Zinjira.
 
          Every asset below is the complete vanilla asset block copied verbatim; only the
          GUID, KontorUpgrades and Upgradable/NextGUID are edited. Texts for the new asset
@@ -337,7 +338,7 @@
                     <GroundDecalInvisible>102459</GroundDecalInvisible>
                 </Blocking>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Cost />
                 <Selection>
@@ -467,7 +468,7 @@
                     <GroundDecalInvisible>102459</GroundDecalInvisible>
                 </Blocking>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Cost />
                 <Selection>
@@ -596,7 +597,7 @@
                     <GroundDecalInvisible>102459</GroundDecalInvisible>
                 </Blocking>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Cost>
                     <Costs>
@@ -797,7 +798,7 @@
                     <GroundDecalInvisible>102459</GroundDecalInvisible>
                 </Blocking>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Cost />
                 <Selection>
@@ -914,7 +915,7 @@
                     <GroundDecalInvisible>102459</GroundDecalInvisible>
                 </Blocking>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Cost />
                 <Selection>
@@ -1044,7 +1045,7 @@
                     <GroundDecalInvisible>102459</GroundDecalInvisible>
                 </Blocking>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Cost>
                     <Costs>
@@ -1226,9 +1227,10 @@
         </Asset>
     </ModOp>
     <!-- Zinjira Region (2001203301). Copied verbatim from Region South America (5000001),
-         with only the GUID, Name, ID, DistributionCenter (2001203302) and Text changed.
-         RegionID stays Colony01 so the Zinjira construction menu and fertility sets are
-         unchanged. -->
+         with the GUID, Name, ID, RegionID (Mod1), Street (SBR Dirt Road 2001228002),
+         quay decals (Quay System Base 100446 / Quay System Base Invisible 101008), DistributionCenter
+         (2001203302) and Text changed. RegionID Mod1 puts the Zinjira construction
+         menu and fertility sets on the SBR Mod1 slot. -->
     <ModOp Type="addNextSibling" GUID="5000001">
         <Asset>
             <Template>Region</Template>
@@ -1241,31 +1243,16 @@
                 </Standard>
                 <Region>
                     <Ambiente>Region_map_global</Ambiente>
-                    <RegionID>Colony01</RegionID>
+                    <RegionID>Mod1</RegionID>
                     <FeedbackDescription>141486</FeedbackDescription>
                     <AnimalDescription>141553</AnimalDescription>
-                    <Street>1000178</Street>
+                    <Street>2001228002</Street>
                     <DistributionCenter>2001203302</DistributionCenter>
                     <AllowedWeather>Rain</AllowedWeather>
                     <SlotBuildings>
                         <Clay>
-                            <Building>101267</Building>
+                            <Building>2001203380</Building>
                         </Clay>
-                        <GoldOre>
-                            <Building>101311</Building>
-                        </GoldOre>
-                        <Bauxite>
-                            <Building>1308</Building>
-                        </Bauxite>
-                        <SAGas>
-                            <Building>1353</Building>
-                        </SAGas>
-                        <DLC12Ore1>
-                            <Building>1388</Building>
-                        </DLC12Ore1>
-                        <DLC12Ore2>
-                            <Building>1390</Building>
-                        </DLC12Ore2>
                     </SlotBuildings>
                     <ConstructionMaterialList>
                         <Item>
@@ -1771,8 +1758,8 @@
                     </CityNames>
                     <DistributionCenterGhost>101629</DistributionCenterGhost>
                     <CliffDistributionCenterGhost>2632</CliffDistributionCenterGhost>
-                    <QuayGroundDecal>102460</QuayGroundDecal>
-                    <QuayInvisibleGroundDecal>102459</QuayInvisibleGroundDecal>
+                    <QuayGroundDecal>100446</QuayGroundDecal>
+                    <QuayInvisibleGroundDecal>101008</QuayInvisibleGroundDecal>
                     <PredefinedCityNames>
                         <Test_Doedel>
                             <Names>
@@ -2731,12 +2718,24 @@
                     </Trees>
                     <CoastGUIDReplacements>
                         <Item>
-                            <OldGUID>101308</OldGUID>
-                            <NewGUID>131865</NewGUID>
+                            <OldGUID>2001228002</OldGUID>
+                            <NewGUID>2001228119</NewGUID>
                         </Item>
                         <Item>
-                            <OldGUID>101309</OldGUID>
-                            <NewGUID>131865</NewGUID>
+                            <OldGUID>2001228003</OldGUID>
+                            <NewGUID>2001228119</NewGUID>
+                        </Item>
+                        <Item>
+                            <OldGUID>2001228115</OldGUID>
+                            <NewGUID>2001228124</NewGUID>
+                        </Item>
+                        <Item>
+                            <OldGUID>2001228120</OldGUID>
+                            <NewGUID>2001228123</NewGUID>
+                        </Item>
+                        <Item>
+                            <OldGUID>2001228121</OldGUID>
+                            <NewGUID>2001228123</NewGUID>
                         </Item>
                         <Item>
                             <OldGUID>1010165</OldGUID>
@@ -2747,7 +2746,7 @@
                             <NewGUID>80138</NewGUID>
                         </Item>
                     </CoastGUIDReplacements>
-                    <Residence>101254</Residence>
+                    <Residence>2001203073</Residence>
                     <ElectricityUnlock>5164</ElectricityUnlock>
                 </Region>
                 <Text>
@@ -2783,7 +2782,7 @@
     <!-- Madame Kahina neutral trader in Zinjira.
          2001203331 - Island asset for the fixed map island label kahina_harbour.
          2001203332 - Text asset "Kahina's Harbour" (used by ActionSetIslandName).
-         Profile 78 patches: AllowedRegions gains Colony01 (Zinjira's RegionID) so
+         Profile 78 patches: AllowedRegions gains Mod1 (Zinjira's RegionID) so
          Kahina's island spawns here; Cloves (2001203024) is added to every PreferedGoods stage that already has the list, each guarded so re-application stays idempotent. -->
     <ModOp Type="addNextSibling" GUID="140373">
         <Asset>
@@ -2821,9 +2820,9 @@
         </Asset>
     </ModOp>
 
-    <!-- Madame Kahina (profile 78): allow her in Zinjira's region (RegionID Colony01) -->
+    <!-- Madame Kahina (profile 78): allow her in Zinjira's region (RegionID Mod1) -->
     <ModOp Type="merge" GUID="78" Path="/Values/ThirdParty">
-        <AllowedRegions>Moderate;Colony01</AllowedRegions>
+        <AllowedRegions>Moderate;Mod1</AllowedRegions>
     </ModOp>
 
     <!-- Madame Kahina (profile 78): prefer Cloves at a premium -->
@@ -2907,12 +2906,12 @@
     </ModOp>
 
     <!-- Anne Harlow (profile 73): allow her in Zinjira's region (RegionID
-         Colony01), same merge as Madame Kahina (profile 78) above. Vanilla
-         AllowedRegions is Moderate, so Moderate;Colony01 keeps the Old World
+         Mod1), same merge as Madame Kahina (profile 78) above. Vanilla
+         AllowedRegions is Moderate, so Moderate;Mod1 keeps the Old World
          (Moderate) access and adds Zinjira. This replaces the earlier option-2
          ruling of leaving profile 73 untouched. -->
     <ModOp Type="merge" GUID="73" Path="/Values/ThirdParty">
-        <AllowedRegions>Moderate;Colony01</AllowedRegions>
+        <AllowedRegions>Moderate;Mod1</AllowedRegions>
     </ModOp>
 
     <!-- Zinjira island names (CM-30). Six settleable islands of the Zinjira map,

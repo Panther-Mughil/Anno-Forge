@@ -1,0 +1,252 @@
+<ModOps>
+    <!-- The Clove Monsoon - Zinjira specialist item target lists on Mod1.
+         Same shape as the Marudia file (LandofHarvests [Component] Buildables
+         item_effect_target_pools.include.xml, commit a4cd6b43): each Zinjira
+         building joins exactly one SBR ItemEffectTargetPool list (Mod1 trial,
+         CONTRACT.md section 8), one guarded Type=add ModOp per building with a
+         single GUID per ModOp so the lint passes:
+         SBR Enclave Houses (2001228014), SBR Crop Farms (2001228015),
+         SBR Animal Farms (2001228016), SBR Orchards (2001228017 - no Zinjira
+         building is a vanilla orchard/TreePlanter), SBR Workshops (2001228018),
+         SBR Public Services (2001228019), SBR Harbour Buildings (2001228020),
+         SBR Town Halls (2001228021), SBR Trade Unions (2001228022),
+         SBR Harbourmaster's Offices (2001228023).
+         Kind notes, following the Marudia precedent: Palm Farm (2001203123,
+         copy of Marudia Palm Farm 2001202123) and Resin Harvester (2001203160,
+         copy of the Palm Farm) are FreeAreaBuilding tree farms producing crop
+         goods, so they join SBR Crop Farms and the All Farms (190011) and
+         All Production (6000018) nesting reaches them as in vanilla. The two
+         Lumberjack's Huts (2001203045, copy of Marudia Lumberjack 2001202141;
+         2001203166, copy of 2001203045) are production buildings like the
+         Marudia Lumberjack, so they join SBR Workshops. The Zinjira Warehouse
+         (2001203076) joins no list: vanilla Small Warehouse (1010371) is on no
+         general pool, and the Marudia godown likewise joins none. The four
+         cross-region clove buildings (2001203444-2001203447) stay out: they
+         fire in the host regions, not in Mod1. -->
+
+    <!-- SBR Enclave Houses (2001228014) -->
+    <!-- Waswahili Residence (2001203073) -->
+    <ModOp Type="add" GUID="2001228014" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203073']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203073</GUID>
+        </Item>
+    </ModOp>
+    <!-- Waarabu Residence (2001203074) -->
+    <ModOp Type="add" GUID="2001228014" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203074']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203074</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- SBR Crop Farms (2001228015) -->
+    <!-- Sorghum_Farm (2001203052) -->
+    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203052']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203052</GUID>
+        </Item>
+    </ModOp>
+    <!-- Clove_Plantation (2001203055) -->
+    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203055']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203055</GUID>
+        </Item>
+    </ModOp>
+    <!-- Cotton_Farm (2001203120) -->
+    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203120']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203120</GUID>
+        </Item>
+    </ModOp>
+    <!-- Sugar_Cane_Plantation (2001203126) -->
+    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203126']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+    </ModOp>
+    <!-- Rice_Paddy (2001203161) -->
+    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203161']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+    </ModOp>
+    <!-- Tobacco_Plantation (2001203169) -->
+    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203169']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203169</GUID>
+        </Item>
+    </ModOp>
+    <!-- Palm_Farm (2001203123) -->
+    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203123']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+    </ModOp>
+    <!-- Resin_Harvester (2001203160) -->
+    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203160']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- SBR Animal Farms (2001228016) -->
+    <!-- Apiary (2001203124) -->
+    <ModOp Type="add" GUID="2001228016" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203124']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203124</GUID>
+        </Item>
+    </ModOp>
+    <!-- Goat_Farm (2001203163) -->
+    <ModOp Type="add" GUID="2001228016" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203163']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203163</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- SBR Orchards (2001228017): no Zinjira building is a vanilla orchard
+         (TreePlanter), so nothing joins; the list stays empty as in Marudia. -->
+
+    <!-- SBR Workshops (2001228018) -->
+    <!-- Zinjira_Sawmill (2001203046) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203046']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+    </ModOp>
+    <!-- Coral_Cutter (2001203051) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203051']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203051</GUID>
+        </Item>
+    </ModOp>
+    <!-- Lime_Kiln (2001203058) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203058']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203058</GUID>
+        </Item>
+    </ModOp>
+    <!-- Uji_Kitchen (2001203061) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203061']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203061</GUID>
+        </Item>
+    </ModOp>
+    <!-- Kanga_Weaver (2001203063) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203063']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203063</GUID>
+        </Item>
+    </ModOp>
+    <!-- Halva_Kitchen (2001203065) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203065']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203065</GUID>
+        </Item>
+    </ModOp>
+    <!-- Pilau_Kitchen (2001203067) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203067']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203067</GUID>
+        </Item>
+    </ModOp>
+    <!-- Bakhoor_Perfumery (2001203071) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203071']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203071</GUID>
+        </Item>
+    </ModOp>
+    <!-- Shisha_Workshop (2001203072) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203072']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203072</GUID>
+        </Item>
+    </ModOp>
+    <!-- Cotton_Mill (2001203121) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203121']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203121</GUID>
+        </Item>
+    </ModOp>
+    <!-- Mkeka_Weaver (2001203122) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203122']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203122</GUID>
+        </Item>
+    </ModOp>
+    <!-- Wanzuki_Fermenter (2001203125) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203125']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203125</GUID>
+        </Item>
+    </ModOp>
+    <!-- Zinjira_Lumberjacks_Hut (2001203045) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203045']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203045</GUID>
+        </Item>
+    </ModOp>
+    <!-- Teak_Lumberjacks_Hut (2001203166) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203166']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203166</GUID>
+        </Item>
+    </ModOp>
+    <!-- Taa_za_Mafuta_Maker (2001203165) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203165']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203165</GUID>
+        </Item>
+    </ModOp>
+    <!-- Teak_Sawmill (2001203167) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203167']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+    </ModOp>
+    <!-- Sanduku_Carpentry (2001203168) -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203168']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203168</GUID>
+        </Item>
+    </ModOp>
+    <!-- Zinjira Clay Pit (2001203380); the vanilla Clay Pit (101267) is in
+         vanilla All Production (6000018), which SBR Workshops joins. -->
+    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203380']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- SBR Public Services (2001228019) -->
+    <!-- Soko (Marketplace) (2001203075) -->
+    <ModOp Type="add" GUID="2001228019" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203075']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203075</GUID>
+        </Item>
+    </ModOp>
+    <!-- Mosque (2001203077) -->
+    <ModOp Type="add" GUID="2001228019" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203077']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203077</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- SBR Harbour Buildings (2001228020) -->
+    <!-- Dhow_Landing (Commuter Pier) (2001203078) -->
+    <ModOp Type="add" GUID="2001228020" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203078']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203078</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- SBR Town Halls (2001228021) -->
+    <!-- Town_Hall (2001203079) -->
+    <ModOp Type="add" GUID="2001228021" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203079']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203079</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- SBR Trade Unions (2001228022): Zinjira has no trade union. -->
+    <!-- SBR Harbourmaster's Offices (2001228023): Zinjira has no
+         harbourmaster's office. -->
+</ModOps>

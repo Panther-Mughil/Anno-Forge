@@ -35,7 +35,7 @@
                     <IconFilename>data/graphics/icons/icon_lumberjack.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -162,7 +162,7 @@
                 <Building>
                     <SkipUnlockMessage>1</SkipUnlockMessage>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -325,7 +325,7 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <GroundDecalAsset>101200</GroundDecalAsset>
@@ -418,7 +418,7 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <GroundDecalAsset>101200</GroundDecalAsset>
@@ -522,7 +522,7 @@
                 <Building>
                     <BuildingType>BuildingModule</BuildingType>
                     <BuildingCategoryName>269960</BuildingCategoryName>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                     <SecondPartyRelevant>0</SecondPartyRelevant>
                 </Building>
                 <Blocking />
@@ -621,7 +621,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -786,7 +786,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -957,7 +957,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <DeletePropsRadius>1</DeletePropsRadius>
@@ -1157,7 +1157,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -1323,7 +1323,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -1487,7 +1487,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -1654,7 +1654,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -1813,7 +1813,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <DeletePropsRadius>1</DeletePropsRadius>
@@ -1991,7 +1991,7 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <GroundDecalAsset>101058</GroundDecalAsset>
@@ -2075,7 +2075,7 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <GroundDecalAsset>101058</GroundDecalAsset>
@@ -2172,7 +2172,7 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <GroundDecalAsset>117650</GroundDecalAsset>
@@ -2256,7 +2256,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <DeletePropsRadius>1</DeletePropsRadius>
@@ -2437,7 +2437,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -2597,7 +2597,7 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <GroundDecalAsset>101200</GroundDecalAsset>
@@ -2696,7 +2696,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -2842,7 +2842,8 @@
     </ModOp>
 
     <!-- Goat Pen (2001203164): the Goat Farm's own field module. Copy of
-         vanilla Goat Module (13992), which already allows Colony01; farmfield
+         vanilla Goat Module (13992); the copy carries its own AssociatedRegions
+         (Mod1), the vanilla module is not referenced; farmfield
          icon per the plan. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
@@ -2854,7 +2855,7 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <GroundDecalAsset>117680</GroundDecalAsset>
@@ -2937,7 +2938,7 @@
                     <IconFilename>data/graphics/icons/icon_lumberjack.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -3063,7 +3064,7 @@
                 <Building>
                     <SkipUnlockMessage>1</SkipUnlockMessage>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -3231,7 +3232,7 @@
                 </Standard>
                 <Building>
                     <BuildModeRandomRotation>180</BuildModeRandomRotation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking />
                 <Cost>
@@ -3395,7 +3396,7 @@
                     <IconFilename>data/ui/2kimages/main/3dicons/icon_farmfield_module.png</IconFilename>
                 </Standard>
                 <Building>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Blocking>
                     <GroundDecalAsset>101058</GroundDecalAsset>
@@ -3466,6 +3467,192 @@
                     <AmbientMood>AgricultureBuildingsSouthAmerica</AmbientMood>
                 </AmbientMoodProvider>
                 <ModuleIrrigation />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- 2001203380 Zinjira Clay Pit - clone of the vanilla Colony01 Clay Pit
+         factory_colony01_04 (101267), built from its base factory_11 (100416)
+         the way Marudia's Clay Pit (2001202145) and Iximil's Clay Pit
+         (2001204136) are, with the vanilla SlotFactoryBuilding7 template and
+         the two-field Electrifiable block disabled. The Region Zinjira Clay
+         slot points at it (the Zinjira map template's MineSlotMapping has
+         nine clay slots on colony01_l_04 and no other deposit). It produces
+         vanilla Clay (1010201) from a clay deposit, needs no fertility, and
+         staffs from Waswahili Workforce (2001203041). IsMainFactory 0 keeps
+         vanilla's clay pit as the main factory. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>SlotFactoryBuilding7</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203380</GUID>
+                    <Name>Zinjira Clay Pit</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_clay.png</IconFilename>
+                    <InfoDescription>2001203381</InfoDescription>
+                </Standard>
+                <Building>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>4</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010218</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010207</Ingredient>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010202</Ingredient>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/production/factory_colony_01_04/factory_colony_01_04.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>2001203380</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>SA_Resident_tier01_atWork</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text />
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>200802</Sound>
+                        </Item>
+                        <Item>
+                            <Sound>200599</Sound>
+                        </Item>
+                    </ActiveSounds>
+                    <IncidentSounds>
+                        <InfectedFire>
+                            <Item>
+                                <Sound>214659</Sound>
+                            </Item>
+                        </InfectedFire>
+                    </IncidentSounds>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                    <MaterialType>Soil</MaterialType>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <UpgradeList />
+                <Factory7 />
+                <FactoryBase>
+                    <FactoryOutputs>
+                        <Item>
+                            <Product>1010201</Product>
+                            <Amount>1</Amount>
+                            <StorageAmount>4</StorageAmount>
+                        </Item>
+                    </FactoryOutputs>
+                    <IsMainFactory>0</IsMainFactory>
+                </FactoryBase>
+                <LogisticNode />
+                <Slot>
+                    <SlotType>Clay</SlotType>
+                    <WorkArea>100418</WorkArea>
+                </Slot>
+                <AmbientMoodProvider>
+                    <Murmur>Factory</Murmur>
+                </AmbientMoodProvider>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>10</Amount>
+                            <InactiveAmount>5</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001203041</Product>
+                            <Amount>10</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>2750</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable />
+                <IncidentInfectable>
+                    <Infectable>
+                        <Illness>
+                            <Escalated>0</Escalated>
+                        </Illness>
+                        <Explosion>
+                            <Base>0</Base>
+                            <Escalated>0</Escalated>
+                        </Explosion>
+                    </Infectable>
+                    <Explosion>
+                        <ExplosionCoreDamage>1000</ExplosionCoreDamage>
+                        <DamageExplosionChance>0</DamageExplosionChance>
+                    </Explosion>
+                    <IncidentInfectionChanceFactors>
+                        <Fire>
+                            <DensityDistance>20</DensityDistance>
+                            <FactoryProductivityFactor>0.1</FactoryProductivityFactor>
+                            <FactoryUndertimeFactor>0.05</FactoryUndertimeFactor>
+                        </Fire>
+                        <Riot>
+                            <FactoryOvertimeFactor>0.4</FactoryOvertimeFactor>
+                            <FactoryUndertimeFactor>0.2</FactoryUndertimeFactor>
+                            <FactoryHappinessFactor>0.2</FactoryHappinessFactor>
+                            <HappinessThreshold>20</HappinessThreshold>
+                        </Riot>
+                        <Explosion>
+                            <BaseChance>0</BaseChance>
+                            <FactoryProductivityFactor>0</FactoryProductivityFactor>
+                            <FactoryOvertimeFactor>0</FactoryOvertimeFactor>
+                        </Explosion>
+                    </IncidentInfectionChanceFactors>
+                </IncidentInfectable>
+                <Culture>
+                    <CultureType>Culture</CultureType>
+                </Culture>
+                <Industrializable />
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
             </Values>
         </Asset>
     </ModOp>

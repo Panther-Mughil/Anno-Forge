@@ -31,7 +31,7 @@
                             <Level>2001203011</Level>
                         </Item>
                     </PopulationLevels>
-                    <Regional>Colony01</Regional>
+                    <Regional>Mod1</Regional>
                 </PopulationGroup7>
             </Values>
         </Asset>
@@ -109,10 +109,13 @@
 
     <!-- START ADD ZINJIRA WORKFORCE VALUES TO GOODVALUEBALANCING (anchor 142977) -->
     <!-- Vanilla Colony01 values: 1.262857 (tier 1 Jornalero) and 3.00122
-         (tier 2 Obrero); the same values are reused for Waswahili and Waarabu. -->
+         (tier 2 Obrero); the same values are reused for Waswahili and Waarabu.
+         Target is the SBR-owned Mod1 WorkforceData node (SBR mod1_slot.xml
+         merges it with the vanilla workforce rows); only Zinjira's own two
+         workforce entries are added here. -->
     <ModOp Type="add" GUID="142977"
-        Condition="!~/Values/GoodValueBalancing/WorkforceData/Colony01/Tiers/Item[WorkforceGUID='2001203041']"
-        Path="/Values/GoodValueBalancing/WorkforceData/Colony01/Tiers">
+        Condition="!~/Values/GoodValueBalancing/WorkforceData/Mod1/Tiers/Item[WorkforceGUID='2001203041']"
+        Path="/Values/GoodValueBalancing/WorkforceData/Mod1/Tiers">
         <Item>
             <WorkforceValue>1.262857</WorkforceValue>
             <WorkforceGUID>2001203041</WorkforceGUID>

@@ -37,10 +37,13 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>280</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Moderate</AssociatedRegion>
+                    <AssociatedRegion>Moderate;Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
                             <RegionType>Moderate</RegionType>
+                        </Item>
+                        <Item>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -77,10 +80,13 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>320</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Colony01</AssociatedRegion>
+                    <AssociatedRegion>Colony01;Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
                             <RegionType>Colony01</RegionType>
+                        </Item>
+                        <Item>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -117,10 +123,13 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>260</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Africa</AssociatedRegion>
+                    <AssociatedRegion>Africa;Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
                             <RegionType>Africa</RegionType>
+                        </Item>
+                        <Item>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>
@@ -157,10 +166,13 @@
                     <ProductCategory>11704</ProductCategory>
                     <BasePrice>650</BasePrice>
                     <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Arctic</AssociatedRegion>
+                    <AssociatedRegion>Arctic;Mod1</AssociatedRegion>
                     <ProductionRegions>
                         <Item>
                             <RegionType>Arctic</RegionType>
+                        </Item>
+                        <Item>
+                            <RegionType>Mod1</RegionType>
                         </Item>
                     </ProductionRegions>
                 </Product>

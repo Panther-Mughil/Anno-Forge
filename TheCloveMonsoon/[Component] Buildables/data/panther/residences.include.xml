@@ -27,7 +27,7 @@
                     <BuildingType>Residence</BuildingType>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
                     <AllowChangeVariation>1</AllowChangeVariation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Cost>
                     <Costs>
@@ -201,7 +201,7 @@
                     <BuildingType>Residence</BuildingType>
                     <BuildModeRandomRotation>90</BuildModeRandomRotation>
                     <AllowChangeVariation>1</AllowChangeVariation>
-                    <AssociatedRegions>Colony01</AssociatedRegions>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
                 <Cost>
                     <Costs>

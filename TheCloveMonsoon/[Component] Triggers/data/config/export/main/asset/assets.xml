@@ -1987,7 +1987,7 @@
          ConditionActiveSession + the three actions, same 2 s
          ConditionTimer reset so it re-fires on each entry. Profile 73 is
          patched in [Map] Zinjira data/config/export/main/asset/assets.xml:
-         AllowedRegions merges Moderate;Colony01 so her island loads in
+         AllowedRegions merges Moderate;Mod1 so her island loads in
          Zinjira when pirates are on. Behaviour
          when Anne Harlow is disabled in the game setup is UNVERIFIED.
          GUID allocated from the Clove Monsoon Zinjira band

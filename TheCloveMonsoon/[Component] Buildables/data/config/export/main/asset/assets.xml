@@ -6,4 +6,5 @@
     <Include File="../../../../panther/chains.include.xml" />
     <Include File="../../../../panther/monsoon.include.xml" />
     <Include File="../../../../panther/cross_region_buildings.include.xml" />
+    <Include File="../../../../panther/item_effect_target_pools.include.xml" />
 </ModOps>

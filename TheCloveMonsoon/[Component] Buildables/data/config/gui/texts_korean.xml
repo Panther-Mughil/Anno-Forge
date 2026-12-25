@@ -300,5 +300,13 @@
             <GUID>2001203181</GUID>
             <Text>Sanduku</Text>
         </Text>
+        <Text>
+            <GUID>2001203380</GUID>
+            <Text>Clay Pit</Text>
+        </Text>
+        <Text>
+            <GUID>2001203381</GUID>
+            <Text>A clay pit that digs clay from the clay deposits of Zinjira.</Text>
+        </Text>
     </ModOp>
 </ModOps>

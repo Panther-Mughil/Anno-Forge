@@ -117,15 +117,20 @@
     <!-- END CONSTRUCTION CATEGORY WAARABU -->
 
     <!-- START ADD CONSTRUCTION MENU -->
-    <!-- Both tiers are registered in the Colony01 construction menu.
+    <!-- Both tiers are registered in the Mod1 construction menu (SBR's
+         RegionMenu/Mod1 node, created by SBR before this mod loads).
          Waswahili (2001203093) and Waarabu (2001203094) each render only while
          at least one of their entries is unlocked in the current session. -->
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/Item[Category='2001203093']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/Tier/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/Tier/Categories/Item[Category='2001203093']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/Tier/Categories/">
         <Item>
             <Category>2001203093</Category>
         </Item>
+    </ModOp>
+    <ModOp Type="add" GUID='25000035'
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/Tier/Categories/Item[Category='2001203094']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/Tier/Categories/">
         <Item>
             <Category>2001203094</Category>
         </Item>
@@ -335,43 +340,114 @@
     <!-- END SORTED CATEGORY ZINJIRA HARBOUR -->
 
     <!-- START ADD SORTED CONSTRUCTION MENU -->
-    <!-- The five Zinjira sorted tabs are added to Colony01's BuildingCategory
+    <!-- The five Zinjira sorted tabs are added to Mod1's BuildingCategory
          branch, never to the Tier branch. Each add is guarded on its own
          category so a reload cannot double the entry. -->
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001203095']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/Item[Category='2001203095']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/">
         <Item>
             <Category>2001203095</Category>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001203096']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/Item[Category='2001203096']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/">
         <Item>
             <Category>2001203096</Category>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001203097']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/Item[Category='2001203097']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/">
         <Item>
             <Category>2001203097</Category>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001203098']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/Item[Category='2001203098']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/">
         <Item>
             <Category>2001203098</Category>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID='25000035'
-        Condition="!~/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/Item[Category='2001203099']"
-        Path="/Values/ConstructionMenu/RegionMenu/Colony01/CategoryMode/BuildingCategory/Categories/">
+        Condition="!~/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/Item[Category='2001203099']"
+        Path="/Values/ConstructionMenu/RegionMenu/Mod1/CategoryMode/BuildingCategory/Categories/">
         <Item>
             <Category>2001203099</Category>
         </Item>
     </ModOp>
     <!-- END ADD SORTED CONSTRUCTION MENU -->
+
+    <!-- Brief 9: Zinjira entries in the SBR-owned Mod1 right-click menu
+         (RightClickMenu 500107, container created by SBR's mod1_menu.xml).
+         Vanilla shape copied from RightClickMenu 500107 Colony01 entries:
+         Config/Template CustomizableButtonConfig, CustomizableBuilding and
+         BuildingInfotip 500132. Four entries: first house Waswahili Residence
+         (2001203073), marketplace Soko (2001203075), small warehouse Zinjira
+         Warehouse (2001203076), and the root building of the Mangrove Timber
+         chain (2001203090) = Zinjira Sawmill (2001203046), matching vanilla's
+         Timber Factory entry (101261) for the Timber chain. Each is allowed
+         in Mod1 (AssociatedRegions Mod1). -->
+    <ModOp Type="add" GUID="500107"
+        Condition="!~/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings/Item[Config/Values/CustomizableButtonConfig/CustomizableBuilding='2001203073']"
+        Path="/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings">
+        <Item>
+            <Config>
+                <Template>CustomizableButtonConfig</Template>
+                <Values>
+                    <CustomizableButtonConfig>
+                        <CustomizableBuilding>2001203073</CustomizableBuilding>
+                        <BuildingInfotip>500132</BuildingInfotip>
+                    </CustomizableButtonConfig>
+                </Values>
+            </Config>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="500107"
+        Condition="!~/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings/Item[Config/Values/CustomizableButtonConfig/CustomizableBuilding='2001203075']"
+        Path="/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings">
+        <Item>
+            <Config>
+                <Template>CustomizableButtonConfig</Template>
+                <Values>
+                    <CustomizableButtonConfig>
+                        <CustomizableBuilding>2001203075</CustomizableBuilding>
+                        <BuildingInfotip>500132</BuildingInfotip>
+                    </CustomizableButtonConfig>
+                </Values>
+            </Config>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="500107"
+        Condition="!~/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings/Item[Config/Values/CustomizableButtonConfig/CustomizableBuilding='2001203076']"
+        Path="/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings">
+        <Item>
+            <Config>
+                <Template>CustomizableButtonConfig</Template>
+                <Values>
+                    <CustomizableButtonConfig>
+                        <CustomizableBuilding>2001203076</CustomizableBuilding>
+                        <BuildingInfotip>500132</BuildingInfotip>
+                    </CustomizableButtonConfig>
+                </Values>
+            </Config>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="500107"
+        Condition="!~/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings/Item[Config/Values/CustomizableButtonConfig/CustomizableBuilding='2001203046']"
+        Path="/Values/RightClickMenu/RightClickMenuRegions/Mod1/RightClickBuildings">
+        <Item>
+            <Config>
+                <Template>CustomizableButtonConfig</Template>
+                <Values>
+                    <CustomizableButtonConfig>
+                        <CustomizableBuilding>2001203046</CustomizableBuilding>
+                        <BuildingInfotip>500132</BuildingInfotip>
+                    </CustomizableButtonConfig>
+                </Values>
+            </Config>
+        </Item>
+    </ModOp>
 </ModOps>

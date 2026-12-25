@@ -9,8 +9,9 @@
   the asset inherit the template's defaults (a full production boost and a
   power toggle in the object menu). ZinjiraFactoryBuilding7 is a verbatim copy
   of vanilla FactoryBuilding7 with only that electricity property line removed,
-  so no Zinjira factory can use electricity. No slot version is needed: no
-  Zinjira building uses SlotFactoryBuilding7. Every other property block,
+  so no Zinjira factory can use electricity. The Zinjira Clay Pit (2001203380)
+  uses the vanilla SlotFactoryBuilding7 template with the two-field
+  Electrifiable block explicitly zeroed. Every other property block,
   including <Industrializable />, is unchanged and in the original order.
   Templates have no GUID; each ModOp anchors on the vanilla template name.
 -->
