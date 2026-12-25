@@ -126,5 +126,66 @@
         </Item>
     </ModOp>
     <!-- END ADD ZINJIRA WORKFORCE VALUES TO GOODVALUEBALANCING -->
+
+    <!-- START ADD ZINJIRA WORKFORCES TO MOD1 COMMUTER PIER LIST (TCM-F1) -->
+    <!-- SBR owns the Mod1 WorkforceToRegion container on ObjectmenuCommuterHarbourScene
+         (501065); add only Zinjira's own two workforce rows, copied from the Marudia
+         pair in LandofHarvests marudia.include.xml. -->
+    <ModOp Type="add" GUID="501065"
+        Condition="!~/Values/ObjectmenuCommuterHarbourScene/WorkforceToRegion/Mod1/WorkforceList/Item[Workforce='2001203041']"
+        Path="/Values/ObjectmenuCommuterHarbourScene/WorkforceToRegion/Mod1/WorkforceList">
+        <Item>
+            <Workforce>2001203041</Workforce>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="501065"
+        Condition="!~/Values/ObjectmenuCommuterHarbourScene/WorkforceToRegion/Mod1/WorkforceList/Item[Workforce='2001203042']"
+        Path="/Values/ObjectmenuCommuterHarbourScene/WorkforceToRegion/Mod1/WorkforceList">
+        <Item>
+            <Workforce>2001203042</Workforce>
+        </Item>
+    </ModOp>
+    <!-- END ADD ZINJIRA WORKFORCES TO MOD1 COMMUTER PIER LIST -->
+
+    <!-- START ADD ZINJIRA TIERS TO MOD1 INCIDENT ROWS (F1 / TCM-F2) -->
+    <!-- SBR merges the Mod1 PerRegionUnlocks/IncidentUnlocks rows, copied from vanilla
+         Colony01: Fire 15000005 x200, Riot 15000005 x250, Illness 15000006 x1,
+         Explosion 15000005 x200. Zinjira's tiers take the same counts:
+         Waswahili (2001203010) is tier 1 and Waarabu (2001203011) is tier 2.
+         Each Item is guarded so re-application stays idempotent. -->
+    <ModOp Type="add" GUID="2001023"
+        Condition="!~/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Fire/AreaPopulationUnlocks/Item[Population='2001203010']"
+        Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Fire/AreaPopulationUnlocks">
+        <Item>
+            <Population>2001203010</Population>
+            <Amount>200</Amount>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001023"
+        Condition="!~/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Riot/AreaPopulationUnlocks/Item[Population='2001203010']"
+        Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Riot/AreaPopulationUnlocks">
+        <Item>
+            <Population>2001203010</Population>
+            <Amount>250</Amount>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001023"
+        Condition="!~/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Illness/AreaPopulationUnlocks/Item[Population='2001203011']"
+        Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Illness/AreaPopulationUnlocks">
+        <Item>
+            <Population>2001203011</Population>
+            <Amount>1</Amount>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001023"
+        Condition="!~/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Explosion/AreaPopulationUnlocks/Item[Population='2001203010']"
+        Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Explosion/AreaPopulationUnlocks">
+        <Item>
+            <Population>2001203010</Population>
+            <Amount>200</Amount>
+        </Item>
+    </ModOp>
+    <!-- END ADD ZINJIRA TIERS TO MOD1 INCIDENT ROWS -->
+
     <!-- END - ZINJIRA POPULATION GROUP AND WIRING -->
 </ModOps>
