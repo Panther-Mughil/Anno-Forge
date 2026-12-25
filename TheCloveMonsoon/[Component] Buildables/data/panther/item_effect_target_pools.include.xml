@@ -6,16 +6,16 @@
          CONTRACT.md section 8), one guarded Type=add ModOp per building with a
          single GUID per ModOp so the lint passes:
          SBR Enclave Houses (2001228014), SBR Crop Farms (2001228015),
-         SBR Animal Farms (2001228016), SBR Orchards (2001228017 - no Zinjira
-         building is a vanilla orchard/TreePlanter), SBR Workshops (2001228018),
-         SBR Public Services (2001228019), SBR Harbour Buildings (2001228020),
-         SBR Town Halls (2001228021), SBR Trade Unions (2001228022),
-         SBR Harbourmaster's Offices (2001228023).
+         SBR Animal Farms (2001228016), SBR Orchards (2001228017), SBR
+         Workshops (2001228018), SBR Public Services (2001228019), SBR Harbour
+         Buildings (2001228020), SBR Town Halls (2001228021), SBR Trade Unions
+         (2001228022), SBR Harbourmaster's Offices (2001228023).
          Kind notes, following the Marudia precedent: Palm Farm (2001203123,
          copy of Marudia Palm Farm 2001202123) and Resin Harvester (2001203160,
-         copy of the Palm Farm) are FreeAreaBuilding tree farms producing crop
-         goods, so they join SBR Crop Farms and the All Farms (190011) and
-         All Production (6000018) nesting reaches them as in vanilla. The two
+         copy of the Palm Farm) are FreeAreaBuilding tree farms, so they join
+         SBR Orchards (2001228017), like vanilla's tree planters and shared
+         Palm Plantation 1888999916 in All Orchards (194008), not Crop Farms
+         (F6). The two
          Lumberjack's Huts (2001203045, copy of Marudia Lumberjack 2001202141;
          2001203166, copy of 2001203045) are production buildings like the
          Marudia Lumberjack, so they join SBR Workshops. The Zinjira Warehouse
@@ -75,18 +75,6 @@
             <GUID>2001203169</GUID>
         </Item>
     </ModOp>
-    <!-- Palm_Farm (2001203123) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203123']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203123</GUID>
-        </Item>
-    </ModOp>
-    <!-- Resin_Harvester (2001203160) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203160']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203160</GUID>
-        </Item>
-    </ModOp>
 
     <!-- SBR Animal Farms (2001228016) -->
     <!-- Apiary (2001203124) -->
@@ -102,8 +90,19 @@
         </Item>
     </ModOp>
 
-    <!-- SBR Orchards (2001228017): no Zinjira building is a vanilla orchard
-         (TreePlanter), so nothing joins; the list stays empty as in Marudia. -->
+    <!-- SBR Orchards (2001228017) -->
+    <!-- Palm_Farm (2001203123): FreeAreaBuilding tree farm -->
+    <ModOp Type="add" GUID="2001228017" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203123']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+    </ModOp>
+    <!-- Resin_Harvester (2001203160): FreeAreaBuilding tree farm -->
+    <ModOp Type="add" GUID="2001228017" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203160']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+    </ModOp>
 
     <!-- SBR Workshops (2001228018) -->
     <!-- Zinjira_Sawmill (2001203046) -->
