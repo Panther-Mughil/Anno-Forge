@@ -134,4 +134,11 @@
             <Product>2001202089</Product>
         </Item>
     </ModOp>
+    <!-- Shared Rice (1440200) used by Marudia's Rice Kitchen. Added here, never
+         in the Rice submod, and guarded so both Enclaves adding it stay harmless. -->
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='1440200']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>1440200</Product>
+        </Item>
+    </ModOp>
 </ModOps>
