@@ -1,6 +1,7 @@
 {
   "Version": "0.1.0",
   "ModID": "clove_monsoon",
+  "Anno": 7,
   "IncompatibleIds": [],
   "ModDependencies": [
     "rice-newhorizons",

@@ -1,6 +1,7 @@
 {
   "Version": "0.1.0",
   "ModID": "clove_monsoon_buildables",
+  "Anno": 7,
   "LoadAfterIds": [
     "clove_monsoon"
   ],
