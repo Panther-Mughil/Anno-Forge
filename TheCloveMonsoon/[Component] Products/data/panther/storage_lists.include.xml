@@ -489,4 +489,15 @@
             <Product>2001203154</Product>
         </Item>
     </ModOp>
+
+    <!-- F4: shared Rice (1440200), produced by Zinjira's Rice Paddy (2001203161)
+         and a Waarabu need, added to the vanilla warehouse storage list 120055
+         from our own mod. The shared Rice submod is never patched; the negative
+         Condition keeps the entry idempotent and harmless if another Enclave
+         also adds it. -->
+    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='1440200']" Path="/Values/ProductStorageList/ProductList">
+        <Item>
+            <Product>1440200</Product>
+        </Item>
+    </ModOp>
 </ModOps>
