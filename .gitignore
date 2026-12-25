@@ -4,8 +4,20 @@
 
 # Release archives are build output, not source
 LandofHarvests/dist/
+*.zip
+*.7z
+*.rar
 
-# SBR lives inside Anno-Forge as its own nested repo, ignored by this repo
+# Island data (binary, large). The XML/JSON/Lua/CFG beside it and the session map
+# files under data/sessions/maps/ stay tracked.
+**/sessions/islands/**
+!**/sessions/islands/**/
+!**/sessions/islands/**/*.xml
+!**/sessions/islands/**/*.json
+!**/sessions/islands/**/*.lua
+!**/sessions/islands/**/*.cfg
+
+# SBR has its own repository
 /Session-Based-Regions/
 
 # SBR is bundled by symlink in dev; the release zip builder copies real files
