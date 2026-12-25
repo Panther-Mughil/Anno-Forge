@@ -627,5 +627,37 @@
             <GUID>2001202497</GUID>
             <Text>Gathers and delivers the mail of the island.</Text>
         </Text>
+        <Text>
+            <GUID>2001202351</GUID>
+            <Text>Great Temple: Foundations</Text>
+        </Text>
+        <Text>
+            <GUID>2001202352</GUID>
+            <Text>Great Temple: The Sanctum</Text>
+        </Text>
+        <Text>
+            <GUID>2001202353</GUID>
+            <Text>Great Temple: The Great Towers</Text>
+        </Text>
+        <Text>
+            <GUID>2001202354</GUID>
+            <Text>Great Temple</Text>
+        </Text>
+        <Text>
+            <GUID>2001202355</GUID>
+            <Text>The walls are marked out and the first stones laid.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202356</GUID>
+            <Text>The inner shrine rises behind its wall.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202357</GUID>
+            <Text>The great gate towers climb above the outer wall.</Text>
+        </Text>
+        <Text>
+            <GUID>2001202358</GUID>
+            <Text>A temple city in stone. Pilgrims pass two walls and eight gates to reach the tower at its heart.</Text>
+        </Text>
     </ModOp>
 </ModOps>

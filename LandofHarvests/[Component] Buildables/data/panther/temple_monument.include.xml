@@ -1,0 +1,475 @@
+<ModOps>
+    <!-- Temple monument (LoH-5): four Monument assets, the three building
+         stages and the finished temple. Clone of the vanilla Court of Justice
+         chain block for block (Foundations 101951, Steel Structure 101953,
+         Glazing 102035, Court of Justice 101952). New GUIDs in the Land of
+         Harvests band: 2001202351-2001202354 assets, 2001202355-2001202357
+         stage fluff texts, 2001202358 finished temple description.
+         All four carry the same block set and BuildingUnique Monument01
+         (Area), as the World's Fair (1010489) has it. Region Colony01. -->
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Monument</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202351</GUID>
+                    <Name>temple_monument_01</Name>
+                    <IconFilename>data/panther/ui/icon_temple.png</IconFilename>
+                </Standard>
+                <Building>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>50000</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>100</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                            <Amount>100</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/panther/buildings/public/temple_01/temple_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <GUIType>Monument</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Great Temple: Foundations</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter />
+                <FeedbackController />
+                <Infolayer />
+                <FactoryBase>
+                    <FactoryInputs>
+                        <Item>
+                            <Product>1010196</Product>
+                            <Amount>5</Amount>
+                            <StorageAmount>50</StorageAmount>
+                        </Item>
+                        <Item>
+                            <Product>1010205</Product>
+                            <Amount>10</Amount>
+                            <StorageAmount>100</StorageAmount>
+                        </Item>
+                    </FactoryInputs>
+                    <CycleTime>60</CycleTime>
+                </FactoryBase>
+                <LogisticNode>
+                    <TransporterCountMax>2</TransporterCountMax>
+                </LogisticNode>
+                <Monument>
+                    <UpgradeTarget>2001202352</UpgradeTarget>
+                    <MicrophaseCount>30</MicrophaseCount>
+                    <UnfinishedIcon>500422</UnfinishedIcon>
+                    <FinishedIcon>500422</FinishedIcon>
+                    <ShutdownText>6783</ShutdownText>
+                    <MonumentFluff>2001202355</MonumentFluff>
+                    <MonumentHeadline>2001202354</MonumentHeadline>
+                    <BackgroundImage>
+                        <Blueprint>data/panther/ui/temple_construction_00.png</Blueprint>
+                        <PhasePlanned>data/panther/ui/temple_construction_01.png</PhasePlanned>
+                        <PhaseFinished>data/panther/ui/temple_construction_02.png</PhaseFinished>
+                    </BackgroundImage>
+                </Monument>
+                <Culture />
+                <AmbientMoodProvider />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>2001202027</Product>
+                            <Amount>300</Amount>
+                            <ShutdownThreshold>0.4</ShutdownThreshold>
+                        </Item>
+                    </Maintenances>
+                    <ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1000</MaximumHitPoints>
+                </Attackable>
+                <Pausable />
+                <BuildingUnique>
+                    <Uniques>
+                        <Item>
+                            <UniqueType>Monument01</UniqueType>
+                            <UniqueScope>Area</UniqueScope>
+                        </Item>
+                    </Uniques>
+                </BuildingUnique>
+                <UpgradeList />
+                <Industrializable />
+                <QuestObject />
+                <Electrifiable />
+                <BusActivation />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Monument</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202352</GUID>
+                    <Name>temple_monument_02</Name>
+                    <IconFilename>data/panther/ui/icon_temple.png</IconFilename>
+                </Standard>
+                <Building>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs />
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/panther/buildings/public/temple_02/temple_02.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <GUIType>Monument</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>Resident_tier02_atWork</ParticipantMessageArcheType>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Great Temple: The Sanctum</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>239530</Sound>
+                        </Item>
+                    </ActiveSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <FactoryBase>
+                    <FactoryInputs>
+                        <Item>
+                            <Product>1010196</Product>
+                            <Amount>5</Amount>
+                            <StorageAmount>50</StorageAmount>
+                        </Item>
+                        <Item>
+                            <Product>1010205</Product>
+                            <Amount>10</Amount>
+                            <StorageAmount>100</StorageAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202080</Product>
+                            <Amount>3</Amount>
+                            <StorageAmount>30</StorageAmount>
+                        </Item>
+                    </FactoryInputs>
+                    <CycleTime>60</CycleTime>
+                </FactoryBase>
+                <LogisticNode>
+                    <TransporterCountMax>2</TransporterCountMax>
+                </LogisticNode>
+                <Monument>
+                    <UpgradeTarget>2001202353</UpgradeTarget>
+                    <MicrophaseCount>30</MicrophaseCount>
+                    <UnfinishedIcon>500414</UnfinishedIcon>
+                    <FinishedIcon>500418</FinishedIcon>
+                    <ShutdownText>6783</ShutdownText>
+                    <MonumentFluff>2001202356</MonumentFluff>
+                    <MonumentHeadline>2001202354</MonumentHeadline>
+                    <BackgroundImage>
+                        <Blueprint>data/panther/ui/temple_construction_00.png</Blueprint>
+                        <PhasePlanned>data/panther/ui/temple_construction_03.png</PhasePlanned>
+                        <PhaseFinished>data/panther/ui/temple_construction_04.png</PhaseFinished>
+                    </BackgroundImage>
+                    <ProgressbarHeight>120</ProgressbarHeight>
+                </Monument>
+                <Culture />
+                <AmbientMoodProvider />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>2001202027</Product>
+                            <Amount>500</Amount>
+                            <ShutdownThreshold>0.4</ShutdownThreshold>
+                        </Item>
+                    </Maintenances>
+                    <ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1000</MaximumHitPoints>
+                </Attackable>
+                <Pausable />
+                <BuildingUnique>
+                    <Uniques>
+                        <Item>
+                            <UniqueType>Monument01</UniqueType>
+                            <UniqueScope>Area</UniqueScope>
+                        </Item>
+                    </Uniques>
+                </BuildingUnique>
+                <UpgradeList />
+                <Industrializable />
+                <QuestObject />
+                <Electrifiable />
+                <BusActivation />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Monument</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202353</GUID>
+                    <Name>temple_monument_03</Name>
+                    <IconFilename>data/panther/ui/icon_temple.png</IconFilename>
+                </Standard>
+                <Building>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs />
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/panther/buildings/public/temple_03/temple_03.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <GUIType>Monument</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>Resident_tier03_atWork</ParticipantMessageArcheType>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Great Temple: The Great Towers</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter>
+                    <ActiveSounds>
+                        <Item>
+                            <Sound>239530</Sound>
+                        </Item>
+                    </ActiveSounds>
+                </SoundEmitter>
+                <FeedbackController />
+                <Infolayer />
+                <FactoryBase>
+                    <FactoryInputs>
+                        <Item>
+                            <Product>1010205</Product>
+                            <Amount>10</Amount>
+                            <StorageAmount>100</StorageAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202089</Product>
+                            <Amount>5</Amount>
+                            <StorageAmount>50</StorageAmount>
+                        </Item>
+                        <Item>
+                            <Product>2001202066</Product>
+                            <Amount>3</Amount>
+                            <StorageAmount>30</StorageAmount>
+                        </Item>
+                    </FactoryInputs>
+                    <CycleTime>60</CycleTime>
+                </FactoryBase>
+                <LogisticNode>
+                    <TransporterCountMax>2</TransporterCountMax>
+                </LogisticNode>
+                <Monument>
+                    <UpgradeTarget>2001202354</UpgradeTarget>
+                    <MicrophaseCount>30</MicrophaseCount>
+                    <UnfinishedIcon>500416</UnfinishedIcon>
+                    <FinishedIcon>500420</FinishedIcon>
+                    <ShutdownText>6783</ShutdownText>
+                    <MonumentFluff>2001202357</MonumentFluff>
+                    <MonumentHeadline>2001202354</MonumentHeadline>
+                    <BackgroundImage>
+                        <Blueprint>data/panther/ui/temple_construction_00.png</Blueprint>
+                        <PhasePlanned>data/panther/ui/temple_construction_05.png</PhasePlanned>
+                        <PhaseFinished>data/panther/ui/temple_construction_06.png</PhaseFinished>
+                    </BackgroundImage>
+                    <ProgressbarHeight>120</ProgressbarHeight>
+                </Monument>
+                <Culture />
+                <AmbientMoodProvider />
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>400</Amount>
+                            <ShutdownThreshold>0.4</ShutdownThreshold>
+                        </Item>
+                    </Maintenances>
+                    <ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1000</MaximumHitPoints>
+                </Attackable>
+                <Pausable />
+                <BuildingUnique>
+                    <Uniques>
+                        <Item>
+                            <UniqueType>Monument01</UniqueType>
+                            <UniqueScope>Area</UniqueScope>
+                        </Item>
+                    </Uniques>
+                </BuildingUnique>
+                <UpgradeList />
+                <Industrializable />
+                <QuestObject />
+                <Electrifiable />
+                <BusActivation />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="1010217">
+        <Asset>
+            <Template>Monument</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202354</GUID>
+                    <Name>temple_monument_04</Name>
+                    <IconFilename>data/panther/ui/icon_temple.png</IconFilename>
+                    <InfoDescription>2001202358</InfoDescription>
+                </Standard>
+                <Building>
+                    <AssociatedRegions>Colony01</AssociatedRegions>
+                </Building>
+                <Blocking />
+                <Cost>
+                    <Costs />
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/panther/buildings/public/temple_04/temple_04.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <GUIType>Generic</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Great Temple</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Constructable />
+                <Locked />
+                <SoundEmitter />
+                <FeedbackController />
+                <Infolayer />
+                <FactoryBase />
+                <LogisticNode>
+                    <TransporterCountMax>0</TransporterCountMax>
+                </LogisticNode>
+                <Monument>
+                    <UnfinishedIcon>500417</UnfinishedIcon>
+                    <FinishedIcon>500421</FinishedIcon>
+                    <ShutdownText>6783</ShutdownText>
+                    <MonumentHeadline>2001202354</MonumentHeadline>
+                    <BackgroundImage>
+                        <Blueprint>data/panther/ui/temple_construction_06.png</Blueprint>
+                    </BackgroundImage>
+                    <ProgressbarHeight>160</ProgressbarHeight>
+                </Monument>
+                <Culture>
+                    <Attractiveness>150</Attractiveness>
+                </Culture>
+                <AmbientMoodProvider />
+                <Maintenance>
+                    <ConsumerPriorityAlarmed>2</ConsumerPriorityAlarmed>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>1000</MaximumHitPoints>
+                </Attackable>
+                <Pausable />
+                <BuildingUnique>
+                    <Uniques>
+                        <Item>
+                            <UniqueType>Monument01</UniqueType>
+                            <UniqueScope>Area</UniqueScope>
+                        </Item>
+                    </Uniques>
+                </BuildingUnique>
+                <UpgradeList />
+                <Industrializable />
+                <QuestObject />
+                <Electrifiable />
+                <BusActivation />
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>

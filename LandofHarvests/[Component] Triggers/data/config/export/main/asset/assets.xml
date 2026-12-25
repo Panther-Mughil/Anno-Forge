@@ -1356,11 +1356,12 @@
     </ModOp>
 
     <!-- 2001202295 - Vanigar 1500.
-         Unlocks the Brass Plates chain (2001202187). The Temple Monument slot
-         Vanigar 1500 is deferred (LoH-5), so this trigger unhides nothing and
-         the slot stays reserved. Copied from the Vanigar 1000 trigger
-         (2001202289) by ruling 12; it is a new step, so it takes a new GUID.
-         GUIDs stay in the Land of Harvests band, never SBR's block. -->
+         Unlocks the Brass Plates chain (2001202187) and the Temple Monument
+         chain (LoH-5): Great Temple: Foundations (2001202351), The Sanctum
+         (2001202352), The Great Towers (2001202353) and Great Temple
+         (2001202354). Copied from the Vanigar 1000 trigger (2001202289) by
+         ruling 12; it is a new step, so it takes a new GUID. GUIDs stay in the
+         Land of Harvests band, never SBR's block. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -1389,6 +1390,18 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>2001202187</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202351</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202352</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202353</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>2001202354</Asset>
                                             </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
