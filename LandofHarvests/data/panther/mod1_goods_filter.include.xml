@@ -319,4 +319,51 @@
             <Product>2001202087</Product>
         </Item>
     </ModOp>
+
+    <!-- Vanilla New World goods that Marudia's own chains and needs use, put
+         back into SBR's Mod1 filter (CONTRACT.md section 9.2): Coffee (120032,
+         Consumer Goods), Coffee Beans (120031, Agricultural Products), Sugar
+         Cane (1010251, Agricultural Products) and Sugar (1010239, Intermediate
+         Products). Each good joins All goods (2001228058) and its one group,
+         guarded so two Enclaves adding the same good stay harmless. -->
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='120032']">
+        <Item>
+            <Product>120032</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228059" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='120032']">
+        <Item>
+            <Product>120032</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='120031']">
+        <Item>
+            <Product>120031</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='120031']">
+        <Item>
+            <Product>120031</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1010251']">
+        <Item>
+            <Product>1010251</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228062" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1010251']">
+        <Item>
+            <Product>1010251</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228058" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1010239']">
+        <Item>
+            <Product>1010239</Product>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="2001228063" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='1010239']">
+        <Item>
+            <Product>1010239</Product>
+        </Item>
+    </ModOp>
 </ModOps>
