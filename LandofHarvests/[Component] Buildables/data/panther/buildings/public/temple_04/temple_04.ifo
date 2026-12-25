@@ -3,8 +3,8 @@
     <Name>BoundingBox</Name>
     <Position>
       <xf>0</xf>
-      <yf>5.57584</yf>
-      <zf>0.0379453</zf>
+      <yf>3.37584</yf>
+      <zf>0.00035</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -13,17 +13,17 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>11.9241</xf>
-      <yf>6.17584</yf>
-      <zf>14.9521</zf>
+      <xf>11.9943</xf>
+      <yf>8.37584</yf>
+      <zf>14.9947</zf>
     </Extents>
   </BoundingBox>
   <MeshBoundingBox>
     <Name>MeshBoundingBox</Name>
     <Position>
       <xf>0</xf>
-      <yf>5.57584</yf>
-      <zf>0.0379453</zf>
+      <yf>3.37584</yf>
+      <zf>0.00035</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -32,9 +32,9 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>11.9241</xf>
-      <yf>6.17584</yf>
-      <zf>14.9521</zf>
+      <xf>11.9943</xf>
+      <yf>8.37584</yf>
+      <zf>14.9947</zf>
     </Extents>
   </MeshBoundingBox>
   <DisableFeedbackArea>0</DisableFeedbackArea>
@@ -288,9 +288,9 @@
   <Dummy>
     <Name>transporter_spawn</Name>
     <Position>
-      <xf>0</xf>
+      <xf>-2.3</xf>
       <yf>0</yf>
-      <zf>14.95</zf>
+      <zf>14.9</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
