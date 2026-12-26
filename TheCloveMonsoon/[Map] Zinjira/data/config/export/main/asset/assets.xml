@@ -2864,16 +2864,19 @@
     </ModOp>
     
 
-    <!-- Anne Harlow pirate harbour in Zinjira (map-placed; profile 73 patched
+    <!-- Anne Harlow pirate harbour in Zinjira (profile 73 patched
          below with the same AllowedRegions merge as Kahina, profile 78).
-         2001203334 - Island asset for the fixed map island label harlow_harbour
-         (moderate_3rdparty03_01, vanilla RandomIsland 140798, IslandType
-         PirateIsland per dataset IslandType 431, datasets.xml:19463).
-         2001203335 - Text asset "Harlow's Harbour" (used by ActionSetIslandName).
-         The map element sits at (1500,1584): the island is 192 wide (a7minfo
-         MapSize), so the old islet anchor (1500,1600) would overflow the
-         playable area (top edge 1792 > 1776). Copy of the kahina_harbour
-         pattern, assets.xml:2780-2814. -->
+         2001203334 - Island asset, kept from CM-20. It matched the old
+         fixed map island because NameOfIsland equalled the map's
+         IslandLabel harlow_harbour; the map now carries a vanilla-shaped
+         pirate slot (no label), so nothing references this asset any more.
+         2001203335 - Text asset "Harlow's Harbour", likewise unreferenced.
+         2001203337 - RandomIsland copy of vanilla moderate_3rdparty03_01
+         (140798) with IslandRegion Mod1 and the mod's own island copy:
+         the pirate slot in zinjira.a7tinfo fills from it only when
+         Third_party_03_Pirate_Harlow is selected in the game setup.
+         CM-20 note: the island is 192 wide (a7minfo MapSize); the slot
+         sits at (1424,1504) inside the playable area. -->
     <ModOp Type="addNextSibling" GUID="140373">
         <Asset>
             <Template>Island</Template>
@@ -2885,6 +2888,32 @@
                 <Island>
                     <NameOfIsland>harlow_harbour</NameOfIsland>
                 </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- RandomIsland pool entry for the Zinjira pirate slot (CM-20
+         follow-up, 2026-12-26). Copy of vanilla moderate_3rdparty03_01
+         (140798, assets.xml:710436): same child order, IslandRegion
+         Mod1 (Region Zinjira 2001203301 RegionID) and the mod's own
+         island file. ThirdPartyParticipant is what ties the pool entry
+         to Harlow. GUID 2001203337 proven free (asset_get NOT FOUND in
+         vanilla and every mod; band 2001203000-2001203499). -->
+    <ModOp Type="addNextSibling" GUID="140798">
+        <Asset>
+            <Template>RandomIsland</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203337</GUID>
+                    <Name>moderate_3rdparty03_01_zinjira</Name>
+                </Standard>
+                <RandomIsland>
+                    <FilePath>data/panther/sessions/islands/pool/moderate/moderate_3rdparty03_01/moderate_3rdparty03_01.a7m</FilePath>
+                    <IslandRegion>Mod1</IslandRegion>
+                    <IslandDifficulty>Normal;Hard</IslandDifficulty>
+                    <IslandType>PirateIsland</IslandType>
+                    <ThirdPartyParticipant>Third_party_03_Pirate_Harlow</ThirdPartyParticipant>
+                </RandomIsland>
             </Values>
         </Asset>
     </ModOp>

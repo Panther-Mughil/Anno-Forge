@@ -1981,24 +1981,32 @@
     </ModOp>
 
     <!-- 2001203336 - Zinjira pirate: discover Anne Harlow
-         (Third_party_03_Pirate_Harlow, profile 73), reveal and name her
-         harbour island (Island 2001203334, text 2001203335). Copied from
-         trigger 2001203333 (Madame Kahina) in this file: same
-         ConditionActiveSession + the three actions, same 2 s
-         ConditionTimer reset so it re-fires on each entry. Profile 73 is
-         patched in [Map] Zinjira data/config/export/main/asset/assets.xml:
-         AllowedRegions merges Moderate;Mod1 so her island loads in
-         Zinjira when pirates are on. Behaviour
-         when Anne Harlow is disabled in the game setup is UNVERIFIED.
-         GUID allocated from the Clove Monsoon Zinjira band
-         2001203000-2001203499. -->
+         (Third_party_03_Pirate_Harlow, profile 73), but only when she
+         is actually in the game. CM-20 follow-up 2026-12-26: her island
+         is no longer a fixed map element; zinjira.a7tinfo now carries a
+         vanilla-shaped pirate slot (ElementType 1, Config Type Pirate)
+         at 1424 1504, filled from RandomIsland 2001203337 only when the
+         game setup has pirates on. The SubTrigger below is the vanilla
+         ConditionIsParticipantInGame shape (assets.xml:1168911): the
+         root actions run only when ConditionActiveSession and the
+         participant check are both satisfied. ActionDiscoverIsland and
+         ActionSetIslandName were dropped: the slot carries no
+         IslandLabel, and an Island asset matches a placed island only
+         when NameOfIsland equals the map label, so Island 2001203334
+         matches nothing now. Copied from trigger 2001203333 (Madame
+         Kahina): same ConditionActiveSession and the same 2 s
+         ConditionTimer reset so it re-fires on each entry. Profile 73
+         is patched in [Map] Zinjira data/config/export/main/asset/
+         assets.xml: AllowedRegions merges Moderate;Mod1 so her island
+         loads in Zinjira when pirates are on. GUID allocated from the
+         Clove Monsoon Zinjira band 2001203000-2001203499. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
             <Values>
                 <Standard>
                     <GUID>2001203336</GUID>
-                    <Name>Zinjira Anne Harlow discovery and harbour name</Name>
+                    <Name>Zinjira Anne Harlow discovery</Name>
                 </Standard>
                 <Trigger>
                     <TriggerCondition>
@@ -2024,31 +2032,27 @@
                                 </Values>
                             </TriggerAction>
                         </Item>
-                        <Item>
-                            <TriggerAction>
-                                <Template>ActionDiscoverIsland</Template>
-                                <Values>
-                                    <Action />
-                                    <ActionDiscoverIsland>
-                                        <TargetIsland>2001203334</TargetIsland>
-                                    </ActionDiscoverIsland>
-                                </Values>
-                            </TriggerAction>
-                        </Item>
-                        <Item>
-                            <TriggerAction>
-                                <Template>ActionSetIslandName</Template>
-                                <Values>
-                                    <Action />
-                                    <ActionSetIslandName>
-                                        <SessionIsland>2001203300</SessionIsland>
-                                        <IslandAsset>2001203334</IslandAsset>
-                                        <NewIslandName>2001203335</NewIslandName>
-                                    </ActionSetIslandName>
-                                </Values>
-                            </TriggerAction>
-                        </Item>
                     </TriggerActions>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsParticipantInGame</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionIsParticipantInGame>
+                                                    <InGameParticipant>Third_party_03_Pirate_Harlow</InGameParticipant>
+                                                </ConditionIsParticipantInGame>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
                     <ResetTrigger>
                         <Template>AutoCreateTrigger</Template>
                         <Values>
