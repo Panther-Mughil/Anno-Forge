@@ -2784,8 +2784,13 @@
     </ModOp>
 
     <!-- Madame Kahina neutral trader in Zinjira.
-         2001203331 - Island asset for the fixed map island label kahina_harbour.
-         2001203332 - Text asset "Kahina's Harbour" (used by ActionSetIslandName).
+         2001203331 - Island asset, kept from the CM-20 era. It matched the
+         old fixed map island because NameOfIsland equalled the map's
+         IslandLabel kahina_harbour; the map now carries a vanilla-shaped
+         ThirdParty slot (no label), so nothing references this asset any
+         more. Kept per the 2026-12-27 brief, like Harlow's 2001203334.
+         2001203332 - Text asset "Kahina's Harbour" (used by
+         ActionSetIslandName), likewise unreferenced now. Kept.
          Profile 78 patches: AllowedRegions is set to Moderate;Colony01;Mod1
          (Old World, New World and Zinjira's Mod1 region) per the owner's ruling
          that Madame Kahina may also appear in the New World; Cloves (2001203024)
@@ -2917,6 +2922,37 @@
                     <IslandDifficulty>Normal;Hard</IslandDifficulty>
                     <IslandType>PirateIsland</IslandType>
                     <ThirdPartyParticipant>Third_party_03_Pirate_Harlow</ThirdPartyParticipant>
+                </RandomIsland>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- RandomIsland pool entry for the Zinjira ThirdParty slot (Madame
+         Kahina), 2026-12-27. Copy of vanilla moderate_3rdparty08_01
+         (140881, assets.xml:710468): same child order, IslandRegion
+         Mod1 (Region Zinjira 2001203301 RegionID) and the mod's own
+         island copy. ThirdPartyParticipant is what ties the pool entry
+         to Kahina. Her map element was a fixed island until now, which
+         the session slot filler did not count as placed, so the empty
+         pirate slot loaded a second Kahina (log 2026-12-27-00-20-44).
+         zinjira.a7tinfo now carries a vanilla-shaped ThirdParty slot
+         (ElementType 1, Config Type ThirdParty) at 232 232, filled from
+         this entry. GUID 2001203338 proven free (asset_get NOT FOUND in
+         vanilla and every mod; band 2001203000-2001203499). -->
+    <ModOp Type="addNextSibling" GUID="140881">
+        <Asset>
+            <Template>RandomIsland</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203338</GUID>
+                    <Name>moderate_3rdparty08_01_zinjira</Name>
+                </Standard>
+                <RandomIsland>
+                    <FilePath>data/panther/sessions/islands/pool/moderate/moderate_3rdparty08_01/moderate_3rdparty08_01.a7m</FilePath>
+                    <IslandRegion>Mod1</IslandRegion>
+                    <IslandDifficulty>Normal;Hard</IslandDifficulty>
+                    <IslandType>ThirdParty</IslandType>
+                    <ThirdPartyParticipant>Third_party_08_Kahina</ThirdPartyParticipant>
                 </RandomIsland>
             </Values>
         </Asset>

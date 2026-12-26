@@ -1747,12 +1747,18 @@
     </ModOp>
 
     <!-- 2001203333 - Zinjira neutral trader: discover Madame Kahina
-         (Third_party_08_Kahina), reveal and name her harbour island
-         (Island 2001203331, text 2001203332). Copied from Paradise in Chains
+         (Third_party_08_Kahina). Copied from Paradise in Chains
          assets_trader_meet.xml (ConditionActiveSession + the three actions),
          with the Zinjira entry-baseline 2 s ConditionTimer reset so it re-fires
          on each entry. GUID allocated from the Clove Monsoon Zinjira band
-         2001203000-2001203499. -->
+         2001203000-2001203499.
+         2026-12-27: the ActionDiscoverIsland and ActionSetIslandName items
+         are dropped. Madame Kahina's map element is now a vanilla-shaped
+         ThirdParty slot with no IslandLabel (zinjira.a7tinfo 232 232), so
+         Island 2001203331 (NameOfIsland kahina_harbour) matches no placed
+         island and the reveal and naming actions would match nothing.
+         Island 2001203331 and Text 2001203332 are kept, unreferenced, per
+         the brief. Same shape as Harlow's trigger 2001203336 below. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -1782,30 +1788,6 @@
                                         <DiscoverTargetParticipant>Third_party_08_Kahina</DiscoverTargetParticipant>
                                         <DiscoverParticipantOmitWelcomeMessage>1</DiscoverParticipantOmitWelcomeMessage>
                                     </ActionDiscoverParticipant>
-                                </Values>
-                            </TriggerAction>
-                        </Item>
-                        <Item>
-                            <TriggerAction>
-                                <Template>ActionDiscoverIsland</Template>
-                                <Values>
-                                    <Action />
-                                    <ActionDiscoverIsland>
-                                        <TargetIsland>2001203331</TargetIsland>
-                                    </ActionDiscoverIsland>
-                                </Values>
-                            </TriggerAction>
-                        </Item>
-                        <Item>
-                            <TriggerAction>
-                                <Template>ActionSetIslandName</Template>
-                                <Values>
-                                    <Action />
-                                    <ActionSetIslandName>
-                                        <SessionIsland>2001203300</SessionIsland>
-                                        <IslandAsset>2001203331</IslandAsset>
-                                        <NewIslandName>2001203332</NewIslandName>
-                                    </ActionSetIslandName>
                                 </Values>
                             </TriggerAction>
                         </Item>
