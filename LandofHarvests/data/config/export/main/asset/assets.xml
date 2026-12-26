@@ -3,7 +3,6 @@
     <Include File="../../../../panther/construction_menus/assets.include.xml" />
     <!-- Fertility Includes -->
     <Include File="../../../../panther/fertilities/fertilities.include.xml" />
-    <!-- Mod1 goods filter and right-click menu (SBR Mod1 lists) -->
+    <!-- Mod1 goods filter (SBR Mod1 lists) -->
     <Include File="../../../../panther/mod1_goods_filter.include.xml" />
-    <Include File="../../../../panther/mod1_right_click.include.xml" />
 </ModOps>
