@@ -39,8 +39,7 @@
                     <IconFilename>data/ui/2kimages/main/icons/icon_session_zinjira.png</IconFilename>
                 </Standard>
                 <Session>
-                    <!-- 2026-12-27 test only: shares Region Marudia (2001202006) to test the Old World quick bar / right-click wheel on Zinjira. Needs Land of Harvests loaded. To be reverted. -->
-                    <Region>2001202006</Region>
+                    <Region>2001203301</Region>
                     <MapTemplate>2001203308</MapTemplate>
                     <CameraLoopSequence1>11</CameraLoopSequence1>
                     <CameraLoopSequence2>10</CameraLoopSequence2>
