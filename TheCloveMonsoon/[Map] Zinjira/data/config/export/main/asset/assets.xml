@@ -39,7 +39,8 @@
                     <IconFilename>data/ui/2kimages/main/icons/icon_session_zinjira.png</IconFilename>
                 </Standard>
                 <Session>
-                    <Region>2001203301</Region>
+                    <!-- 2026-12-27 test only: shares Region Marudia (2001202006) to test the Old World quick bar / right-click wheel on Zinjira. Needs Land of Harvests loaded. To be reverted. -->
+                    <Region>2001202006</Region>
                     <MapTemplate>2001203308</MapTemplate>
                     <CameraLoopSequence1>11</CameraLoopSequence1>
                     <CameraLoopSequence2>10</CameraLoopSequence2>
@@ -1230,12 +1231,8 @@
          with the GUID, Name, ID, RegionID (Mod1), Street (SBR Dirt Road 2001228002),
          quay decals (Quay System Base 100446 / Quay System Base Invisible 101008), DistributionCenter
          (2001203302) and Text changed. RegionID Mod1 puts the Zinjira construction
-         menu and fertility sets on the SBR Mod1 slot.
-         2026-12-27 ORDER TEST: anchor moved from The New World (5000001) to Enbesa
-         (114327), so this card lands after Region Marudia (2001202006), which Land of
-         Harvests inserts next to 5000001 and which loads earlier. Test only, not the
-         final fix. -->
-    <ModOp Type="addNextSibling" GUID="114327">
+         menu and fertility sets on the SBR Mod1 slot. -->
+    <ModOp Type="addNextSibling" GUID="5000001">
         <Asset>
             <Template>Region</Template>
             <Values>
