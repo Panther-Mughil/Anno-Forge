@@ -17,7 +17,11 @@
          Workforce: all staff from Waswahili Workforce 2001203041 through the
          Maintenance block (LoH Maintenance/Product pattern).
          Costs use coins (1010017) plus our own Mangrove Timber (2001203038)
-         and/or Coral Stone (2001203039) only.
+         and/or Coral Stone (2001203039) only, except the three start buildings
+         (2001203045, 2001203046, 2001203051) which cost coins only so the first
+         Mangrove Timber and Coral Stone can be made from entry.
+         The Zinjira Clay Pit (2001203380) costs coins, Mangrove Timber and
+         Coral Stone.
          Sorghum and Clove fields are the farms' own modules. Icons and 3D
          models are vanilla placeholders. -->
 
@@ -43,10 +47,6 @@
                         <Item>
                             <Ingredient>1010017</Ingredient>
                             <Amount>100</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>2001203039</Ingredient>
-                            <Amount>2</Amount>
                         </Item>
                     </Costs>
                 </Cost>
@@ -170,10 +170,6 @@
                         <Item>
                             <Ingredient>1010017</Ingredient>
                             <Amount>250</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>2001203039</Ingredient>
-                            <Amount>2</Amount>
                         </Item>
                     </Costs>
                 </Cost>
@@ -629,10 +625,6 @@
                         <Item>
                             <Ingredient>1010017</Ingredient>
                             <Amount>200</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>2001203038</Ingredient>
-                            <Amount>2</Amount>
                         </Item>
                     </Costs>
                 </Cost>
@@ -3503,20 +3495,12 @@
                             <Amount>2500</Amount>
                         </Item>
                         <Item>
-                            <Ingredient>1010196</Ingredient>
+                            <Ingredient>2001203038</Ingredient>
                             <Amount>4</Amount>
                         </Item>
                         <Item>
-                            <Ingredient>1010205</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010218</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010207</Ingredient>
-                        </Item>
-                        <Item>
-                            <Ingredient>1010202</Ingredient>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>2</Amount>
                         </Item>
                     </Costs>
                 </Cost>
