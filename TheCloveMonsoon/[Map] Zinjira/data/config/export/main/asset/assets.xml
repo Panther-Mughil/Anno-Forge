@@ -1227,7 +1227,7 @@
         </Asset>
     </ModOp>
     <!-- Zinjira Region (2001203301). Copied verbatim from Region South America (5000001),
-         with the GUID, Name, ID, RegionID (Mod1), Street (SBR Dirt Road 2001228002),
+         with the GUID, Name, ID, RegionID (Mod1), Street (Enclave Dirt Road 2001229801),
          quay decals (Quay System Base 100446 / Quay System Base Invisible 101008), DistributionCenter
          (2001203302) and Text changed. RegionID Mod1 puts the Zinjira construction
          menu and fertility sets on the SBR Mod1 slot. -->
@@ -1246,7 +1246,7 @@
                     <RegionID>Mod1</RegionID>
                     <FeedbackDescription>141486</FeedbackDescription>
                     <AnimalDescription>141553</AnimalDescription>
-                    <Street>2001228002</Street>
+                    <Street>2001229801</Street>
                     <DistributionCenter>2001203302</DistributionCenter>
                     <AllowedWeather>Rain</AllowedWeather>
                     <SlotBuildings>
@@ -2718,24 +2718,24 @@
                     </Trees>
                     <CoastGUIDReplacements>
                         <Item>
-                            <OldGUID>2001228002</OldGUID>
-                            <NewGUID>2001228119</NewGUID>
+                            <OldGUID>2001229801</OldGUID>
+                            <NewGUID>2001229804</NewGUID>
                         </Item>
                         <Item>
-                            <OldGUID>2001228003</OldGUID>
-                            <NewGUID>2001228119</NewGUID>
+                            <OldGUID>2001229802</OldGUID>
+                            <NewGUID>2001229804</NewGUID>
                         </Item>
                         <Item>
-                            <OldGUID>2001228115</OldGUID>
-                            <NewGUID>2001228124</NewGUID>
+                            <OldGUID>2001229807</OldGUID>
+                            <NewGUID>2001229808</NewGUID>
                         </Item>
                         <Item>
-                            <OldGUID>2001228120</OldGUID>
-                            <NewGUID>2001228123</NewGUID>
+                            <OldGUID>2001229809</OldGUID>
+                            <NewGUID>2001229812</NewGUID>
                         </Item>
                         <Item>
-                            <OldGUID>2001228121</OldGUID>
-                            <NewGUID>2001228123</NewGUID>
+                            <OldGUID>2001229810</OldGUID>
+                            <NewGUID>2001229812</NewGUID>
                         </Item>
                         <Item>
                             <OldGUID>1010165</OldGUID>
