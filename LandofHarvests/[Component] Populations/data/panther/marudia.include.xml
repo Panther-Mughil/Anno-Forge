@@ -235,15 +235,16 @@
     <!-- START ADD MARUDIA TIERS TO MOD1 INCIDENT UNLOCKS -->
     <!-- SBR owns GeneralIncidentConfiguration (2001023) PerRegionUnlocks/Mod1
          with the vanilla Colony01 row. Add Marudia's tiers where their New World
-         equivalents sit, with the same thresholds: Uzhavar (2001202021) is the
-         Jornalero (15000005) equivalent (Fire 200, Riot 250, Explosion 200);
-         Vanigar (2001202031) is the Obrero (15000006) equivalent (Illness 1). -->
+         equivalents sit. Thresholds follow the stations that open: Fire 250 and
+         Explosion 250 (Fire Station 2001202143 at Uzhavar 250), Riot 300
+         (Police Station 2001202144 at Uzhavar 300), Illness 600 (Hospital
+         2001202147 at Vanigar 600). -->
     <ModOp Type="add" GUID="2001023"
         Condition="!~/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Fire/AreaPopulationUnlocks/Item[Population='2001202021']"
         Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Fire/AreaPopulationUnlocks">
         <Item>
             <Population>2001202021</Population>
-            <Amount>200</Amount>
+            <Amount>250</Amount>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID="2001023"
@@ -251,7 +252,7 @@
         Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Riot/AreaPopulationUnlocks">
         <Item>
             <Population>2001202021</Population>
-            <Amount>250</Amount>
+            <Amount>300</Amount>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID="2001023"
@@ -259,7 +260,7 @@
         Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Illness/AreaPopulationUnlocks">
         <Item>
             <Population>2001202031</Population>
-            <Amount>1</Amount>
+            <Amount>600</Amount>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID="2001023"
@@ -267,7 +268,7 @@
         Path="/Values/GeneralIncidentConfiguration/PerRegionUnlocks/Mod1/IncidentUnlocks/Explosion/AreaPopulationUnlocks">
         <Item>
             <Population>2001202021</Population>
-            <Amount>200</Amount>
+            <Amount>250</Amount>
         </Item>
     </ModOp>
     <!-- END ADD MARUDIA TIERS TO MOD1 INCIDENT UNLOCKS -->
