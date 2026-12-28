@@ -321,7 +321,8 @@
          Zinjira.
 
          Every asset below is the complete vanilla asset block copied verbatim; only the
-         GUID, KontorUpgrades and Upgradable/NextGUID are edited. Texts for the new asset
+         GUID, KontorUpgrades, Cost and Upgradable (NextGUID and own UpgradeCost), and
+         Distribution/Deltas (Zinjira workforces) are edited. Texts for the new asset
          GUIDs live in data/config/gui/texts_*.xml (all 11 languages). -->
     <ModOp Type="addNextSibling" GUID="101290">
         <Asset>
@@ -344,7 +345,21 @@
                 <Building>
                     <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
-                <Cost />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                        </Item>
+                    </Costs>
+                </Cost>
                 <Selection>
                     <OnSelection>
                         <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
@@ -397,6 +412,20 @@
                 <Attackable />
                 <Upgradable>
                     <NextGUID>2001203303</NextGUID>
+                    <UpgradeCost>
+                        <Item>
+                            <Amount>2500</Amount>
+                            <Ingredient>1010017</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>10</Amount>
+                            <Ingredient>2001203038</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>15</Amount>
+                            <Ingredient>2001203039</Ingredient>
+                        </Item>
+                    </UpgradeCost>
                 </Upgradable>
                 <Maintenance />
                 <Pausable />
@@ -412,7 +441,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001203041</Product>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -424,7 +453,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010367</Product>
+                            <Product>2001203042</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
@@ -474,7 +503,22 @@
                 <Building>
                     <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
-                <Cost />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>5000</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>20</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>15</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
                 <Selection>
                     <OnSelection>
                         <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
@@ -527,6 +571,20 @@
                 <Attackable />
                 <Upgradable>
                     <NextGUID>2001203304</NextGUID>
+                    <UpgradeCost>
+                        <Item>
+                            <Amount>10000</Amount>
+                            <Ingredient>1010017</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>15</Amount>
+                            <Ingredient>2001203038</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>25</Amount>
+                            <Ingredient>2001203039</Ingredient>
+                        </Item>
+                    </UpgradeCost>
                 </Upgradable>
                 <Maintenance />
                 <Pausable />
@@ -542,7 +600,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001203041</Product>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -554,7 +612,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010367</Product>
+                            <Product>2001203042</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
@@ -606,71 +664,16 @@
                 <Cost>
                     <Costs>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>0</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>0</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>15000</Amount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>1</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>1</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>35</Amount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>2</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>2</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>3</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>3</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>4</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>4</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                            <Amount>0</Amount>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>5</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>5</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>40</Amount>
                         </Item>
                     </Costs>
                 </Cost>
@@ -742,7 +745,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001203041</Product>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -754,7 +757,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010367</Product>
+                            <Product>2001203042</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
@@ -804,7 +807,21 @@
                 <Building>
                     <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
-                <Cost />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010196</Ingredient>
+                            <Amount>10</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1010205</Ingredient>
+                        </Item>
+                    </Costs>
+                </Cost>
                 <Selection>
                     <OnSelection>
                         <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
@@ -857,6 +874,20 @@
                 <Attackable />
                 <Upgradable>
                     <NextGUID>2001203306</NextGUID>
+                    <UpgradeCost>
+                        <Item>
+                            <Amount>2500</Amount>
+                            <Ingredient>1010017</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>10</Amount>
+                            <Ingredient>2001203038</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>15</Amount>
+                            <Ingredient>2001203039</Ingredient>
+                        </Item>
+                    </UpgradeCost>
                 </Upgradable>
                 <Maintenance />
                 <Pausable />
@@ -872,7 +903,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001203041</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
@@ -921,7 +952,22 @@
                 <Building>
                     <AssociatedRegions>Mod1</AssociatedRegions>
                 </Building>
-                <Cost />
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>5000</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>20</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>15</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
                 <Selection>
                     <OnSelection>
                         <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
@@ -974,6 +1020,20 @@
                 <Attackable />
                 <Upgradable>
                     <NextGUID>2001203307</NextGUID>
+                    <UpgradeCost>
+                        <Item>
+                            <Amount>10000</Amount>
+                            <Ingredient>1010017</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>15</Amount>
+                            <Ingredient>2001203038</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>25</Amount>
+                            <Ingredient>2001203039</Ingredient>
+                        </Item>
+                    </UpgradeCost>
                 </Upgradable>
                 <Maintenance />
                 <Pausable />
@@ -989,7 +1049,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001203041</Product>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -1001,7 +1061,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010367</Product>
+                            <Product>2001203042</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
@@ -1054,71 +1114,16 @@
                 <Cost>
                     <Costs>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>0</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>0</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>15000</Amount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>1</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>1</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>2001203038</Ingredient>
+                            <Amount>35</Amount>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>2</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>2</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>3</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>3</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>4</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>4</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                            <Amount>0</Amount>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>5</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>HarborWarehouse7</TemplateName>
-                                        <Index>5</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Ingredient>2001203039</Ingredient>
+                            <Amount>40</Amount>
                         </Item>
                     </Costs>
                 </Cost>
@@ -1190,7 +1195,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001203041</Product>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -1202,7 +1207,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010367</Product>
+                            <Product>2001203042</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
