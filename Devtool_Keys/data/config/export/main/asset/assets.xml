@@ -1,0 +1,96 @@
+<!-- Devtool_Keys: our own test keys, for Land of Harvests development only.
+     Text GUIDs 2001200910-2001200916 (Panther band 2001200000-2001229999).
+     Commands use the vanilla Lua path TextSources.TextSourceRoots (alias ts),
+     verified in References/modding-guide/Scripting/basics.md and lua_api. -->
+<ModOps>
+  <!-- Ctrl+Shift+M: add 10,000,000 coins (1010017) -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;M']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Shift;M</KeyTypes>
+      <Command>TextSources.TextSourceRoots.Economy.MetaStorage.AddAmount(1010017, 10000000)</Command>
+      <Text>2001200910</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+Shift+P: add 100,000 research points (119392) -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;P']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Shift;P</KeyTypes>
+      <Command>TextSources.TextSourceRoots.Economy.MetaStorage.AddAmount(119392, 100000)</Command>
+      <Text>2001200911</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+Shift+T: finish the current research -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;T']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Shift;T</KeyTypes>
+      <Command>TextSources.TextSourceRoots.Research.SetSkipCraftingTimeCheat()</Command>
+      <Text>2001200912</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+Shift+F: ignore fertility on or off -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;F']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Shift;F</KeyTypes>
+      <Command>TextSources.TextSourceRoots.Cheat.GlobalCheats.ToggleIgnoreFertilities()</Command>
+      <Text>2001200913</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+Shift+O: productivity cheat on or off -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;O']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Shift;O</KeyTypes>
+      <Command>TextSources.TextSourceRoots.Cheat.GlobalCheats.ToggleProductivity()</Command>
+      <Text>2001200914</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+Shift+E: electricity everywhere on or off -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;E']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Shift;E</KeyTypes>
+      <Command>TextSources.TextSourceRoots.Cheat.GlobalCheats.ToggleElectricity()</Command>
+      <Text>2001200915</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+Shift+D: show the whole map -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;D']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Shift;D</KeyTypes>
+      <Command>TextSources.TextSourceRoots.Discovery.ShowAll()</Command>
+      <Text>2001200916</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+</ModOps>

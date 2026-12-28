@@ -1,0 +1,33 @@
+<!-- Devtool_Keys text GUIDs 2001200910-2001200916 (Panther band 2001200000-2001229999). -->
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2001200910</GUID>
+      <Text>Devtool: Add 10,000,000 Coins (Ctrl+Shift+M)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200911</GUID>
+      <Text>Devtool: Add 100,000 Research Points (Ctrl+Shift+P)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200912</GUID>
+      <Text>Devtool: Finish Research Now (Ctrl+Shift+T)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200913</GUID>
+      <Text>Devtool: Toggle Ignore Fertilities (Ctrl+Shift+F)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200914</GUID>
+      <Text>Devtool: Toggle Productivity Cheat (Ctrl+Shift+O)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200915</GUID>
+      <Text>Devtool: Toggle Electricity Everywhere (Ctrl+Shift+E)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200916</GUID>
+      <Text>Devtool: Show Whole Map (Ctrl+Shift+D)</Text>
+    </Text>
+  </ModOp>
+</ModOps>
