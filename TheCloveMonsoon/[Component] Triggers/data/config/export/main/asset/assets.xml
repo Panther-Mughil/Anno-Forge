@@ -516,10 +516,12 @@
     </ModOp>
 
     <!-- 2001203317 - Waswahili 300.
-         Unlocks the Waarabu tab (2001203094) and the upgrade-only Waarabu
-         Residence (2001203074), and unhides the Waarabu 1 step items (Lime
-         Mortar chain 2001203092, Bakhoor chain 2001203088, Town Hall
-         2001203079, Dhow Landing 2001203078). -->
+         Unlocks the Waarabu tab (2001203094), the upgrade-only Waarabu
+         Residence (2001203074) and the Lime Mortar chain (2001203092), and
+         unhides the Waarabu 1 step items (Bakhoor chain 2001203088, Town Hall
+         2001203079, Dhow Landing 2001203078). The Lime Mortar chain opens
+         here because the first Waarabu upgrade costs 2 Lime Mortar
+         (2001203040) and needs the chain before any Waarabu exists. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -552,11 +554,11 @@
                                             <Item>
                                                 <Asset>2001203074</Asset>
                                             </Item>
-                                        </UnlockAssets>
-                                        <UnhideAssets>
                                             <Item>
                                                 <Asset>2001203092</Asset>
                                             </Item>
+                                        </UnlockAssets>
+                                        <UnhideAssets>
                                             <Item>
                                                 <Asset>2001203088</Asset>
                                             </Item>
@@ -619,10 +621,11 @@
     </ModOp>
 
     <!-- 2001203318 - Waarabu 1.
-         Unlocks the Bakhoor chain (2001203088), Lime Mortar chain
-         (2001203092), Town Hall (2001203079) and Dhow Landing (2001203078),
-         and unhides the 300 step: Pilau chain (2001203085) and Shisha chain
-         (2001203089). CM-27 plan: Bakhoor unlocks at 1. -->
+         Unlocks the Bakhoor chain (2001203088), Town Hall (2001203079) and
+         Dhow Landing (2001203078), and unhides the 300 step: Pilau chain
+         (2001203085) and Shisha chain (2001203089). CM-27 plan: Bakhoor
+         unlocks at 1. The Lime Mortar chain (2001203092) moved to the
+         Waswahili 300 trigger (2001203317). -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>
@@ -651,9 +654,6 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>2001203088</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>2001203092</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>2001203079</Asset>
