@@ -1,251 +1,1105 @@
 <ModOps>
-    <!-- The Clove Monsoon - Zinjira specialist item target lists on Mod1.
-         Same shape as the Marudia file (LandofHarvests [Component] Buildables
-         item_effect_target_pools.include.xml, commit a4cd6b43): each Zinjira
-         building joins exactly one SBR ItemEffectTargetPool list (Mod1 trial,
-         CONTRACT.md section 8), one guarded Type=add ModOp per building with a
-         single GUID per ModOp so the lint passes:
-         SBR Enclave Houses (2001228014), SBR Crop Farms (2001228015),
-         SBR Animal Farms (2001228016), SBR Orchards (2001228017), SBR
-         Workshops (2001228018), SBR Public Services (2001228019), SBR Harbour
-         Buildings (2001228020), SBR Town Halls (2001228021), SBR Trade Unions
-         (2001228022), SBR Harbourmaster's Offices (2001228023).
-         Kind notes, following the Marudia precedent: Palm Farm (2001203123,
-         copy of Marudia Palm Farm 2001202123) and Resin Harvester (2001203160,
-         copy of the Palm Farm) are FreeAreaBuilding tree farms, so they join
-         SBR Orchards (2001228017), like vanilla's tree planters and shared
-         Palm Plantation 1888999916 in All Orchards (194008), not Crop Farms
-         (F6). The two
-         Lumberjack's Huts (2001203045, copy of Marudia Lumberjack 2001202141;
-         2001203166, copy of 2001203045) are production buildings like the
-         Marudia Lumberjack, so they join SBR Workshops. The Zinjira Warehouse
-         (2001203076) joins no list: vanilla Small Warehouse (1010371) is on no
-         general pool, and the Marudia godown likewise joins none. The four
-         cross-region clove buildings (2001203444-2001203447) stay out: they
-         fire in the host regions, not in Mod1. -->
+    <!-- The Clove Monsoon - Zinjira buildings join the base game's own
+         specialist ItemEffectTargetPool lists directly. The old SBR specialist
+         pool groups are retired. Each Zinjira building was matched to the
+         vanilla building it was copied from, following the include comments:
+         Waswahili/Waarabu Residences -> Jornalero/Obrero Residence (101254/101255);
+         Sorghum Farm -> Grain Farm (1010262);
+         Clove Plantation and Cotton Farm -> Cotton Plantation (1010331);
+         Sugar Cane Plantation -> Sugar Cane Plantation (1010329);
+         Rice Paddy -> Corn Farm (101270);
+         Tobacco Plantation -> Tobacco Plantation (1010330);
+         Apiary -> Apiary (114453); Goat Farm -> Goat Farm (114456);
+         Palm Farm and Resin Harvester -> Lumberjack's Hut / Timber Yard (101260);
+         Zinjira Sawmill and Teak Sawmill -> Sawmill (101261);
+         Coral Cutter -> Clay Pit (101267);
+         Lime Kiln and the ZinjiraFactoryBuilding7 processing pattern (Uji,
+         Kanga, Halva, Pilau, Bakhoor, Shisha, Cotton Mill, Mkeka, Wanzuki
+         Fermenter, Taa za Mafuta Maker, Sanduku Carpentry) -> Brick Factory
+         (1010283);
+         Zinjira and Teak Lumberjack's Huts -> Lumberjack's Hut (1010266);
+         Zinjira Clay Pit -> Colony01 Clay Pit (101267);
+         Soko -> Marketplace (1010372); Mosque -> Variety Theatre / Cabaret
+         (1010361); Dhow Landing -> Commuter Pier (101642);
+         Town Hall -> Town Hall (100415).
+         Rule 4 exclusions: region-only lists (all EU/SA/Africa farms, New
+         World/Jornalero/Obrero residences and production, SAWoodcutting) and
+         product lists the building does not make (alcohol and beer chains,
+         breweries and drinks, bricks, clay for Coral Cutter, clay pipe/script/
+         lantern chains, timber yards for the Palm Farm and Resin Harvester,
+         variety theatres for the Mosque). Dead lists with no specialist effect
+         (368, 192435, 7284) are not joined. 193875 (production boosted by
+         electricity) is joined only for the Brick Factory copies; all other
+         buildings leave it.
+         One guarded Type="add" ModOp per base-game list, with all its buildings
+         inside and a comment naming each building. The condition on the first
+         entry makes a reload idempotent. -->
 
-    <!-- SBR Enclave Houses (2001228014) -->
-    <!-- Waswahili Residence (2001203073) -->
-    <ModOp Type="add" GUID="2001228014" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203073']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203073</GUID>
-        </Item>
-    </ModOp>
-    <!-- Waarabu Residence (2001203074) -->
-    <ModOp Type="add" GUID="2001228014" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203074']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203074</GUID>
-        </Item>
-    </ModOp>
-
-    <!-- SBR Crop Farms (2001228015) -->
-    <!-- Sorghum_Farm (2001203052) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203052']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203052</GUID>
-        </Item>
-    </ModOp>
-    <!-- Clove_Plantation (2001203055) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203055']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203055</GUID>
-        </Item>
-    </ModOp>
-    <!-- Cotton_Farm (2001203120) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203120']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203120</GUID>
-        </Item>
-    </ModOp>
-    <!-- Sugar_Cane_Plantation (2001203126) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203126']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203126</GUID>
-        </Item>
-    </ModOp>
-    <!-- Rice_Paddy (2001203161) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203161']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203161</GUID>
-        </Item>
-    </ModOp>
-    <!-- Tobacco_Plantation (2001203169) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203169']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203169</GUID>
-        </Item>
-    </ModOp>
-
-    <!-- SBR Animal Farms (2001228016) -->
-    <!-- Apiary (2001203124) -->
-    <ModOp Type="add" GUID="2001228016" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203124']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203124</GUID>
-        </Item>
-    </ModOp>
-    <!-- Goat_Farm (2001203163) -->
-    <ModOp Type="add" GUID="2001228016" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203163']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203163</GUID>
-        </Item>
-    </ModOp>
-
-    <!-- SBR Orchards (2001228017) -->
-    <!-- Palm_Farm (2001203123): FreeAreaBuilding tree farm -->
-    <ModOp Type="add" GUID="2001228017" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203123']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203123</GUID>
-        </Item>
-    </ModOp>
-    <!-- Resin_Harvester (2001203160): FreeAreaBuilding tree farm -->
-    <ModOp Type="add" GUID="2001228017" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203160']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203160</GUID>
-        </Item>
-    </ModOp>
-
-    <!-- SBR Workshops (2001228018) -->
-    <!-- Zinjira_Sawmill (2001203046) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203046']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 25599 All Production Buildings (AllProductionBuildings) -->
+    <ModOp Type="add" GUID="25599" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203046']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Sawmill (2001203046) -->
         <Item>
             <GUID>2001203046</GUID>
         </Item>
-    </ModOp>
-    <!-- Coral_Cutter (2001203051) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203051']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Coral_Cutter (2001203051) -->
         <Item>
             <GUID>2001203051</GUID>
         </Item>
-    </ModOp>
-    <!-- Lime_Kiln (2001203058) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203058']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Clove_Plantation (2001203055) -->
         <Item>
-            <GUID>2001203058</GUID>
+            <GUID>2001203055</GUID>
         </Item>
-    </ModOp>
-    <!-- Uji_Kitchen (2001203061) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203061']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Cotton_Farm (2001203120) -->
         <Item>
-            <GUID>2001203061</GUID>
+            <GUID>2001203120</GUID>
         </Item>
-    </ModOp>
-    <!-- Kanga_Weaver (2001203063) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203063']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Palm_Farm (2001203123) -->
         <Item>
-            <GUID>2001203063</GUID>
+            <GUID>2001203123</GUID>
         </Item>
-    </ModOp>
-    <!-- Halva_Kitchen (2001203065) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203065']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Sugar_Cane_Plantation (2001203126) -->
         <Item>
-            <GUID>2001203065</GUID>
+            <GUID>2001203126</GUID>
         </Item>
-    </ModOp>
-    <!-- Pilau_Kitchen (2001203067) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203067']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Resin_Harvester (2001203160) -->
         <Item>
-            <GUID>2001203067</GUID>
+            <GUID>2001203160</GUID>
         </Item>
-    </ModOp>
-    <!-- Bakhoor_Perfumery (2001203071) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203071']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Rice_Paddy (2001203161) -->
         <Item>
-            <GUID>2001203071</GUID>
+            <GUID>2001203161</GUID>
         </Item>
-    </ModOp>
-    <!-- Shisha_Workshop (2001203072) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203072']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203072</GUID>
-        </Item>
-    </ModOp>
-    <!-- Cotton_Mill (2001203121) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203121']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203121</GUID>
-        </Item>
-    </ModOp>
-    <!-- Mkeka_Weaver (2001203122) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203122']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203122</GUID>
-        </Item>
-    </ModOp>
-    <!-- Wanzuki_Fermenter (2001203125) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203125']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203125</GUID>
-        </Item>
-    </ModOp>
-    <!-- Zinjira_Lumberjacks_Hut (2001203045) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203045']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203045</GUID>
-        </Item>
-    </ModOp>
-    <!-- Teak_Lumberjacks_Hut (2001203166) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203166']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203166</GUID>
-        </Item>
-    </ModOp>
-    <!-- Taa_za_Mafuta_Maker (2001203165) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203165']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001203165</GUID>
-        </Item>
-    </ModOp>
-    <!-- Teak_Sawmill (2001203167) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203167']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Teak_Sawmill (2001203167) -->
         <Item>
             <GUID>2001203167</GUID>
         </Item>
-    </ModOp>
-    <!-- Sanduku_Carpentry (2001203168) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203168']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Tobacco_Plantation (2001203169) -->
         <Item>
-            <GUID>2001203168</GUID>
+            <GUID>2001203169</GUID>
         </Item>
-    </ModOp>
-    <!-- Zinjira Clay Pit (2001203380); the vanilla Clay Pit (101267) is in
-         vanilla All Production (6000018), which SBR Workshops joins. -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203380']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira Clay Pit (2001203380) -->
         <Item>
             <GUID>2001203380</GUID>
         </Item>
     </ModOp>
 
-    <!-- SBR Public Services (2001228019) -->
-    <!-- Soko (Marketplace) (2001203075) -->
-    <ModOp Type="add" GUID="2001228019" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203075']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 25608 All Buildings (MonsoonFireChanceBuildings) -->
+    <ModOp Type="add" GUID="25608" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203046']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Sawmill (2001203046) -->
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+        <!-- Coral_Cutter (2001203051) -->
+        <Item>
+            <GUID>2001203051</GUID>
+        </Item>
+        <!-- Clove_Plantation (2001203055) -->
+        <Item>
+            <GUID>2001203055</GUID>
+        </Item>
+        <!-- Waswahili Residence (2001203073) -->
+        <Item>
+            <GUID>2001203073</GUID>
+        </Item>
+        <!-- Waarabu Residence (2001203074) -->
+        <Item>
+            <GUID>2001203074</GUID>
+        </Item>
+        <!-- Cotton_Farm (2001203120) -->
+        <Item>
+            <GUID>2001203120</GUID>
+        </Item>
+        <!-- Palm_Farm (2001203123) -->
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Resin_Harvester (2001203160) -->
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Teak_Sawmill (2001203167) -->
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+        <!-- Tobacco_Plantation (2001203169) -->
+        <Item>
+            <GUID>2001203169</GUID>
+        </Item>
+        <!-- Zinjira Clay Pit (2001203380) -->
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 25767 All Production Buildings (Non-SilverProductionBuildings) -->
+    <ModOp Type="add" GUID="25767" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203046']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Sawmill (2001203046) -->
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+        <!-- Coral_Cutter (2001203051) -->
+        <Item>
+            <GUID>2001203051</GUID>
+        </Item>
+        <!-- Clove_Plantation (2001203055) -->
+        <Item>
+            <GUID>2001203055</GUID>
+        </Item>
+        <!-- Cotton_Farm (2001203120) -->
+        <Item>
+            <GUID>2001203120</GUID>
+        </Item>
+        <!-- Palm_Farm (2001203123) -->
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Resin_Harvester (2001203160) -->
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Teak_Sawmill (2001203167) -->
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+        <!-- Tobacco_Plantation (2001203169) -->
+        <Item>
+            <GUID>2001203169</GUID>
+        </Item>
+        <!-- Zinjira Clay Pit (2001203380) -->
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 103502 All Residences (S03_Residences) -->
+    <ModOp Type="add" GUID="103502" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203073']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Waswahili Residence (2001203073) -->
+        <Item>
+            <GUID>2001203073</GUID>
+        </Item>
+        <!-- Waarabu Residence (2001203074) -->
+        <Item>
+            <GUID>2001203074</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 103503 All Production Buildings (S03_Production) -->
+    <ModOp Type="add" GUID="103503" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203046']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Sawmill (2001203046) -->
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+        <!-- Coral_Cutter (2001203051) -->
+        <Item>
+            <GUID>2001203051</GUID>
+        </Item>
+        <!-- Clove_Plantation (2001203055) -->
+        <Item>
+            <GUID>2001203055</GUID>
+        </Item>
+        <!-- Cotton_Farm (2001203120) -->
+        <Item>
+            <GUID>2001203120</GUID>
+        </Item>
+        <!-- Palm_Farm (2001203123) -->
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+        <!-- Resin_Harvester (2001203160) -->
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Teak_Sawmill (2001203167) -->
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+        <!-- Zinjira Clay Pit (2001203380) -->
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 139859 all production buildings (all production buildings GGJ) -->
+    <ModOp Type="add" GUID="139859" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203046']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Sawmill (2001203046) -->
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+        <!-- Coral_Cutter (2001203051) -->
+        <Item>
+            <GUID>2001203051</GUID>
+        </Item>
+        <!-- Palm_Farm (2001203123) -->
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Resin_Harvester (2001203160) -->
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Teak_Sawmill (2001203167) -->
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+        <!-- Zinjira Clay Pit (2001203380) -->
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 139904 All Factories (GGJ All Factories BuffEffectTargetPool) -->
+    <ModOp Type="add" GUID="139904" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203046']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Sawmill (2001203046) -->
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+        <!-- Teak_Sawmill (2001203167) -->
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 139917 All Factories (GGJ All Production BuffEffectTargetPool) -->
+    <ModOp Type="add" GUID="139917" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203046']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Sawmill (2001203046) -->
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+        <!-- Coral_Cutter (2001203051) -->
+        <Item>
+            <GUID>2001203051</GUID>
+        </Item>
+        <!-- Palm_Farm (2001203123) -->
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Resin_Harvester (2001203160) -->
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Teak_Sawmill (2001203167) -->
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+        <!-- Zinjira Clay Pit (2001203380) -->
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 139935 All Factories (GGJ All Buildings BuffEffectTargetPool) -->
+    <ModOp Type="add" GUID="139935" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203046']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Sawmill (2001203046) -->
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+        <!-- Coral_Cutter (2001203051) -->
+        <Item>
+            <GUID>2001203051</GUID>
+        </Item>
+        <!-- Waswahili Residence (2001203073) -->
+        <Item>
+            <GUID>2001203073</GUID>
+        </Item>
+        <!-- Waarabu Residence (2001203074) -->
+        <Item>
+            <GUID>2001203074</GUID>
+        </Item>
+        <!-- Palm_Farm (2001203123) -->
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Resin_Harvester (2001203160) -->
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Teak_Sawmill (2001203167) -->
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+        <!-- Zinjira Clay Pit (2001203380) -->
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 144187 All Agricultural Buildings (AllAgriculturalBuildings) -->
+    <ModOp Type="add" GUID="144187" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203055']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Clove_Plantation (2001203055) -->
+        <Item>
+            <GUID>2001203055</GUID>
+        </Item>
+        <!-- Cotton_Farm (2001203120) -->
+        <Item>
+            <GUID>2001203120</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Tobacco_Plantation (2001203169) -->
+        <Item>
+            <GUID>2001203169</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190011 All Farms (all farms) -->
+    <ModOp Type="add" GUID="190011" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203045']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Lumberjacks_Hut (2001203045) -->
+        <Item>
+            <GUID>2001203045</GUID>
+        </Item>
+        <!-- Sorghum_Farm (2001203052) -->
+        <Item>
+            <GUID>2001203052</GUID>
+        </Item>
+        <!-- Clove_Plantation (2001203055) -->
+        <Item>
+            <GUID>2001203055</GUID>
+        </Item>
+        <!-- Cotton_Farm (2001203120) -->
+        <Item>
+            <GUID>2001203120</GUID>
+        </Item>
+        <!-- Palm_Farm (2001203123) -->
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+        <!-- Apiary (2001203124) -->
+        <Item>
+            <GUID>2001203124</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Resin_Harvester (2001203160) -->
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Goat_Farm (2001203163) -->
+        <Item>
+            <GUID>2001203163</GUID>
+        </Item>
+        <!-- Teak_Lumberjacks_Hut (2001203166) -->
+        <Item>
+            <GUID>2001203166</GUID>
+        </Item>
+        <!-- Tobacco_Plantation (2001203169) -->
+        <Item>
+            <GUID>2001203169</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190136 All Public Buildings (all public) -->
+    <ModOp Type="add" GUID="190136" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203075']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Soko (2001203075) -->
         <Item>
             <GUID>2001203075</GUID>
         </Item>
-    </ModOp>
-    <!-- Mosque (2001203077) -->
-    <ModOp Type="add" GUID="2001228019" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203077']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Mosque (2001203077) -->
         <Item>
             <GUID>2001203077</GUID>
         </Item>
     </ModOp>
 
-    <!-- SBR Harbour Buildings (2001228020) -->
-    <!-- Dhow_Landing (Commuter Pier) (2001203078) -->
-    <ModOp Type="add" GUID="2001228020" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203078']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 190611 All Buildings with Maintenance Costs (all buildings with maintenance DONT USE) -->
+    <ModOp Type="add" GUID="190611" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203045']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Lumberjacks_Hut (2001203045) -->
         <Item>
-            <GUID>2001203078</GUID>
+            <GUID>2001203045</GUID>
+        </Item>
+        <!-- Sorghum_Farm (2001203052) -->
+        <Item>
+            <GUID>2001203052</GUID>
+        </Item>
+        <!-- Clove_Plantation (2001203055) -->
+        <Item>
+            <GUID>2001203055</GUID>
+        </Item>
+        <!-- Lime_Kiln (2001203058) -->
+        <Item>
+            <GUID>2001203058</GUID>
+        </Item>
+        <!-- Uji_Kitchen (2001203061) -->
+        <Item>
+            <GUID>2001203061</GUID>
+        </Item>
+        <!-- Kanga_Weaver (2001203063) -->
+        <Item>
+            <GUID>2001203063</GUID>
+        </Item>
+        <!-- Halva_Kitchen (2001203065) -->
+        <Item>
+            <GUID>2001203065</GUID>
+        </Item>
+        <!-- Pilau_Kitchen (2001203067) -->
+        <Item>
+            <GUID>2001203067</GUID>
+        </Item>
+        <!-- Bakhoor_Perfumery (2001203071) -->
+        <Item>
+            <GUID>2001203071</GUID>
+        </Item>
+        <!-- Shisha_Workshop (2001203072) -->
+        <Item>
+            <GUID>2001203072</GUID>
+        </Item>
+        <!-- Soko (2001203075) -->
+        <Item>
+            <GUID>2001203075</GUID>
+        </Item>
+        <!-- Mosque (2001203077) -->
+        <Item>
+            <GUID>2001203077</GUID>
+        </Item>
+        <!-- Town_Hall (2001203079) -->
+        <Item>
+            <GUID>2001203079</GUID>
+        </Item>
+        <!-- Cotton_Farm (2001203120) -->
+        <Item>
+            <GUID>2001203120</GUID>
+        </Item>
+        <!-- Cotton_Mill (2001203121) -->
+        <Item>
+            <GUID>2001203121</GUID>
+        </Item>
+        <!-- Mkeka_Weaver (2001203122) -->
+        <Item>
+            <GUID>2001203122</GUID>
+        </Item>
+        <!-- Wanzuki_Fermenter (2001203125) -->
+        <Item>
+            <GUID>2001203125</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Taa_za_Mafuta_Maker (2001203165) -->
+        <Item>
+            <GUID>2001203165</GUID>
+        </Item>
+        <!-- Teak_Lumberjacks_Hut (2001203166) -->
+        <Item>
+            <GUID>2001203166</GUID>
+        </Item>
+        <!-- Sanduku_Carpentry (2001203168) -->
+        <Item>
+            <GUID>2001203168</GUID>
+        </Item>
+        <!-- Tobacco_Plantation (2001203169) -->
+        <Item>
+            <GUID>2001203169</GUID>
         </Item>
     </ModOp>
 
-    <!-- SBR Town Halls (2001228021) -->
-    <!-- Town_Hall (2001203079) -->
-    <ModOp Type="add" GUID="2001228021" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203079']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 190762 All Residences (all residences EU & SA + Africa & Scholar) -->
+    <ModOp Type="add" GUID="190762" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203073']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Waswahili Residence (2001203073) -->
+        <Item>
+            <GUID>2001203073</GUID>
+        </Item>
+        <!-- Waarabu Residence (2001203074) -->
+        <Item>
+            <GUID>2001203074</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190778 All Lumberjack's Huts (all timber yards) -->
+    <ModOp Type="add" GUID="190778" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203045']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Lumberjacks_Hut (2001203045) -->
+        <Item>
+            <GUID>2001203045</GUID>
+        </Item>
+        <!-- Teak_Lumberjacks_Hut (2001203166) -->
+        <Item>
+            <GUID>2001203166</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190781 All Town Halls (all town halls) -->
+    <ModOp Type="add" GUID="190781" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203079']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Town_Hall (2001203079) -->
         <Item>
             <GUID>2001203079</GUID>
         </Item>
     </ModOp>
 
-    <!-- SBR Trade Unions (2001228022): Zinjira has no trade union. -->
-    <!-- SBR Harbourmaster's Offices (2001228023): Zinjira has no
-         harbourmaster's office. -->
+    <!-- 190865 All Crop Farms (all crops farms) -->
+    <ModOp Type="add" GUID="190865" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203052']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Sorghum_Farm (2001203052) -->
+        <Item>
+            <GUID>2001203052</GUID>
+        </Item>
+        <!-- Clove_Plantation (2001203055) -->
+        <Item>
+            <GUID>2001203055</GUID>
+        </Item>
+        <!-- Cotton_Farm (2001203120) -->
+        <Item>
+            <GUID>2001203120</GUID>
+        </Item>
+        <!-- Apiary (2001203124) -->
+        <Item>
+            <GUID>2001203124</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Tobacco_Plantation (2001203169) -->
+        <Item>
+            <GUID>2001203169</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190872 All Animal Farms (all animals farms) -->
+    <ModOp Type="add" GUID="190872" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203163']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Goat_Farm (2001203163) -->
+        <Item>
+            <GUID>2001203163</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190886 All Quarries (all quarries) -->
+    <ModOp Type="add" GUID="190886" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203051']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Coral_Cutter (2001203051) -->
+        <Item>
+            <GUID>2001203051</GUID>
+        </Item>
+        <!-- Zinjira Clay Pit (2001203380) -->
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190914 All Carpentry Works (all carpentry works) -->
+    <ModOp Type="add" GUID="190914" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203046']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Sawmill (2001203046) -->
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+        <!-- Teak_Sawmill (2001203167) -->
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 191501 All Public Services (all public services) -->
+    <ModOp Type="add" GUID="191501" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203075']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Soko (2001203075) -->
+        <Item>
+            <GUID>2001203075</GUID>
+        </Item>
+        <!-- Mosque (2001203077) -->
+        <Item>
+            <GUID>2001203077</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 191508 All Harbour Buildings (all harbour buildings) -->
+    <ModOp Type="add" GUID="191508" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203078']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Dhow_Landing (2001203078) -->
+        <Item>
+            <GUID>2001203078</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 191540 All Marketplaces (all marketplaces) -->
+    <ModOp Type="add" GUID="191540" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203075']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Soko (2001203075) -->
+        <Item>
+            <GUID>2001203075</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 191592 All Clay Pits (all clay) -->
+    <ModOp Type="add" GUID="191592" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203380']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira Clay Pit (2001203380) -->
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 193856 All Production Buildings (all production except powerplant) -->
+    <ModOp Type="add" GUID="193856" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203045']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Lumberjacks_Hut (2001203045) -->
+        <Item>
+            <GUID>2001203045</GUID>
+        </Item>
+        <!-- Zinjira_Sawmill (2001203046) -->
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+        <!-- Coral_Cutter (2001203051) -->
+        <Item>
+            <GUID>2001203051</GUID>
+        </Item>
+        <!-- Sorghum_Farm (2001203052) -->
+        <Item>
+            <GUID>2001203052</GUID>
+        </Item>
+        <!-- Clove_Plantation (2001203055) -->
+        <Item>
+            <GUID>2001203055</GUID>
+        </Item>
+        <!-- Lime_Kiln (2001203058) -->
+        <Item>
+            <GUID>2001203058</GUID>
+        </Item>
+        <!-- Uji_Kitchen (2001203061) -->
+        <Item>
+            <GUID>2001203061</GUID>
+        </Item>
+        <!-- Kanga_Weaver (2001203063) -->
+        <Item>
+            <GUID>2001203063</GUID>
+        </Item>
+        <!-- Halva_Kitchen (2001203065) -->
+        <Item>
+            <GUID>2001203065</GUID>
+        </Item>
+        <!-- Pilau_Kitchen (2001203067) -->
+        <Item>
+            <GUID>2001203067</GUID>
+        </Item>
+        <!-- Bakhoor_Perfumery (2001203071) -->
+        <Item>
+            <GUID>2001203071</GUID>
+        </Item>
+        <!-- Shisha_Workshop (2001203072) -->
+        <Item>
+            <GUID>2001203072</GUID>
+        </Item>
+        <!-- Cotton_Farm (2001203120) -->
+        <Item>
+            <GUID>2001203120</GUID>
+        </Item>
+        <!-- Cotton_Mill (2001203121) -->
+        <Item>
+            <GUID>2001203121</GUID>
+        </Item>
+        <!-- Mkeka_Weaver (2001203122) -->
+        <Item>
+            <GUID>2001203122</GUID>
+        </Item>
+        <!-- Palm_Farm (2001203123) -->
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+        <!-- Apiary (2001203124) -->
+        <Item>
+            <GUID>2001203124</GUID>
+        </Item>
+        <!-- Wanzuki_Fermenter (2001203125) -->
+        <Item>
+            <GUID>2001203125</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Resin_Harvester (2001203160) -->
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Goat_Farm (2001203163) -->
+        <Item>
+            <GUID>2001203163</GUID>
+        </Item>
+        <!-- Taa_za_Mafuta_Maker (2001203165) -->
+        <Item>
+            <GUID>2001203165</GUID>
+        </Item>
+        <!-- Teak_Lumberjacks_Hut (2001203166) -->
+        <Item>
+            <GUID>2001203166</GUID>
+        </Item>
+        <!-- Teak_Sawmill (2001203167) -->
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+        <!-- Sanduku_Carpentry (2001203168) -->
+        <Item>
+            <GUID>2001203168</GUID>
+        </Item>
+        <!-- Tobacco_Plantation (2001203169) -->
+        <Item>
+            <GUID>2001203169</GUID>
+        </Item>
+        <!-- Zinjira Clay Pit (2001203380) -->
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 193875 All Production Buildings (all production boosted by electricity) -->
+    <ModOp Type="add" GUID="193875" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203058']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Lime_Kiln (2001203058) -->
+        <Item>
+            <GUID>2001203058</GUID>
+        </Item>
+        <!-- Uji_Kitchen (2001203061) -->
+        <Item>
+            <GUID>2001203061</GUID>
+        </Item>
+        <!-- Kanga_Weaver (2001203063) -->
+        <Item>
+            <GUID>2001203063</GUID>
+        </Item>
+        <!-- Halva_Kitchen (2001203065) -->
+        <Item>
+            <GUID>2001203065</GUID>
+        </Item>
+        <!-- Pilau_Kitchen (2001203067) -->
+        <Item>
+            <GUID>2001203067</GUID>
+        </Item>
+        <!-- Bakhoor_Perfumery (2001203071) -->
+        <Item>
+            <GUID>2001203071</GUID>
+        </Item>
+        <!-- Shisha_Workshop (2001203072) -->
+        <Item>
+            <GUID>2001203072</GUID>
+        </Item>
+        <!-- Cotton_Mill (2001203121) -->
+        <Item>
+            <GUID>2001203121</GUID>
+        </Item>
+        <!-- Mkeka_Weaver (2001203122) -->
+        <Item>
+            <GUID>2001203122</GUID>
+        </Item>
+        <!-- Wanzuki_Fermenter (2001203125) -->
+        <Item>
+            <GUID>2001203125</GUID>
+        </Item>
+        <!-- Taa_za_Mafuta_Maker (2001203165) -->
+        <Item>
+            <GUID>2001203165</GUID>
+        </Item>
+        <!-- Sanduku_Carpentry (2001203168) -->
+        <Item>
+            <GUID>2001203168</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 193879 All Buildings with Maintenance Costs (all buildings with maintenance DONT USE) -->
+    <ModOp Type="add" GUID="193879" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203045']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Lumberjacks_Hut (2001203045) -->
+        <Item>
+            <GUID>2001203045</GUID>
+        </Item>
+        <!-- Zinjira_Sawmill (2001203046) -->
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+        <!-- Coral_Cutter (2001203051) -->
+        <Item>
+            <GUID>2001203051</GUID>
+        </Item>
+        <!-- Sorghum_Farm (2001203052) -->
+        <Item>
+            <GUID>2001203052</GUID>
+        </Item>
+        <!-- Clove_Plantation (2001203055) -->
+        <Item>
+            <GUID>2001203055</GUID>
+        </Item>
+        <!-- Lime_Kiln (2001203058) -->
+        <Item>
+            <GUID>2001203058</GUID>
+        </Item>
+        <!-- Uji_Kitchen (2001203061) -->
+        <Item>
+            <GUID>2001203061</GUID>
+        </Item>
+        <!-- Kanga_Weaver (2001203063) -->
+        <Item>
+            <GUID>2001203063</GUID>
+        </Item>
+        <!-- Halva_Kitchen (2001203065) -->
+        <Item>
+            <GUID>2001203065</GUID>
+        </Item>
+        <!-- Pilau_Kitchen (2001203067) -->
+        <Item>
+            <GUID>2001203067</GUID>
+        </Item>
+        <!-- Bakhoor_Perfumery (2001203071) -->
+        <Item>
+            <GUID>2001203071</GUID>
+        </Item>
+        <!-- Shisha_Workshop (2001203072) -->
+        <Item>
+            <GUID>2001203072</GUID>
+        </Item>
+        <!-- Soko (2001203075) -->
+        <Item>
+            <GUID>2001203075</GUID>
+        </Item>
+        <!-- Mosque (2001203077) -->
+        <Item>
+            <GUID>2001203077</GUID>
+        </Item>
+        <!-- Town_Hall (2001203079) -->
+        <Item>
+            <GUID>2001203079</GUID>
+        </Item>
+        <!-- Cotton_Farm (2001203120) -->
+        <Item>
+            <GUID>2001203120</GUID>
+        </Item>
+        <!-- Cotton_Mill (2001203121) -->
+        <Item>
+            <GUID>2001203121</GUID>
+        </Item>
+        <!-- Mkeka_Weaver (2001203122) -->
+        <Item>
+            <GUID>2001203122</GUID>
+        </Item>
+        <!-- Palm_Farm (2001203123) -->
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+        <!-- Apiary (2001203124) -->
+        <Item>
+            <GUID>2001203124</GUID>
+        </Item>
+        <!-- Wanzuki_Fermenter (2001203125) -->
+        <Item>
+            <GUID>2001203125</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Resin_Harvester (2001203160) -->
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Goat_Farm (2001203163) -->
+        <Item>
+            <GUID>2001203163</GUID>
+        </Item>
+        <!-- Taa_za_Mafuta_Maker (2001203165) -->
+        <Item>
+            <GUID>2001203165</GUID>
+        </Item>
+        <!-- Teak_Lumberjacks_Hut (2001203166) -->
+        <Item>
+            <GUID>2001203166</GUID>
+        </Item>
+        <!-- Teak_Sawmill (2001203167) -->
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+        <!-- Sanduku_Carpentry (2001203168) -->
+        <Item>
+            <GUID>2001203168</GUID>
+        </Item>
+        <!-- Tobacco_Plantation (2001203169) -->
+        <Item>
+            <GUID>2001203169</GUID>
+        </Item>
+        <!-- Zinjira Clay Pit (2001203380) -->
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 193957 All Old and New World Residences, except Scholar Residences (all residences EU & SA without Africa & Scholar) -->
+    <ModOp Type="add" GUID="193957" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203073']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Waswahili Residence (2001203073) -->
+        <Item>
+            <GUID>2001203073</GUID>
+        </Item>
+        <!-- Waarabu Residence (2001203074) -->
+        <Item>
+            <GUID>2001203074</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 6000018 All Production Buildings (all production) -->
+    <ModOp Type="add" GUID="6000018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001203045']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <!-- Zinjira_Lumberjacks_Hut (2001203045) -->
+        <Item>
+            <GUID>2001203045</GUID>
+        </Item>
+        <!-- Zinjira_Sawmill (2001203046) -->
+        <Item>
+            <GUID>2001203046</GUID>
+        </Item>
+        <!-- Coral_Cutter (2001203051) -->
+        <Item>
+            <GUID>2001203051</GUID>
+        </Item>
+        <!-- Sorghum_Farm (2001203052) -->
+        <Item>
+            <GUID>2001203052</GUID>
+        </Item>
+        <!-- Clove_Plantation (2001203055) -->
+        <Item>
+            <GUID>2001203055</GUID>
+        </Item>
+        <!-- Lime_Kiln (2001203058) -->
+        <Item>
+            <GUID>2001203058</GUID>
+        </Item>
+        <!-- Uji_Kitchen (2001203061) -->
+        <Item>
+            <GUID>2001203061</GUID>
+        </Item>
+        <!-- Kanga_Weaver (2001203063) -->
+        <Item>
+            <GUID>2001203063</GUID>
+        </Item>
+        <!-- Halva_Kitchen (2001203065) -->
+        <Item>
+            <GUID>2001203065</GUID>
+        </Item>
+        <!-- Pilau_Kitchen (2001203067) -->
+        <Item>
+            <GUID>2001203067</GUID>
+        </Item>
+        <!-- Bakhoor_Perfumery (2001203071) -->
+        <Item>
+            <GUID>2001203071</GUID>
+        </Item>
+        <!-- Shisha_Workshop (2001203072) -->
+        <Item>
+            <GUID>2001203072</GUID>
+        </Item>
+        <!-- Cotton_Farm (2001203120) -->
+        <Item>
+            <GUID>2001203120</GUID>
+        </Item>
+        <!-- Cotton_Mill (2001203121) -->
+        <Item>
+            <GUID>2001203121</GUID>
+        </Item>
+        <!-- Mkeka_Weaver (2001203122) -->
+        <Item>
+            <GUID>2001203122</GUID>
+        </Item>
+        <!-- Palm_Farm (2001203123) -->
+        <Item>
+            <GUID>2001203123</GUID>
+        </Item>
+        <!-- Apiary (2001203124) -->
+        <Item>
+            <GUID>2001203124</GUID>
+        </Item>
+        <!-- Wanzuki_Fermenter (2001203125) -->
+        <Item>
+            <GUID>2001203125</GUID>
+        </Item>
+        <!-- Sugar_Cane_Plantation (2001203126) -->
+        <Item>
+            <GUID>2001203126</GUID>
+        </Item>
+        <!-- Resin_Harvester (2001203160) -->
+        <Item>
+            <GUID>2001203160</GUID>
+        </Item>
+        <!-- Rice_Paddy (2001203161) -->
+        <Item>
+            <GUID>2001203161</GUID>
+        </Item>
+        <!-- Goat_Farm (2001203163) -->
+        <Item>
+            <GUID>2001203163</GUID>
+        </Item>
+        <!-- Taa_za_Mafuta_Maker (2001203165) -->
+        <Item>
+            <GUID>2001203165</GUID>
+        </Item>
+        <!-- Teak_Lumberjacks_Hut (2001203166) -->
+        <Item>
+            <GUID>2001203166</GUID>
+        </Item>
+        <!-- Teak_Sawmill (2001203167) -->
+        <Item>
+            <GUID>2001203167</GUID>
+        </Item>
+        <!-- Sanduku_Carpentry (2001203168) -->
+        <Item>
+            <GUID>2001203168</GUID>
+        </Item>
+        <!-- Tobacco_Plantation (2001203169) -->
+        <Item>
+            <GUID>2001203169</GUID>
+        </Item>
+        <!-- Zinjira Clay Pit (2001203380) -->
+        <Item>
+            <GUID>2001203380</GUID>
+        </Item>
+    </ModOp>
 </ModOps>
