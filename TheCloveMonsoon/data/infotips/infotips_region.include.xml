@@ -1,0 +1,101 @@
+<ModOps>
+    <!-- The Clove Monsoon tooltip row: "can be Produced in" for Zinjira.
+         The game lists the regions a product can be produced in inside tooltip
+         25000205 (text 11476); the four vanilla region cards use
+         [ToolOneHelper IsProductInProductionRegionList([RefGuid], <Region card GUID>)]
+         with 5000000, 5000001, 160001 and 114327.
+         After the Enbesa (114327) row this adds a full copy with Region Zinjira
+         (2001203301), the Zinjira name and icon (2001203300). -->
+    <ModOp Type="addNextSibling" Path="//InfoElement[VisibilityElement/VisibilityElement/Condition = '[ToolOneHelper IsProductInProductionRegionList([RefGuid], 114327)]']">
+        <InfoElement>
+            <ElementType>4</ElementType>
+            <ChildCount>2</ChildCount>
+            <VisibilityElement>
+                <ElementType>
+                    <ElementType>2</ElementType>
+                </ElementType>
+                <ChildCount>1</ChildCount>
+                <VisibilityElement>
+                    <ElementType>
+                        <ElementType>1</ElementType>
+                    </ElementType>
+                    <CompareOperator />
+                    <ResultType />
+                    <Condition>[ToolOneHelper IsProductInProductionRegionList([RefGuid], 2001203301)]</Condition>
+                </VisibilityElement>
+                <OperatorType />
+            </VisibilityElement>
+            <InfoElement>
+                <ElementType>5</ElementType>
+                <VisibilityElement>
+                    <ElementType>
+                        <ElementType>2</ElementType>
+                    </ElementType>
+                    <ChildCount>1</ChildCount>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType />
+                        <ExpectedValueBool>False</ExpectedValueBool>
+                        <Condition>[ProductAssetData([RefGuid]) CanBeProducedInCurrentRegion]</Condition>
+                    </VisibilityElement>
+                    <OperatorType />
+                </VisibilityElement>
+                <Text>
+                    <TextGUID>11477</TextGUID>
+                    <Style />
+                </Text>
+                <BackgroundType />
+            </InfoElement>
+            <InfoElement>
+                <ElementType>4</ElementType>
+                <VisibilityElement>
+                    <ElementType>
+                        <ElementType>2</ElementType>
+                    </ElementType>
+                    <ChildCount>1</ChildCount>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator>
+                            <CompareOperator>5</CompareOperator>
+                        </CompareOperator>
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <Condition>[ToolOneHelper GetProductInProductionRegionListDLC([RefGuid], regionGUID)]</Condition>
+                    </VisibilityElement>
+                    <OperatorType />
+                </VisibilityElement>
+                <Icon>
+                    <Style />
+                </Icon>
+                <Text>
+                    <Text>DLC dependency if applicable  </Text>
+                    <Style />
+                </Text>
+                <Value>
+                    <Style />
+                </Value>
+                <WarningType />
+                <BackgroundType />
+            </InfoElement>
+            <Icon>
+                <IconGUID>2001203300</IconGUID>
+                <Style />
+            </Icon>
+            <Text>
+                <TextGUID>2001203300</TextGUID>
+                <Style />
+            </Text>
+            <Value>
+                <Style />
+            </Value>
+            <WarningType />
+            <BackgroundType />
+        </InfoElement>
+    </ModOp>
+</ModOps>
