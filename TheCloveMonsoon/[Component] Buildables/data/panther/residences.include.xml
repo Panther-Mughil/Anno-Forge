@@ -7,8 +7,10 @@
          2001203073 Waswahili Residence (tier 1, upgrades to Waarabu)
          2001203074 Waarabu Residence (tier 2, terminal)
          2001203075 Soko (market building; GUID reserved, built in a later brief)
-         Costs use coins (1010017) plus our own Mangrove Timber (2001203038),
-         Coral Stone (2001203039) and Lime Mortar (2001203040) only.
+         The tier-1 Waswahili Residence costs coins (1010017) only, so the
+         first houses are payable before the first Sawmill. The Waarabu
+         Residence and Soko use coins plus our own Mangrove Timber
+         (2001203038), Coral Stone (2001203039) and Lime Mortar (2001203040).
          Icons and 3D models are vanilla placeholders. -->
 
     <!-- START - Waswahili Residence -->
@@ -34,10 +36,6 @@
                         <Item>
                             <Ingredient>1010017</Ingredient>
                             <Amount>250</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>2001203038</Ingredient>
-                            <Amount>4</Amount>
                         </Item>
                     </Costs>
                 </Cost>
