@@ -25,6 +25,10 @@
 2001203366/67 - Tumbatu Island asset / Text (colony01_s_01)
 2001203368/69 - Kojani Island asset / Text (colony01_s_02)
 2001203370/71 - Chole Island asset / Text (colony01_s_03)
+2001203395 - ItemEffectTargetPool Zinjira trading posts (Influence Expansion)
+2001203396 - InfluenceTitleBuff Zinjira Expansion 1 (Conqueror, 50)
+2001203397 - InfluenceTitleBuff Zinjira Expansion 2 (Unifier, 100)
+2001203398 - InfluenceTitleBuff Zinjira Expansion 3 (World Leader, 200)
 -->
 
 <ModOps>
@@ -3217,5 +3221,236 @@
                 </Text>
             </Values>
         </Asset>
+    </ModOp>
+
+    <!-- Influence Expansion bonus for Zinjira (owner order 2026-12-28).
+         Copy of the vanilla New World Expansion chain:
+           2001203395 ItemEffectTargetPool: only Zinjira's six own trading posts
+           2001203396 InfluenceTitleBuff: Conqueror, 50 Waswahili + Waarabu workforce
+           2001203397 InfluenceTitleBuff: Unifier, 100 each
+           2001203398 InfluenceTitleBuff: World Leader, 200 each
+           three rows on InfluenceFeature (140797) beside the vanilla ones,
+           same limits 50-149, 150-299, 300+.
+         Copies of All Trading Posts (191298) and ExpansionBuffColony1-3
+         (191299, 191300, 191303); only the GUID, Name, EffectTargets GUID and
+         AddDeltas products change. The title texts stay the vanilla LocaText
+         and LineID (Conqueror, Unifier, World Leader), so no new player text.
+         Zinjira's workforce products 2001203041 and 2001203042; Zinjira's
+         trading posts 2001203302-2001203307. Pool 191298 and the vanilla buffs
+         are not edited, so no Zinjira worker or trading post enters them.
+         GUIDs 2001203395-2001203398, proven free with guid_free. -->
+    <ModOp Type="addNextSibling" GUID="191298">
+        <Asset>
+            <Template>ItemEffectTargetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203395</GUID>
+                    <Name>Zinjira_Trading_Posts</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_arrowpoint_right.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>All Trading Posts</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>17992</LineID>
+                </Text>
+                <ItemEffectTargetPool>
+                    <EffectTargetGUIDs>
+                        <Item>
+                            <GUID>2001203302</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001203303</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001203304</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001203305</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001203306</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001203307</GUID>
+                        </Item>
+                    </EffectTargetGUIDs>
+                </ItemEffectTargetPool>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="191299">
+        <Asset>
+            <Template>InfluenceTitleBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203396</GUID>
+                    <Name>ExpansionBuffZinjira1</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/influence/icon_buff_expansion_bronce.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Conqueror</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>27118</LineID>
+                </Text>
+                <VehicleUpgrade />
+                <AttackerUpgrade />
+                <AttackableUpgrade />
+                <CultureUpgrade />
+                <ItemEffect>
+                    <EffectTargets>
+                        <Item>
+                            <GUID>2001203395</GUID>
+                        </Item>
+                    </EffectTargets>
+                </ItemEffect>
+                <BuildingUpgrade />
+                <NewspaperUpgrade />
+                <Locked>
+                    <DefaultLockedState>0</DefaultLockedState>
+                </Locked>
+                <DistributionUpgrade>
+                    <AddDeltas>
+                        <Item>
+                            <Product>2001203041</Product>
+                            <Amount>50</Amount>
+                        </Item>
+                        <Item>
+                            <Product>2001203042</Product>
+                            <Amount>50</Amount>
+                        </Item>
+                    </AddDeltas>
+                </DistributionUpgrade>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="191300">
+        <Asset>
+            <Template>InfluenceTitleBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203397</GUID>
+                    <Name>ExpansionBuffZinjira2</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/influence/icon_buff_expansion_silver.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Unifier</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>27120</LineID>
+                </Text>
+                <VehicleUpgrade />
+                <AttackerUpgrade />
+                <AttackableUpgrade />
+                <CultureUpgrade />
+                <ItemEffect>
+                    <EffectTargets>
+                        <Item>
+                            <GUID>2001203395</GUID>
+                        </Item>
+                    </EffectTargets>
+                </ItemEffect>
+                <BuildingUpgrade />
+                <NewspaperUpgrade />
+                <Locked>
+                    <DefaultLockedState>0</DefaultLockedState>
+                </Locked>
+                <DistributionUpgrade>
+                    <AddDeltas>
+                        <Item>
+                            <Product>2001203041</Product>
+                            <Amount>100</Amount>
+                        </Item>
+                        <Item>
+                            <Product>2001203042</Product>
+                            <Amount>100</Amount>
+                        </Item>
+                    </AddDeltas>
+                </DistributionUpgrade>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="191303">
+        <Asset>
+            <Template>InfluenceTitleBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203398</GUID>
+                    <Name>ExpansionBuffZinjira3</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/influence/icon_buff_expansion_gold.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>World Leader</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>27122</LineID>
+                </Text>
+                <VehicleUpgrade />
+                <AttackerUpgrade />
+                <AttackableUpgrade />
+                <CultureUpgrade />
+                <ItemEffect>
+                    <EffectTargets>
+                        <Item>
+                            <GUID>2001203395</GUID>
+                        </Item>
+                    </EffectTargets>
+                </ItemEffect>
+                <BuildingUpgrade />
+                <NewspaperUpgrade />
+                <Locked>
+                    <DefaultLockedState>0</DefaultLockedState>
+                </Locked>
+                <DistributionUpgrade>
+                    <AddDeltas>
+                        <Item>
+                            <Product>2001203041</Product>
+                            <Amount>200</Amount>
+                        </Item>
+                        <Item>
+                            <Product>2001203042</Product>
+                            <Amount>200</Amount>
+                        </Item>
+                    </AddDeltas>
+                </DistributionUpgrade>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" GUID="140797" Condition="!~/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs/Item[Buff='2001203396']" Path="/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs">
+        <Item>
+            <Buff>2001203396</Buff>
+            <MinSpentInfluence>50</MinSpentInfluence>
+            <MaxSpentInfluence>149</MaxSpentInfluence>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="140797" Condition="!~/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs/Item[Buff='2001203397']" Path="/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs">
+        <Item>
+            <Buff>2001203397</Buff>
+            <MinSpentInfluence>150</MinSpentInfluence>
+            <MaxSpentInfluence>299</MaxSpentInfluence>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="140797" Condition="!~/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs/Item[Buff='2001203398']" Path="/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs">
+        <Item>
+            <Buff>2001203398</Buff>
+            <MinSpentInfluence>300</MinSpentInfluence>
+        </Item>
     </ModOp>
 </ModOps>
