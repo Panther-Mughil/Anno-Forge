@@ -360,4 +360,43 @@
             <Product>2001202084</Product>
         </Item>
     </ModOp>
+
+    <!-- ============================================================
+         Marudia session goods: the trading post goods search keyword
+         "Marudia" (Marudia session 2001202000) points at this list.
+         Shape copied from vanilla SouthAmericaSessionGoods (502013),
+         which points at the tier goods lists. The two Marudia tier
+         Unlock Goods lists resolve to every Marudia good; the list
+         itself holds no goods.
+         GUID sub-band: 2001202498 (ProductList).
+         ============================================================ -->
+    <ModOp Type="addNextSibling" GUID="502013">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202498</GUID>
+                    <Name>Marudia session goods</Name>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>2001202029</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001202039</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- KeywordFilter 501962: "Marudia" (Marudia session 2001202000) search word -->
+    <ModOp Type="add" GUID="501962" Condition="!~/Values/KeywordFilter/Keywords/Item[Keyword='2001202000']" Path="/Values/KeywordFilter/Keywords">
+        <Item>
+            <Keyword>2001202000</Keyword>
+            <ProductList>2001202498</ProductList>
+        </Item>
+    </ModOp>
 </ModOps>
