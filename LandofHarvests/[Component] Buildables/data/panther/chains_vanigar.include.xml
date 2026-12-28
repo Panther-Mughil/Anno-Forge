@@ -1166,7 +1166,7 @@
                             <StorageAmount>4</StorageAmount>
                         </Item>
                         <Item>
-                            <Product>2001202080</Product>
+                            <Product>133095</Product>
                             <Amount>1</Amount>
                             <StorageAmount>4</StorageAmount>
                         </Item>
@@ -1304,12 +1304,13 @@
                     </FactoryInputs>
                     <FactoryOutputs>
                         <Item>
-                            <Product>2001202080</Product>
+                            <Product>133095</Product>
                             <Amount>1</Amount>
                             <StorageAmount>4</StorageAmount>
                         </Item>
                     </FactoryOutputs>
                     <CycleTime>60</CycleTime>
+                    <IsMainFactory>0</IsMainFactory>
                 </FactoryBase>
                 <LogisticNode />
                 <AmbientMoodProvider>

@@ -2031,40 +2031,19 @@
                     </SlotBuildings>
                     <ConstructionMaterialList>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>0</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>Region</TemplateName>
-                                        <Index>0</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Asset>1010196</Asset>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>1</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>Region</TemplateName>
-                                        <Index>1</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Asset>1010207</Asset>
                         </Item>
                         <Item>
-                            <VectorElement>
-                                <InheritedIndex>2</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>Region</TemplateName>
-                                        <Index>2</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
+                            <Asset>1010202</Asset>
                         </Item>
                         <Item>
-                            <Asset>838</Asset>
+                            <Asset>1010218</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1010205</Asset>
                         </Item>
                     </ConstructionMaterialList>
                     <CityNames>

@@ -202,11 +202,14 @@
         </Item>
     </ModOp>
 
-    <!-- IntermediateGoods_SouthAmerica 502044: the three Intermediate goods
-         and Rice Grains 2001202064 (ProductCategory 11703, a Processing Good) -->
-    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001202080']" Path="/Values/ProductList/List">
+    <!-- IntermediateGoods_SouthAmerica 502044: Coconut Oil 133095 (the base game
+         product, replacing our retired 2001202080), the two other Intermediate
+         goods and Rice Grains 2001202064 (ProductCategory 11703, a Processing Good).
+         502044 does not already hold 133095; the vanilla lists that do (120055,
+         502038) get no entry. -->
+    <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='133095']" Path="/Values/ProductList/List">
         <Item>
-            <Product>2001202080</Product>
+            <Product>133095</Product>
         </Item>
     </ModOp>
     <ModOp Type="add" GUID="502044" Condition="!~/Values/ProductList/List/Item[Product='2001202081']" Path="/Values/ProductList/List">

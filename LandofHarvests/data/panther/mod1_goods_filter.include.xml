@@ -269,16 +269,9 @@
             <Product>2001202064</Product>
         </Item>
     </ModOp>
-    <ModOp Type="add" GUID="2001229841" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202080']">
-        <Item>
-            <Product>2001202080</Product>
-        </Item>
-    </ModOp>
-    <ModOp Type="add" GUID="2001229846" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202080']">
-        <Item>
-            <Product>2001202080</Product>
-        </Item>
-    </ModOp>
+    <!-- Coconut Oil 133095 is already reachable in SBR's lists: 502308 in All goods
+         2001229841 and 502044 (with our 133095 add) in Intermediate 2001229846.
+         No second entry; the retired 2001202080 entries are gone. -->
     <ModOp Type="add" GUID="2001229841" Path="/Values/ProductList/List" Condition="!~/Values/ProductList/List/Item[Product='2001202081']">
         <Item>
             <Product>2001202081</Product>

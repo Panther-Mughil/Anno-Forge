@@ -89,11 +89,8 @@
             <Product>2001202079</Product>
         </Item>
     </ModOp>
-    <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001202080']" Path="/Values/ProductStorageList/ProductList">
-        <Item>
-            <Product>2001202080</Product>
-        </Item>
-    </ModOp>
+    <!-- Coconut Oil 133095 is already in vanilla StandardProductStorageList 120055;
+         no second entry (our retired 2001202080 entry is gone). -->
     <ModOp Type="add" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2001202081']" Path="/Values/ProductStorageList/ProductList">
         <Item>
             <Product>2001202081</Product>

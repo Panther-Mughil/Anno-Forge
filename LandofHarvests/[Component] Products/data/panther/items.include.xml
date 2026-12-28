@@ -701,45 +701,6 @@
             </Values>
         </Asset>
     </ModOp>
-    <!-- Coconut Oil -->
-    <ModOp Type="addNextSibling" GUID="1010217">
-        <Asset>
-            <Template>Product</Template>
-            <Values>
-                <Standard>
-                    <GUID>2001202080</GUID>
-                    <Name>Coconut Oil</Name>
-                    <IconFilename>data/graphics/icons/icon_coconutoil.png</IconFilename>
-                    <InfoDescription>2001202420</InfoDescription>
-                </Standard>
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Coconut Oil</Text>
-                            <Status>Exported</Status>
-                        </English>
-                    </LocaText>
-                </Text>
-                <Locked />
-                <Product>
-                    <StorageLevel>Building</StorageLevel>
-                    <ProductCategory>11703</ProductCategory>
-                    <BasePrice>45</BasePrice>
-                    <CivLevel>2</CivLevel>
-                    <AssociatedRegion>Mod1</AssociatedRegion>
-                    <ProductionRegions>
-                        <Item>
-                            <RegionType>Mod1</RegionType>
-                        </Item>
-                    </ProductionRegions>
-                </Product>
-                <ExpeditionAttribute>
-                    <BaseMorale>0</BaseMorale>
-                    <ExpeditionAttributes />
-                </ExpeditionAttribute>
-            </Values>
-        </Asset>
-    </ModOp>
     <!-- Linen Fibres -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
