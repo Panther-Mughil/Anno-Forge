@@ -1,401 +1,990 @@
 <ModOps>
     <!-- LoH - specialist item target lists for Marudia buildings on Mod1.
-         Adapted from the live LoH a3eac60 include, but joined to the ten SBR
-         ItemEffectTargetPool lists (Mod1 trial, CONTRACT.md section 8) instead of
-         the vanilla lists: each Marudia building joins exactly one SBR list of its
-         kind. One guarded Type=add ModOp per building, with a single GUID per
-         ModOp so the lint passes:
-         SBR Enclave Houses (2001228014), SBR Crop Farms (2001228015),
-         SBR Animal Farms (2001228016), SBR Orchards (2001228017),
-         SBR Workshops (2001228018), SBR Public Services (2001228019),
-         SBR Harbour Buildings (2001228020), SBR Town Halls (2001228021),
-         SBR Trade Unions (2001228022), SBR Harbourmaster's Offices
-         (2001228023).
-         Kind notes: Coconut Grove and Palm Farm are FreeAreaBuilding tree
-         groves (copies of the Timber Yard producing tree crops), so they
-         join SBR Orchards as tree planters do in vanilla All Orchards (194008).
-         Lumberjack and Clay Pit are production buildings, so they join SBR
-         Workshops. The four harbour defence turrets join SBR Harbour Buildings
-         because SBR has no defence pool. Post Office joins SBR Public Services
-         as a public building. -->
+         Marudia buildings join the base game's own ItemEffectTargetPool lists
+         directly (as New Horizons does), instead of SBR's ten Enclave groups
+         (2001228014 to 2001228023, retired).
+         Each building joins the lists its vanilla original is in; the original
+         is named per list in the comments below.
+         Rule notes:
+         - Coconut Grove (2001202112), Palm Farm (2001202123) and Lumberjack
+           (2001202141) are copies of the vanilla Timber Yard FreeAreaBuilding
+           (Vanilla Lumberjack's Hut 101260), so they join its lists, including
+           All Lumberjack's Huts (190778).
+         - Timber Yard (2001202140) copies the vanilla Sawmill (101261).
+         - 193875 (all production boosted by electricity) is joined only by the
+           buildings whose vanilla original is in it: Flour Mill (1010313),
+           Rice Mill (2001202115), Rice Kitchen (2001202116), Tannery
+           (2001202126) and Coconut Oil Press (2001202133).
+         - Left out by rule 4 (named for a product the building does not make):
+           Brass Smith (2001202097) from All Food Production (190897);
+           Manuscript Maker (2001202124) from All Carpentry Works (190914);
+           Tannery (2001202126) and Coconut Oil Press (2001202133) from All
+           Weapons Production Chain (192436); Wheat Farm (2001202092) from
+           Alcohol Production Chain (192566) and Beer Production Chain (192435);
+           Sugar Cane Plantation (2001202117) and Reed Farm (2001202139) from
+           Alcohol Production Chain (192566).
+         - Left out by rule 4 (named for another region): Old World Crop Farms
+           (191471), All Grain, Red Pepper, Potato, Cherry and Hops Farms
+           (194006) and Old World Residences (190041, 194015).
+         - Internal pools skipped (as New Horizons does): DONT USE maintenance
+           pools 193879 and 190611, MonsoonFireChanceBuildings (25608),
+           AllProductionBuildings internals (25599, 25767, 139859, 139917,
+           139935, 139904), S03 campaign pools, TargetGroup pools and GGJ pools. -->
 
-    <!-- SBR Enclave Houses (2001228014) -->
-    <!-- Uzhavar Residence (2001202104) -->
-    <ModOp Type="add" GUID="2001228014" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202104']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 190762 All Residences: Uzhavar Residence (2001202104), Vanigar Residence (2001202106) -->
+    <ModOp Type="add" GUID="190762" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202104']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202104</GUID>
         </Item>
-    </ModOp>
-    <!-- Vanigar Residence (2001202106) -->
-    <ModOp Type="add" GUID="2001228014" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202106']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202106</GUID>
         </Item>
     </ModOp>
 
-    <!-- SBR Crop Farms (2001228015) -->
-    <!-- Pearl_Millet_Farm (2001202108) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202108']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 193957 All Old and New World Residences, except Scholar Residences: Uzhavar Residence (2001202104), Vanigar Residence (2001202106) -->
+    <ModOp Type="add" GUID="193957" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202104']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202104</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202106</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 25677 All New World Residences: Uzhavar Residence (2001202104), Vanigar Residence (2001202106) -->
+    <ModOp Type="add" GUID="25677" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202104']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202104</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202106</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 26029 All Jornalero Residences: Uzhavar Residence (2001202104) -->
+    <ModOp Type="add" GUID="26029" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202104']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202104</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 26030 All Obrero Residences: Vanigar Residence (2001202106) -->
+    <ModOp Type="add" GUID="26030" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202106']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202106</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 192446 All Investor and Obrero Residences: Vanigar Residence (2001202106) -->
+    <ModOp Type="add" GUID="192446" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202106']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202106</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 6000018 All Production Buildings (all production): all 41 Marudia production buildings -->
+    <!-- Jaggery Mill (2001202090), Arrak Distillery (2001202091), Wheat Farm (2001202092), Flour Mill (2001202093), -->
+    <!-- Halwa Kitchen (2001202094), Coffee Plantation (2001202095), Coffee Roaster (2001202096), Brass Smith (2001202097), -->
+    <!-- Kambu Farm (2001202108), Koozh Kitchen (2001202109), Pit Loom Workshop (2001202110), Paai Weaver (2001202111), -->
+    <!-- Coconut Grove (2001202112), Toddy Tavern (2001202113), Paddy Farm (2001202114), Rice Mill (2001202115), -->
+    <!-- Rice Kitchen (2001202116), Sugar Cane Plantation (2001202117), Flax Farm (2001202120), Linen Mill (2001202121), -->
+    <!-- Angavastram Loom (2001202122), Palm Farm (2001202123), Manuscript Maker (2001202124), Cattle Farm (2001202125), -->
+    <!-- Tannery (2001202126), Chappal Cobbler (2001202127), Betel Farm (2001202128), Areca Grove (2001202129), -->
+    <!-- Betel Stall (2001202130), Jasmine Farm (2001202131), Attar Still (2001202132), Coconut Oil Press (2001202133), -->
+    <!-- Cotton Farm (2001202134), Reed Farm (2001202139), Timber Yard (2001202140), Lumberjack (2001202141), -->
+    <!-- Clay Pit (2001202145), Brick Factory (2001202146), Baskets Workshop (2001202179), Sesame Farm (2001202180), -->
+    <!-- Sesame Oil Press (2001202181) -->
+    <ModOp Type="add" GUID="6000018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202090']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202090</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202091</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202092</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202093</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202094</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202095</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202096</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202097</GUID>
+        </Item>
         <Item>
             <GUID>2001202108</GUID>
         </Item>
-    </ModOp>
-    <!-- Paddy Farm (2001202114) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202114']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202109</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202110</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202111</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202112</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202113</GUID>
+        </Item>
         <Item>
             <GUID>2001202114</GUID>
         </Item>
-    </ModOp>
-    <!-- Flax Farm (2001202120) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202120']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202115</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202116</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202117</GUID>
+        </Item>
         <Item>
             <GUID>2001202120</GUID>
         </Item>
-    </ModOp>
-    <!-- Betel Farm (2001202128) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202128']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202121</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202122</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202123</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202124</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202125</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202126</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202127</GUID>
+        </Item>
         <Item>
             <GUID>2001202128</GUID>
         </Item>
-    </ModOp>
-    <!-- Areca Grove (2001202129) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202129']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202129</GUID>
         </Item>
-    </ModOp>
-    <!-- Jasmine Farm (2001202131) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202131']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202130</GUID>
+        </Item>
         <Item>
             <GUID>2001202131</GUID>
         </Item>
-    </ModOp>
-    <!-- Cotton Farm (2001202134) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202134']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202132</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202133</GUID>
+        </Item>
         <Item>
             <GUID>2001202134</GUID>
         </Item>
-    </ModOp>
-    <!-- Reed_Farm (2001202139) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202139']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202139</GUID>
         </Item>
+        <Item>
+            <GUID>2001202140</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202141</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202145</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202146</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202179</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202180</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202181</GUID>
+        </Item>
     </ModOp>
-    <!-- Sesame_Farm (2001202180) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202180']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 193856 All Production Buildings (all production except powerplant): the same 41 production buildings -->
+    <ModOp Type="add" GUID="193856" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202090']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202090</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202091</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202092</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202093</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202094</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202095</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202096</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202097</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202108</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202109</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202110</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202111</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202112</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202113</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202114</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202115</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202116</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202117</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202120</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202121</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202122</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202123</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202124</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202125</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202126</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202127</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202128</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202129</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202130</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202131</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202132</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202133</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202134</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202139</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202140</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202141</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202145</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202146</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202179</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202180</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202181</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 193875 All Production Buildings (all production boosted by electricity): Flour Mill (2001202093), Rice Mill (2001202115), Rice Kitchen (2001202116), Tannery (2001202126), Coconut Oil Press (2001202133) -->
+    <ModOp Type="add" GUID="193875" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202093']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202093</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202115</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202116</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202126</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202133</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190011 All Farms: Coffee Plantation (2001202095), Kambu Farm (2001202108), Coconut Grove (2001202112), Paddy Farm (2001202114), Sugar Cane Plantation (2001202117), Flax Farm (2001202120), Palm Farm (2001202123), Cattle Farm (2001202125), Betel Farm (2001202128), Areca Grove (2001202129), Jasmine Farm (2001202131), Cotton Farm (2001202134), Reed Farm (2001202139), Lumberjack (2001202141), Sesame Farm (2001202180) -->
+    <ModOp Type="add" GUID="190011" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202095</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202108</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202112</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202114</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202117</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202120</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202123</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202125</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202128</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202129</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202131</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202134</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202139</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202141</GUID>
+        </Item>
         <Item>
             <GUID>2001202180</GUID>
         </Item>
     </ModOp>
-    <!-- Wheat Farm (2001202092) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 190865 All Crop Farms: Coffee Plantation (2001202095), Wheat Farm (2001202092), Kambu Farm (2001202108), Paddy Farm (2001202114), Sugar Cane Plantation (2001202117), Flax Farm (2001202120), Betel Farm (2001202128), Areca Grove (2001202129), Jasmine Farm (2001202131), Cotton Farm (2001202134), Reed Farm (2001202139), Sesame Farm (2001202180) -->
+    <ModOp Type="add" GUID="190865" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202092']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202092</GUID>
         </Item>
-    </ModOp>
-    <!-- Coffee Plantation (2001202095) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202095</GUID>
         </Item>
-    </ModOp>
-    <!-- Sugar Cane Plantation (2001202117) -->
-    <ModOp Type="add" GUID="2001228015" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202117']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202108</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202114</GUID>
+        </Item>
         <Item>
             <GUID>2001202117</GUID>
         </Item>
+        <Item>
+            <GUID>2001202120</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202128</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202129</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202131</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202134</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202139</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202180</GUID>
+        </Item>
     </ModOp>
 
-    <!-- SBR Animal Farms (2001228016) -->
-    <!-- Cattle Farm (2001202125) -->
-    <ModOp Type="add" GUID="2001228016" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 190872 All Animal Farms: Cattle Farm (2001202125) -->
+    <ModOp Type="add" GUID="190872" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202125</GUID>
         </Item>
     </ModOp>
 
-    <!-- SBR Orchards (2001228017) -->
-    <!-- Coconut Grove (2001202112) -->
-    <ModOp Type="add" GUID="2001228017" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 144187 All Agricultural Buildings: Coffee Plantation (2001202095), Kambu Farm (2001202108), Paddy Farm (2001202114), Sugar Cane Plantation (2001202117), Flax Farm (2001202120), Cattle Farm (2001202125), Betel Farm (2001202128), Areca Grove (2001202129), Cotton Farm (2001202134), Reed Farm (2001202139), Sesame Farm (2001202180) -->
+    <ModOp Type="add" GUID="144187" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
-            <GUID>2001202112</GUID>
+            <GUID>2001202095</GUID>
         </Item>
-    </ModOp>
-    <!-- Palm Farm (2001202123) -->
-    <ModOp Type="add" GUID="2001228017" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202123']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
-            <GUID>2001202123</GUID>
+            <GUID>2001202108</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202114</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202117</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202120</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202125</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202128</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202129</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202134</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202139</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202180</GUID>
         </Item>
     </ModOp>
 
-    <!-- SBR Workshops (2001228018) -->
-    <!-- Koozh Kitchen (2001202109) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202109']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 191472 All New World Crop Farms: Coffee Plantation (2001202095), Kambu Farm (2001202108), Paddy Farm (2001202114), Sugar Cane Plantation (2001202117), Flax Farm (2001202120), Betel Farm (2001202128), Areca Grove (2001202129), Jasmine Farm (2001202131), Cotton Farm (2001202134), Reed Farm (2001202139), Sesame Farm (2001202180) -->
+    <ModOp Type="add" GUID="191472" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202095']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
-            <GUID>2001202109</GUID>
+            <GUID>2001202095</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202108</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202114</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202117</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202120</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202128</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202129</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202131</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202134</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202139</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202180</GUID>
         </Item>
     </ModOp>
-    <!-- Pit_Loom_Workshop (2001202110) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202110']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 193958 All Cattle Farms: Cattle Farm (2001202125) -->
+    <ModOp Type="add" GUID="193958" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202125']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
-            <GUID>2001202110</GUID>
+            <GUID>2001202125</GUID>
         </Item>
     </ModOp>
-    <!-- Paai_Weaver (2001202111) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202111']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 190778 All Lumberjack's Huts (all timber yards): Coconut Grove (2001202112), Palm Farm (2001202123), Lumberjack (2001202141) -->
+    <ModOp Type="add" GUID="190778" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
-            <GUID>2001202111</GUID>
+            <GUID>2001202112</GUID>
         </Item>
-    </ModOp>
-    <!-- Toddy_Tavern (2001202113) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202113']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
-            <GUID>2001202113</GUID>
+            <GUID>2001202123</GUID>
         </Item>
-    </ModOp>
-    <!-- Rice Mill (2001202115) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202115']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202115</GUID>
-        </Item>
-    </ModOp>
-    <!-- Rice_Kitchen (2001202116) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202116']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202116</GUID>
-        </Item>
-    </ModOp>
-    <!-- Linen_Mill (2001202121) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202121']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202121</GUID>
-        </Item>
-    </ModOp>
-    <!-- Angavastram_Loom (2001202122) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202122']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202122</GUID>
-        </Item>
-    </ModOp>
-    <!-- Manuscript_Maker (2001202124) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202124']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202124</GUID>
-        </Item>
-    </ModOp>
-    <!-- Tannery (2001202126) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202126']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202126</GUID>
-        </Item>
-    </ModOp>
-    <!-- Chappal_Cobbler (2001202127) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202127']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202127</GUID>
-        </Item>
-    </ModOp>
-    <!-- Betel_Stall (2001202130) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202130']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202130</GUID>
-        </Item>
-    </ModOp>
-    <!-- Attar_Still (2001202132) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202132']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202132</GUID>
-        </Item>
-    </ModOp>
-    <!-- Coconut Oil Press (2001202133) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202133']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202133</GUID>
-        </Item>
-    </ModOp>
-    <!-- Timber_Yard (2001202140) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202140']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202140</GUID>
-        </Item>
-    </ModOp>
-    <!-- Lumberjack (2001202141) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202141']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202141</GUID>
         </Item>
     </ModOp>
-    <!-- Clay_Pit (2001202145) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 25736 Lumberjack's Huts and Sawmills: Coconut Grove (2001202112), Palm Farm (2001202123), Timber Yard (2001202140), Lumberjack (2001202141) -->
+    <ModOp Type="add" GUID="25736" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202112']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
-            <GUID>2001202145</GUID>
+            <GUID>2001202112</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202123</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202140</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202141</GUID>
         </Item>
     </ModOp>
-    <!-- Brick_Factory (2001202146) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202146']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 190914 All Carpentry Works: Timber Yard (2001202140) -->
+    <ModOp Type="add" GUID="190914" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202140']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
-            <GUID>2001202146</GUID>
+            <GUID>2001202140</GUID>
         </Item>
     </ModOp>
-    <!-- Baskets_Workshop (2001202179) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202179']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202179</GUID>
-        </Item>
-    </ModOp>
-    <!-- Sesame_Oil_Press (2001202181) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202181']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202181</GUID>
-        </Item>
-    </ModOp>
-    <!-- Jaggery Mill (2001202090) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202090']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 190897 All Food Production: Jaggery Mill (2001202090), Koozh Kitchen (2001202109), Rice Kitchen (2001202116) -->
+    <ModOp Type="add" GUID="190897" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202090']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202090</GUID>
         </Item>
+        <Item>
+            <GUID>2001202109</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202116</GUID>
+        </Item>
     </ModOp>
-    <!-- Arrak Distillery (2001202091) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 190901 All Drinks Production (all breweries): Arrak Distillery (2001202091), Coffee Roaster (2001202096) -->
+    <ModOp Type="add" GUID="190901" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202091</GUID>
         </Item>
-    </ModOp>
-    <!-- Flour Mill (2001202093) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202093']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202093</GUID>
-        </Item>
-    </ModOp>
-    <!-- Halwa Kitchen (2001202094) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202094']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202094</GUID>
-        </Item>
-    </ModOp>
-    <!-- Coffee Roaster (2001202096) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202096']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202096</GUID>
         </Item>
     </ModOp>
-    <!-- Brass Smith (2001202097) -->
-    <ModOp Type="add" GUID="2001228018" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202097']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 193778 All Drinks Production Buildings (all drinks production): Arrak Distillery (2001202091), Coffee Roaster (2001202096) -->
+    <ModOp Type="add" GUID="193778" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
-            <GUID>2001202097</GUID>
+            <GUID>2001202091</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202096</GUID>
         </Item>
     </ModOp>
 
-    <!-- SBR Public Services (2001228019) -->
-    <!-- Sandhai (Marketplace) (2001202102) -->
-    <ModOp Type="add" GUID="2001228019" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202102']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 192566 Alcohol Production Chain: Arrak Distillery (2001202091) -->
+    <ModOp Type="add" GUID="192566" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202091']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202091</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190890 All Cloth Industries: Pit Loom Workshop (2001202110), Angavastram Loom (2001202122) -->
+    <ModOp Type="add" GUID="190890" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202110']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202110</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202122</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190918 All Brick Factories: Brick Factory (2001202146) -->
+    <ModOp Type="add" GUID="190918" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202146']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202146</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 191592 All Clay Pits: Clay Pit (2001202145) -->
+    <ModOp Type="add" GUID="191592" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202145</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190886 All Quarries: Clay Pit (2001202145) -->
+    <ModOp Type="add" GUID="190886" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202145']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202145</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190136 All Public Buildings: Sandhai Marketplace (2001202102), Therukoothu Theatre (2001202135) -->
+    <ModOp Type="add" GUID="190136" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202102']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202102</GUID>
         </Item>
-    </ModOp>
-    <!-- Therukoothu Theatre (2001202135) -->
-    <ModOp Type="add" GUID="2001228019" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202135']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202135</GUID>
         </Item>
     </ModOp>
-    <!-- Fire_Station (2001202143) -->
-    <ModOp Type="add" GUID="2001228019" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202143']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 191501 All Public Services: Sandhai Marketplace (2001202102), Therukoothu Theatre (2001202135) -->
+    <ModOp Type="add" GUID="191501" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202102']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202102</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202135</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 191540 All Marketplaces: Sandhai Marketplace (2001202102) -->
+    <ModOp Type="add" GUID="191540" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202102']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202102</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 193863 All Variety Theatres: Therukoothu Theatre (2001202135) -->
+    <ModOp Type="add" GUID="193863" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202135']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202135</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 190775 All Fire Stations: Fire Station (2001202143) -->
+    <ModOp Type="add" GUID="190775" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202143']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202143</GUID>
         </Item>
     </ModOp>
-    <!-- Police_Station (2001202144) -->
-    <ModOp Type="add" GUID="2001228019" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202144']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 190776 All Police Stations: Police Station (2001202144) -->
+    <ModOp Type="add" GUID="190776" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202144']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202144</GUID>
         </Item>
     </ModOp>
-    <!-- Hospital (2001202147) -->
-    <ModOp Type="add" GUID="2001228019" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202147']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 190777 All Hospitals: Hospital (2001202147) -->
+    <ModOp Type="add" GUID="190777" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202147']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202147</GUID>
         </Item>
     </ModOp>
-    <!-- Post Office (2001202496) -->
-    <ModOp Type="add" GUID="2001228019" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202496']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+
+    <!-- 4455 All New World post offices and post boxes: Post Office (2001202496) -->
+    <ModOp Type="add" GUID="4455" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202496']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202496</GUID>
         </Item>
     </ModOp>
 
-    <!-- SBR Harbour Buildings (2001228020) -->
-    <!-- Depot (2001202157) -->
-    <ModOp Type="add" GUID="2001228020" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202157']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202157</GUID>
-        </Item>
-    </ModOp>
-    <!-- Mounted_Guns (2001202159) -->
-    <ModOp Type="add" GUID="2001228020" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202159']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202159</GUID>
-        </Item>
-    </ModOp>
-    <!-- Cannon_Tower (2001202173) -->
-    <ModOp Type="add" GUID="2001228020" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202173']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202173</GUID>
-        </Item>
-    </ModOp>
-    <!-- Pier (2001202174) -->
-    <ModOp Type="add" GUID="2001228020" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202174']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202174</GUID>
-        </Item>
-    </ModOp>
-    <!-- Repair_Crane (2001202175) -->
-    <ModOp Type="add" GUID="2001228020" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202175']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202175</GUID>
-        </Item>
-    </ModOp>
-    <!-- Commuter_Pier (2001202176) -->
-    <ModOp Type="add" GUID="2001228020" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202176']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202176</GUID>
-        </Item>
-    </ModOp>
-    <!-- Flame_Tower (2001202494) -->
-    <ModOp Type="add" GUID="2001228020" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202494']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202494</GUID>
-        </Item>
-    </ModOp>
-    <!-- Anti_Armour_Gun (2001202495) -->
-    <ModOp Type="add" GUID="2001228020" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202495']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-        <Item>
-            <GUID>2001202495</GUID>
-        </Item>
-    </ModOp>
-
-    <!-- SBR Town Halls (2001228021) -->
-    <!-- Town_Hall (2001202148) -->
-    <ModOp Type="add" GUID="2001228021" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202148']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 190781 All Town Halls: Town Hall (2001202148) -->
+    <ModOp Type="add" GUID="190781" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202148']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202148</GUID>
         </Item>
     </ModOp>
 
-    <!-- SBR Trade Unions (2001228022) -->
-    <!-- Trade_Union (2001202142) -->
-    <ModOp Type="add" GUID="2001228022" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202142']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 193860 All Trade Unions: Trade Union (2001202142) -->
+    <ModOp Type="add" GUID="193860" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202142']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
         <Item>
             <GUID>2001202142</GUID>
         </Item>
     </ModOp>
 
-    <!-- SBR Harbourmaster's Offices (2001228023) -->
-    <!-- Harbourmasters_Office (2001202158) -->
-    <ModOp Type="add" GUID="2001228023" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202158']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+    <!-- 193990 All Trade Unions: Trade Union (2001202142) -->
+    <ModOp Type="add" GUID="193990" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202142']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202142</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 191508 All Harbour Buildings: Depot (2001202157), Harbourmaster's Office (2001202158), Pier (2001202174), Repair Crane (2001202175), Commuter Pier (2001202176). Defence turrets reach this list through nested 191443 and are not added here (rule 3). -->
+    <ModOp Type="add" GUID="191508" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202157']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202157</GUID>
+        </Item>
         <Item>
             <GUID>2001202158</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202174</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202175</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202176</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 193480 All Harbour Buildings (all loading time buildings): Pier (2001202174) -->
+    <ModOp Type="add" GUID="193480" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202174']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202174</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 193897 All Trading Posts and Piers: Pier (2001202174) -->
+    <ModOp Type="add" GUID="193897" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202174']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202174</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 193866 All Depots: Depot (2001202157) -->
+    <ModOp Type="add" GUID="193866" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202157']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202157</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 193865 All Harbourmaster's Offices: Harbourmaster's Office (2001202158) -->
+    <ModOp Type="add" GUID="193865" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202158']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202158</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 191887 All Repair Cranes: Repair Crane (2001202175) -->
+    <ModOp Type="add" GUID="191887" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202175']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202175</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 191443 All Defence Turrets: Mounted Guns (2001202159), Cannon Tower (2001202173), Flame Tower (2001202494), Anti-Armour Gun (2001202495) -->
+    <ModOp Type="add" GUID="191443" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202159']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202159</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202173</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202494</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202495</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 193986 All Military Units NEW: Mounted Guns (2001202159), Cannon Tower (2001202173), Flame Tower (2001202494), Anti-Armour Gun (2001202495) -->
+    <ModOp Type="add" GUID="193986" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202159']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202159</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202173</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202494</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202495</GUID>
+        </Item>
+    </ModOp>
+
+    <!-- 368 All Buildings with Maintenance Costs (all buildings with maintenance DLC11): the 41 production buildings plus Sandhai Marketplace (2001202102), Therukoothu Theatre (2001202135), Trade Union (2001202142), Fire Station (2001202143), Police Station (2001202144), Hospital (2001202147), Town Hall (2001202148), Post Office (2001202496), Depot (2001202157), Harbourmaster's Office (2001202158), Mounted Guns (2001202159), Cannon Tower (2001202173), Pier (2001202174), Repair Crane (2001202175) -->
+    <ModOp Type="add" GUID="368" Condition="!~/Values/ItemEffectTargetPool/EffectTargetGUIDs/Item[GUID='2001202090']" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+        <Item>
+            <GUID>2001202090</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202091</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202092</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202093</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202094</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202095</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202096</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202097</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202102</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202108</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202109</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202110</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202111</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202112</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202113</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202114</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202115</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202116</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202117</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202120</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202121</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202122</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202123</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202124</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202125</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202126</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202127</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202128</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202129</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202130</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202131</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202132</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202133</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202134</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202135</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202139</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202140</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202141</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202142</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202143</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202144</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202145</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202146</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202147</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202148</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202157</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202158</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202159</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202173</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202174</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202175</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202179</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202180</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202181</GUID>
+        </Item>
+        <Item>
+            <GUID>2001202496</GUID>
         </Item>
     </ModOp>
 </ModOps>
