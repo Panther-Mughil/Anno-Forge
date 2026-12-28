@@ -1094,7 +1094,9 @@
          pool 191298 lists only the vanilla GUIDs, so the bonus no longer targets Marudia.
 
          Every asset below is the complete vanilla asset block copied verbatim; only the
-         GUID, KontorUpgrades and Upgradable/NextGUID are edited. Texts for the new asset
+         GUID, KontorUpgrades, Upgradable/NextGUID, Upgradable/UpgradeCost (own coins,
+         Timber and Bricks only, copied from the base post) and Distribution/Deltas
+         (Marudia workforces) are edited. Texts for the new asset
          GUIDs live in data/config/gui/texts_*.xml (all 11 languages). -->
     <ModOp Type="addNextSibling" GUID="101290">
         <Asset>
@@ -1184,6 +1186,20 @@
                 <Attackable />
                 <Upgradable>
                     <NextGUID>2001202008</NextGUID>
+                    <UpgradeCost>
+                        <Item>
+                            <Amount>2500</Amount>
+                            <Ingredient>1010017</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>10</Amount>
+                            <Ingredient>1010196</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>15</Amount>
+                            <Ingredient>1010205</Ingredient>
+                        </Item>
+                    </UpgradeCost>
                 </Upgradable>
                 <Maintenance />
                 <Pausable />
@@ -1199,7 +1215,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001202027</Product>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -1211,7 +1227,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010367</Product>
+                            <Product>2001202037</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
@@ -1329,6 +1345,20 @@
                 <Attackable />
                 <Upgradable>
                     <NextGUID>2001202009</NextGUID>
+                    <UpgradeCost>
+                        <Item>
+                            <Amount>10000</Amount>
+                            <Ingredient>1010017</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>15</Amount>
+                            <Ingredient>1010196</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>25</Amount>
+                            <Ingredient>1010205</Ingredient>
+                        </Item>
+                    </UpgradeCost>
                 </Upgradable>
                 <Maintenance />
                 <Pausable />
@@ -1344,7 +1374,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001202027</Product>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -1356,7 +1386,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010367</Product>
+                            <Product>2001202037</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
@@ -1489,7 +1519,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001202027</Product>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -1501,7 +1531,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010367</Product>
+                            <Product>2001202037</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
@@ -1618,6 +1648,20 @@
                 <Attackable />
                 <Upgradable>
                     <NextGUID>2001202011</NextGUID>
+                    <UpgradeCost>
+                        <Item>
+                            <Amount>2500</Amount>
+                            <Ingredient>1010017</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>10</Amount>
+                            <Ingredient>1010196</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>15</Amount>
+                            <Ingredient>1010205</Ingredient>
+                        </Item>
+                    </UpgradeCost>
                 </Upgradable>
                 <Maintenance />
                 <Pausable />
@@ -1633,7 +1677,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001202027</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
@@ -1750,6 +1794,20 @@
                 <Attackable />
                 <Upgradable>
                     <NextGUID>2001202012</NextGUID>
+                    <UpgradeCost>
+                        <Item>
+                            <Amount>10000</Amount>
+                            <Ingredient>1010017</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>15</Amount>
+                            <Ingredient>1010196</Ingredient>
+                        </Item>
+                        <Item>
+                            <Amount>25</Amount>
+                            <Ingredient>1010205</Ingredient>
+                        </Item>
+                    </UpgradeCost>
                 </Upgradable>
                 <Maintenance />
                 <Pausable />
@@ -1765,7 +1823,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001202027</Product>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -1777,7 +1835,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010367</Product>
+                            <Product>2001202037</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
@@ -1911,7 +1969,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010366</Product>
+                            <Product>2001202027</Product>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -1923,7 +1981,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Product>1010367</Product>
+                            <Product>2001202037</Product>
                         </Item>
                     </Deltas>
                 </Distribution>
