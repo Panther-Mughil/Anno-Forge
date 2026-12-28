@@ -1,4 +1,4 @@
-<!-- Panther Test Tools text GUIDs 2001200910-2001200917 and 2001200918-2001200925
+<!-- Panther Test Tools text GUIDs 2001200910-2001200917, 2001200918-2001200925 and 2001200926
      (text sub-range 2001200900-2001200999, Panther band 2001200000-2001229999). -->
 <ModOps>
   <ModOp Type="add" Path="/TextExport/Texts">
@@ -65,6 +65,10 @@
     <Text>
       <GUID>2001200925</GUID>
       <Text>Devtool: Build Region Trading Post (Ctrl+Shift+K)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200926</GUID>
+      <Text>Quick Quit (does not save)</Text>
     </Text>
   </ModOp>
 </ModOps>

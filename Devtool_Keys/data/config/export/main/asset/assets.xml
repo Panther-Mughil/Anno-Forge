@@ -1,7 +1,7 @@
 <!-- Panther Test Tools: our own test keys, for Land of Harvests development only.
      Never bundled with a release.
      Asset GUID 2001210000 (free slot in Panther band 2001200000-2001229999).
-     Text GUIDs 2001200910-2001200917 and 2001200918-2001200925
+     Text GUIDs 2001200910-2001200917, 2001200918-2001200925 and 2001200926
      (Panther band text sub-range 2001200900-2001200999).
      Key commands call our own global table PantherDevtool, defined in
      data/scripts/panther_devtool.lua and loaded by the timer trigger below.
@@ -290,6 +290,23 @@
       <KeyTypes>Control;Shift;K</KeyTypes>
       <Command>PantherDevtool.BuildRegionKontor()</Command>
       <Text>2001200925</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- F11: quit the game at once without saving (game.fastQuit()).
+       The base game also binds F11 (camera view 5, voice chat), so the
+       idempotence Condition checks for our own command, not for the key:
+       a key-based condition would skip this entry on a vanilla-bound key.
+       Both bindings stay in place. -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[Command='PantherDevtool.QuickQuit()']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>F11</KeyTypes>
+      <Command>PantherDevtool.QuickQuit()</Command>
+      <Text>2001200926</Text>
       <Configurable>1</Configurable>
       <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
       <HideInOptionMenu>0</HideInOptionMenu>

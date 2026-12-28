@@ -5,10 +5,127 @@
 -- (2001210000, data/config/export/main/asset/assets.xml), which runs this
 -- script every 1000 ms; after the first run it returns at once.
 -- The only global this script writes is PantherDevtool.
--- Every function guards its own state, so a wrong selection does nothing and
--- raises no error.
+-- Every key function runs under pcall and writes one line to
+-- logs/panther_devtool_log.txt (time | key | session | ok or error, plus the
+-- new cheat state after a toggle where the game offers a getter). The log is
+-- trimmed to stay below 500 lines. A wrong selection does nothing and raises
+-- no error.
 
 if PantherDevtool ~= nil then return end
+
+-- Log file setup, copied from Session Based Regions (SBR2_log.txt):
+-- probe "logs" (game folder) once, fall back to Documents/Anno 1800/logs.
+local LOG_STATE = _G.PANTHER_DEVTOOL_LOG_STATE
+if not LOG_STATE then
+    LOG_STATE = { dir = "logs", alt = nil, no_write = false }
+    do
+        local function try_dir(dir)
+            local ok, f = pcall(function() return io.open(dir .. "/panther_devtool_probe.tmp", "a") end)
+            if ok and f then
+                pcall(function() f:close() end)
+                pcall(function() os.remove(dir .. "/panther_devtool_probe.tmp") end)
+                return true
+            end
+            return false
+        end
+        local home = nil
+        local okh, hv = pcall(function() return os.getenv("USERPROFILE") end)
+        if okh and type(hv) == "string" and hv ~= "" then home = hv end
+        if not home then
+            local okh2, hv2 = pcall(function() return os.getenv("HOME") end)
+            if okh2 and type(hv2) == "string" and hv2 ~= "" then home = hv2 end
+        end
+        local alt_root = nil
+        if home then alt_root = home .. "/Documents/Anno 1800/logs" end
+        if try_dir("logs") then
+            LOG_STATE.dir = "logs"
+            LOG_STATE.alt = alt_root
+        elseif alt_root and try_dir(alt_root) then
+            LOG_STATE.dir = alt_root
+            LOG_STATE.alt = "logs"
+        else
+            LOG_STATE.no_write = true
+            LOG_STATE.alt = alt_root
+        end
+    end
+    _G.PANTHER_DEVTOOL_LOG_STATE = LOG_STATE
+end
+
+local LOGFILE = LOG_STATE.dir .. "/panther_devtool_log.txt"
+local MAX_LINES = 499
+local KEEP_LINES = 400
+
+local function log_stamp()
+    local ok, s = pcall(function() return os.date("%Y-%m-%d %H:%M:%S") end)
+    if ok and type(s) == "string" and s ~= "" then return s end
+    return "0000-00-00 00:00:00"
+end
+
+local function log_clean(value)
+    local s = tostring(value or "")
+    s = s:gsub("[%c]", " ")
+    s = s:gsub("|", "/")
+    if #s > 200 then s = s:sub(1, 200) end
+    return s
+end
+
+local function session_key()
+    local ok, guid = pcall(function() return session.getSessionGUID() end)
+    if ok and guid ~= nil then return tostring(guid) end
+    return "?"
+end
+
+local function trim_log()
+    local read = io.open(LOGFILE, "r")
+    if not read then return end
+    local text = read:read("*a") or ""
+    read:close()
+    local lines = {}
+    for line in text:gmatch("[^\n]+") do lines[#lines + 1] = line end
+    if #lines >= MAX_LINES then
+        local keep = KEEP_LINES
+        local start = #lines - keep + 1
+        if start < 1 then start = 1 end
+        local kept = {}
+        for i = start, #lines do kept[#kept + 1] = lines[i] end
+        local out = io.open(LOGFILE, "w")
+        if out then
+            out:write(table.concat(kept, "\n") .. "\n")
+            out:close()
+        end
+    end
+end
+
+local function log_write(line)
+    if LOG_STATE.no_write then return false end
+    local wrote = false
+    pcall(function()
+        trim_log()
+        local f = io.open(LOGFILE, "a")
+        if f then
+            f:write(line .. "\n")
+            f:close()
+            wrote = true
+        end
+    end)
+    return wrote
+end
+
+local function run(key, fn)
+    local ok, result = pcall(fn)
+    local line = log_stamp() .. " | " .. key .. " | session=" .. session_key() .. " | "
+    if ok then
+        if result ~= nil and tostring(result) ~= "" then
+            line = line .. "ok | " .. log_clean(result)
+        else
+            line = line .. "ok"
+        end
+    else
+        line = line .. "error=" .. log_clean(result)
+    end
+    log_write(line)
+    return ok
+end
 
 local RegionKontor =
 {
@@ -24,121 +141,150 @@ local RegionKontor =
     [133700000] = 1447900,  -- New Horizons (only when that mod's session is active)
 }
 
+-- Current island economy, falling back to the island of the selected object.
+-- Returns nil when neither area is available.
+local function area_economy()
+    local ok, economy = pcall(function()
+        local area = ts.Area.Current
+        if area ~= nil then return area.Economy end
+        return nil
+    end)
+    if ok and economy ~= nil and type(economy.AddAmount) == "function" then
+        return economy
+    end
+    ok, economy = pcall(function()
+        local area = ts.Area.CurrentSelectedArea
+        if area ~= nil then return area.Economy end
+        return nil
+    end)
+    if ok and economy ~= nil and type(economy.AddAmount) == "function" then
+        return economy
+    end
+    return nil
+end
+
 local function FillHouses()
-    pcall(function()
+    return run("FillHouses", function()
         ts.AreaManager.AreaPopulation.SetFillAllResidencesOnIsland()
     end)
 end
 
 local function ToggleFreeBuild()
-    pcall(function()
+    return run("ToggleFreeBuild", function()
         ts.Cheat.GlobalCheats.ToggleIgnoreBuildingCosts()
+        return "state=" .. tostring(ts.Cheat.GlobalCheats.GetIgnoreBuildingCosts())
     end)
 end
 
 local function FillStorage()
-    pcall(function()
-        local area = ts.Area.Current
-        if area == nil then return end
-        local economy = area.Economy
-        if economy == nil then return end
-        local woodCapacity = economy.GetStorageCapacity(120008)
-        local oilCapacity = economy.GetStorageCapacity(1010566)
-        if woodCapacity == nil then woodCapacity = 0 end
-        if oilCapacity == nil then oilCapacity = 0 end
-        local capacity = woodCapacity
-        if oilCapacity > capacity then capacity = oilCapacity end
-        if capacity > 0 then
-            economy.AddAmount(capacity)
-        end
+    return run("FillStorage", function()
+        local economy = area_economy()
+        if economy == nil then return "no_area" end
+        economy.AddAmount(5000)
     end)
 end
 
 local function ToggleSuperShips()
-    pcall(function()
+    return run("ToggleSuperShips", function()
         ts.Cheat.GlobalCheats.ToggleSuperShipSpeed()
+        return "state=" .. tostring(ts.Cheat.GlobalCheats.GetSuperShipSpeedEnabled())
     end)
 end
 
 local function FinishShip()
-    pcall(function()
+    return run("FinishShip", function()
         local selected = ts.Selection.Object
-        if selected == nil then return end
+        if selected == nil then return "no_selection" end
         local shipyard = selected.Shipyard
-        if shipyard == nil then return end
+        if shipyard == nil then return "no_shipyard" end
         shipyard.SetCheatSkipRemainingTime()
     end)
 end
 
 local function SkipMonumentPhase()
-    pcall(function()
+    return run("SkipMonumentPhase", function()
         local selected = ts.Selection.Object
-        if selected == nil then return end
+        if selected == nil then return "no_selection" end
         local monument = selected.Monument
-        if monument == nil then return end
+        if monument == nil then return "no_monument" end
         monument.SetCheatUpgradeMicro()
     end)
 end
 
 local function ToggleUpgradeChecks()
-    pcall(function()
+    return run("ToggleUpgradeChecks", function()
         ts.Cheat.GlobalCheats.ToggleUpgradeCheck()
     end)
 end
 
 local function BuildRegionKontor()
-    pcall(function()
+    return run("BuildRegionKontor", function()
         local guid = RegionKontor[session.getSessionGUID()]
-        if guid == nil or guid == 0 then return end
+        if guid == nil or guid == 0 then return "no_kontor_for_session" end
         game.startBuild(guid)
     end)
 end
 
 local function AddCoins()
-    pcall(function()
+    return run("AddCoins", function()
         ts.Economy.MetaStorage.AddAmount(1010017, 10000000)
     end)
 end
 
 local function AddResearch()
-    pcall(function()
+    return run("AddResearch", function()
         ts.Economy.MetaStorage.AddAmount(119392, 100000)
     end)
 end
 
 local function FinishResearch()
-    pcall(function()
+    return run("FinishResearch", function()
         ts.Research.SetSkipCraftingTimeCheat()
     end)
 end
 
 local function ToggleFertilities()
-    pcall(function()
+    return run("ToggleFertilities", function()
         ts.Cheat.GlobalCheats.ToggleIgnoreFertilities()
+        return "state=" .. tostring(ts.Cheat.GlobalCheats.GetIgnoreFertilities())
     end)
 end
 
 local function ToggleProductivity()
-    pcall(function()
+    return run("ToggleProductivity", function()
         ts.Cheat.GlobalCheats.ToggleProductivity()
+        return "state=" .. tostring(ts.Cheat.GlobalCheats.GetIsProductivityCheated())
     end)
 end
 
 local function ToggleElectricity()
-    pcall(function()
+    return run("ToggleElectricity", function()
         ts.Cheat.GlobalCheats.ToggleElectricity()
+        return "state=" .. tostring(ts.Cheat.GlobalCheats.GetIsElectricityCheated())
     end)
 end
 
 local function ShowMap()
-    pcall(function()
+    return run("ShowMap", function()
         ts.Discovery.ShowAll()
     end)
 end
 
 local function AddInfluence()
-    pcall(function()
+    return run("AddInfluence", function()
+        local economy = area_economy()
+        if economy ~= nil then
+            economy.AddAmount(1010190, 500)
+            return "area"
+        end
         ts.Economy.MetaStorage.AddAmount(1010190, 500)
+        return "meta"
+    end)
+end
+
+local function QuickQuit()
+    return run("QuickQuit", function()
+        game.fastQuit()
     end)
 end
 
@@ -160,4 +306,5 @@ PantherDevtool =
     ToggleElectricity = ToggleElectricity,
     ShowMap = ShowMap,
     AddInfluence = AddInfluence,
+    QuickQuit = QuickQuit,
 }
