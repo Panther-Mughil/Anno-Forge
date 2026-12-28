@@ -1,8 +1,9 @@
 <ModOps>
     <!-- The Clove Monsoon - Zinjira service buildings.
          Building GUID sub-band: 2001203075-2001203079.
-         2001203075 Soko (market; satisfies the Marketplace need 120020
-         RequiredBuilding 2001203075 on Waswahili and Waarabu)
+         2001203075 Soko (market; supplies the Marketplace need 120020
+         to Waswahili and Waarabu; the need's RequiredBuilding is their
+         residence, Waswahili Residence 2001203073 / Waarabu Residence 2001203074)
          2001203076 Zinjira Warehouse (New World warehouse clone)
          2001203077 Mosque (worship service for the Mosque need product 2001203043)
          2001203078 Dhow Landing (island-to-island commuter pier)

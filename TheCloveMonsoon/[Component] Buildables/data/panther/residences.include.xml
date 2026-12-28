@@ -355,7 +355,8 @@
     </ModOp>
     <!-- END - Waarabu Residence -->
 
-    <!-- 2001203075 Soko is the market building referenced by the Marketplace need
-         (120020) in waswahili.include.xml and waarabu.include.xml. The GUID is
-         reserved here and the building is built in a later brief. -->
+    <!-- 2001203075 Soko supplies the Marketplace need (120020) in
+         waswahili.include.xml and waarabu.include.xml; the need's RequiredBuilding
+         is the residence itself (2001203073 / 2001203074). The Soko is built in
+         services.include.xml. -->
 </ModOps>
