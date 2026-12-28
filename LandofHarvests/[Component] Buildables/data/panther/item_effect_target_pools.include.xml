@@ -1,8 +1,7 @@
 <ModOps>
     <!-- LoH - specialist item target lists for Marudia buildings on Mod1.
          Marudia buildings join the base game's own ItemEffectTargetPool lists
-         directly (as New Horizons does), instead of SBR's ten Enclave groups
-         (2001228014 to 2001228023, retired).
+         directly (as New Horizons does).
          Each building joins the lists its vanilla original is in; the original
          is named per list in the comments below.
          Rule notes:

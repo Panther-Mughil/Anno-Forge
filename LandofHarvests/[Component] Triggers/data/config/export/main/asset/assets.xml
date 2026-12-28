@@ -115,7 +115,7 @@
          2-second repeat now. The owner confirmed the pilot name stays
          once set, so re-firing is not needed. GUID 2001202316 came from
          guid_free in the Land of Harvests band 2001202000-2001202499;
-         never SBR's reserved block 2001229960-2001229999. -->
+         never SBR's reserved block 2001229800-2001229999. -->
     <ModOp Type="addNextSibling" GUID="130248">
         <Asset>
             <Template>Trigger</Template>

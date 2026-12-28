@@ -1083,8 +1083,8 @@
          whose DistributionCenter is the vanilla Small Trading Post (101290). That building
          is in the Influence Expansion buff target pool All Trading Posts (191298), so the
          vanilla Jornalero/Obrero/Artista workforce bonus landed on Marudia islands. The
-         Mod1 trial: the Region clone now carries RegionID Mod1, SBR Dirt Road
-         (2001228002), the Old World quay bases Quay System Base (100446) and
+         Mod1 trial: the Region clone now carries RegionID Mod1, Enclave Dirt Road
+         (2001229801), the Old World quay bases Quay System Base (100446) and
          Quay System Base Invisible (101008) and points
          DistributionCenter at the cloned Small Trading Post (2001202007); the vanilla
          pool 191298 lists only the vanilla GUIDs, so the bonus no longer targets Marudia.
@@ -2001,7 +2001,7 @@
     </ModOp>
     <!-- Marudia Region (2001202006). Copied verbatim from Region South America (5000001),
          with the GUID, Name, ID, DistributionCenter (2001202007), Text, RegionID (Mod1),
-         Street (SBR Dirt Road 2001228002), quay decals (Quay System Base 100446
+         Street (Enclave Dirt Road 2001229801), quay decals (Quay System Base 100446
          and Quay System Base Invisible 101008),
          Clay slot building (own Clay Pit
          2001202145) and Residence (own Uzhavar Residence 2001202104) changed for the
@@ -2021,7 +2021,7 @@
                     <RegionID>Mod1</RegionID>
                     <FeedbackDescription>141486</FeedbackDescription>
                     <AnimalDescription>141553</AnimalDescription>
-                    <Street>2001228002</Street>
+                    <Street>2001229801</Street>
                     <DistributionCenter>2001202007</DistributionCenter>
                     <AllowedWeather>Rain</AllowedWeather>
                     <SlotBuildings>
@@ -3493,24 +3493,24 @@
                     </Trees>
                     <CoastGUIDReplacements>
                         <Item>
-                            <OldGUID>2001228002</OldGUID>
-                            <NewGUID>2001228119</NewGUID>
+                            <OldGUID>2001229801</OldGUID>
+                            <NewGUID>2001229804</NewGUID>
                         </Item>
                         <Item>
-                            <OldGUID>2001228003</OldGUID>
-                            <NewGUID>2001228119</NewGUID>
+                            <OldGUID>2001229802</OldGUID>
+                            <NewGUID>2001229804</NewGUID>
                         </Item>
                         <Item>
-                            <OldGUID>2001228115</OldGUID>
-                            <NewGUID>2001228124</NewGUID>
+                            <OldGUID>2001229807</OldGUID>
+                            <NewGUID>2001229808</NewGUID>
                         </Item>
                         <Item>
-                            <OldGUID>2001228120</OldGUID>
-                            <NewGUID>2001228123</NewGUID>
+                            <OldGUID>2001229809</OldGUID>
+                            <NewGUID>2001229812</NewGUID>
                         </Item>
                         <Item>
-                            <OldGUID>2001228121</OldGUID>
-                            <NewGUID>2001228123</NewGUID>
+                            <OldGUID>2001229810</OldGUID>
+                            <NewGUID>2001229812</NewGUID>
                         </Item>
                         <Item>
                             <OldGUID>1010165</OldGUID>
