@@ -282,12 +282,6 @@ local function AddInfluence()
     end)
 end
 
-local function QuickQuit()
-    return run("QuickQuit", function()
-        game.fastQuit()
-    end)
-end
-
 PantherDevtool =
 {
     FillHouses = FillHouses,
@@ -306,5 +300,4 @@ PantherDevtool =
     ToggleElectricity = ToggleElectricity,
     ShowMap = ShowMap,
     AddInfluence = AddInfluence,
-    QuickQuit = QuickQuit,
 }

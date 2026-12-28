@@ -1,4 +1,4 @@
--- Stub test for panther_devtool.lua: all 17 functions, fallback paths, logging.
+-- Stub test for panther_devtool.lua: all 16 functions, fallback paths, logging.
 -- Run from a writable directory with a `logs` folder:
 --   lua5.4 projects/Anno-Forge/Devtool_Keys/tests/stub_test.lua
 
@@ -202,12 +202,6 @@ clear_calls()
 PantherDevtool.ShowMap()
 expect(last_call() == "ShowAll()", "ShowMap call")
 
--- QuickQuit
-clear_calls()
-PantherDevtool.QuickQuit()
-expect(last_call() == "fastQuit()", "QuickQuit fastQuit call")
-expect(last_log_line():find("| QuickQuit | session=180023 | ok", 1, true) ~= nil, "QuickQuit ok log")
-
 -- AddInfluence: Current area path
 clear_calls()
 PantherDevtool.AddInfluence()
@@ -273,18 +267,18 @@ for line in read_log():gmatch("[^\n]+") do
 end
 expect(bad == 0, "all log lines match time | key | session | status")
 
--- All 17 exposed functions exist
+-- All 16 exposed functions exist
 local count = 0
 for _, name in ipairs({
     "FillHouses", "ToggleFreeBuild", "FillStorage", "ToggleSuperShips",
     "FinishShip", "SkipMonumentPhase", "ToggleUpgradeChecks", "BuildRegionKontor",
     "AddCoins", "AddResearch", "FinishResearch", "ToggleFertilities",
-    "ToggleProductivity", "ToggleElectricity", "ShowMap", "AddInfluence", "QuickQuit",
+    "ToggleProductivity", "ToggleElectricity", "ShowMap", "AddInfluence",
 }) do
     assert(type(PantherDevtool[name]) == "function", "missing function " .. name)
     count = count + 1
 end
-expect(count == 17, "all 17 functions exposed")
+expect(count == 16, "all 16 functions exposed")
 
 -- Log cap: 600 lines trimmed below 500 after one more call
 do
