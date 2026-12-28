@@ -17,6 +17,10 @@
 2001202013 - Marudia Region name text (LineID of the cloned Region)
 2001202014 - Marudia Kontor II asset pool (Medium + Imperial Medium trading post clones, unlocked at Vanigar 1)
 2001202015 - Marudia Kontor III asset pool (Large + Imperial Large trading post clones, previewed at Vanigar 1000, unlocked at Vanigar 1500)
+2001202016 - Marudia Influence expansion target pool (own six trading posts)
+2001202017 - InfluenceTitleBuff ExpansionBuffMarudia1 (Conqueror, 50 workers, 50 to 149 influence)
+2001202018 - InfluenceTitleBuff ExpansionBuffMarudia2 (Unifier, 100 workers, 150 to 299 influence)
+2001202019 - InfluenceTitleBuff ExpansionBuffMarudia3 (World Leader, 200 workers, 300+ influence)
 2001202296 - Marudia Vanigar 1 trading post upgrade trigger (unlocks 2001202014)
 2001202297 - Marudia Vanigar 1000 trading post preview trigger (unhides 2001202015)
 2001202298 - Marudia Vanigar 1500 trading post upgrade trigger (unlocks 2001202015)
@@ -3935,5 +3939,232 @@
                 </TriggerSetup>
             </Values>
         </Asset>
+    </ModOp>
+
+    <!-- Marudia Influence expansion bonus (own pool and three own buffs).
+         Vanilla Expansion buffs 191299, 191300 and 191303 target pool 191298
+         (All Trading Posts), which lists only the vanilla six trading posts,
+         and add the vanilla Jornalero/Obrero/Artista workforces. Our own six
+         Marudia trading posts (2001202007-2001202012) and Marudia workforces
+         (2001202027, 2001202037) are in neither, so Marudia gets no effect.
+         These three buffs keep the vanilla titles (Conqueror, Unifier, World
+         Leader), icons and limits, target our own pool, which holds only our
+         own six trading posts. Modelled on New Horizons' own InfluenceTitleBuff
+         assets and rows on InfluenceFeature (140797). -->
+    <ModOp Type="addNextSibling" GUID="191298">
+        <Asset>
+            <Template>ItemEffectTargetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202016</GUID>
+                    <Name>all marudia kontors</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_arrowpoint_right.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>All Trading Posts</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>17992</LineID>
+                </Text>
+                <ItemEffectTargetPool>
+                    <EffectTargetGUIDs>
+                        <Item>
+                            <GUID>2001202007</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001202008</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001202009</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001202010</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001202011</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>2001202012</GUID>
+                        </Item>
+                    </EffectTargetGUIDs>
+                </ItemEffectTargetPool>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="191299">
+        <Asset>
+            <Template>InfluenceTitleBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202017</GUID>
+                    <Name>ExpansionBuffMarudia1</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/influence/icon_buff_expansion_bronce.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Conqueror</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>27118</LineID>
+                </Text>
+                <VehicleUpgrade />
+                <AttackerUpgrade />
+                <AttackableUpgrade />
+                <CultureUpgrade />
+                <ItemEffect>
+                    <EffectTargets>
+                        <Item>
+                            <GUID>2001202016</GUID>
+                        </Item>
+                    </EffectTargets>
+                </ItemEffect>
+                <BuildingUpgrade />
+                <NewspaperUpgrade />
+                <Locked>
+                    <DefaultLockedState>0</DefaultLockedState>
+                </Locked>
+                <DistributionUpgrade>
+                    <AddDeltas>
+                        <Item>
+                            <Product>2001202027</Product>
+                            <Amount>50</Amount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>50</Amount>
+                        </Item>
+                    </AddDeltas>
+                </DistributionUpgrade>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="191300">
+        <Asset>
+            <Template>InfluenceTitleBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202018</GUID>
+                    <Name>ExpansionBuffMarudia2</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/influence/icon_buff_expansion_silver.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Unifier</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>27120</LineID>
+                </Text>
+                <VehicleUpgrade />
+                <AttackerUpgrade />
+                <AttackableUpgrade />
+                <CultureUpgrade />
+                <ItemEffect>
+                    <EffectTargets>
+                        <Item>
+                            <GUID>2001202016</GUID>
+                        </Item>
+                    </EffectTargets>
+                </ItemEffect>
+                <BuildingUpgrade />
+                <NewspaperUpgrade />
+                <Locked>
+                    <DefaultLockedState>0</DefaultLockedState>
+                </Locked>
+                <DistributionUpgrade>
+                    <AddDeltas>
+                        <Item>
+                            <Product>2001202027</Product>
+                            <Amount>100</Amount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>100</Amount>
+                        </Item>
+                    </AddDeltas>
+                </DistributionUpgrade>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="191303">
+        <Asset>
+            <Template>InfluenceTitleBuff</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001202019</GUID>
+                    <Name>ExpansionBuffMarudia3</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/influence/icon_buff_expansion_gold.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>World Leader</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>27122</LineID>
+                </Text>
+                <VehicleUpgrade />
+                <AttackerUpgrade />
+                <AttackableUpgrade />
+                <CultureUpgrade />
+                <ItemEffect>
+                    <EffectTargets>
+                        <Item>
+                            <GUID>2001202016</GUID>
+                        </Item>
+                    </EffectTargets>
+                </ItemEffect>
+                <BuildingUpgrade />
+                <NewspaperUpgrade />
+                <Locked>
+                    <DefaultLockedState>0</DefaultLockedState>
+                </Locked>
+                <DistributionUpgrade>
+                    <AddDeltas>
+                        <Item>
+                            <Product>2001202027</Product>
+                            <Amount>200</Amount>
+                        </Item>
+                        <Item>
+                            <Product>2001202037</Product>
+                            <Amount>200</Amount>
+                        </Item>
+                    </AddDeltas>
+                </DistributionUpgrade>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="add" GUID="140797" Condition="!~/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs/Item[Buff='2001202017']" Path="/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs">
+        <Item>
+            <Buff>2001202017</Buff>
+            <MinSpentInfluence>50</MinSpentInfluence>
+            <MaxSpentInfluence>149</MaxSpentInfluence>
+        </Item>
+    </ModOp>
+
+    <ModOp Type="add" GUID="140797" Condition="!~/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs/Item[Buff='2001202018']" Path="/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs">
+        <Item>
+            <Buff>2001202018</Buff>
+            <MinSpentInfluence>150</MinSpentInfluence>
+            <MaxSpentInfluence>299</MaxSpentInfluence>
+        </Item>
+    </ModOp>
+
+    <ModOp Type="add" GUID="140797" Condition="!~/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs/Item[Buff='2001202019']" Path="/Values/InfluenceFeature/InfluenceCategories/Expansion/CategoryBuffs">
+        <Item>
+            <Buff>2001202019</Buff>
+            <MinSpentInfluence>300</MinSpentInfluence>
+        </Item>
     </ModOp>
 </ModOps>
