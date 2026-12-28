@@ -1,4 +1,5 @@
-<!-- Devtool_Keys text GUIDs 2001200910-2001200917 (Panther band 2001200000-2001229999). -->
+<!-- Panther Test Tools text GUIDs 2001200910-2001200917 and 2001200918-2001200925
+     (text sub-range 2001200900-2001200999, Panther band 2001200000-2001229999). -->
 <ModOps>
   <ModOp Type="add" Path="/TextExport/Texts">
     <Text>
@@ -32,6 +33,38 @@
     <Text>
       <GUID>2001200917</GUID>
       <Text>Devtool: Add 500 Influence (Ctrl+Shift+I)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200918</GUID>
+      <Text>Devtool: Fill Houses on Island (Insert)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200919</GUID>
+      <Text>Devtool: Toggle Ignore Build Cost (End)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200920</GUID>
+      <Text>Devtool: Fill Island Storage (Ctrl+Shift+Insert)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200921</GUID>
+      <Text>Devtool: Toggle Super Ships (Shift+Insert)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200922</GUID>
+      <Text>Devtool: Finish Shipyard Construction (Ctrl+Insert)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200923</GUID>
+      <Text>Devtool: Skip Monument Phase (Ctrl+End)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200924</GUID>
+      <Text>Devtool: Toggle Upgrade Checks (Ctrl+Shift+End)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200925</GUID>
+      <Text>Devtool: Build Region Trading Post (Ctrl+Shift+K)</Text>
     </Text>
   </ModOp>
 </ModOps>

@@ -1,13 +1,99 @@
-<!-- Devtool_Keys: our own test keys, for Land of Harvests development only.
-     Text GUIDs 2001200910-2001200917 (Panther band 2001200000-2001229999).
-     Commands use the vanilla Lua path TextSources.TextSourceRoots (alias ts),
-     verified in References/modding-guide/Scripting/basics.md and lua_api. -->
+<!-- Panther Test Tools: our own test keys, for Land of Harvests development only.
+     Never bundled with a release.
+     Asset GUID 2001210000 (free slot in Panther band 2001200000-2001229999).
+     Text GUIDs 2001200910-2001200917 and 2001200918-2001200925
+     (Panther band text sub-range 2001200900-2001200999).
+     Key commands call our own global table PantherDevtool, defined in
+     data/scripts/panther_devtool.lua and loaded by the timer trigger below.
+     Startup tweaks touch the vanilla assets 501265 (StartupConfig), 2982 and
+     2983 (Epilepsy Warning texts) as in the retired Mod-Library/devtool-startup,
+     without redefining a vanilla asset. -->
 <ModOps>
+  <!-- Startup: no epilepsy screen, no intro video (501265 StartupConfig).
+       Merge clears the warning time; remove drops the single vanilla video
+       300015 from IntroVideos. -->
+  <ModOp Type="merge" GUID="501265" Path="/Values/Startup">
+    <MinEpilepsyWarningTime>0</MinEpilepsyWarningTime>
+  </ModOp>
+  <ModOp Type="remove" GUID="501265" Path="/Values/Startup/IntroVideos/Item[Video='300015']" />
+
+  <!-- Startup: empty Epilepsy Warning Headline (2982). Replace on the Text leaf
+       because an empty merge leaves the vanilla string in place. -->
+  <ModOp Type="replace" GUID="2982" Path="/Values/Text/LocaText/English/Text">
+    <Text></Text>
+  </ModOp>
+
+  <!-- Startup: empty Epilepsy Warning Text Body (2983). -->
+  <ModOp Type="replace" GUID="2983" Path="/Values/Text/LocaText/English/Text">
+    <Text></Text>
+  </ModOp>
+
+  <!-- Script load: timer trigger copied from Session Based Regions Run Enclaves
+       (2001229997). Runs data/scripts/panther_devtool.lua every 1000 ms; the
+       script returns at once after the first run because PantherDevtool
+       already exists. Auto-registered, so it starts with the session and
+       restarts after every reload. -->
+  <ModOp Type="addNextSibling" GUID="130248">
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001210000</GUID>
+          <Name>Panther Test Tools Script Start</Name>
+        </Standard>
+        <Trigger>
+          <TriggerCondition>
+            <Template>ConditionTimer</Template>
+            <Values>
+              <Condition />
+              <ConditionTimer>
+                <TimeLimit>1000</TimeLimit>
+              </ConditionTimer>
+            </Values>
+          </TriggerCondition>
+          <TriggerActions>
+            <Item>
+              <TriggerAction>
+                <Template>ActionExecuteScript</Template>
+                <Values>
+                  <Action />
+                  <ActionExecuteScript>
+                    <ScriptFileName>data/scripts/panther_devtool.lua</ScriptFileName>
+                  </ActionExecuteScript>
+                </Values>
+              </TriggerAction>
+            </Item>
+          </TriggerActions>
+          <ResetTrigger>
+            <Template>AutoCreateTrigger</Template>
+            <Values>
+              <Trigger>
+                <TriggerCondition>
+                  <Template>ConditionTimer</Template>
+                  <Values>
+                    <Condition />
+                    <ConditionTimer>
+                      <TimeLimit>1000</TimeLimit>
+                    </ConditionTimer>
+                  </Values>
+                </TriggerCondition>
+              </Trigger>
+            </Values>
+          </ResetTrigger>
+        </Trigger>
+        <TriggerSetup>
+          <AutoRegisterTrigger>1</AutoRegisterTrigger>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+  </ModOp>
+
   <!-- Ctrl+Shift+M: add 10,000,000 coins (1010017) -->
   <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;M']" Path="/Values/GUIConfig/KeyBindings">
     <Item>
       <KeyTypes>Control;Shift;M</KeyTypes>
-      <Command>TextSources.TextSourceRoots.Economy.MetaStorage.AddAmount(1010017, 10000000)</Command>
+      <Command>PantherDevtool.AddCoins()</Command>
       <Text>2001200910</Text>
       <Configurable>1</Configurable>
       <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
@@ -20,7 +106,7 @@
   <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;P']" Path="/Values/GUIConfig/KeyBindings">
     <Item>
       <KeyTypes>Control;Shift;P</KeyTypes>
-      <Command>TextSources.TextSourceRoots.Economy.MetaStorage.AddAmount(119392, 100000)</Command>
+      <Command>PantherDevtool.AddResearch()</Command>
       <Text>2001200911</Text>
       <Configurable>1</Configurable>
       <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
@@ -33,7 +119,7 @@
   <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;T']" Path="/Values/GUIConfig/KeyBindings">
     <Item>
       <KeyTypes>Control;Shift;T</KeyTypes>
-      <Command>TextSources.TextSourceRoots.Research.SetSkipCraftingTimeCheat()</Command>
+      <Command>PantherDevtool.FinishResearch()</Command>
       <Text>2001200912</Text>
       <Configurable>1</Configurable>
       <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
@@ -46,7 +132,7 @@
   <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;F']" Path="/Values/GUIConfig/KeyBindings">
     <Item>
       <KeyTypes>Control;Shift;F</KeyTypes>
-      <Command>TextSources.TextSourceRoots.Cheat.GlobalCheats.ToggleIgnoreFertilities()</Command>
+      <Command>PantherDevtool.ToggleFertilities()</Command>
       <Text>2001200913</Text>
       <Configurable>1</Configurable>
       <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
@@ -59,7 +145,7 @@
   <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;O']" Path="/Values/GUIConfig/KeyBindings">
     <Item>
       <KeyTypes>Control;Shift;O</KeyTypes>
-      <Command>TextSources.TextSourceRoots.Cheat.GlobalCheats.ToggleProductivity()</Command>
+      <Command>PantherDevtool.ToggleProductivity()</Command>
       <Text>2001200914</Text>
       <Configurable>1</Configurable>
       <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
@@ -72,7 +158,7 @@
   <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;E']" Path="/Values/GUIConfig/KeyBindings">
     <Item>
       <KeyTypes>Control;Shift;E</KeyTypes>
-      <Command>TextSources.TextSourceRoots.Cheat.GlobalCheats.ToggleElectricity()</Command>
+      <Command>PantherDevtool.ToggleElectricity()</Command>
       <Text>2001200915</Text>
       <Configurable>1</Configurable>
       <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
@@ -85,7 +171,7 @@
   <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;D']" Path="/Values/GUIConfig/KeyBindings">
     <Item>
       <KeyTypes>Control;Shift;D</KeyTypes>
-      <Command>TextSources.TextSourceRoots.Discovery.ShowAll()</Command>
+      <Command>PantherDevtool.ShowMap()</Command>
       <Text>2001200916</Text>
       <Configurable>1</Configurable>
       <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
@@ -98,8 +184,112 @@
   <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;I']" Path="/Values/GUIConfig/KeyBindings">
     <Item>
       <KeyTypes>Control;Shift;I</KeyTypes>
-      <Command>TextSources.TextSourceRoots.Economy.MetaStorage.AddAmount(1010190, 500)</Command>
+      <Command>PantherDevtool.AddInfluence()</Command>
       <Text>2001200917</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Insert: fill all houses on the island -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Insert']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Insert</KeyTypes>
+      <Command>PantherDevtool.FillHouses()</Command>
+      <Text>2001200918</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- End: free building on or off -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='End']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>End</KeyTypes>
+      <Command>PantherDevtool.ToggleFreeBuild()</Command>
+      <Text>2001200919</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+Shift+Insert: fill the island's storage -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;Insert']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Shift;Insert</KeyTypes>
+      <Command>PantherDevtool.FillStorage()</Command>
+      <Text>2001200920</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Shift+Insert: super fast ships on or off -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Shift;Insert']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Shift;Insert</KeyTypes>
+      <Command>PantherDevtool.ToggleSuperShips()</Command>
+      <Text>2001200921</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+Insert: finish the ship in the selected shipyard -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Insert']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Insert</KeyTypes>
+      <Command>PantherDevtool.FinishShip()</Command>
+      <Text>2001200922</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+End: skip one phase of the selected monument -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;End']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;End</KeyTypes>
+      <Command>PantherDevtool.SkipMonumentPhase()</Command>
+      <Text>2001200923</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+Shift+End: upgrade checks on or off -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;End']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Shift;End</KeyTypes>
+      <Command>PantherDevtool.ToggleUpgradeChecks()</Command>
+      <Text>2001200924</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+Shift+K: place the region's trading post -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;K']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Shift;K</KeyTypes>
+      <Command>PantherDevtool.BuildRegionKontor()</Command>
+      <Text>2001200925</Text>
       <Configurable>1</Configurable>
       <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
       <HideInOptionMenu>0</HideInOptionMenu>

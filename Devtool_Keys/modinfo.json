@@ -1,6 +1,6 @@
 {
   "Anno": 7,
-  "Version": "0.1.0",
+  "Version": "0.2.0",
   "ModID": "panther_devtool_keys",
   "IncompatibleIds": [],
   "ModDependencies": [],
@@ -19,17 +19,17 @@
     "Taiwanese": "Devtool"
   },
   "ModName": {
-    "Chinese": "Devtool Keys",
-    "English": "Devtool Keys",
-    "French": "Devtool Keys",
-    "German": "Devtool Keys",
-    "Italian": "Devtool Keys",
-    "Japanese": "Devtool Keys",
-    "Korean": "Devtool Keys",
-    "Polish": "Devtool Keys",
-    "Russian": "Devtool Keys",
-    "Spanish": "Devtool Keys",
-    "Taiwanese": "Devtool Keys"
+    "Chinese": "Panther Test Tools",
+    "English": "Panther Test Tools",
+    "French": "Panther Test Tools",
+    "German": "Panther Test Tools",
+    "Italian": "Panther Test Tools",
+    "Japanese": "Panther Test Tools",
+    "Korean": "Panther Test Tools",
+    "Polish": "Panther Test Tools",
+    "Russian": "Panther Test Tools",
+    "Spanish": "Panther Test Tools",
+    "Taiwanese": "Panther Test Tools"
   },
   "Description": {
     "Chinese": "Test keys for Land of Harvests development only. Never bundled with a release.",
