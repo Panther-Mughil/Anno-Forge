@@ -101,7 +101,9 @@
 
     <!-- Zinjira Warehouse (2001203076): copy of LoH Small Godown 2001202136,
          which copies vanilla New World Warehouse 1010371. No upgrade path
-         (Upgradable emptied) so no vanilla or LoH building is linked. -->
+         (Upgradable emptied) so no vanilla or LoH building is linked.
+         Costs 500 coins only: the first warehouse must be payable at entry,
+         before any Mangrove Timber or Coral Stone is made. -->
     <ModOp Type="addNextSibling" GUID="1010217">
         <Asset>
             <BaseAssetGUID>1010371</BaseAssetGUID>
@@ -127,14 +129,6 @@
                         <Item>
                             <Ingredient>1010017</Ingredient>
                             <Amount>500</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>2001203038</Ingredient>
-                            <Amount>10</Amount>
-                        </Item>
-                        <Item>
-                            <Ingredient>2001203039</Ingredient>
-                            <Amount>4</Amount>
                         </Item>
                     </Costs>
                 </Cost>
