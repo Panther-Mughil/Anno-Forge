@@ -1,11 +1,16 @@
 <ModOps>
     <!-- Land of Harvests tooltip row: "can be Produced in" for Marudia.
          The game lists the regions a product can be produced in inside tooltip
-         25000205 (text 11476); the four vanilla region cards use
+         25000205 (text 11476). Vanilla names each region with a region card:
          [ToolOneHelper IsProductInProductionRegionList([RefGuid], <Region card GUID>)]
-         with 5000000, 5000001, 160001 and 114327.
-         After the Enbesa (114327) row this adds a full copy with Region Marudia
-         (2001202006), the Marudia name and icon (2001202000). -->
+         for 5000000, 5000001, 160001 and 114327.
+         A product names only the ProductionRegions slot (Mod1), and the game
+         turns that slot into one card, the first Enclave. So this row lists
+         every good this Enclave makes instead: the line shows when [RefGuid]
+         equals one of those goods, joined with OR.
+         A new good made in this Enclave must be added to this list.
+         After the Enbesa (114327) row this adds a full copy with the Marudia
+         name and icon (2001202000). -->
     <ModOp Type="addNextSibling" Path="//InfoElement[VisibilityElement/VisibilityElement/Condition = '[ToolOneHelper IsProductInProductionRegionList([RefGuid], 114327)]']">
         <InfoElement>
             <ElementType>4</ElementType>
@@ -17,11 +22,474 @@
                 <ChildCount>1</ChildCount>
                 <VisibilityElement>
                     <ElementType>
-                        <ElementType>1</ElementType>
+                        <ElementType>2</ElementType>
                     </ElementType>
-                    <CompareOperator />
-                    <ResultType />
-                    <Condition>[ToolOneHelper IsProductInProductionRegionList([RefGuid], 2001202006)]</Condition>
+                    <ChildCount>42</ChildCount>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>535</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>114365</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>120008</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>120031</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>120032</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>133095</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>1010192</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>1010196</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>1010201</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>1010205</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>1010235</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>1010251</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>1010253</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>1440200</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>1888999915</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>1900100246</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202060</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202061</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202062</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202063</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202064</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202066</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202067</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202068</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202069</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202070</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202071</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202072</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202073</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202075</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202076</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202077</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202078</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202079</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202081</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202082</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202083</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202084</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202085</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202087</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202088</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <VisibilityElement>
+                        <ElementType>
+                            <ElementType>1</ElementType>
+                        </ElementType>
+                        <CompareOperator />
+                        <ResultType>
+                            <ResultType>1</ResultType>
+                        </ResultType>
+                        <ExpectedValueInt>2001202089</ExpectedValueInt>
+                        <Condition>[RefGuid]</Condition>
+                    </VisibilityElement>
+                    <OperatorType>
+                        <OperatorType>1</OperatorType>
+                    </OperatorType>
                 </VisibilityElement>
                 <OperatorType />
             </VisibilityElement>
