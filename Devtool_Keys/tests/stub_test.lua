@@ -1,4 +1,4 @@
--- Stub test for panther_devtool.lua: all 16 functions, fallback paths, logging.
+-- Stub test for panther_devtool.lua: all 15 functions, fallback paths, logging.
 -- Run from a writable directory with a `logs` folder:
 --   lua5.4 projects/Anno-Forge/Devtool_Keys/tests/stub_test.lua
 
@@ -202,32 +202,16 @@ clear_calls()
 PantherDevtool.ShowMap()
 expect(last_call() == "ShowAll()", "ShowMap call")
 
--- AddInfluence: Current area path
-clear_calls()
-PantherDevtool.AddInfluence()
-expect(last_call() == "Current.AddAmount(1010190,500)", "AddInfluence Current area path")
-
--- AddInfluence fallback: Current nil, CurrentSelectedArea
+-- FillStorage fallback: Current nil, CurrentSelectedArea
 ts.Area.Current = nil
 ts.Area.CurrentSelectedArea = make_area("Selected")
-clear_calls()
-PantherDevtool.AddInfluence()
-expect(last_call() == "Selected.AddAmount(1010190,500)", "AddInfluence CurrentSelectedArea fallback")
-expect(#calls == 1, "AddInfluence fallback did not call MetaStorage")
-
--- FillStorage fallback: Current nil, CurrentSelectedArea
 clear_calls()
 PantherDevtool.FillStorage()
 expect(last_call() == "Selected.AddAmount(5000)", "FillStorage CurrentSelectedArea fallback")
 
--- AddInfluence fallback: both nil -> MetaStorage
+-- FillStorage both nil -> no_area, no error
 ts.Area.Current = nil
 ts.Area.CurrentSelectedArea = nil
-clear_calls()
-PantherDevtool.AddInfluence()
-expect(last_call() == "MetaStorage.AddAmount(1010190,500)", "AddInfluence MetaStorage fallback")
-
--- FillStorage both nil -> no_area, no error
 clear_calls()
 PantherDevtool.FillStorage()
 expect(#calls == 0, "FillStorage no area makes no call")
@@ -267,18 +251,18 @@ for line in read_log():gmatch("[^\n]+") do
 end
 expect(bad == 0, "all log lines match time | key | session | status")
 
--- All 16 exposed functions exist
+-- All 15 exposed functions exist
 local count = 0
 for _, name in ipairs({
     "FillHouses", "ToggleFreeBuild", "FillStorage", "ToggleSuperShips",
     "FinishShip", "SkipMonumentPhase", "ToggleUpgradeChecks", "BuildRegionKontor",
     "AddCoins", "AddResearch", "FinishResearch", "ToggleFertilities",
-    "ToggleProductivity", "ToggleElectricity", "ShowMap", "AddInfluence",
+    "ToggleProductivity", "ToggleElectricity", "ShowMap",
 }) do
     assert(type(PantherDevtool[name]) == "function", "missing function " .. name)
     count = count + 1
 end
-expect(count == 16, "all 16 functions exposed")
+expect(count == 15, "all 15 functions exposed")
 
 -- Log cap: 600 lines trimmed below 500 after one more call
 do

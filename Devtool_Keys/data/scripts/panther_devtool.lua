@@ -270,18 +270,6 @@ local function ShowMap()
     end)
 end
 
-local function AddInfluence()
-    return run("AddInfluence", function()
-        local economy = area_economy()
-        if economy ~= nil then
-            economy.AddAmount(1010190, 500)
-            return "area"
-        end
-        ts.Economy.MetaStorage.AddAmount(1010190, 500)
-        return "meta"
-    end)
-end
-
 PantherDevtool =
 {
     FillHouses = FillHouses,
@@ -299,5 +287,4 @@ PantherDevtool =
     ToggleProductivity = ToggleProductivity,
     ToggleElectricity = ToggleElectricity,
     ShowMap = ShowMap,
-    AddInfluence = AddInfluence,
 }

@@ -1,7 +1,7 @@
 <!-- Panther Test Tools: our own test keys, for Land of Harvests development only.
      Never bundled with a release.
      Asset GUID 2001210000 (free slot in Panther band 2001200000-2001229999).
-     Text GUIDs 2001200910-2001200917, 2001200918-2001200925 and 2001200926
+     Text GUIDs 2001200910-2001200916, 2001200918-2001200925 and 2001200926
      (Panther band text sub-range 2001200900-2001200999).
      Key commands call our own global table PantherDevtool, defined in
      data/scripts/panther_devtool.lua and loaded by the timer trigger below.
@@ -27,6 +27,28 @@
   <!-- Startup: empty Epilepsy Warning Text Body (2983). -->
   <ModOp Type="replace" GUID="2983" Path="/Values/Text/LocaText/English/Text">
     <Text></Text>
+  </ModOp>
+
+  <!-- Base influence capacity raised to 5000 on the vanilla base profiles.
+       167 = Profile_MASTER_Template_2ndParty (AI profile template, vanilla 100),
+       41 = Human0, 600069 = Human1, 600070 = Human2, 42 = Human3
+       (the four human player profiles, vanilla 85). The game works influence
+       out from capacity; it stores no stock, so a key adding influence does
+       nothing. Follows Mod-Library/add-influence, but GUID-targeted. -->
+  <ModOp Type="replace" GUID="167" Path="/Values/MetaInfluence/BaseInfluenceCapacity">
+    <BaseInfluenceCapacity>5000</BaseInfluenceCapacity>
+  </ModOp>
+  <ModOp Type="replace" GUID="41" Path="/Values/MetaInfluence/BaseInfluenceCapacity">
+    <BaseInfluenceCapacity>5000</BaseInfluenceCapacity>
+  </ModOp>
+  <ModOp Type="replace" GUID="600069" Path="/Values/MetaInfluence/BaseInfluenceCapacity">
+    <BaseInfluenceCapacity>5000</BaseInfluenceCapacity>
+  </ModOp>
+  <ModOp Type="replace" GUID="600070" Path="/Values/MetaInfluence/BaseInfluenceCapacity">
+    <BaseInfluenceCapacity>5000</BaseInfluenceCapacity>
+  </ModOp>
+  <ModOp Type="replace" GUID="42" Path="/Values/MetaInfluence/BaseInfluenceCapacity">
+    <BaseInfluenceCapacity>5000</BaseInfluenceCapacity>
   </ModOp>
 
   <!-- Script load: timer trigger copied from Session Based Regions Run Enclaves
@@ -174,19 +196,6 @@
       <KeyTypes>Control;Shift;D</KeyTypes>
       <Command>PantherDevtool.ShowMap()</Command>
       <Text>2001200916</Text>
-      <Configurable>1</Configurable>
-      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
-      <HideInOptionMenu>0</HideInOptionMenu>
-      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
-    </Item>
-  </ModOp>
-
-  <!-- Ctrl+Shift+I: add 500 influence (1010190) -->
-  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;I']" Path="/Values/GUIConfig/KeyBindings">
-    <Item>
-      <KeyTypes>Control;Shift;I</KeyTypes>
-      <Command>PantherDevtool.AddInfluence()</Command>
-      <Text>2001200917</Text>
       <Configurable>1</Configurable>
       <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
       <HideInOptionMenu>0</HideInOptionMenu>
