@@ -67,6 +67,57 @@
     </ModOp>
     <!-- END ADD ZINJIRA TIERS TO KEYWORDFILTER -->
 
+    <!-- START ZINJIRA SESSION GOODS (trading post goods search keyword "Zinjira")
+         Shape copied from vanilla SouthAmericaSessionGoods (502013), which
+         points at the tier goods lists. The two Zinjira tier Unlock Goods
+         lists resolve to every tier good (including shared Rice 1440200 and
+         Palm Leaves 1888999915). The four cross-region clove goods
+         (2001203440-2001203443) are in tier_good but not in those lists, so
+         they are listed directly.
+         GUID sub-band: 2001203499 (ProductList). -->
+    <ModOp Type="addNextSibling" GUID="502013">
+        <Asset>
+            <Template>ProductList</Template>
+            <Values>
+                <Standard>
+                    <GUID>2001203499</GUID>
+                    <Name>Zinjira session goods</Name>
+                </Standard>
+                <ProductList>
+                    <List>
+                        <Item>
+                            <Product>2001203014</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203017</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203440</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203441</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203442</Product>
+                        </Item>
+                        <Item>
+                            <Product>2001203443</Product>
+                        </Item>
+                    </List>
+                </ProductList>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- KeywordFilter 501962: "Zinjira" (Zinjira session 2001203300) search word -->
+    <ModOp Type="add" GUID="501962" Condition="!~/Values/KeywordFilter/Keywords/Item[Keyword='2001203300']" Path="/Values/KeywordFilter/Keywords">
+        <Item>
+            <Keyword>2001203300</Keyword>
+            <ProductList>2001203499</ProductList>
+        </Item>
+    </ModOp>
+    <!-- END ZINJIRA SESSION GOODS -->
+
     <!-- START ADD ZINJIRA TIERS TO RESIDENCE SCENE (anchor 25000118 ObjectmenuResidenceScene) -->
     <ModOp Type="add" GUID="25000118"
         Condition="!~/Values/ObjectmenuResidenceScene/HappinessConfigs/Item[PopulationLevel='2001203010']"
