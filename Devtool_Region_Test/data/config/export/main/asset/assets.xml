@@ -1,0 +1,96 @@
+<!-- Devtool_Region_Test: owner's test mod for Land of Harvests / The Clove Monsoon development only.
+     Never bundled with a release.
+     GUIDs used: Trigger 2001202359 (Panther band 2001200000-2001229999).
+     Adds two lifestyle (bonus) needs to Farmers (15000000), one good from Marudia
+     (Jasmine 2001202078) and one from Zinjira (Cloves 2001203024), and unlocks both
+     products at game start. No new player texts. -->
+<ModOps>
+  <!-- Farmers (15000000): Jasmine (2001202078) from Marudia as a bonus need.
+       Shape copied from the vanilla Farmer bonus need (1010235) and the Clove Monsoon
+       cross_region_needs rows, without AdditionalGlobalUnlockRequirement so the need
+       is visible from the first farmer house. IsBonusNeed 1 keeps it optional for the
+       upgrade to Workers. -->
+  <ModOp Type="add" GUID="15000000" Path="/Values/PopulationLevel7/PopulationInputs[not(Item/Product='2001202078')]">
+    <Item>
+      <Product>2001202078</Product>
+      <Amount>0.0002</Amount>
+      <SupplyWeight>1</SupplyWeight>
+      <MoneyValue>10</MoneyValue>
+      <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+      <IsBonusNeed>1</IsBonusNeed>
+    </Item>
+  </ModOp>
+
+  <!-- Farmers (15000000): Cloves (2001203024) from Zinjira as a bonus need.
+       Same shape as the Jasmine need above, without AdditionalGlobalUnlockRequirement. -->
+  <ModOp Type="add" GUID="15000000" Path="/Values/PopulationLevel7/PopulationInputs[not(Item/Product='2001203024')]">
+    <Item>
+      <Product>2001203024</Product>
+      <Amount>0.0002</Amount>
+      <SupplyWeight>1</SupplyWeight>
+      <MoneyValue>10</MoneyValue>
+      <ExcludePopulationFromMoneyAndConsumptionCalculation>1</ExcludePopulationFromMoneyAndConsumptionCalculation>
+      <IsBonusNeed>1</IsBonusNeed>
+    </Item>
+  </ModOp>
+
+  <!-- Unlock both products at game start. Shape copied verbatim from vanilla
+       intermediate moderate 1.0 (130248): IsBaseAutoCreateAsset 1 with
+       ConditionAlwaysTrue, ActionUnlockAsset with UnlockAssets and UnhideAssets,
+       and the one-shot EmptyAutoCreateValue reset. -->
+  <ModOp Type="addNextSibling" GUID="130248">
+    <Asset>
+      <Template>Trigger</Template>
+      <Values>
+        <Standard>
+          <GUID>2001202359</GUID>
+          <Name>Devtool Region Test unlock Jasmine and Cloves at game start</Name>
+        </Standard>
+        <Trigger>
+          <TriggerCondition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </TriggerCondition>
+          <TriggerActions>
+            <Item>
+              <TriggerAction>
+                <Template>ActionUnlockAsset</Template>
+                <Values>
+                  <Action />
+                  <ActionUnlockAsset>
+                    <UnlockAssets>
+                      <Item>
+                        <Asset>2001202078</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2001203024</Asset>
+                      </Item>
+                    </UnlockAssets>
+                    <UnhideAssets>
+                      <Item>
+                        <Asset>2001202078</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2001203024</Asset>
+                      </Item>
+                    </UnhideAssets>
+                  </ActionUnlockAsset>
+                </Values>
+              </TriggerAction>
+            </Item>
+          </TriggerActions>
+          <ResetTrigger>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <EmptyAutoCreateValue />
+            </Values>
+          </ResetTrigger>
+        </Trigger>
+        <TriggerSetup />
+      </Values>
+    </Asset>
+  </ModOp>
+</ModOps>

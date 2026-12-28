@@ -1,5 +1,5 @@
 <!-- Devtool_Keys: our own test keys, for Land of Harvests development only.
-     Text GUIDs 2001200910-2001200916 (Panther band 2001200000-2001229999).
+     Text GUIDs 2001200910-2001200917 (Panther band 2001200000-2001229999).
      Commands use the vanilla Lua path TextSources.TextSourceRoots (alias ts),
      verified in References/modding-guide/Scripting/basics.md and lua_api. -->
 <ModOps>
@@ -87,6 +87,19 @@
       <KeyTypes>Control;Shift;D</KeyTypes>
       <Command>TextSources.TextSourceRoots.Discovery.ShowAll()</Command>
       <Text>2001200916</Text>
+      <Configurable>1</Configurable>
+      <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
+      <HideInOptionMenu>0</HideInOptionMenu>
+      <AvailableOnPlatforms>PC</AvailableOnPlatforms>
+    </Item>
+  </ModOp>
+
+  <!-- Ctrl+Shift+I: add 500 influence (1010190) -->
+  <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[KeyTypes='Control;Shift;I']" Path="/Values/GUIConfig/KeyBindings">
+    <Item>
+      <KeyTypes>Control;Shift;I</KeyTypes>
+      <Command>TextSources.TextSourceRoots.Economy.MetaStorage.AddAmount(1010190, 500)</Command>
+      <Text>2001200917</Text>
       <Configurable>1</Configurable>
       <Active>Menu;Session;WorldMap;VideoCameraSequence;TextInput;PostcardView;Pause</Active>
       <HideInOptionMenu>0</HideInOptionMenu>

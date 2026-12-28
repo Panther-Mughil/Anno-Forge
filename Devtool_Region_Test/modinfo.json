@@ -1,0 +1,55 @@
+{
+  "Anno": 7,
+  "Version": "0.1.0",
+  "ModID": "panther_devtool_region_test",
+  "IncompatibleIds": [],
+  "ModDependencies": [
+    "land_of_harvests",
+    "clove_monsoon"
+  ],
+  "LoadAfterIds": [
+    "land_of_harvests",
+    "clove_monsoon"
+  ],
+  "Category": {
+    "Chinese": "Devtool",
+    "English": "Devtool",
+    "French": "Devtool",
+    "German": "Devtool",
+    "Italian": "Devtool",
+    "Japanese": "Devtool",
+    "Korean": "Devtool",
+    "Polish": "Devtool",
+    "Russian": "Devtool",
+    "Spanish": "Devtool",
+    "Taiwanese": "Devtool"
+  },
+  "ModName": {
+    "Chinese": "Devtool Region Test",
+    "English": "Devtool Region Test",
+    "French": "Devtool Region Test",
+    "German": "Devtool Region Test",
+    "Italian": "Devtool Region Test",
+    "Japanese": "Devtool Region Test",
+    "Korean": "Devtool Region Test",
+    "Polish": "Devtool Region Test",
+    "Russian": "Devtool Region Test",
+    "Spanish": "Devtool Region Test",
+    "Taiwanese": "Devtool Region Test"
+  },
+  "Description": {
+    "Chinese": "Test mod for Land of Harvests development only. Never bundled with a release.",
+    "English": "Test mod for Land of Harvests development only. Never bundled with a release.",
+    "French": "Test mod for Land of Harvests development only. Never bundled with a release.",
+    "German": "Test mod for Land of Harvests development only. Never bundled with a release.",
+    "Italian": "Test mod for Land of Harvests development only. Never bundled with a release.",
+    "Japanese": "Test mod for Land of Harvests development only. Never bundled with a release.",
+    "Korean": "Test mod for Land of Harvests development only. Never bundled with a release.",
+    "Polish": "Test mod for Land of Harvests development only. Never bundled with a release.",
+    "Russian": "Test mod for Land of Harvests development only. Never bundled with a release.",
+    "Spanish": "Test mod for Land of Harvests development only. Never bundled with a release.",
+    "Taiwanese": "Test mod for Land of Harvests development only. Never bundled with a release."
+  },
+  "CreatorName": "Panther",
+  "CreatorContact": "Panther"
+}

@@ -1,4 +1,4 @@
-<!-- Devtool_Keys text GUIDs 2001200910-2001200916 (Panther band 2001200000-2001229999). -->
+<!-- Devtool_Keys text GUIDs 2001200910-2001200917 (Panther band 2001200000-2001229999). -->
 <ModOps>
   <ModOp Type="add" Path="/TextExport/Texts">
     <Text>
@@ -28,6 +28,10 @@
     <Text>
       <GUID>2001200916</GUID>
       <Text>Devtool: Show Whole Map (Ctrl+Shift+D)</Text>
+    </Text>
+    <Text>
+      <GUID>2001200917</GUID>
+      <Text>Devtool: Add 500 Influence (Ctrl+Shift+I)</Text>
     </Text>
   </ModOp>
 </ModOps>
