@@ -78,7 +78,13 @@
                 <Object>
                     <Variations>
                         <Item>
-                            <Filename>data/graphics/buildings/special/loh_harbor_01_colony_01/harbor_01_colony_01_var02.cfg</Filename>
+                            <Filename>data/panther/buildings/special/marudia_depot_01/marudia_depot_01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/panther/buildings/special/marudia_depot_02/marudia_depot_02.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/panther/buildings/special/marudia_depot_03/marudia_depot_03.cfg</Filename>
                         </Item>
                     </Variations>
                     <Skins>
