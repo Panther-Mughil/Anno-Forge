@@ -2,259 +2,259 @@
     <ModOp Type="add" Path="/TextExport/Texts">
         <Text>
             <GUID>2001202102</GUID>
-            <Text>Marketplace</Text>
+            <Text>Marktplatz</Text>
         </Text>
         <Text>
             <GUID>2001202103</GUID>
-            <Text>A place that provide all the necessities to the inhabitants.</Text>
+            <Text>Ein Ort, der die Einwohner mit allem Lebensnotwendigen versorgt.</Text>
         </Text>
         <Text>
             <GUID>2001202104</GUID>
-            <Text>Uzhavar Residence</Text>
+            <Text>Uzhavar-Wohnhaus</Text>
         </Text>
         <Text>
             <GUID>2001202105</GUID>
-            <Text>Uzhavar Residence Building.</Text>
+            <Text>Wohnhaus der Uzhavar.</Text>
         </Text>
         <Text>
             <GUID>2001202106</GUID>
-            <Text>Vanigar Residence</Text>
+            <Text>Vanigar-Wohnhaus</Text>
         </Text>
         <Text>
             <GUID>2001202107</GUID>
-            <Text>Vanigar Residence Building.</Text>
+            <Text>Wohnhaus der Vanigar.</Text>
         </Text>
         <Text>
             <GUID>2001202108</GUID>
-            <Text>Pearl Millet Farm</Text>
+            <Text>Perlhirsefarm</Text>
         </Text>
         <Text>
             <GUID>2001202109</GUID>
-            <Text>Koozh Kitchen</Text>
+            <Text>Koozh-Küche</Text>
         </Text>
         <Text>
             <GUID>2001202110</GUID>
-            <Text>Pit Loom Workshop</Text>
+            <Text>Grubenwebstuhl-Werkstatt</Text>
         </Text>
         <Text>
             <GUID>2001202111</GUID>
-            <Text>Paai Weaver</Text>
+            <Text>Paai-Weberei</Text>
         </Text>
         <Text>
             <GUID>2001202112</GUID>
-            <Text>Coconut Grove</Text>
+            <Text>Kokosplantage</Text>
         </Text>
         <Text>
             <GUID>2001202113</GUID>
-            <Text>Toddy Tavern</Text>
+            <Text>Palmweinschenke</Text>
         </Text>
         <Text>
             <GUID>2001202423</GUID>
-            <Text>Fields of pearl millet, the grain that feeds Marudia.</Text>
+            <Text>Felder voller Perlhirse, dem Getreide, das Marudia ernährt.</Text>
         </Text>
         <Text>
             <GUID>2001202424</GUID>
-            <Text>Hulls, grinds and ferments pearl millet into koozh.</Text>
+            <Text>Schält, mahlt und vergärt Perlhirse zu Koozh.</Text>
         </Text>
         <Text>
             <GUID>2001202425</GUID>
-            <Text>Weaves cotton into veshti.</Text>
+            <Text>Webt Baumwolle zu Veshtis.</Text>
         </Text>
         <Text>
             <GUID>2001202426</GUID>
-            <Text>Weaves reed grass into paai mats.</Text>
+            <Text>Flicht Schilfgras zu Paai-Matten.</Text>
         </Text>
         <Text>
             <GUID>2001202427</GUID>
-            <Text>Grows coconuts for toddy and oil.</Text>
+            <Text>Baut Kokosnüsse für Palmwein und Öl an.</Text>
         </Text>
         <Text>
             <GUID>2001202428</GUID>
-            <Text>Taps and ferments coconut toddy into kallu.</Text>
+            <Text>Zapft Palmsaft von Kokospalmen und vergärt ihn zu Kallu.</Text>
         </Text>
         <Text>
             <GUID>2001202114</GUID>
-            <Text>Paddy Farm</Text>
+            <Text>Rohreisfarm</Text>
         </Text>
         <Text>
             <GUID>2001202115</GUID>
-            <Text>Rice Mill</Text>
+            <Text>Reismühle</Text>
         </Text>
         <Text>
             <GUID>2001202116</GUID>
-            <Text>Rice Kitchen</Text>
+            <Text>Reisküche</Text>
         </Text>
         <Text>
             <GUID>2001202120</GUID>
-            <Text>Flax Farm</Text>
+            <Text>Flachsfarm</Text>
         </Text>
         <Text>
             <GUID>2001202121</GUID>
-            <Text>Linen Mill</Text>
+            <Text>Leinenweberei</Text>
         </Text>
         <Text>
             <GUID>2001202122</GUID>
-            <Text>Angavastram Loom</Text>
+            <Text>Angavastram-Weberei</Text>
         </Text>
         <Text>
             <GUID>2001202123</GUID>
-            <Text>Palm Farm</Text>
+            <Text>Palmenplantage</Text>
         </Text>
         <Text>
             <GUID>2001202124</GUID>
-            <Text>Manuscript Maker</Text>
+            <Text>Manuskriptwerkstatt</Text>
         </Text>
         <Text>
             <GUID>2001202125</GUID>
-            <Text>Cattle Farm</Text>
+            <Text>Rinderfarm</Text>
         </Text>
         <Text>
             <GUID>2001202126</GUID>
-            <Text>Tannery</Text>
+            <Text>Gerberei</Text>
         </Text>
         <Text>
             <GUID>2001202127</GUID>
-            <Text>Chappal Cobbler</Text>
+            <Text>Chappal-Schusterei</Text>
         </Text>
         <Text>
             <GUID>2001202128</GUID>
-            <Text>Betel Farm</Text>
+            <Text>Betelfarm</Text>
         </Text>
         <Text>
             <GUID>2001202129</GUID>
-            <Text>Areca Grove</Text>
+            <Text>Arekahain</Text>
         </Text>
         <Text>
             <GUID>2001202130</GUID>
-            <Text>Betel Stall</Text>
+            <Text>Betelstand</Text>
         </Text>
         <Text>
             <GUID>2001202131</GUID>
-            <Text>Jasmine Farm</Text>
+            <Text>Jasminfarm</Text>
         </Text>
         <Text>
             <GUID>2001202132</GUID>
-            <Text>Attar Still</Text>
+            <Text>Attar-Destillerie</Text>
         </Text>
         <Text>
             <GUID>2001202133</GUID>
-            <Text>Coconut Oil Press</Text>
+            <Text>Kokosölpresse</Text>
         </Text>
         <Text>
             <GUID>2001202429</GUID>
-            <Text>Flooded fields of paddy, the wealth of Marudia.</Text>
+            <Text>Überflutete Rohreisfelder, der Reichtum Marudias.</Text>
         </Text>
         <Text>
             <GUID>2001202430</GUID>
-            <Text>Husks and polishes paddy into rice grains.</Text>
+            <Text>Schält und poliert Rohreis zu Reiskörnern.</Text>
         </Text>
         <Text>
             <GUID>2001202431</GUID>
-            <Text>Boils rice grains into rice, the meal of the Vanigar.</Text>
+            <Text>Kocht Reiskörner zu Reis, der Mahlzeit der Vanigar.</Text>
         </Text>
         <Text>
             <GUID>2001202435</GUID>
-            <Text>Fields of flax for linen fibre.</Text>
+            <Text>Flachsfelder für Leinenfasern.</Text>
         </Text>
         <Text>
             <GUID>2001202436</GUID>
-            <Text>Rets and combs flax into linen fibres.</Text>
+            <Text>Röstet und hechelt Flachs zu Leinenfasern.</Text>
         </Text>
         <Text>
             <GUID>2001202437</GUID>
-            <Text>Weaves linen into angavastram.</Text>
+            <Text>Webt Leinen zu Angavastrams.</Text>
         </Text>
         <Text>
             <GUID>2001202438</GUID>
-            <Text>Palmyra palms, grown for their leaves.</Text>
+            <Text>Palmyrapalmen, ihrer Blätter wegen angebaut.</Text>
         </Text>
         <Text>
             <GUID>2001202439</GUID>
-            <Text>Cures and inks palm leaves into olai suvadi.</Text>
+            <Text>Trocknet Palmenblätter und beschriftet sie mit Tinte: So entstehen Olai Suvadi.</Text>
         </Text>
         <Text>
             <GUID>2001202440</GUID>
-            <Text>Cattle raised for hides.</Text>
+            <Text>Rinder, ihrer Häute wegen gehalten.</Text>
         </Text>
         <Text>
             <GUID>2001202441</GUID>
-            <Text>Tans cattle hides into leather.</Text>
+            <Text>Gerbt Rinderhäute zu Leder.</Text>
         </Text>
         <Text>
             <GUID>2001202442</GUID>
-            <Text>Cuts and stitches leather into chappals.</Text>
+            <Text>Schneidet und näht Leder zu Chappals.</Text>
         </Text>
         <Text>
             <GUID>2001202443</GUID>
-            <Text>Betel vines grown under shade.</Text>
+            <Text>Betelranken, im Schatten gezogen.</Text>
         </Text>
         <Text>
             <GUID>2001202444</GUID>
-            <Text>Areca palms, grown for their nuts.</Text>
+            <Text>Arekapalmen, ihrer Nüsse wegen angebaut.</Text>
         </Text>
         <Text>
             <GUID>2001202445</GUID>
-            <Text>Folds betel leaf and areca nut into vetrilai pakku.</Text>
+            <Text>Faltet Betelblatt und Arekanuss zu Vetrilai Pakku.</Text>
         </Text>
         <Text>
             <GUID>2001202446</GUID>
-            <Text>Jasmine bushes, picked at dawn.</Text>
+            <Text>Jasminsträucher, deren Blüten bei Sonnenaufgang gepflückt werden.</Text>
         </Text>
         <Text>
             <GUID>2001202447</GUID>
-            <Text>Steeps jasmine in coconut oil to make attar.</Text>
+            <Text>Legt Jasmin in Kokosöl ein, um Attar zu gewinnen.</Text>
         </Text>
         <Text>
             <GUID>2001202448</GUID>
-            <Text>Presses copra into coconut oil.</Text>
+            <Text>Presst Kopra zu Kokosöl.</Text>
         </Text>
         <Text>
             <GUID>2001202134</GUID>
-            <Text>Cotton Farm</Text>
+            <Text>Baumwollplantage</Text>
         </Text>
         <Text>
             <GUID>2001202449</GUID>
-            <Text>Fields of cotton, grown for veshti cloth.</Text>
+            <Text>Baumwollfelder, angebaut für den Stoff der Veshtis.</Text>
         </Text>
         <Text>
             <GUID>2001202135</GUID>
-            <Text>Therukoothu Theatre</Text>
+            <Text>Therukoothu-Theater</Text>
         </Text>
         <Text>
             <GUID>2001202450</GUID>
-            <Text>A travelling street theatre, playing folk stories to a crowd.</Text>
+            <Text>Ein wanderndes Straßentheater, das vor Publikum Volkssagen aufführt.</Text>
         </Text>
         <Text>
             <GUID>2001202136</GUID>
-            <Text>Small Warehouse</Text>
+            <Text>Lagerhaus</Text>
         </Text>
         <Text>
             <GUID>2001202451</GUID>
-            <Text>A storehouse for goods.</Text>
+            <Text>Ein Lager für Waren.</Text>
         </Text>
         <Text>
             <GUID>2001202137</GUID>
-            <Text>Medium Warehouse</Text>
+            <Text>Lagerhalle</Text>
         </Text>
         <Text>
             <GUID>2001202452</GUID>
-            <Text>A larger storehouse for goods.</Text>
+            <Text>Ein größeres Lager für Waren.</Text>
         </Text>
         <Text>
             <GUID>2001202138</GUID>
-            <Text>Large Warehouse</Text>
+            <Text>Magazin</Text>
         </Text>
         <Text>
             <GUID>2001202453</GUID>
-            <Text>The largest storehouse for goods.</Text>
+            <Text>Das größte Lager für Waren.</Text>
         </Text>
         <Text>
             <GUID>2001202139</GUID>
-            <Text>Reed Farm</Text>
+            <Text>Schilffarm</Text>
         </Text>
         <Text>
             <GUID>2001202454</GUID>
-            <Text>Fields of reed grass, cut for weaving paai mats.</Text>
+            <Text>Felder voller Schilfgras, das zum Flechten von Paai-Matten geschnitten wird.</Text>
         </Text>
         <Text>
             <GUID>2001202160</GUID>
@@ -274,7 +274,7 @@
         </Text>
         <Text>
             <GUID>2001202164</GUID>
-            <Text>Rice chain</Text>
+            <Text>Reisproduktion</Text>
         </Text>
         <Text>
             <GUID>2001202166</GUID>
@@ -298,118 +298,118 @@
         </Text>
         <Text>
             <GUID>2001202472</GUID>
-            <Text>Fertiliser Silo</Text>
+            <Text>Düngersilo</Text>
         </Text>
         <!-- Field (cultivation area) modules. The title in the module tooltip is
              this string; the grey sub-line "Cultivation Area" comes from
              Building/BuildingCategoryName and is vanilla text 11082. -->
         <Text>
             <GUID>2001202460</GUID>
-            <Text>Pearl Millet Field</Text>
+            <Text>Perlhirsefeld</Text>
         </Text>
         <Text>
             <GUID>2001202462</GUID>
-            <Text>Paddy Field</Text>
+            <Text>Rohreisfeld</Text>
         </Text>
         <Text>
             <GUID>2001202464</GUID>
-            <Text>Flax Field</Text>
+            <Text>Flachsfeld</Text>
         </Text>
         <Text>
             <GUID>2001202466</GUID>
-            <Text>Cattle Pasture</Text>
+            <Text>Rinderweide</Text>
         </Text>
         <Text>
             <GUID>2001202467</GUID>
-            <Text>Betel Field</Text>
+            <Text>Betelfeld</Text>
         </Text>
         <Text>
             <GUID>2001202468</GUID>
-            <Text>Areca Grove Field</Text>
+            <Text>Arekapalmenfeld</Text>
         </Text>
         <Text>
             <GUID>2001202469</GUID>
-            <Text>Jasmine Field</Text>
+            <Text>Jasminfeld</Text>
         </Text>
         <Text>
             <GUID>2001202470</GUID>
-            <Text>Cotton Field</Text>
+            <Text>Baumwollfeld</Text>
         </Text>
         <Text>
             <GUID>2001202471</GUID>
-            <Text>Reed Field</Text>
+            <Text>Schilffeld</Text>
         </Text>
         <Text>
             <GUID>2001202140</GUID>
-            <Text>Timber Yard</Text>
+            <Text>Sägewerk</Text>
         </Text>
         <Text>
             <GUID>2001202141</GUID>
-            <Text>Lumberjack</Text>
+            <Text>Holzfällerhütte</Text>
         </Text>
         <Text>
             <GUID>2001202171</GUID>
-            <Text>Timber</Text>
+            <Text>Bretter</Text>
         </Text>
         <Text>
             <GUID>2001202142</GUID>
-            <Text>Trade Union</Text>
+            <Text>Handelskammer</Text>
         </Text>
         <Text>
             <GUID>2001202455</GUID>
-            <Text>A guild house where specialists and items are slotted to boost nearby production.</Text>
+            <Text>Ein Zunfthaus mit Sockeln für Spezialisten und Items, die die Produktion in der Nähe steigern.</Text>
         </Text>
         <Text>
             <GUID>2001202143</GUID>
-            <Text>Fire Station</Text>
+            <Text>Feuerwache</Text>
         </Text>
         <Text>
             <GUID>2001202456</GUID>
-            <Text>Houses the fire brigade that answers fires within its radius.</Text>
+            <Text>Beherbergt die Feuerwehr, die Brände in ihrem Einzugsgebiet löscht.</Text>
         </Text>
         <Text>
             <GUID>2001202144</GUID>
-            <Text>Police Station</Text>
+            <Text>Polizeiwache</Text>
         </Text>
         <Text>
             <GUID>2001202457</GUID>
-            <Text>Keeps the peace, answering riots within its radius.</Text>
+            <Text>Sorgt für Ordnung und befriedet Aufstände in ihrem Einzugsgebiet.</Text>
         </Text>
         <Text>
             <GUID>2001202145</GUID>
-            <Text>Clay Pit</Text>
+            <Text>Lehmgrube</Text>
         </Text>
         <Text>
             <GUID>2001202458</GUID>
-            <Text>Digs clay from the island's clay deposits for the brickworks.</Text>
+            <Text>Baut für die Ziegelei Lehm aus den Lehmvorkommen der Insel ab.</Text>
         </Text>
         <Text>
             <GUID>2001202146</GUID>
-            <Text>Brick Factory</Text>
+            <Text>Ziegelei</Text>
         </Text>
         <Text>
             <GUID>2001202459</GUID>
-            <Text>Fires clay into bricks for the trade union and fire station.</Text>
+            <Text>Brennt Lehm zu Ziegelsteinen für Handelskammer und Feuerwache.</Text>
         </Text>
         <Text>
             <GUID>2001202172</GUID>
-            <Text>Bricks</Text>
+            <Text>Ziegelsteine</Text>
         </Text>
         <Text>
             <GUID>2001202147</GUID>
-            <Text>Hospital</Text>
+            <Text>Krankenhaus</Text>
         </Text>
         <Text>
             <GUID>2001202461</GUID>
-            <Text>Heals the sick within its radius.</Text>
+            <Text>Heilt Kranke in seinem Einzugsgebiet.</Text>
         </Text>
         <Text>
             <GUID>2001202148</GUID>
-            <Text>Town Hall</Text>
+            <Text>Rathaus</Text>
         </Text>
         <Text>
             <GUID>2001202465</GUID>
-            <Text>The administrative heart of the town, serving the whole island.</Text>
+            <Text>Das Verwaltungszentrum der Stadt, das der ganzen Insel dient.</Text>
         </Text>
         <Text>
             <GUID>2001202157</GUID>
@@ -417,107 +417,107 @@
         </Text>
         <Text>
             <GUID>2001202474</GUID>
-            <Text>A small harbour store that holds goods before they are shipped.</Text>
+            <Text>Ein kleines Hafenlager, das Waren vor der Verschiffung aufbewahrt.</Text>
         </Text>
         <Text>
             <GUID>2001202158</GUID>
-            <Text>Harbourmaster's Office</Text>
+            <Text>Hafenmeisterei</Text>
         </Text>
         <Text>
             <GUID>2001202475</GUID>
-            <Text>The harbour administration, with item slots that boost nearby harbour buildings.</Text>
+            <Text>Die Hafenverwaltung mit Item-Sockeln, die Hafengebäude in der Nähe verstärken.</Text>
         </Text>
         <Text>
             <GUID>2001202159</GUID>
-            <Text>Mounted Guns</Text>
+            <Text>Geschützstellung</Text>
         </Text>
         <Text>
             <GUID>2001202476</GUID>
-            <Text>A light coastal defence that fires on hostile ships.</Text>
+            <Text>Eine leichte Küstenverteidigung, die auf feindliche Schiffe feuert.</Text>
         </Text>
         <Text>
             <GUID>2001202173</GUID>
-            <Text>Cannon Tower</Text>
+            <Text>Kanonenturm</Text>
         </Text>
         <Text>
             <GUID>2001202477</GUID>
-            <Text>A heavy coastal defence that fires on hostile ships.</Text>
+            <Text>Eine schwere Küstenverteidigung, die auf feindliche Schiffe feuert.</Text>
         </Text>
         <Text>
             <GUID>2001202174</GUID>
-            <Text>Pier</Text>
+            <Text>Anlegestelle</Text>
         </Text>
         <Text>
             <GUID>2001202478</GUID>
-            <Text>A landing stage where ships load and unload cargo.</Text>
+            <Text>Ein Anleger, an dem Schiffe Fracht laden und löschen.</Text>
         </Text>
         <Text>
             <GUID>2001202175</GUID>
-            <Text>Repair Crane</Text>
+            <Text>Reparaturkran</Text>
         </Text>
         <Text>
             <GUID>2001202479</GUID>
-            <Text>Repairs damaged ships and harbour buildings within its radius.</Text>
+            <Text>Repariert beschädigte Schiffe und Hafengebäude in seinem Einzugsgebiet.</Text>
         </Text>
         <Text>
             <GUID>2001202176</GUID>
-            <Text>Commuter Pier</Text>
+            <Text>Pendlerkai</Text>
         </Text>
         <Text>
             <GUID>2001202480</GUID>
-            <Text>Connects the island's workforce pools across the harbour.</Text>
+            <Text>Verbindet über den Hafen die Arbeitskräfte der Inseln.</Text>
         </Text>
         <Text>
             <GUID>2001202179</GUID>
-            <Text>Baskets Workshop</Text>
+            <Text>Korbflechterei</Text>
         </Text>
         <Text>
             <GUID>2001202484</GUID>
-            <Text>Weaves palm leaves into baskets.</Text>
+            <Text>Flicht Palmenblätter zu Körben.</Text>
         </Text>
         <Text>
             <GUID>2001202181</GUID>
-            <Text>Sesame Oil Press</Text>
+            <Text>Sesamölpresse</Text>
         </Text>
         <Text>
             <GUID>2001202485</GUID>
-            <Text>Presses sesame seeds into golden oil.</Text>
+            <Text>Presst Sesamsamen zu goldenem Öl.</Text>
         </Text>
         <Text>
             <GUID>2001202180</GUID>
-            <Text>Sesame Farm</Text>
+            <Text>Sesamfarm</Text>
         </Text>
         <Text>
             <GUID>2001202486</GUID>
-            <Text>Fields of sesame, grown for its oil-rich seeds.</Text>
+            <Text>Sesamfelder, angebaut für ihre ölreichen Samen.</Text>
         </Text>
         <Text>
             <GUID>2001202487</GUID>
-            <Text>Sesame Field</Text>
+            <Text>Sesamfeld</Text>
         </Text>
         <Text>
             <GUID>2001202182</GUID>
-            <Text>Baskets</Text>
+            <Text>Körbe</Text>
         </Text>
         <Text>
             <GUID>2001202183</GUID>
-            <Text>Sesame Oil</Text>
+            <Text>Sesamöl</Text>
         </Text>
         <Text>
             <GUID>2001202090</GUID>
-            <Text>Jaggery Mill</Text>
+            <Text>Jaggery-Mühle</Text>
         </Text>
         <Text>
             <GUID>2001202091</GUID>
-            <Text>Arrak Distillery</Text>
+            <Text>Arrakbrennerei</Text>
         </Text>
         <Text>
             <GUID>2001202300</GUID>
-            <Text>Squeezes sugar cane into jaggery, the raw sugar of Marudia.</Text>
+            <Text>Presst Zuckerrohr zu Jaggery, dem Rohzucker Marudias.</Text>
         </Text>
         <Text>
             <GUID>2001202301</GUID>
-            <Text>Distils jaggery into arrak, the drink of the Vanigar.</Text>
+            <Text>Brennt Jaggery zu Arrak, dem Getränk der Vanigar.</Text>
         </Text>
         <Text>
             <GUID>2001202184</GUID>
@@ -525,139 +525,139 @@
         </Text>
         <Text>
             <GUID>2001202092</GUID>
-            <Text>Wheat Farm</Text>
+            <Text>Weizenfarm</Text>
         </Text>
         <Text>
             <GUID>2001202093</GUID>
-            <Text>Flour Mill</Text>
+            <Text>Mühle</Text>
         </Text>
         <Text>
             <GUID>2001202094</GUID>
-            <Text>Halwa Kitchen</Text>
+            <Text>Halwa-Küche</Text>
         </Text>
         <Text>
             <GUID>2001202302</GUID>
-            <Text>Fields of wheat, the grain of the Vanigar.</Text>
+            <Text>Weizenfelder, das Getreide der Vanigar.</Text>
         </Text>
         <Text>
             <GUID>2001202303</GUID>
-            <Text>Grinds wheat grain into flour.</Text>
+            <Text>Mahlt Weizenkörner zu Mehl.</Text>
         </Text>
         <Text>
             <GUID>2001202304</GUID>
-            <Text>Cooks flour and jaggery into wheat halwa, a rich sweet.</Text>
+            <Text>Kocht Mehl und Jaggery zu Weizen-Halwa, einer gehaltvollen Süßspeise.</Text>
         </Text>
         <Text>
             <GUID>2001202185</GUID>
-            <Text>Wheat Halwa</Text>
+            <Text>Weizen-Halwa</Text>
         </Text>
         <Text>
             <GUID>2001202098</GUID>
-            <Text>Wheat Field</Text>
+            <Text>Weizenfeld</Text>
         </Text>
         <Text>
             <GUID>2001202095</GUID>
-            <Text>Coffee Plantation</Text>
+            <Text>Kaffeeplantage</Text>
         </Text>
         <Text>
             <GUID>2001202117</GUID>
-            <Text>Sugar Cane Plantation</Text>
+            <Text>Zuckerrohrplantage</Text>
         </Text>
         <Text>
             <GUID>2001202118</GUID>
-            <Text>Sugar Cane Field</Text>
+            <Text>Zuckerrohrfeld</Text>
         </Text>
         <Text>
             <GUID>2001202313</GUID>
-            <Text>Fields of sugar cane, the sweet stalk of Marudia.</Text>
+            <Text>Zuckerrohrfelder, die süßen Halme Marudias.</Text>
         </Text>
         <Text>
             <GUID>2001202096</GUID>
-            <Text>Coffee Roaster</Text>
+            <Text>Kaffeerösterei</Text>
         </Text>
         <Text>
             <GUID>2001202099</GUID>
-            <Text>Coffee Field</Text>
+            <Text>Kaffeefeld</Text>
         </Text>
         <Text>
             <GUID>2001202305</GUID>
-            <Text>Rows of coffee bushes on the shaded slopes of Marudia.</Text>
+            <Text>Reihen von Kaffeesträuchern an den schattigen Hängen Marudias.</Text>
         </Text>
         <Text>
             <GUID>2001202306</GUID>
-            <Text>Roasts coffee beans into coffee, the drink of the Vanigar.</Text>
+            <Text>Röstet Kaffeebohnen zu Kaffee, dem Getränk der Vanigar.</Text>
         </Text>
         <Text>
             <GUID>2001202186</GUID>
-            <Text>Coffee</Text>
+            <Text>Kaffee</Text>
         </Text>
         <Text>
             <GUID>2001202097</GUID>
-            <Text>Brass Smith</Text>
+            <Text>Messingschmiede</Text>
         </Text>
         <Text>
             <GUID>2001202307</GUID>
-            <Text>Hammers imported brass into brass plates.</Text>
+            <Text>Hämmert eingeführtes Messing zu Messingplatten.</Text>
         </Text>
         <Text>
             <GUID>2001202187</GUID>
-            <Text>Brass Plates</Text>
+            <Text>Messingplatten</Text>
         </Text>
         <Text>
             <GUID>2001202494</GUID>
-            <Text>Flame Tower</Text>
+            <Text>Flammenwerfer</Text>
         </Text>
         <Text>
             <GUID>2001202495</GUID>
-            <Text>Anti-Armour Gun</Text>
+            <Text>Panzerbrechendes Geschütz</Text>
         </Text>
         <Text>
             <GUID>2001202311</GUID>
-            <Text>A short-range tower that pours fire on approaching ships.</Text>
+            <Text>Ein Turm mit kurzer Reichweite, der anrückende Schiffe mit Feuer überschüttet.</Text>
         </Text>
         <Text>
             <GUID>2001202312</GUID>
-            <Text>A heavy tower that punches through armoured hulls.</Text>
+            <Text>Ein schwerer Turm, der gepanzerte Schiffsrümpfe durchschlägt.</Text>
         </Text>
         <Text>
             <GUID>2001202496</GUID>
-            <Text>Post Office</Text>
+            <Text>Postamt</Text>
         </Text>
         <Text>
             <GUID>2001202497</GUID>
-            <Text>Gathers and delivers the mail of the island.</Text>
+            <Text>Sammelt und verteilt die Post der Insel.</Text>
         </Text>
         <Text>
             <GUID>2001202351</GUID>
-            <Text>Great Temple: Foundations</Text>
+            <Text>Großer Tempel: Fundament</Text>
         </Text>
         <Text>
             <GUID>2001202352</GUID>
-            <Text>Great Temple: The Sanctum</Text>
+            <Text>Großer Tempel: Das Heiligtum</Text>
         </Text>
         <Text>
             <GUID>2001202353</GUID>
-            <Text>Great Temple: The Great Towers</Text>
+            <Text>Großer Tempel: Die großen Türme</Text>
         </Text>
         <Text>
             <GUID>2001202354</GUID>
-            <Text>Great Temple</Text>
+            <Text>Großer Tempel</Text>
         </Text>
         <Text>
             <GUID>2001202355</GUID>
-            <Text>The walls are marked out and the first stones laid.</Text>
+            <Text>Die Mauern werden abgesteckt und die ersten Steine gelegt.</Text>
         </Text>
         <Text>
             <GUID>2001202356</GUID>
-            <Text>The inner shrine rises behind its wall.</Text>
+            <Text>Hinter seiner Mauer erhebt sich der innere Schrein.</Text>
         </Text>
         <Text>
             <GUID>2001202357</GUID>
-            <Text>The great gate towers climb above the outer wall.</Text>
+            <Text>Die großen Tortürme ragen über die äußere Mauer empor.</Text>
         </Text>
         <Text>
             <GUID>2001202358</GUID>
-            <Text>A temple city in stone. Pilgrims pass two walls and eight gates to reach the tower at its heart.</Text>
+            <Text>Eine Tempelstadt aus Stein. Pilger durchschreiten zwei Mauern und acht Tore, um zum Turm in ihrem Herzen zu gelangen.</Text>
         </Text>
     </ModOp>
 </ModOps>

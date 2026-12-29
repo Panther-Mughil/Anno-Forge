@@ -2,7 +2,7 @@
     <ModOp Type="add" Path="/TextExport/Texts">
         <Text>
             <GUID>2001202020</GUID>
-            <Text>Marudia Population</Text>
+            <Text>Bevölkerung von Marudia</Text>
         </Text>
         <Text>
             <GUID>2001202021</GUID>
@@ -10,39 +10,39 @@
         </Text>
         <Text>
             <GUID>2001202022</GUID>
-            <Text>Uzhavar Angry</Text>
+            <Text>Wütende Uzhavar</Text>
         </Text>
         <Text>
             <GUID>2001202023</GUID>
-            <Text>Uzhavar Unhappy</Text>
+            <Text>Unzufriedene Uzhavar</Text>
         </Text>
         <Text>
             <GUID>2001202024</GUID>
-            <Text>Uzhavar Neutral</Text>
+            <Text>Neutrale Uzhavar</Text>
         </Text>
         <Text>
             <GUID>2001202025</GUID>
-            <Text>Uzhavar Happy</Text>
+            <Text>Zufriedene Uzhavar</Text>
         </Text>
         <Text>
             <GUID>2001202026</GUID>
-            <Text>Uzhavar Euphoric</Text>
+            <Text>Euphorische Uzhavar</Text>
         </Text>
         <Text>
             <GUID>2001202027</GUID>
-            <Text>Uzhavar Workforce </Text>
+            <Text>Uzhavar-Arbeitskräfte </Text>
         </Text>
         <Text>
             <GUID>2001202028</GUID>
-            <Text>Uzhavar Consumer Goods</Text>
+            <Text>Uzhavar-Konsumgüter</Text>
         </Text>
         <Text>
             <GUID>2001202029</GUID>
-            <Text>Uzhavar Unlock Goods</Text>
+            <Text>Uzhavar-Freischaltwaren</Text>
         </Text>
         <Text>
             <GUID>2001202030</GUID>
-            <Text>Uzhavar Workforce Goods</Text>
+            <Text>Uzhavar-Arbeitskräftewaren</Text>
         </Text>
         <Text>
             <GUID>2001202031</GUID>
@@ -50,39 +50,39 @@
         </Text>
         <Text>
             <GUID>2001202032</GUID>
-            <Text>Vanigar Angry</Text>
+            <Text>Wütende Vanigar</Text>
         </Text>
         <Text>
             <GUID>2001202033</GUID>
-            <Text>Vanigar Unhappy</Text>
+            <Text>Unzufriedene Vanigar</Text>
         </Text>
         <Text>
             <GUID>2001202034</GUID>
-            <Text>Vanigar Neutral</Text>
+            <Text>Neutrale Vanigar</Text>
         </Text>
         <Text>
             <GUID>2001202035</GUID>
-            <Text>Vanigar Happy</Text>
+            <Text>Zufriedene Vanigar</Text>
         </Text>
         <Text>
             <GUID>2001202036</GUID>
-            <Text>Vanigar Euphoric</Text>
+            <Text>Euphorische Vanigar</Text>
         </Text>
         <Text>
             <GUID>2001202037</GUID>
-            <Text>Vanigar Workforce </Text>
+            <Text>Vanigar-Arbeitskräfte </Text>
         </Text>
         <Text>
             <GUID>2001202038</GUID>
-            <Text>Vanigar Consumer Goods</Text>
+            <Text>Vanigar-Konsumgüter</Text>
         </Text>
         <Text>
             <GUID>2001202039</GUID>
-            <Text>Vanigar Unlock Goods</Text>
+            <Text>Vanigar-Freischaltwaren</Text>
         </Text>
         <Text>
             <GUID>2001202040</GUID>
-            <Text>Vanigar Workforce Goods</Text>
+            <Text>Vanigar-Arbeitskräftewaren</Text>
         </Text>
     </ModOp>
 </ModOps>

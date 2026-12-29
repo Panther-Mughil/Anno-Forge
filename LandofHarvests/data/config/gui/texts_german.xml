@@ -10,60 +10,60 @@
         </Text>
         <Text>
             <GUID>2001202152</GUID>
-            <Text>Marudia Materials</Text>
+            <Text>Marudia: Material</Text>
         </Text>
         <Text>
             <GUID>2001202153</GUID>
-            <Text>Marudia City</Text>
+            <Text>Marudia: Stadt</Text>
         </Text>
         <Text>
             <GUID>2001202154</GUID>
-            <Text>Marudia Public Services</Text>
+            <Text>Marudia: Öffentliche Dienste</Text>
         </Text>
         <Text>
             <GUID>2001202155</GUID>
-            <Text>Marudia Needs</Text>
+            <Text>Marudia: Bedürfnisse</Text>
         </Text>
         <Text>
             <GUID>2001202156</GUID>
-            <Text>Marudia Harbour</Text>
+            <Text>Marudia: Hafen</Text>
         </Text>
         <Text>
             <GUID>2001202177</GUID>
-            <Text>Small Harbour</Text>
+            <Text>Kleiner Hafen</Text>
         </Text>
         <Text>
             <GUID>2001202178</GUID>
-            <Text>Big Harbour</Text>
+            <Text>Großer Hafen</Text>
         </Text>
         <!-- Fertilities (defined in data/panther/fertilities/fertilities.include.xml). -->
         <Text>
             <GUID>2001202230</GUID>
-            <Text>Pearl Millet-​Fruchtbarkeit</Text>
+            <Text>Perlhirse-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202231</GUID>
-            <Text>Reed-​Fruchtbarkeit</Text>
+            <Text>Schilf-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202235</GUID>
-            <Text>Betel Leaf-​Fruchtbarkeit</Text>
+            <Text>Betelblatt-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202236</GUID>
-            <Text>Areca Nut-​Fruchtbarkeit</Text>
+            <Text>Arekanuss-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202237</GUID>
-            <Text>Jasmine-​Fruchtbarkeit</Text>
+            <Text>Jasmin-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202241</GUID>
-            <Text>Paddy-​Fruchtbarkeit</Text>
+            <Text>Rohreis-​Fruchtbarkeit</Text>
         </Text>
         <Text>
             <GUID>2001202242</GUID>
-            <Text>Sesame-​Fruchtbarkeit</Text>
+            <Text>Sesam-​Fruchtbarkeit</Text>
         </Text>
     </ModOp>
 </ModOps>
