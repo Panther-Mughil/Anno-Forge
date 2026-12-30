@@ -10,9 +10,7 @@
   "LoadAfterIds": [
     "land_of_harvests",
     "clove_monsoon",
-    "natoncy_paradise_in_chains",
-    "LoH_marudia",
-    "clove_monsoon_zinjira"
+    "session_based_regions"
   ],
   "Category": {
     "Chinese": "Devtool",
