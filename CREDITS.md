@@ -2,7 +2,7 @@
 
 Panther: Land of Harvests, The Clove Monsoon, Ancient Shores, Sandbox Regions.
 
-Satanoy: the Palm Leaves shared product (`[Product] PalmLeaf_Satanoy`), in Land of Harvests and The Clove Monsoon.
+Satanoy: the Palm Leaves shared product (`[Product] PalmLeaf_Satanoy`), in Land of Harvests and The Clove Monsoon; the building models of the Uzhavar houses, the market (Sandhai), the Toddy Tavern and the depots, in Land of Harvests.
 
 India mod Team: the Arrak shared product (`[Product] Shared_Arrak`), in Land of Harvests.
 
