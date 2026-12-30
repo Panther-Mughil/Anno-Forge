@@ -1,0 +1,12 @@
+<!-- Devtool_Region_Test: owner's test mod for Land of Harvests / The Clove Monsoon development only.
+     Never bundled with a release.
+     Text GUIDs 2001200900-2001200999 (Devtool test sub-range, Panther band 2001200000-2001229999);
+     this file uses 2001200927 for the fake region card name. -->
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2001200927</GUID>
+      <Text>Enclaves</Text>
+    </Text>
+  </ModOp>
+</ModOps>
