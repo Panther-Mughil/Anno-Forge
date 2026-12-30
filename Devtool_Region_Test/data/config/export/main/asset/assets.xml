@@ -3,8 +3,7 @@
      GUIDs used: Trigger 2001202359 (Panther band 2001200000-2001229999).
      Adds two lifestyle (bonus) needs to Farmers (15000000), one good from Marudia
      (Jasmine 2001202078) and one from Zinjira (Cloves 2001203024), and unlocks both
-     products at game start.
-     TEST: this is a test; moves SBR's Mod1 quick bar row first, before Moderate (25000035). -->
+     products at game start. -->
 <ModOps>
   <!-- Farmers (15000000): Jasmine (2001202078) from Marudia as a bonus need.
        Shape copied from the vanilla Farmer bonus need (1010235) and the Clove Monsoon
@@ -93,100 +92,5 @@
         <TriggerSetup />
       </Values>
     </Asset>
-  </ModOp>
-  <!-- TEST: move SBR's Mod1 quick bar row (eight empty slots) to be the first child
-       of ConstructionMenu (25000035) /Values/ConstructionMenu/PinButtonRegions, before
-       Moderate. Row copied whole from SBR's menu.include.xml; the old appended row is
-       removed first so only one Mod1 row exists. -->
-  <ModOp Type="remove" GUID="25000035" Path="/Values/ConstructionMenu/PinButtonRegions/Mod1" />
-  <ModOp Type="addPrevSibling" GUID="25000035"
-      Condition="!~/Values/ConstructionMenu/PinButtonRegions/Mod1"
-      Path="/Values/ConstructionMenu/PinButtonRegions/Moderate">
-    <Mod1>
-      <PinButtonListLeft>
-        <Item>
-          <Config>
-            <Template>CustomizableButtonConfig</Template>
-            <Values>
-              <CustomizableButtonConfig>
-                <BuildingInfotip>500132</BuildingInfotip>
-              </CustomizableButtonConfig>
-            </Values>
-          </Config>
-        </Item>
-        <Item>
-          <Config>
-            <Template>CustomizableButtonConfig</Template>
-            <Values>
-              <CustomizableButtonConfig>
-                <BuildingInfotip>500132</BuildingInfotip>
-              </CustomizableButtonConfig>
-            </Values>
-          </Config>
-        </Item>
-        <Item>
-          <Config>
-            <Template>CustomizableButtonConfig</Template>
-            <Values>
-              <CustomizableButtonConfig>
-                <BuildingInfotip>500132</BuildingInfotip>
-              </CustomizableButtonConfig>
-            </Values>
-          </Config>
-        </Item>
-        <Item>
-          <Config>
-            <Template>CustomizableButtonConfig</Template>
-            <Values>
-              <CustomizableButtonConfig>
-                <BuildingInfotip>500132</BuildingInfotip>
-              </CustomizableButtonConfig>
-            </Values>
-          </Config>
-        </Item>
-      </PinButtonListLeft>
-      <PinButtonListRight>
-        <Item>
-          <Config>
-            <Template>CustomizableButtonConfig</Template>
-            <Values>
-              <CustomizableButtonConfig>
-                <BuildingInfotip>500132</BuildingInfotip>
-              </CustomizableButtonConfig>
-            </Values>
-          </Config>
-        </Item>
-        <Item>
-          <Config>
-            <Template>CustomizableButtonConfig</Template>
-            <Values>
-              <CustomizableButtonConfig>
-                <BuildingInfotip>500132</BuildingInfotip>
-              </CustomizableButtonConfig>
-            </Values>
-          </Config>
-        </Item>
-        <Item>
-          <Config>
-            <Template>CustomizableButtonConfig</Template>
-            <Values>
-              <CustomizableButtonConfig>
-                <BuildingInfotip>500132</BuildingInfotip>
-              </CustomizableButtonConfig>
-            </Values>
-          </Config>
-        </Item>
-        <Item>
-          <Config>
-            <Template>CustomizableButtonConfig</Template>
-            <Values>
-              <CustomizableButtonConfig>
-                <BuildingInfotip>500132</BuildingInfotip>
-              </CustomizableButtonConfig>
-            </Values>
-          </Config>
-        </Item>
-      </PinButtonListRight>
-    </Mod1>
   </ModOp>
 </ModOps>

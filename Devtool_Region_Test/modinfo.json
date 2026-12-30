@@ -9,8 +9,7 @@
   ],
   "LoadAfterIds": [
     "land_of_harvests",
-    "clove_monsoon",
-    "session_based_regions"
+    "clove_monsoon"
   ],
   "Category": {
     "Chinese": "Devtool",
